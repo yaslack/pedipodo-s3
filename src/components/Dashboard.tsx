@@ -1,28 +1,27 @@
 import React, { useMemo, useState } from 'react';
 import {
+  Check,
   BookOpen,
   CheckCircle2,
   ChevronRight,
-  Clock,
   Flame,
   Footprints,
-  GraduationCap,
   Hand,
   Layers,
   Mic,
   Play,
-  Sparkles,
   Target,
   AlertTriangle,
 } from 'lucide-react';
 import { UEData, UserProgress } from '../types/revision';
-import { STATUS_LABELS, UE_COLORS } from '../utils/colors';
+import { STATUS_LABELS } from '../utils/colors';
 import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 import pediIndex from '../data/pedi/index.json';
 import { ANAT_DAILY, DAILY_RECITES, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import type { PediEntry } from './PediView';
+import { GoalRing } from './pedi/ui';
 
 interface DashboardProps {
   ues: UEData[];
@@ -54,41 +53,17 @@ function currentWeek() {
   return today < new Date(2026, 11, 3) ? REVISION_PLAN[0] : REVISION_PLAN[REVISION_PLAN.length - 1];
 }
 
-function greeting() {
+function greeting(): [string, string] {
   const h = new Date().getHours();
-  if (h < 6) return 'Encore debout ? Une petite série et au lit 🌙';
-  if (h < 12) return 'Bonjour ! On attaque en douceur ☀️';
-  if (h < 18) return 'Bon après-midi ! Une session et ça avance 💪';
-  return 'Bonsoir ! Quelques QCM avant de souffler ✨';
+  if (h < 6) return ['Encore debout ?', 'Une série et au lit'];
+  if (h < 12) return ['Bonjour !', 'On attaque en douceur'];
+  if (h < 18) return ['Salut !', 'Une session et ça avance'];
+  return ['Bonsoir !', 'Quelques QCM avant de souffler'];
 }
 
-const Ring: React.FC<{ pct: number; size?: number; stroke?: number; className?: string; children?: React.ReactNode }> = ({
-  pct,
-  size = 76,
-  stroke = 8,
-  className = 'text-teal-400',
-  children,
-}) => {
-  const r = (size - stroke) / 2;
-  const c = 2 * Math.PI * r;
-  return (
-    <div className="relative shrink-0" style={{ width: size, height: size }}>
-      <svg width={size} height={size} className="-rotate-90">
-        <circle cx={size / 2} cy={size / 2} r={r} strokeWidth={stroke} className="stroke-slate-800 fill-none" />
-        <circle
-          cx={size / 2}
-          cy={size / 2}
-          r={r}
-          strokeWidth={stroke}
-          strokeLinecap="round"
-          className={`fill-none stroke-current transition-[stroke-dashoffset] duration-700 ${className}`}
-          strokeDasharray={c}
-          strokeDashoffset={c * (1 - Math.min(1, pct))}
-        />
-      </svg>
-      <div className="absolute inset-0 flex items-center justify-center">{children}</div>
-    </div>
-  );
+const UE_HEX: Record<string, string> = {
+  teal: 'var(--p5)', blue: 'var(--p1)', indigo: '#5B5BD6', violet: 'var(--p3)', rose: 'var(--p7)',
+  amber: 'var(--p4)', emerald: 'var(--p6)', cyan: 'var(--p8)', orange: '#E8743B', red: 'var(--p2)', sky: '#2F8FD8', pink: 'var(--p7)', lime: '#6E9F2A',
 };
 
 export const Dashboard: React.FC<DashboardProps> = ({
@@ -242,347 +217,212 @@ export const Dashboard: React.FC<DashboardProps> = ({
   const dPrefms1 = daysUntil('2027-01-04');
   const dPrefms2 = daysUntil('2027-01-05');
   const dRangueil = daysUntil('2027-01-07');
+  const annalesTotal = ues.reduce((a, u) => a + u.questions.filter((q) => q.isAnnale).length, 0);
+
+  const missionLeft = mission.filter((m) => !m.done);
+  const missionIcon = (m: (typeof mission)[number]) =>
+    m.done ? <Check size={22} strokeWidth={3} /> : m.icon === 'pedi' ? <Footprints size={22} /> : m.icon === 'anat' ? <Hand size={22} /> : m.icon === 'sheet' ? <BookOpen size={22} /> : m.icon === 'annale' ? <Target size={22} /> : <Layers size={22} />;
+  const missionBg = (m: (typeof mission)[number]) =>
+    m.done ? 'var(--good)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
+  const [hi, sub] = greeting();
 
   return (
-    <div className="space-y-6 pb-8">
-      {/* Hero */}
-      <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-teal-950/60 p-5 sm:p-6 anim-fade-up">
-        <div className="pointer-events-none absolute -top-24 -right-16 w-72 h-72 rounded-full bg-teal-500/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-24 -left-10 w-72 h-72 rounded-full bg-violet-500/10 blur-3xl" />
-        <div className="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
-          <div>
-            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-teal-500/15 border border-teal-500/30 text-teal-300 text-xs font-medium mb-2">
-              <GraduationCap className="w-3.5 h-3.5" />
-              LSS 2A S3 • IFPP Toulouse
-            </div>
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink">{greeting()}</h1>
-            <p className="text-sm text-slate-400 mt-1">
-              {stats.totalSheets} fiches • {stats.totalQuestions} QCM dont {ues.reduce((a, u) => a + u.questions.filter((q) => q.isAnnale).length, 0)} d'annales vérifiées • {stats.totalCards} cartes
-            </p>
-          </div>
+    <div className="home max-w-2xl mx-auto pb-8 stagger">
+      <div className="hello">
+        <p className="kicker">LSS 2A S3 · IFPP Toulouse</p>
+        <h1>
+          {hi} <span>{sub}</span>
+        </h1>
+      </div>
 
-          <div className="flex items-center gap-4 self-start sm:self-center">
-            <Ring pct={goalPct} className={goalPct >= 1 ? 'text-emerald-400' : 'text-teal-400'}>
-              <div className="text-center leading-none">
-                <div className="text-lg font-black text-ink">{Math.round(goalPct * 100)}%</div>
-                <div className="text-[9px] text-slate-400 mt-0.5">objectif</div>
-              </div>
-            </Ring>
-            <div className="space-y-1.5 text-xs">
-              <div className="flex items-center gap-1.5 text-amber-300">
-                <Flame className="w-4 h-4" />
-                <b>{progress.streakDays}</b> jour{progress.streakDays > 1 ? 's' : ''} de suite
-              </div>
-              <div className="flex items-center gap-1.5 text-teal-300">
-                <Target className="w-4 h-4" />
-                <b>{stats.globalPct}%</b> maîtrisé
-              </div>
-              <div className="text-slate-400">
-                Aujourd'hui : {stats.today.questions}/{DAILY_GOAL.questions} QCM • {stats.today.flashcards}/{DAILY_GOAL.flashcards} cartes
-              </div>
-            </div>
+      {/* Carte du jour */}
+      <div className="today-card">
+        <div className="today-top">
+          <GoalRing value={Math.round(goalPct * 100)} max={100} label={<>{Math.round(goalPct * 100)}<small>%</small></>} />
+          <div className="today-txt">
+            <span className="today-k">Objectif du jour</span>
+            <strong>{missionLeft.length ? `${mission.length - missionLeft.length}/${mission.length} missions faites` : 'Mission accomplie !'}</strong>
+            <span>
+              {stats.today.questions}/{DAILY_GOAL.questions} QCM · {stats.today.flashcards}/{DAILY_GOAL.flashcards} cartes
+            </span>
           </div>
         </div>
+        <button
+          type="button"
+          className="cbtn white"
+          onClick={() => {
+            sfx.select();
+            (missionLeft[0] ?? mission[0]).action();
+          }}
+        >
+          <Play size={18} fill="currentColor" /> {missionLeft.length ? 'Continuer ma mission' : 'Encore un peu ?'}
+        </button>
+      </div>
 
-        {/* Comptes à rebours */}
-        <div className="relative grid grid-cols-3 gap-2.5 sm:gap-3 mt-5">
-          {(
-            [
-              ['Lun. 4 jan.', dPrefms1, 'UEM 2-3 Oral', 'text-teal-400'],
-              ['Mar. 5 jan.', dPrefms2, 'UEM 1-3 Écrit', 'text-sky-400'],
-              ['Jeu. 7 jan.', dRangueil, '9 UE à Rangueil', 'text-violet-400'],
-            ] as const
-          ).map(([date, d, label, color]) => (
-            <div key={date} className="rounded-2xl bg-slate-950/60 border border-slate-800/90 p-3">
-              <div className={`text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold whitespace-nowrap ${color}`}>{date}</div>
-              <div className="text-2xl sm:text-3xl font-black text-ink mt-0.5 tabular-nums">J-{d}</div>
-              <div className="text-[11px] sm:text-xs text-slate-400 leading-tight">{label}</div>
-            </div>
-          ))}
-        </div>
+      {/* Comptes à rebours */}
+      <div className="stat-row">
+        {(
+          [
+            [dPrefms1, 'Oral UEM 2-3', '4 jan.', 'var(--primary)'],
+            [dPrefms2, 'Écrit UEM 1-3', '5 jan.', 'var(--p1)'],
+            [dRangueil, '9 UE Rangueil', '7 jan.', 'var(--p3)'],
+          ] as const
+        ).map(([d, label, date, color]) => (
+          <div key={date} className="stat-tile">
+            <span style={{ color, fontSize: 11.5, letterSpacing: '.05em', textTransform: 'uppercase' }}>{date}</span>
+            <b>J-{d}</b>
+            <span>{label}</span>
+          </div>
+        ))}
       </div>
 
       {/* Mission du jour */}
-      <div className="rounded-3xl border border-teal-500/25 bg-teal-500/[0.04] p-5 anim-fade-up">
-        <div className="flex items-start justify-between gap-3 mb-3">
-          <div>
-            <h2 className="text-lg font-bold text-ink flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-teal-300" />
-              Ta mission du jour
-            </h2>
-            <p className="text-xs text-slate-400 mt-0.5">
-              {week.weekLabel} ({week.dates}) — {week.phase}
-            </p>
-          </div>
+      <div className="more">
+        <div className="sec-head" style={{ margin: '6px 2px 2px' }}>
+          <h2>Ta mission du jour</h2>
+          <span className="sec-legend">
+            <Flame size={14} color="#F2662B" /> {progress.streakDays} j
+          </span>
         </div>
-        <div className="space-y-2 stagger">
-          {mission.map((m, i) => (
-            <button
-              key={i}
-              onClick={() => {
-                sfx.select();
-                m.action();
-              }}
-              className="press group w-full flex items-center gap-3 rounded-2xl bg-slate-900/80 hover:bg-slate-800/80 border border-slate-800 hover:border-teal-500/40 p-3.5 text-left cursor-pointer"
-            >
-              <span
-                className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
-                  m.done
-                    ? 'bg-emerald-500/20 text-emerald-300'
-                    : m.icon === 'sheet'
-                    ? 'bg-sky-500/15 text-sky-300'
-                    : m.icon === 'annale'
-                    ? 'bg-amber-500/15 text-amber-300'
-                    : m.icon === 'pedi' || m.icon === 'anat'
-                    ? 'bg-teal-500/15 text-teal-400'
-                    : 'bg-violet-500/15 text-violet-300'
-                }`}
-              >
-                {m.done ? <CheckCircle2 className="w-5 h-5" /> : m.icon === 'pedi' ? <Footprints className="w-5 h-5" /> : m.icon === 'anat' ? <Hand className="w-5 h-5" /> : m.icon === 'sheet' ? <BookOpen className="w-5 h-5" /> : m.icon === 'annale' ? <Target className="w-5 h-5" /> : <Layers className="w-5 h-5" />}
-              </span>
-              <span className="flex-1 min-w-0">
-                <span className={`block text-sm font-semibold ${m.done ? 'text-slate-400 line-through' : 'text-ink'}`}>
-                  {i + 1}. {m.label}
-                </span>
-                <span className="block text-xs text-slate-400 truncate">{m.detail}</span>
-              </span>
-              <ChevronRight className="w-5 h-5 text-slate-500 group-hover:text-teal-300 group-hover:translate-x-0.5 transition-all" />
+        <p className="memo-line" style={{ margin: '0 2px 4px' }}>
+          {week.weekLabel} · {week.dates}
+        </p>
+        {mission.map((m, i) => (
+          <button
+            key={i}
+            type="button"
+            className="more-row"
+            style={m.done ? { opacity: 0.65 } : undefined}
+            onClick={() => {
+              sfx.select();
+              m.action();
+            }}
+          >
+            <span className="more-ic" style={{ background: missionBg(m) }}>
+              {missionIcon(m)}
+            </span>
+            <span>
+              <strong style={m.done ? { textDecoration: 'line-through' } : undefined}>{m.label}</strong>
+              <small className="truncate">{m.detail}</small>
+            </span>
+            <ChevronRight size={20} className="ic" />
+          </button>
+        ))}
+      </div>
+
+      {/* Démarrer */}
+      <div className="more">
+        <h2>Démarrer une session</h2>
+        <button type="button" className="more-row" onClick={() => onStartQuickAction('next-sheet')}>
+          <span className="more-ic c1">
+            <BookOpen size={22} />
+          </span>
+          <span>
+            <strong>Apprendre une fiche</strong>
+            <small>
+              {stats.doneSheets}/{stats.totalSheets} fiches validées
+            </small>
+          </span>
+          <ChevronRight size={20} className="ic" />
+        </button>
+        <button type="button" className="more-row" onClick={() => onStartQuickAction('due-flashcards')}>
+          <span className="more-ic c3">
+            <Layers size={22} />
+          </span>
+          <span>
+            <strong>Flashcards</strong>
+            <small>Répétition espacée</small>
+          </span>
+          {stats.dueCards > 0 ? <span className="badge-n">{stats.dueCards}</span> : <ChevronRight size={20} className="ic" />}
+        </button>
+        <button type="button" className="more-row" onClick={() => onStartQuickAction('mistakes-quiz')}>
+          <span className="more-ic c2">
+            <CheckCircle2 size={22} />
+          </span>
+          <span>
+            <strong>{stats.mistakeQuestions > 0 ? 'Corriger mes erreurs' : 'Lancer des QCM'}</strong>
+            <small>
+              {stats.masteredQuestions}/{stats.totalQuestions} QCM réussis · {annalesTotal} d'annales
+            </small>
+          </span>
+          {stats.mistakeQuestions > 0 ? <span className="badge-n">{stats.mistakeQuestions}</span> : <ChevronRight size={20} className="ic" />}
+        </button>
+        <button type="button" className="more-row" onClick={() => onStartQuickAction('oral')}>
+          <span className="more-ic c6">
+            <Mic size={22} />
+          </span>
+          <span>
+            <strong>Oral blanc pédi</strong>
+            <small>Sujet tiré au sort, plan, chrono</small>
+          </span>
+          <ChevronRight size={20} className="ic" />
+        </button>
+      </div>
+
+      {/* Matières */}
+      <div>
+        <div className="sec-head">
+          <h2>Tes 11 matières</h2>
+          <span className="sec-legend">{stats.globalPct} % maîtrisé</span>
+        </div>
+        <div className="chip-tabs">
+          {(
+            [
+              ['all', 'Toutes'],
+              ['PREFMS', 'PREFMS'],
+              ['Rangueil', 'Rangueil'],
+              ['termine', 'Cours tous donnés'],
+            ] as const
+          ).map(([key, label]) => (
+            <button key={key} type="button" className={`chip-tab ${filter === key ? 'on' : ''}`} onClick={() => (sfx.tap(), setFilter(key))}>
+              {label}
             </button>
           ))}
         </div>
-      </div>
 
-      {/* Quick Actions — "Par où commencer ?" */}
-      <div>
-        <div className="flex items-center justify-between mb-3">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-            <Sparkles className="w-4 h-4 text-teal-400" />
-            Démarrer une session maintenant
-          </h2>
-          <span className="text-xs text-slate-500">
-            Aujourd'hui : {stats.today.sheets} fiche(s) • {stats.today.questions} QCM •{' '}
-            {stats.today.flashcards} cartes
-          </span>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          <button
-            onClick={() => onStartQuickAction('next-sheet')}
-            className="text-left group rounded-xl bg-slate-900 hover:bg-slate-800/90 border border-slate-800 hover:border-teal-500/50 p-4 transition-all cursor-pointer"
-          >
-            <div className="flex items-center justify-between">
-              <div className="p-2 rounded-lg bg-teal-500/15 text-teal-400">
-                <BookOpen className="w-5 h-5" />
-              </div>
-              <Play className="w-4 h-4 text-slate-500 group-hover:text-teal-400 transition-colors" />
-            </div>
-            <div className="font-semibold text-ink mt-3">Apprendre une fiche</div>
-            <div className="text-xs text-slate-400 mt-0.5">
-              {stats.doneSheets}/{stats.totalSheets} fiches validées
-            </div>
-          </button>
-
-          <button
-            onClick={() => onStartQuickAction('due-flashcards')}
-            className="text-left group rounded-xl bg-slate-900 hover:bg-slate-800/90 border border-slate-800 hover:border-violet-500/50 p-4 transition-all cursor-pointer"
-          >
-            <div className="flex items-center justify-between">
-              <div className="p-2 rounded-lg bg-violet-500/15 text-violet-400">
-                <Layers className="w-5 h-5" />
-              </div>
-              <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-violet-500/20 text-violet-300">
-                {stats.dueCards} dues
-              </span>
-            </div>
-            <div className="font-semibold text-ink mt-3">Flashcards SM-2</div>
-            <div className="text-xs text-slate-400 mt-0.5">
-              Répétition espacée active
-            </div>
-          </button>
-
-          <button
-            onClick={() => onStartQuickAction('mistakes-quiz')}
-            className="text-left group rounded-xl bg-slate-900 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-500/50 p-4 transition-all cursor-pointer"
-          >
-            <div className="flex items-center justify-between">
-              <div className="p-2 rounded-lg bg-amber-500/15 text-amber-400">
-                <CheckCircle2 className="w-5 h-5" />
-              </div>
-              {stats.mistakeQuestions > 0 ? (
-                <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-rose-500/20 text-rose-300">
-                  {stats.mistakeQuestions} à revoir
-                </span>
-              ) : (
-                <Play className="w-4 h-4 text-slate-500 group-hover:text-amber-400 transition-colors" />
-              )}
-            </div>
-            <div className="font-semibold text-ink mt-3">
-              {stats.mistakeQuestions > 0 ? 'Corriger mes erreurs' : 'Lancer des QCM'}
-            </div>
-            <div className="text-xs text-slate-400 mt-0.5">
-              {stats.masteredQuestions}/{stats.totalQuestions} QCM réussis
-            </div>
-          </button>
-
-          <button
-            onClick={() => onStartQuickAction('oral')}
-            className="text-left group rounded-xl bg-slate-900 hover:bg-slate-800/90 border border-slate-800 hover:border-emerald-500/50 p-4 transition-all cursor-pointer"
-          >
-            <div className="flex items-center justify-between">
-              <div className="p-2 rounded-lg bg-emerald-500/15 text-emerald-400">
-                <Mic className="w-5 h-5" />
-              </div>
-              <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300">
-                4 jan.
-              </span>
-            </div>
-            <div className="font-semibold text-ink mt-3">Oral blanc pédi (25 fiches)</div>
-            <div className="text-xs text-slate-400 mt-0.5">
-              Tirage au sort, plan, récitation chronométrée
-            </div>
-          </button>
-        </div>
-      </div>
-
-      {/* 11 UE Cards */}
-      <div>
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-          <h2 className="text-lg font-bold text-ink">Tes 11 matières d'examen</h2>
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
-            {(
-              [
-                ['all', 'Toutes (11)'],
-                ['PREFMS', 'PREFMS (2)'],
-                ['Rangueil', 'Rangueil (9)'],
-                ['termine', 'Cours tous donnés'],
-              ] as const
-            ).map(([key, label]) => (
-              <button
-                key={key}
-                onClick={() => setFilter(key)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
-                  filter === key
-                    ? 'bg-teal-500 text-slate-950 font-semibold'
-                    : 'bg-slate-900 text-slate-400 hover:text-ink border border-slate-800'
-                }`}
-              >
-                {label}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 stagger">
+        <div className="fiche-list">
           {filteredUEs.map((ue) => {
-            const c = UE_COLORS[ue.color] ?? UE_COLORS.teal;
+            const color = UE_HEX[ue.color] ?? 'var(--p5)';
             const st = STATUS_LABELS[ue.status];
-            const doneSheets = ue.sheets.filter(
-              (s) => progress.completedSheets[`${ue.id}:${s.id}`]
-            ).length;
-            const doneQ = ue.questions.filter(
-              (q) => progress.questions[`${ue.id}:${q.id}`]?.lastCorrect
-            ).length;
+            const doneSheets = ue.sheets.filter((s) => progress.completedSheets[`${ue.id}:${s.id}`]).length;
+            const doneQ = ue.questions.filter((q) => progress.questions[`${ue.id}:${q.id}`]?.lastCorrect).length;
             const pct =
-              ue.sheets.length + ue.questions.length === 0
-                ? 0
-                : Math.round(
-                    ((doneSheets + doneQ) / (ue.sheets.length + ue.questions.length)) * 100
-                  );
+              ue.sheets.length + ue.questions.length === 0 ? 0 : Math.round(((doneSheets + doneQ) / (ue.sheets.length + ue.questions.length)) * 100);
             const annalesCount = ue.questions.filter((q) => q.isAnnale).length;
-
             return (
-              <div
-                key={ue.id}
-                className={`rounded-3xl bg-slate-900/80 border ${c.border} p-4 flex flex-col justify-between transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-black/30`}
-              >
-                <div>
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="flex items-center gap-2 flex-wrap">
-                      <span
-                        className={`px-2.5 py-0.5 rounded-md text-xs font-bold border ${c.badge}`}
-                      >
-                        {ue.code}
-                      </span>
-                      <span className={`px-2 py-0.5 rounded-md text-[11px] border ${st.className}`}>
-                        {st.label}
-                      </span>
-                    </div>
-                    <span className="text-xs text-slate-400 flex items-center gap-1 shrink-0">
-                      <Clock className="w-3 h-3" />
-                      {ue.examDate.slice(8, 10)} jan.
-                    </span>
-                  </div>
-
-                  <h3 className="text-base font-bold text-ink mt-2.5 leading-snug">
-                    {ue.title}
-                  </h3>
-                  <p className="text-xs text-slate-400 mt-1">
-                    {ue.examLocation} • {ue.examFormat}
-                  </p>
-
-                  {ue.id === 'uecp-27' && (
-                    <div className="mt-2.5 flex items-start gap-1.5 text-[11px] text-amber-300 bg-amber-500/10 border border-amber-500/25 rounded-lg p-2">
-                      <AlertTriangle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
-                      <span>Cours partiels sur Moodle (Dr Delpuech + Annales 2024-2026)</span>
-                    </div>
-                  )}
-
-                  {/* Progress bar */}
-                  <div className="mt-4">
-                    <div className="flex justify-between text-xs mb-1">
-                      <span className="text-slate-400">Progression</span>
-                      <span className="font-semibold text-slate-200">{pct}%</span>
-                    </div>
-                    <div className="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
-                      <div
-                        className={`h-full rounded-full ${c.bar} transition-all duration-300`}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-3 gap-2 mt-3 text-center">
-                    <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-ink">
-                        {doneSheets}/{ue.sheets.length}
-                      </div>
-                      <div className="text-[10px] text-slate-400">Fiches</div>
-                    </div>
-                    <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-ink">
-                        {doneQ}/{ue.questions.length}
-                      </div>
-                      <div className="text-[10px] text-slate-400">
-                        QCM {annalesCount > 0 ? `(${annalesCount} ann.)` : ''}
-                      </div>
-                    </div>
-                    <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-ink">{ue.flashcards.length}</div>
-                      <div className="text-[10px] text-slate-400">Cartes</div>
-                    </div>
-                  </div>
+              <div key={ue.id} className="ue-card" style={{ ['--pc' as string]: color }}>
+                <button type="button" className="ue-head" onClick={() => (sfx.select(), onSelectUE(ue.id, 'sheets'))}>
+                  <span className="ue-code">{ue.code.replace(/^UE[CMP]*\s*/i, '') || ue.code}</span>
+                  <span className="ue-main">
+                    <small>
+                      {ue.code} · {ue.examDate.slice(8, 10)} jan. · {ue.examLocation}
+                    </small>
+                    <strong>{ue.title}</strong>
+                  </span>
+                  <span className="ue-pct">{pct}%</span>
+                </button>
+                <div className="ue-bar">
+                  <span style={{ width: `${pct}%` }} />
                 </div>
-
-                {/* Actions */}
-                <div className="flex items-center gap-2 mt-4 pt-3 border-t border-slate-800/80">
-                  <button
-                    onClick={() => onSelectUE(ue.id, 'sheets')}
-                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-ink transition-colors cursor-pointer"
-                  >
-                    Fiches
+                <div className="ue-meta">
+                  <span className="pill">{st.label}</span>
+                  {annalesCount > 0 && <span className="pill">{annalesCount} annales</span>}
+                  {ue.id === 'uecp-27' && (
+                    <span className="pill" style={{ background: 'var(--warn-soft)', color: 'var(--warn-dark)' }}>
+                      <AlertTriangle size={12} /> Cours partiels
+                    </span>
+                  )}
+                  <span className="memo-line">{ue.examFormat}</span>
+                </div>
+                <div className="ue-actions">
+                  <button type="button" className="cbtn light" onClick={() => onSelectUE(ue.id, 'sheets')}>
+                    <BookOpen size={15} /> {doneSheets}/{ue.sheets.length}
                   </button>
-                  <button
-                    onClick={() => onSelectUE(ue.id, 'quiz')}
-                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-ink transition-colors cursor-pointer"
-                  >
-                    QCM
+                  <button type="button" className="cbtn light" onClick={() => onSelectUE(ue.id, 'quiz')}>
+                    <CheckCircle2 size={15} /> {doneQ}/{ue.questions.length}
                   </button>
-                  <button
-                    onClick={() => onSelectUE(ue.id, 'flashcards')}
-                    className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-ink transition-colors cursor-pointer"
-                    title="Flashcards"
-                  >
-                    <ChevronRight className="w-4 h-4" />
+                  <button type="button" className="cbtn light" onClick={() => onSelectUE(ue.id, 'flashcards')}>
+                    <Layers size={15} /> {ue.flashcards.length}
                   </button>
                 </div>
               </div>

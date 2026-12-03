@@ -4,7 +4,6 @@ import {
   Calendar,
   ClipboardCheck,
   Download,
-  GraduationCap,
   Home,
   Flame,
   Star,
@@ -293,9 +292,7 @@ export default function App() {
   };
 
   const Logo = ({ size = 'w-9 h-9' }: { size?: string }) => (
-    <div className={`${size} rounded-xl hero-grad flex items-center justify-center text-white shadow-md shadow-rose-500/20`}>
-      <GraduationCap className="w-5 h-5" />
-    </div>
+    <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" className={`${size} rounded-[28%] shadow-md shadow-rose-500/25 shrink-0`} />
   );
 
   return (

@@ -486,3 +486,70 @@ body.immersive .app-main > div { padding-top: calc(env(safe-area-inset-top) + 8p
 .border:is(.rounded-xl, .rounded-2xl, .rounded-3xl) { border-width: 2px; }
 h1, h2, h3 { letter-spacing: -0.025em; }
 .font-black { font-weight: 900; }
+
+/* ------------------------------------------------------------------ carte d'une matière (accueil) */
+.ue-card { background: var(--surface); border: 2px solid var(--border); border-left: 6px solid var(--pc); border-radius: 18px; padding: 12px 12px 8px; display: flex; flex-direction: column; gap: 9px; }
+.ue-head { display: flex; align-items: center; gap: 12px; border: 0; background: none; padding: 0; text-align: left; cursor: pointer; color: var(--ink); font-family: var(--font); }
+.ue-code { min-width: 46px; height: 46px; padding: 0 6px; border-radius: 14px; display: grid; place-items: center; flex-shrink: 0; background: color-mix(in srgb, var(--pc) 14%, transparent); color: var(--pc); font-weight: 900; font-size: 15px; }
+.ue-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.ue-main small { font-size: 12px; font-weight: 800; color: var(--muted); }
+.ue-main strong { font-size: 16px; font-weight: 900; line-height: 1.2; }
+.ue-pct { font-weight: 900; font-size: 15px; color: var(--pc); }
+.ue-bar { height: 8px; border-radius: 99px; background: var(--track); overflow: hidden; }
+.ue-bar span { display: block; height: 100%; border-radius: inherit; background: var(--pc); transition: width .4s var(--ease); }
+.ue-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.ue-meta .memo-line { font-size: 12px; }
+.ue-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ue-actions .cbtn { min-height: 42px; padding: 8px 6px; font-size: 14px; border-radius: 13px; gap: 5px; }
+.ue-actions .cbtn small { font-size: 11px; }
+
+
+/* ------------------------------------------------------------------ toute l'app au style RemPodo */
+.app-main { font-weight: 600; }
+.app-main .font-medium { font-weight: 700; }
+.app-main .font-semibold { font-weight: 800; }
+.app-main .font-bold, .app-main h1, .app-main h2, .app-main h3 { font-weight: 900; }
+.app-main h1 { letter-spacing: -0.03em; }
+/* cartes : blanc, bordure 2px chaude */
+.app-main :is(.rounded-xl, .rounded-2xl, .rounded-3xl).border { border-width: 2px; border-color: var(--border); }
+.app-main :is(.rounded-2xl, .rounded-3xl):is(.bg-slate-900, .bg-slate-900\/80, .bg-slate-900\/60, .bg-slate-900\/50) { background: var(--surface); }
+.app-main .rounded-3xl { border-radius: var(--r); }
+/* boutons pleins : relief épais */
+.app-main button.bg-teal-500, .app-main button.bg-teal-600, .app-main a.bg-teal-500, .app-main a.bg-teal-600, .app-main button.bg-violet-500, .app-main button.bg-violet-600, .app-main a.bg-violet-500, .app-main a.bg-violet-600, .app-main button.bg-purple-500, .app-main button.bg-purple-600, .app-main a.bg-purple-500, .app-main a.bg-purple-600, .app-main button.bg-rose-500, .app-main button.bg-rose-600, .app-main a.bg-rose-500, .app-main a.bg-rose-600, .app-main button.bg-red-500, .app-main button.bg-red-600, .app-main a.bg-red-500, .app-main a.bg-red-600, .app-main button.bg-emerald-500, .app-main button.bg-emerald-600, .app-main a.bg-emerald-500, .app-main a.bg-emerald-600, .app-main button.bg-green-500, .app-main button.bg-green-600, .app-main a.bg-green-500, .app-main a.bg-green-600, .app-main button.bg-amber-500, .app-main button.bg-amber-600, .app-main a.bg-amber-500, .app-main a.bg-amber-600, .app-main button.bg-orange-500, .app-main button.bg-orange-600, .app-main a.bg-orange-500, .app-main a.bg-orange-600, .app-main button.bg-sky-500, .app-main button.bg-sky-600, .app-main a.bg-sky-500, .app-main a.bg-sky-600, .app-main button.bg-blue-500, .app-main button.bg-blue-600, .app-main a.bg-blue-500, .app-main a.bg-blue-600, .app-main button.bg-indigo-500, .app-main button.bg-indigo-600, .app-main a.bg-indigo-500, .app-main a.bg-indigo-600, .app-main button.bg-pink-500, .app-main button.bg-pink-600, .app-main a.bg-pink-500, .app-main a.bg-pink-600, .app-main button.bg-fuchsia-500, .app-main button.bg-fuchsia-600, .app-main a.bg-fuchsia-500, .app-main a.bg-fuchsia-600, .app-main button.bg-cyan-500, .app-main button.bg-cyan-600, .app-main a.bg-cyan-500, .app-main a.bg-cyan-600, .app-main button.bg-lime-500, .app-main button.bg-lime-600, .app-main a.bg-lime-500, .app-main a.bg-lime-600, .app-main button.bg-yellow-500, .app-main button.bg-yellow-600, .app-main a.bg-yellow-500, .app-main a.bg-yellow-600 {
+  box-shadow: 0 4px 0 var(--cs, rgba(0,0,0,.2)); margin-bottom: 4px; font-weight: 900; border-radius: 14px;
+  transition: transform .06s, box-shadow .06s, filter .15s; color: #fff;
+}
+.app-main :is(button,a):is(.bg-teal-500,.bg-teal-600) { --cs: var(--color-teal-700); }
+.app-main :is(button,a):is(.bg-violet-500,.bg-violet-600) { --cs: var(--color-violet-700); }
+.app-main :is(button,a):is(.bg-purple-500,.bg-purple-600) { --cs: var(--color-purple-700); }
+.app-main :is(button,a):is(.bg-rose-500,.bg-rose-600) { --cs: var(--color-rose-700); }
+.app-main :is(button,a):is(.bg-red-500,.bg-red-600) { --cs: var(--color-red-700); }
+.app-main :is(button,a):is(.bg-emerald-500,.bg-emerald-600) { --cs: var(--color-emerald-700); }
+.app-main :is(button,a):is(.bg-green-500,.bg-green-600) { --cs: var(--color-green-700); }
+.app-main :is(button,a):is(.bg-amber-500,.bg-amber-600) { --cs: var(--color-amber-700); }
+.app-main :is(button,a):is(.bg-orange-500,.bg-orange-600) { --cs: var(--color-orange-700); }
+.app-main :is(button,a):is(.bg-sky-500,.bg-sky-600) { --cs: var(--color-sky-700); }
+.app-main :is(button,a):is(.bg-blue-500,.bg-blue-600) { --cs: var(--color-blue-700); }
+.app-main :is(button,a):is(.bg-indigo-500,.bg-indigo-600) { --cs: var(--color-indigo-700); }
+.app-main :is(button,a):is(.bg-pink-500,.bg-pink-600) { --cs: var(--color-pink-700); }
+.app-main :is(button,a):is(.bg-fuchsia-500,.bg-fuchsia-600) { --cs: var(--color-fuchsia-700); }
+.app-main :is(button,a):is(.bg-cyan-500,.bg-cyan-600) { --cs: var(--color-cyan-700); }
+.app-main :is(button,a):is(.bg-lime-500,.bg-lime-600) { --cs: var(--color-lime-700); }
+.app-main :is(button,a):is(.bg-yellow-500,.bg-yellow-600) { --cs: var(--color-yellow-700); }
+.app-main :is(button,a):is(.bg-teal-500,.bg-teal-600, .bg-violet-500,.bg-violet-600, .bg-purple-500,.bg-purple-600, .bg-rose-500,.bg-rose-600, .bg-red-500,.bg-red-600, .bg-emerald-500,.bg-emerald-600, .bg-green-500,.bg-green-600, .bg-amber-500,.bg-amber-600, .bg-orange-500,.bg-orange-600, .bg-sky-500,.bg-sky-600, .bg-blue-500,.bg-blue-600, .bg-indigo-500,.bg-indigo-600, .bg-pink-500,.bg-pink-600, .bg-fuchsia-500,.bg-fuchsia-600, .bg-cyan-500,.bg-cyan-600, .bg-lime-500,.bg-lime-600, .bg-yellow-500,.bg-yellow-600):active { transform: translateY(4px); box-shadow: 0 0 0 transparent; }
+/* boutons neutres : bordure + petite ombre */
+.app-main button:is(.bg-slate-800, .bg-slate-900, .bg-slate-950):not(.rounded-full) {
+  border: 2px solid var(--border-strong); box-shadow: 0 3px 0 var(--border-strong); margin-bottom: 3px; font-weight: 800;
+}
+.app-main button:is(.bg-slate-800, .bg-slate-900, .bg-slate-950):not(.rounded-full):active { transform: translateY(3px); box-shadow: none; }
+/* champs */
+.app-main :is(input[type="text"], input[type="search"], input:not([type]), textarea, select) {
+  border-width: 2px; border-color: var(--border); border-radius: 14px; font-weight: 700; background: var(--surface);
+}
+.app-main :is(input, textarea):focus { border-color: var(--primary); outline: none; box-shadow: 0 0 0 4px var(--primary-soft); }
+
+/* puces de filtre sélectionnées : encre, comme les onglets RemPodo */
+.app-main button.rounded-full:is(.bg-teal-500,.bg-teal-600,.bg-violet-500,.bg-violet-600,.bg-purple-500,.bg-purple-600,.bg-rose-500,.bg-rose-600,.bg-red-500,.bg-red-600,.bg-emerald-500,.bg-emerald-600,.bg-green-500,.bg-green-600,.bg-amber-500,.bg-amber-600,.bg-orange-500,.bg-orange-600,.bg-sky-500,.bg-sky-600,.bg-blue-500,.bg-blue-600,.bg-indigo-500,.bg-indigo-600,.bg-pink-500,.bg-pink-600,.bg-fuchsia-500,.bg-fuchsia-600,.bg-cyan-500,.bg-cyan-600) { background: var(--ink) !important; color: var(--bg) !important; border-color: var(--ink) !important; box-shadow: none; margin-bottom: 0; }
+.app-main button.rounded-full:is(.bg-teal-500,.bg-teal-600,.bg-violet-500,.bg-violet-600,.bg-purple-500,.bg-purple-600,.bg-rose-500,.bg-rose-600,.bg-red-500,.bg-red-600,.bg-emerald-500,.bg-emerald-600,.bg-green-500,.bg-green-600,.bg-amber-500,.bg-amber-600,.bg-orange-500,.bg-orange-600,.bg-sky-500,.bg-sky-600,.bg-blue-500,.bg-blue-600,.bg-indigo-500,.bg-indigo-600,.bg-pink-500,.bg-pink-600,.bg-fuchsia-500,.bg-fuchsia-600,.bg-cyan-500,.bg-cyan-600) * { color: inherit !important; }
+.app-main button.rounded-full:is(.bg-teal-500,.bg-teal-600,.bg-violet-500,.bg-violet-600,.bg-purple-500,.bg-purple-600,.bg-rose-500,.bg-rose-600,.bg-red-500,.bg-red-600,.bg-emerald-500,.bg-emerald-600,.bg-green-500,.bg-green-600,.bg-amber-500,.bg-amber-600,.bg-orange-500,.bg-orange-600,.bg-sky-500,.bg-sky-600,.bg-blue-500,.bg-blue-600,.bg-indigo-500,.bg-indigo-600,.bg-pink-500,.bg-pink-600,.bg-fuchsia-500,.bg-fuchsia-600,.bg-cyan-500,.bg-cyan-600):active { transform: scale(.96); }
+.app-main button.rounded-full { font-weight: 800; }

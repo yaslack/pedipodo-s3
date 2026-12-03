@@ -147,7 +147,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       <div className="flex items-center gap-2 overflow-x-auto pb-1">
         <button
           onClick={() => setScope('ALL')}
-          className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap border cursor-pointer ${
+          className={`px-3.5 py-2 rounded-full text-sm font-semibold whitespace-nowrap border cursor-pointer ${
             scope === 'ALL'
               ? 'bg-violet-500 text-white border-violet-400'
               : 'bg-slate-900 text-slate-300 border-slate-800 hover:border-slate-600'
@@ -162,7 +162,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               setScope(ue.id);
               onChangeUE(ue.id);
             }}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap border cursor-pointer ${
+            className={`px-3.5 py-2 rounded-full text-sm font-semibold whitespace-nowrap border cursor-pointer ${
               scope === ue.id
                 ? 'bg-violet-500 text-white border-violet-400'
                 : 'bg-slate-900 text-slate-300 border-slate-800 hover:border-slate-600'
@@ -192,7 +192,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               onClick={() => {
                 setOnlyDue(false);
               }}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-violet-500 hover:bg-violet-400 text-white font-semibold text-sm cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-white font-semibold text-sm cursor-pointer"
             >
               <RotateCcw className="w-4 h-4" />
               Revoir toutes les cartes
@@ -310,7 +310,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 sfx.flip();
                 setFlipped(true);
               }}
-              className="w-full py-3.5 rounded-2xl bg-violet-500 hover:bg-violet-400 text-white font-bold text-sm cursor-pointer transition-colors"
+              className="w-full py-3.5 rounded-2xl bg-teal-500 hover:bg-teal-400 text-white font-bold text-base cursor-pointer transition-colors"
             >
               Afficher la réponse
             </button>

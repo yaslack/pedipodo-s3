@@ -333,7 +333,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
                 onChangeUE(ue.id);
                 setActiveSheetId(null);
               }}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap border transition-all cursor-pointer ${
+              className={`px-3.5 py-2 rounded-full text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer ${
                 active
                   ? 'bg-teal-500 text-slate-950 border-teal-400'
                   : 'bg-slate-900 text-slate-300 border-slate-800 hover:border-slate-600'

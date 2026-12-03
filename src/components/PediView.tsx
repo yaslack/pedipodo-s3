@@ -25,10 +25,10 @@ import {
 import anatData from '../data/pedi/anat.json';
 import { PEDI_LINKS } from '../data/pedi/links';
 import { ANAT_DAILY, DAILY_RECITES, KNOWN, NEW_PER_SESSION, isWeekend, pediStore, usePedi } from '../utils/pediStore';
-import { FICHES, Fiche, coverOf, getFiche, markSegments, partInfo, pc, SHORT, TTS, BASE } from '../utils/pediText';
+import { FICHES, Fiche, coverOf, getFiche, markSegments, partInfo, pc, TTS, BASE } from '../utils/pediText';
 import { confetti, sfx } from '../utils/fx';
 import { Learn, Session, dailySession, ficheSession, jurySession, partSession, reciteAllSession } from './pedi/Learn';
-import { Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
+import { GoalRing, Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
 
 export type { Fiche };
 export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury'; ficheId?: string; start?: 'recite' | 'anat-quiz' };
@@ -689,24 +689,6 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[], title: string) => void; o
         })}
       </div>
       <Zoom src={zoom} onClose={() => setZoom(null)} />
-    </div>
-  );
-};
-
-/* ------------------------------------------------------------------ anneau d'objectif */
-const GoalRing: React.FC<{ value: number; max: number }> = ({ value, max }) => {
-  const r = 30;
-  const c = 2 * Math.PI * r;
-  return (
-    <div className="today-ring">
-      <svg className="goal-ring" viewBox="0 0 72 72">
-        <circle className="gr-bg" cx="36" cy="36" r={r} />
-        <circle className="gr-fg" cx="36" cy="36" r={r} strokeDasharray={c} strokeDashoffset={c * (1 - Math.min(1, value / max))} />
-      </svg>
-      <b>
-        {value}
-        <small>/{max}</small>
-      </b>
     </div>
   );
 };

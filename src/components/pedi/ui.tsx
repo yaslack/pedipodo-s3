@@ -78,3 +78,25 @@ export const Zoom: React.FC<{ src: string | null; onClose: () => void }> = ({ sr
       <img src={src} alt="" className="max-w-full max-h-full rounded-2xl bg-white" />
     </div>
   ) : null;
+
+/** Anneau blanc de la carte du jour (sur le dégradé). */
+export const GoalRing: React.FC<{ value: number; max: number; label?: React.ReactNode }> = ({ value, max, label }) => {
+  const r = 30;
+  const c = 2 * Math.PI * r;
+  return (
+    <div className="today-ring">
+      <svg className="goal-ring" viewBox="0 0 72 72">
+        <circle className="gr-bg" cx="36" cy="36" r={r} />
+        <circle className="gr-fg" cx="36" cy="36" r={r} strokeDasharray={c} strokeDashoffset={c * (1 - Math.min(1, value / max))} />
+      </svg>
+      <b>
+        {label ?? (
+          <>
+            {value}
+            <small>/{max}</small>
+          </>
+        )}
+      </b>
+    </div>
+  );
+};

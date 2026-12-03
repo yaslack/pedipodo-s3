@@ -262,16 +262,15 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 sfx.tap();
                 setScope('ALL');
               }}
-              className={`press px-3 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer ${
+              className={`press px-3.5 py-2 rounded-full text-sm font-semibold border cursor-pointer ${
                 scope === 'ALL'
-                  ? 'bg-teal-400 text-slate-950 border-teal-300'
+                  ? 'bg-teal-500 text-white border-teal-400'
                   : 'bg-slate-950/60 text-slate-300 border-slate-800 hover:border-slate-600'
               }`}
             >
               Toutes les UE
             </button>
             {ues.map((ue) => {
-              const c = UE_COLORS[ue.color] ?? UE_COLORS.teal;
               const active = scope === ue.id;
               return (
                 <button
@@ -281,8 +280,8 @@ export const QuizView: React.FC<QuizViewProps> = ({
                     setScope(ue.id);
                     onChangeUE(ue.id);
                   }}
-                  className={`press px-3 py-1.5 rounded-xl text-xs font-semibold border cursor-pointer ${
-                    active ? `${c.badge} ring-2 ${c.ring}` : 'bg-slate-950/60 text-slate-300 border-slate-800 hover:border-slate-600'
+                  className={`press px-3.5 py-2 rounded-full text-sm font-semibold border cursor-pointer ${
+                    active ? 'bg-teal-500 text-white border-teal-400' : 'bg-slate-950/60 text-slate-300 border-slate-800 hover:border-slate-600'
                   }`}
                 >
                   {ue.code}

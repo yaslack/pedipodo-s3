@@ -145,7 +145,6 @@ export const Learn: React.FC<{
   const [zoom, setZoom] = useState<string | null>(null);
   const [sheetIn, setSheetIn] = useState(false);
   const stats = useRef({ xp: 0, combo: 0, recites: 0, pctSum: 0, passed: [] as { fid: string; i: number; firstTime: boolean }[], touched: new Set<string>(session.steps.map((s) => s.fid)) });
-  const [, force] = useState(0);
   const t0 = useRef(Date.now());
   const [sec, setSec] = useState(0);
   const isJury = session.kind === 'jury';
