@@ -1,0 +1,1274 @@
+{
+  "id": "uecp-31",
+  "code": "UECP 31",
+  "title": "Pathologies ostéo-articulaires",
+  "shortTitle": "Ostéo-articulaire",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "reste-2h",
+  "color": "orange",
+  "coverageNote": "Il restera 2 h après la sem. 50 (8/10 h). Cours 2026-2027 (Viala + Granjou) + supports de cours et archives 2025-2026 couvrant l'ensemble des thèmes d'annales.",
+  "sheets": [
+    {
+      "id": "nosologie-rhumatologie",
+      "title": "Nosologie rhumatologique & Réaction inflammatoire",
+      "teacher": "Dr Clément Viala (2026)",
+      "durationMin": 18,
+      "priority": "high",
+      "summary": "Orientation diagnostique devant une douleur de l'appareil locomoteur : distinction douleur mécanique vs inflammatoire, physiopathologie et signes de la réaction inflammatoire, et grands cadres nosologiques (mécanique, microcristallin, inflammatoire, auto-immun, infectieux).",
+      "sections": [
+        {
+          "heading": "Douleur mécanique vs Douleur inflammatoire",
+          "bullets": [
+            "La douleur est le principal symptôme en rhumatologie ; son horaire oriente immédiatement le cadre nosologique.",
+            "L'analyse du liquide articulaire après ponction confirme le caractère mécanique (< 2 000 GB/mm³) ou inflammatoire (> 2 000 GB/mm³)."
+          ],
+          "table": {
+            "headers": ["Critère", "Douleur inflammatoire (arthrite)", "Douleur mécanique (arthrose)"],
+            "rows": [
+              ["Horaire", "Nocturne (2e partie de nuit) et matinale", "Diurne (fin de journée / effort)"],
+              ["Dérouillage matinal", "Prolongé (> 30 minutes)", "Court (< 15 à 30 minutes)"],
+              ["Réveils nocturnes", "Oui (non positionnels)", "Non (ou uniquement positionnels)"],
+              ["Effet du repos", "Aggravation", "Amélioration"],
+              ["Effet de l'activité", "Amélioration", "Aggravation"],
+              ["Liquide articulaire", "> 2 000 GB/mm³", "< 2 000 GB/mm³"]
+            ]
+          },
+          "callout": {
+            "type": "key",
+            "title": "Réflexe examen",
+            "text": "Raideur matinale > 30 min + réveils nocturnes + amélioration au mouvement = douleur INFLAMMATOIRE (tombé en Annale 2024-2025)."
+          }
+        },
+        {
+          "heading": "La réaction inflammatoire : phases, clinique et biologie",
+          "bullets": [
+            "Mécanisme de défense immédiat, localisé et limité dans le temps face à une agression (physique, chimique, infectieuse, tumorale).",
+            "Phase 1 — Initiation : libération de médiateurs, vasodilatation, augmentation de la perméabilité capillaire, expression de molécules d'adhérence, effet nociceptif.",
+            "Phase 2 — Amplification : recrutement de cellules phagocytaires puis activation macrophagique initiant la réponse immunitaire spécifique.",
+            "Phase 3 — Réparation : phagocytose des débris, cicatrisation (fibrose, angiogenèse) et régénération sous contrôle de cytokines anti-inflammatoires et facteurs de croissance.",
+            "Signes cliniques locaux : rougeur, chaleur, œdème, douleur (stimulation nociceptive par médiateurs tels que la bradykinine).",
+            "Signes généraux : fièvre et asthénie (action des cytokines sur l'hypothalamus), amaigrissement si inflammation chronique.",
+            "Signes biologiques : élévation de la CRP et du fibrinogène ; à l'hémogramme si inflammation chronique : anémie inflammatoire et thrombocytose ; à l'EPP : hypergammaglobulinémie polyclonale."
+          ]
+        },
+        {
+          "heading": "Les 5 grands cadres nosologiques & Arthrites infectieuses",
+          "bullets": [
+            "Mécanique : arthrose, tendinopathie, syndrome douloureux régional complexe (SDRC), ostéonécrose.",
+            "Microcristalline : goutte (urate de sodium), chondrocalcinose (pyrophosphates de calcium), rhumatisme à hydroxyapatite.",
+            "Inflammatoire : spondyloarthrites, maladies auto-inflammatoires.",
+            "Auto-immune : polyarthrite rhumatoïde, lupus, sclérodermie, vascularites.",
+            "Infectieuse — Virale : fréquente, limitée à quelques semaines, tableau de polyarthrite périphérique symétrique ; ne rechercher que les virus modifiant la prise en charge (hépatites, VIH) ; traitement symptomatique.",
+            "Infectieuse — Bactérienne (arthrite septique) : URGENCE DIAGNOSTIQUE, atteinte mono-articulaire +++, localisation la plus fréquente = genou ; le diagnostic repose sur la ponction et l'analyse du liquide articulaire."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège classique",
+            "text": "Toute monoarthrite aiguë fébrile (en particulier du genou) est une arthrite septique bactérienne jusqu'à preuve du contraire : la ponction articulaire est urgente."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Inflammatoire : dérouillage > 30 min, réveils nocturnes, aggravation au repos, liquide > 2 000 GB/mm³.",
+        "3 phases de l'inflammation : initiation, amplification, réparation.",
+        "Biologie inflammatoire : CRP ↑, fibrinogène ↑, anémie + thrombocytose (chronique), hypergammaglobulinémie polyclonale.",
+        "Arthrite bactérienne = urgence diagnostique, mono-articulaire, genou +++, diagnostic par ponction articulaire."
+      ]
+    },
+    {
+      "id": "arthropathies-microcristallines",
+      "title": "Arthropathies microcristallines (Goutte, CCA, Apatite)",
+      "teacher": "Dr Clément Viala (2026)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Étude comparative des trois grandes arthropathies microcristallines : goutte (urate de sodium), chondrocalcinose articulaire (pyrophosphates de calcium) et rhumatisme à hydroxyapatite.",
+      "sections": [
+        {
+          "heading": "La goutte (cristaux d'urate de sodium)",
+          "bullets": [
+            "Trouble du métabolisme des purines (composants de l'ADN et de l'ARN) aboutissant à une hyperuricémie chronique.",
+            "Rhumatisme inflammatoire le plus fréquent dans le monde (prévalence adulte 0,9 %) ; caractère héréditaire ++ > alimentation ; facteur de risque cardiovasculaire.",
+            "Prédominance masculine (H > F), débutant vers 50 ans chez l'homme et après la ménopause chez la femme.",
+            "3 sites de dépôts d'urate de sodium : articulations (crises de goutte, typiquement arthrite de la 1re métatarsophalangienne = podagre), tissu sous-cutané (tophus), rein (lithiases / néphropathie interstitielle).",
+            "Microscopie du liquide articulaire : cristaux allongés, fins, pointus, fortement biréfringents en lumière polarisée."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège Annale 2025-2026 (QCM 1)",
+            "text": "Le dépôt d'urate de sodium dans les ARTICULATIONS donne des crises de goutte, tandis que les TOPHUS correspondent aux dépôts dans le TISSU SOUS-CUTANÉ ! L'item « dépôt dans les articulations donne des tophus » était coté FAUX."
+          }
+        },
+        {
+          "heading": "La chondrocalcinose articulaire (CCA)",
+          "bullets": [
+            "Dépôt de cristaux de pyrophosphates de calcium dans les tissus articulaires (cartilage, ménisques, fibrocartilages).",
+            "Prévalence croissante avec l'âge : 10 à 15 % entre 65 et 75 ans, > 30 % au-delà.",
+            "3 localisations radiologiques classiques : symphyse pubienne, poignets (ligament triangulaire du carpe) et genoux (ménisques).",
+            "Tableaux cliniques variés : asymptomatique de découverte radiographique ; arthrite aiguë (pseudo-goutte, genou ou poignet) ; arthrose secondaire de localisations atypiques (poignet, cheville, coude, MCP) ; arthropathies destructrices rapides (femme âgée) ; polyarthrite chronique pseudo-PR ; atteintes rachidiennes (calcifications discales).",
+            "Microscopie : cristaux courts, carrés ou rectangulaires, faiblement ou négativement biréfringents.",
+            "Rechercher une cause secondaire métabolique, notamment l'hyperparathyroïdie primitive."
+          ]
+        },
+        {
+          "heading": "Le rhumatisme à hydroxyapatite",
+          "bullets": [
+            "Touche les tendons, c'est-à-dire la partie ABARTICULAIRE de l'articulation.",
+            "Touche souvent des femmes jeunes.",
+            "Localisation la plus fréquente : épaule = tendinite calcifiante de l'épaule, responsable de crises aiguës hyperalgiques de tendinite.",
+            "Traitement de la crise : infiltration locale de corticoïdes, glaçage, AINS."
+          ],
+          "table": {
+            "headers": ["Pathologie", "Cristal", "Terrain & Siège typique", "Microscopie"],
+            "rows": [
+              ["Goutte", "Urate de sodium", "Homme 50 ans / F post-ménopause ; 1re MTP (articulaire), tophus (sous-cutané)", "Allongés, fins, pointus, fortement biréfringents"],
+              ["Chondrocalcinose (CCA)", "Pyrophosphate de calcium", "Sujet âgé (> 65 ans) ; symphyse pubienne, poignets, genoux", "Courts, carrés/rectangulaires, faiblement biréfringents"],
+              ["Hydroxyapatite", "Hydroxyapatite", "Femme jeune ; tendons (abarticulaire), épaule +++", "Calcification tendineuse radiographique"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Goutte = rhumatisme inflammatoire le plus fréquent au monde, 1re MTP typique, tophus = tissu sous-cutané.",
+        "CCA = pyrophosphates de calcium, triade classique : symphyse pubienne, poignets, genoux.",
+        "Hydroxyapatite = atteinte tendineuse (abarticulaire), tendinite calcifiante de l'épaule chez la femme jeune."
+      ]
+    },
+    {
+      "id": "rhumatismes-inflammatoires-auto-immuns",
+      "title": "Polyarthrite rhumatoïde, Spondyloarthrites & Lupus",
+      "teacher": "Dr Clément Viala (2026)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Caractéristiques cliniques, immunologiques, évolutives et principes de prise en charge des grands rhumatismes inflammatoires chroniques et maladies auto-immunes.",
+      "sections": [
+        {
+          "heading": "Maladies auto-immunes & Polyarthrite rhumatoïde (PR)",
+          "bullets": [
+            "Maladies auto-immunes : réaction inappropriée du système immunitaire vis-à-vis des constituants du soi (10 % de la population française ; spécifiques d'organe vs systémiques).",
+            "PR : maladie auto-immune touchant 0,3 à 1 % de la population adulte, associée aux auto-anticorps ACPA.",
+            "Terrain : nette prédominance féminine (4 femmes pour 1 homme), pic entre 40 et 50 ans (périménopause), antécédents personnels/familiaux de MAI.",
+            "Facteurs favorisants : terrain génétique, tabac +++, microbiote, facteurs déclenchants (stress, infection, accouchement).",
+            "Correspondance anatomo-clinique : pannus (hyperplasie synoviale + infiltrat inflammatoire en anapath) = polyarthrite (clinique) = synovite (imagerie).",
+            "Tableau clinique typique : douleurs d'horaire inflammatoire, gonflements articulaires (synovites, ténosynovites), atteinte bilatérale et symétrique des petites articulations des mains et poignets (épargnant les IPD), et des pieds.",
+            "Atteinte rachidienne : la SEULE portion du rachis touchée par la PR est C1-C2 (risque de subluxation atloïdo-axoïdienne).",
+            "Évolution sans traitement : destruction articulaire et déformations irréversibles.",
+            "Manifestations extra-articulaires : fièvre/AEG, nodules rhumatoïdes, syndrome sec, atteinte pulmonaire (fibrose, DDB), splénomégalie, vascularite, péricardite, surrisque cardiovasculaire."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges PR (Annale 2025-2026 QCM 5)",
+            "text": "La PR touche typiquement les petites articulations de façon bilatérale et symétrique (en épargnant les IPD) avec gonflements articulaires et risque destructeur. Elle ne se manifeste PAS typiquement par une monoarthrite isolée du genou."
+          }
+        },
+        {
+          "heading": "Spondyloarthrites (SpA)",
+          "bullets": [
+            "Rhumatisme inflammatoire chronique regroupant 3 types d'atteintes articulaires/péri-articulaires : atteinte axiale (rachis et articulations sacro-iliaques), atteinte périphérique (arthrites), atteinte enthésitique (inflammation de l'insertion des tendons/ligaments sur l'os, ex. tendon d'Achille, fascia plantaire).",
+            "3 grandes manifestations extra-articulaires à rechercher systématiquement : uvéites antérieures aiguës, psoriasis cutané/unguéal, maladies inflammatoires chroniques de l'intestin (MICI : Crohn, RCH).",
+            "Traitement de 1re intention : AINS (anti-inflammatoires non stéroïdiens).",
+            "Place des traitements de fond : les traitements synthétiques conventionnels (csDMARD : méthotrexate, sulfasalazine) ont une place dans les formes à atteinte périphérique (en 2e intention après AINS, avant les biomédicaments).",
+            "Rééducation : le travail respiratoire (entretien de l'ampliation thoracique) est utile à TOUS les stades de la maladie."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Points d'Annale 2025-2026 (QCM 4)",
+            "text": "À retenir pour l'examen : (1) Les AINS sont le traitement de 1re intention des SpA ; (2) le travail respiratoire est utile à tous les stades ; (3) les csDMARD gardent une place dans les atteintes périphériques."
+          }
+        },
+        {
+          "heading": "Lupus érythémateux systémique (manifestations rhumatologiques)",
+          "bullets": [
+            "Arthralgies migratrices des petites articulations (doigts et poignets) et des genoux (25 %).",
+            "Arthrites fréquentes (65 % des cas), pouvant réaliser un tableau de polyarthrite symétrique et distale touchant principalement le carpe et les doigts (notamment les IPP).",
+            "Ténosynovites possibles, en particulier des fléchisseurs des doigts."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "PR : femme 40-50 ans (4F/1H), ACPA, polyarthrite bilatérale et symétrique des petites articulations (sauf IPD), seul rachis touché = C1-C2, risque destructeur.",
+        "SpA : atteinte axiale (sacro-iliaques/rachis), périphérique et enthésitique + triade extra-articulaire (uvéite, psoriasis, MICI).",
+        "SpA traitement : AINS en 1re intention, travail respiratoire utile à tous les stades."
+      ]
+    },
+    {
+      "id": "metabolisme-phosphocalcique-osteopathies",
+      "title": "Métabolisme phosphocalcique, Ostéoporose, Ostéomalacie & Tumeurs",
+      "teacher": "Dr Clément Viala (2026)",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Régulation de la calcémie et hyperparathyroïdie primitive, diagnostic et traitement de l'ostéoporose et de l'ostéomalacie, critères radiologiques des tumeurs osseuses malignes et maladie de Paget.",
+      "sections": [
+        {
+          "heading": "Métabolisme phosphocalcique & Hyperparathyroïdie primitive",
+          "bullets": [
+            "Calcémie normale : 2,2 à 2,6 mmol/L (toujours corriger en fonction de l'albuminémie).",
+            "Régulation assurée par 2 hormones — la PTH et la vitamine D — agissant sur 3 organes clés : rein, intestin et os.",
+            "Rétrocontrôle physiologique via les récepteurs CaSR des parathyroïdes : une baisse de la calcémie stimule la PTH ; à l'inverse, une augmentation de la calcémie entraîne physiologiquement une diminution de la sécrétion de PTH.",
+            "Action de la PTH : stimule la réabsorption tubulaire rénale distale du calcium, la 1α-hydroxylase rénale (activation de la 25(OH)-vitamine D en vitamine D active augmentant l'absorption digestive) et la résorption osseuse.",
+            "Hyperparathyroïdie primitive (HPT) : principale cause d'hypercalcémie (60 %), due à un adénome parathyroïdien (85-90 %) ou une hyperplasie diffuse ; 3F/1H, âge moyen 60 ans.",
+            "Biologie de l'HPT primitive : hypercalcémie (> 2,60 mmol/L), hypophosphorémie, et PTH ÉLEVÉE (ou inadaptée, jamais effondrée).",
+            "Complications : chondrocalcinose articulaire, fractures par hyper-remodelage, lithiases rénales/néphrocalcinose, troubles digestifs ; à la radio au stade avancé : amincissement cortical, résorption sous-périostée, acro-ostéolyse, tumeurs brunes (rares).",
+            "Bilan : localisation par scintigraphie au MIBI + échographie cervicale ; bilan de retentissement (DXA, radiographies, échographie rénale).",
+            "Indication chirurgicale (exérèse de l'adénome, ou 3/4 parathyroïdes si hyperplasie) : hypercalcémie > norme + 0,25 mmol/L, atteinte rénale sévère (lithiase, néphrocalcinose, calciurie > 10 mmol/24h), ostéoporose, âge < 50 ans."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège Annale 2025-2026 (QCM 2)",
+            "text": "Dans l'hyperparathyroïdie primitive, la PTH est AUGMENTÉE (sécrétion autonome inappropriée), et NON effondrée !"
+          }
+        },
+        {
+          "heading": "Ostéoporose : diagnostic, facteurs de risque et traitements",
+          "bullets": [
+            "Définition OMS : maladie généralisée du squelette caractérisée par une résistance osseuse diminuée (baisse de la masse osseuse + détérioration de la micro-architecture) prédisposant à un risque élevé de fracture.",
+            "Maladie silencieuse révélée par une fracture à basse énergie, des facteurs de risque cliniques ou la densitométrie (DXA).",
+            "Ostéodensitométrie (DXA) au rachis lombaire (os trabéculaire) et à l'extrémité supérieure du fémur (os cortical) : T-score > -1 DS = normal ; entre -1 et -2,5 DS = ostéopénie ; ≤ -2,5 DS = ostéoporose.",
+            "Principaux facteurs de risque : âge, ménopause précoce, corticothérapie prolongée, tabac et alcool, antécédent personnel/familial de fracture, maladies inflammatoires (ex. PR), IMC bas.",
+            "Bilan biologique de 1re intention (NFS, EPP, CRP, calcémie, phosphatémie, créatininémie, 25-OH-VitD, bilan hépatique/PAL) : indispensable pour éliminer une ostéopathie maligne (myélome, métastases) ou une ostéomalacie.",
+            "Fracture vertébrale ostéoporotique bénigne : siège en dessous de T5, absence de complication neurologique, absence d'atteinte de l'arc postérieur.",
+            "Prise en charge globale : prévention des chutes (lunettes, chaussage, ergothérapie, activité physique), sevrage tabac/alcool, apports calciques 1 000–1 200 mg/j et vitamine D (> 30 ng/mL).",
+            "Traitements anti-résorbeurs : Bisphosphonates (alendronate, risédronate PO le matin à jeun avec grand verre d'eau du robinet sans se coucher 30 min ; zolédronate IV ; -70 % fractures vertébrales, -40 % ESF ; EI : ostéonécrose mandibulaire, syndrome pseudo-grippal IV), Dénosumab SC (anti-RANK-L), Raloxifène (SERM, CI : phlébite), THS (si syndrome climatérique 50-60 ans, max 5 ans, CI : cancer du sein, AVC/IDM, phlébite).",
+            "Traitements ostéoformateurs : Tériparatide SC quotidien 18 mois (fragment 1-34 PTH, réservé aux ostéoporoses sévères ≥ 2 fractures vertébrales, relais obligatoire par anti-résorbeur ; CI : radiothérapie, tumeur osseuse, hypercalcémie, Paget), Romosozumab (anti-sclérostine, double action).",
+            "Suivi : recherche de nouvelles fractures, mesure de la taille (alerte si perte ≥ 4 cm par rapport à 20 ans ou ≥ 2 cm au cours du suivi), DXA à 2-3 ans."
+          ]
+        },
+        {
+          "heading": "Ostéomalacie, Tumeurs osseuses & Maladie de Paget",
+          "bullets": [
+            "Ostéomalacie (= rachitisme chez l'enfant) : défaut de minéralisation de la matrice osseuse néoformée (carence en vitamine D/calcium, hypophosphorémie). Clinique : douleurs osseuses mécaniques diffuses, myopathie proximale, fractures. Biologie : 25-OH-VitD basse, hypocalcémie, hypophosphorémie, PAL élevées, hypocalciurie, hyperparathyroïdie secondaire. Radio : flou cotonneux, déminéralisation diffuse, stries de Looser-Milkman (fissures). Traitement : supplémentation en vitamine D.",
+            "Tumeurs osseuses de l'adulte : primitives (bénignes ou malignes) ou secondaires (métastases de 5 cancers ostéophiles : Sein, Prostate, Poumon, Rein, Thyroïde). Clinique suspecte : douleur profonde insomniante mal calmée par les antalgiques, tuméfaction, fracture pathologique, signes neurologiques, AEG. Diagnostic de certitude = BIOPSIE OSSEUSE.",
+            "Critères de malignité en radiographie et clinique (Annale 2025-2026 QCM 3) : limites FLOUES (non nettes), rupture de la corticale, appositions/réactions périostées (plurilamellaires ou spiculées), envahissement des parties molles, évolution souvent RAPIDE ; aspect de vertèbre borgne (lytique) ou vertèbre ivoire (condensante, ex. prostate).",
+            "Maladie de Paget : ostéopathie focalisée du sujet âgé par remaniements osseux excessifs, asymptomatique dans 2/3 des cas, s'étend au sein d'un os sans en atteindre de nouveaux ; biologie = élévation des phosphatases alcalines ; radio = hypertrophie osseuse, dédifférenciation cortico-médullaire, épaississement trabéculaire ; risque rare de sarcome ; traitement = bisphosphonates."
+          ],
+          "table": {
+            "headers": ["Critère", "Tumeur osseuse bénigne", "Tumeur osseuse maligne"],
+            "rows": [
+              ["Limites radiographiques", "Nettes, bien limitées", "Floues, mal limitées"],
+              ["Corticale osseuse", "Respectée (ou soufflée)", "Rompue (ostéolyse)"],
+              ["Appositions périostées", "Absentes", "Présentes (plurilamellaires / spiculées)"],
+              ["Parties molles", "Respectées", "Envahies"],
+              ["Évolution", "Lente", "Souvent rapide"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Hyperparathyroïdie primitive = 1re cause d'hypercalcémie (60 %), PTH ÉLEVÉE, hypophosphorémie, donne une chondrocalcinose.",
+        "Ostéoporose : DXA T-score ≤ -2,5 DS ; fracture vertébrale bénigne < T5 sans signe neuro ni atteinte de l'arc postérieur.",
+        "Ostéomalacie : défaut de minéralisation, stries de Looser-Milkman, 25-OH-VitD et calcémie basses, PAL élevées.",
+        "Tumeur maligne : limites floues, rupture corticale, appositions périostées, envahissement des parties molles, évolution rapide."
+      ]
+    },
+    {
+      "id": "pathologies-degeneratives-arthrose",
+      "title": "Pathologies dégénératives : Coxarthrose, Gonarthrose & Omarthrose",
+      "teacher": "Dr Thibaut Lucena (Support de cours)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Physiopathologie de l'arthrose (maladie globale de l'articulation synoviale) et étude clinique, radiologique et thérapeutique de la coxarthrose, de la gonarthrose et de l'omarthrose.",
+      "sections": [
+        {
+          "heading": "Physiopathologie et signes généraux de l'arthrose",
+          "bullets": [
+            "Maladie de l'ensemble de l'articulation synoviale (4 tissus) : cartilage articulaire (ni vascularisé ni innervé, chondrocytes, 80 % d'eau, collagène + protéoglycanes), os sous-chondral, membrane synoviale, capsule articulaire.",
+            "Mécanisme : excès de contraintes mécaniques + inflammation locale (cytokines -> métalloprotéases) -> dégradation du cartilage, inflammation synoviale par débris cartilagineux, remodelage de l'os sous-chondral.",
+            "Origine de la douleur : le cartilage n'étant pas innervé, la douleur provient de l'os sous-chondral, de la capsule articulaire (mise en tension lors d'épanchements) et de la membrane synoviale.",
+            "Facteurs de risque : âge (> 60 ans), surpoids/obésité (y compris arthrose digitale), hérédité, sexe féminin (post-ménopause), contraintes mécaniques excessives, troubles d'axe (genu varum/valgum, dysplasie), antécédents traumatiques ou ménisco-ligamentaires.",
+            "Biologie : AUCUN examen biologique nécessaire au diagnostic ; PAS de syndrome inflammatoire (CRP et VS normales) ; liquide mécanique si ponction.",
+            "4 signes radiographiques cardinaux — moyen mnémotechnique POGO : Pincement de l'interligne articulaire (localisé), Ostéophytes, Géodes sous-chondrales, Ostéocondensation (sclérose) sous-chondrale."
+          ],
+          "callout": {
+            "type": "mnemonic",
+            "title": "Signes radiologiques de l'arthrose : POGO",
+            "text": "P = Pincement de l'interligne | O = Ostéophytose | G = Géodes sous-chondrales | O = Ostéocondensation sous-chondrale."
+          }
+        },
+        {
+          "heading": "Coxarthrose (hanche)",
+          "bullets": [
+            "Prévalence symptomatique : 1 à 5 % entre 40 et 75 ans, légère prédominance féminine.",
+            "Clinique : douleur mécanique du pli de l'aine ++ (parfois fessière ou projetée au genou !), boiterie d'esquive, flessum de hanche, attitude vicieuse en rotation latérale, amyotrophie quadriceps/psoas.",
+            "Examen : douleur et limitation en rotation interne — manœuvre FADRI (Flexion-Adduction-Rotation Interne) positive et sensible ; manœuvre FABRE (Flexion-Abduction-Rotation Externe) peu spécifique. Indices algofonctionnels : WOMAC, Lequesne.",
+            "Radiographies bilatérales comparatives : bassin debout de face + faux profil de Lequesne.",
+            "Coxométrie normale : VCE > 25° (couverture externe), HTE < 10° (obliquité du toit), CC'D entre 130° et 135° (coxa valga > 135°, coxa vara < 130°), VCA > 25° (couverture antérieure sur le faux profil).",
+            "Traitement médical : éducation/ménagement articulaire, canne du côté CONTROLATÉRAL, perte de poids, activité physique (marche, vélo, piscine), rééducation, antalgiques palier I/II, AINS cure courte, infiltration de corticoïdes si échec. (Acide hyaluronique et antiarthrosiques d'action lente : pas de preuve d'efficacité).",
+            "Traitement chirurgical : Prothèse Totale de Hanche (PTH) si retentissement majeur malgré traitement médical bien conduit ; reprise de la marche dès J0."
+          ]
+        },
+        {
+          "heading": "Gonarthrose (genou) & Omarthrose (épaule)",
+          "bullets": [
+            "Gonarthrose : localisation la plus fréquente aux membres inférieurs (nette prédominance féminine post-ménopause). Douleur mécanique, raideur, craquements, lâchage, blocages (corps étrangers/ménisque), difficultés dans les escaliers (rotule).",
+            "Examen du genou : déviation axiale (genu varum = surcharge médiale ; genu valgum = surcharge latérale), flessum, choc rotulien (épanchement = mauvais pronostic si récidivant), douleur fémoro-patellaire (rabot, Zohlen), examen SYSTÉMATIQUE des hanches.",
+            "Radiographies du genou (bilatérales) : face en appui bipodal en extension, profil, défilé fémoro-patellaire à 30°, et cliché en SCHUSS (face en charge à 30° de flexion : explore le compartiment postérieur, le plus précocement atteint). Classification d'Ahlbäck (stades 1 à 4).",
+            "Chirurgie de la gonarthrose : ostéotomie de réaxation chez le sujet jeune symptomatique sans laxité (valgisation si genu varum, varisation si genu valgum) ; prothèse unicompartimentale (PUC) si atteinte isolée sans trouble d'axe ni laxité ; prothèse totale de genou (PTG) avec rééducation ~6 semaines.",
+            "Omarthrose (épaule) : 2 formes — Excentrée (rupture de coiffe des rotateurs avec ascension de la tête humérale -> prothèse INVERSÉE) et Centrée (plus rare, PR ou CCA, sans ascension -> prothèse totale anatomique)."
+          ],
+          "table": {
+            "headers": ["Articulation", "Incidences radio clés", "Spécificité clinique", "Chirurgie"],
+            "rows": [
+              ["Hanche (Coxarthrose)", "Bassin debout face + faux profil de Lequesne", "Pli de l'aine / genou ; FADRI ; coxométrie", "PTH (marche J0)"],
+              ["Genou (Gonarthrose)", "Face charge, profil, défilé FP 30°, Schuss 30°", "Genu varum/valgum, choc rotulien, Zohlen/rabot", "Ostéotomie (jeune), PUC, PTG"],
+              ["Épaule (Omarthrose)", "Face + profil + rotations médiale et latérale", "Excentrée (rupture coiffe) vs Centrée (PR/CCA)", "Prothèse inversée (excentrée) / Totale (centrée)"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Arthrose : cartilage non innervé, CRP/VS normales, signes radio POGO, poussée congestive possible avec épanchement.",
+        "Coxarthrose : douleur du pli de l'aine ou projetée au genou, FADRI, canne controlatérale, VCE > 25°, HTE < 10°.",
+        "Gonarthrose : genu varum = surcharge interne ; cliché en Schuss (30°) = compartiment postérieur.",
+        "Omarthrose excentrée (rupture de coiffe) = prothèse inversée ; centrée = prothèse totale."
+      ]
+    },
+    {
+      "id": "fractures-extremite-inferieure-radius",
+      "title": "Fractures de l'extrémité inférieure du radius (EIR)",
+      "teacher": "Dr Joana Granjou (2026) / Dr Arthur Justo",
+      "durationMin": 18,
+      "priority": "high",
+      "summary": "Épidémiologie, repères anatomo-radiologiques du poignet, mécanismes (Pouteau-Colles vs Goyrand-Smith), examen clinique, indications thérapeutiques et complications des fractures de l'EIR.",
+      "sections": [
+        {
+          "heading": "Épidémiologie, fonction et anatomie radiologique",
+          "bullets": [
+            "Lésion osseuse traumatique la PLUS FRÉQUENTE (devant l'extrémité proximale du fémur) et 2e localisation fracturaire liée à l'ostéoporose (après le rachis).",
+            "Deux profils : femme > 60 ans (traumatisme à basse énergie -> fracture extra-articulaire) vs sujet jeune < 40 ans, plutôt homme (haute énergie -> fracture articulaire complexe).",
+            "Parallélisme strict entre la qualité de la réduction anatomique et le résultat fonctionnel.",
+            "3 degrés de liberté du poignet : Flexion/Extension 85°/85°, Inclinaison radiale/ulnaire 15°/40°, Pronation/Supination 85°/90°.",
+            "Repères radiologiques normaux sur la face : inclinaison radiale = 25°, index radio-ulnaire distal = -2 mm, ligne bi-styloïdienne = 15°.",
+            "Repère radiologique normal sur le profil : antéversion de la glène radiale = 10° à 12°."
+          ],
+          "table": {
+            "headers": ["Repère radiologique normal", "Incidence", "Valeur normale"],
+            "rows": [
+              ["Inclinaison radiale", "Face", "25°"],
+              ["Index radio-ulnaire distal", "Face", "- 2 mm"],
+              ["Ligne bi-styloïdienne", "Face", "15°"],
+              ["Antéversion de la glène radiale", "Profil", "10° à 12°"]
+            ]
+          }
+        },
+        {
+          "heading": "Mécanismes, classification et examen clinique",
+          "bullets": [
+            "Compression-extension (le + fréquent) -> déplacement postérieur/dorsal = fracture de Pouteau-Colles (déformation en dos de fourchette de profil et en baïonnette de face, tassement/comminution dorsale).",
+            "Compression-flexion -> déplacement antérieur/palmaire = fracture de Goyrand-Smith (bascule et comminution antérieures).",
+            "Fractures articulaires à trait simple : cunéenne externe, marginale antérieure, marginale postérieure ; scanner indispensable pour toute fracture articulaire ou comminutive.",
+            "Lésions associées à rechercher : styloïde ulnaire (fracture de Gérard-Marchant), tête ulnaire, luxation radio-ulnaire distale, os du carpe (scaphoïde, lunatum), ligament scapho-lunaire.",
+            "Examen clinique systématique : état cutané (ouverture, dermabrasion), pouls radial et ulnaire, examen neurologique (compression du NERF MÉDIAN par l'hématome ou le déplacement), examen tendineux (perte d'extension active de l'IP du pouce = rupture du long extenseur du pouce).",
+            "Critères de gravité / d'instabilité : fracture articulaire, comminution dorsale importante, fracture associée de l'ulna, âge > 60 ans, bascule dorsale > 20°."
+          ]
+        },
+        {
+          "heading": "Traitement et complications",
+          "bullets": [
+            "Réduction sous ALR (contrôle scopique) : traction forte dans l'axe des 2e et 3e doigts + inclinaison ulnaire + flexion palmaire (si déplacement postérieur) ou extension dorsale (si déplacement antérieur).",
+            "Traitement orthopédique (fractures non déplacées, déplacées stables après réduction, ou sujet âgé peu déplacé) : manchette en résine 6 semaines (ou BABP si lésion RUD / ulna ostéosynthésée) avec surveillance radio-clinique rapprochée à J2, J8, J15, J21, J45.",
+            "Traitement chirurgical (fractures instables, articulaires déplacées ou mal réduites) : plaque antérieure ++++ (obligatoire si déplacement antérieur), broches, fixateur externe +/- greffe. Délai moyen de consolidation = 6 semaines.",
+            "Complications immédiates (20-30 %) : cutanées, lésions associées, décompensation de comorbidités, complications peropératoires.",
+            "Complications secondaires : déplacement secondaire sous plâtre, syndrome du canal carpien, enraidissement des doigts, syndrome des loges (rare).",
+            "Complications tardives : Syndrome Douloureux Régional Complexe (SDRC type 1 / algodystrophie), cals vicieux, arthrose radio-carpienne."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Moyens mnémotechniques EIR",
+            "text": "Pouteau-Colles = Postérieur (compression-extension, dos de fourchette) | Goyrand-Smith = palmaire (compression-flexion, plaque antérieure) | Consolidation = 6 semaines."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "1re fracture traumatique en fréquence, 2e localisation ostéoporotique après le rachis.",
+        "Repères normaux : inclinaison radiale 25°, index RUD -2 mm, bi-styloïdienne 15°, antéversion 10-12°.",
+        "Pouteau-Colles = déplacement dorsal (compression-extension) ; Goyrand-Smith = déplacement palmaire (compression-flexion).",
+        "Toujours vérifier peau, pouls, nerf médian et extension active de l'IP du pouce ; surveillance plâtre J2-J8-J15-J21-J45."
+      ]
+    },
+    {
+      "id": "semiologie-pathologies-traumatiques",
+      "title": "Processus traumatique & Sémiologie traumatique",
+      "teacher": "Dr Arthur Justo (Supports de cours)",
+      "durationMin": 20,
+      "priority": "medium",
+      "summary": "Typologie des traumatismes, biomécanique et sémiologie des fractures, désaxations, complications graves (syndrome des loges, embolie graisseuse), lésions musculaires et lésions tégumentaires.",
+      "sections": [
+        {
+          "heading": "Processus traumatique et graduation des traumatismes",
+          "bullets": [
+            "Traumatisme (OMS) : dommage physique subi par un corps soumis brutalement à une énergie dépassant son seuil de tolérance ou privé d'un élément vital.",
+            "Mécanismes : choc direct ou indirect, décélération brutale (poids apparent multiplié par la vitesse -> contusions cérébrales/pulmonaires, rupture d'aorte), brûlures.",
+            "Basse énergie : chute banale chez le sujet âgé (toujours éliminer un malaise) ; chez le sujet jeune -> rechercher une fracture pathologique (tumeur, kyste).",
+            "Haute énergie (AVP, sport, chute de hauteur) : fractures multiples + lésions des parties molles (fractures ouvertes). Très haute énergie : projectiles de guerre, défenestration.",
+            "Distinction essentielle : Monotraumatisé (1 segment) ≠ Polyfracturé (≥ 2 fractures SANS mise en jeu du pronostic vital) ≠ Polytraumatisé (≥ 2 lésions dont ≥ 1 met en jeu le pronostic vital)."
+          ]
+        },
+        {
+          "heading": "Sémiologie des fractures, désaxations et complications",
+          "bullets": [
+            "Fracture = solution de continuité osseuse : sur os sain (le plus fréquent), os pathologique (ostéoporose, métastases PPRST, myélome) ou de fatigue (hypersollicitation répétée).",
+            "Mécanisme direct : force perpendiculaire, lésions cutanées +++, traits transversaux, obliques courts (aile de papillon) ou comminutifs au même niveau.",
+            "Mécanisme indirect (torsion, flexion, compression, cisaillement, traction) : traits obliques longs ou spiroïdes à niveaux différents, lésions ligamentaires associées.",
+            "Attitude du traumatisé du membre supérieur : tronc fléchi, épaule abaissée, coude semi-fléchi, avant-bras soutenu par la main opposée. Membre inférieur (ex. col du fémur) : raccourcissement + pied en rotation externe.",
+            "Désaxations : Valgus = déplacement vers l'EXTÉRIEUR ; Varus = vers l'INTÉRIEUR ; Flessum = déformation en flexion (vers l'arrière) ; Recurvatum = déformation en extension (vers l'avant) ; Chevauchement = raccourcissement du membre.",
+            "Complications majeures : fracture ouverte (risque infectieux +++), lésion nerveuse (ex. nerf radial dans la diaphyse humérale -> perte d'extension du poignet), SYNDROME DES LOGES (pronostic fonctionnel, urgence < 6 h, œdème dans loge inextensible -> ischémie, fracture de jambe/tibia +++ et avant-bras ++), EMBOLIE GRAISSEUSE (pronostic vital, diaphyse fémorale +++, mortalité 15-30 %)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège Annale 2024-2025 (QCM 3)",
+            "text": "Valgus = vers l'extérieur (VRAI) ; raccourcissement fréquent par chevauchement (VRAI) ; syndrome des loges = complication principale après fracture de jambe (VRAI) ; Recurvatum = déformation en EXTENSION et non en flexion (FAUX) !"
+          }
+        },
+        {
+          "heading": "Lésions musculaires et tégumentaires",
+          "bullets": [
+            "Élongation : étirement/déchirure de quelques fibres SANS saignement (échographie souvent négative).",
+            "Claquage / déchirure : rupture de fibres musculaires AVEC saignement (hématome visible à l'échographie), douleur brutale en coup de fouet, encoche, ischio-jambiers/adducteurs +++.",
+            "Rupture tendineuse complète (ex. tendon d'Achille) : impossibilité de se mettre sur la pointe des pieds, disparition du relief tendineux et de l'équin physiologique.",
+            "Contusion : lésion par choc/compression sans plaie. Ecchymose : infiltration hématique sous-cutanée évoluant du noir (J1) -> violacé (J2-J3) -> bleu (J3-J4) -> vert (J4-J5) -> jaunâtre (J10-J15). Hématome : collection sanguine pouvant devenir compressive.",
+            "Dermabrasion : râpage superficiel, épidermisation en ~3 semaines.",
+            "Plaie : toujours vérifier le statut vaccinal antitétanique (VAT), les éléments nobles (nerfs, vaisseaux, tendons) et les comorbidités (diabète). Plaie simple/nette (désinfection, exploration, suture) vs plaie contuse (détersion, parage des berges dévitalisées, suture +/- antibiotiques) vs perte de substance (cicatrisation dirigée / greffe)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Valgus = extérieur, Varus = intérieur, Flessum = flexion (arrière), Recurvatum = extension (avant).",
+        "Syndrome des loges = urgence < 6 h après fracture de jambe (tibia +++) ou avant-bras ; embolie graisseuse = diaphyse fémorale +++.",
+        "Élongation (sans saignement) ≠ Claquage/déchirure (hématome à l'écho) ≠ Rupture complète (Achille : perte pointe des pieds)."
+      ]
+    },
+    {
+      "id": "pathologies-ligamentaires",
+      "title": "Pathologies ligamentaires & Luxations (Épaule, Genou, Cheville)",
+      "teacher": "Dr Joris Tiercelin (2025) / Dr Rémi Sylvie",
+      "durationMin": 22,
+      "priority": "high",
+      "summary": "Luxations de l'épaule, du coude et de la hanche ; entorses graves du genou (LCA, LCP, collatéraux) et luxation du genou ; entorse de cheville, critères d'Ottawa et lésions de la syndesmose.",
+      "sections": [
+        {
+          "heading": "Épaule : luxations gléno-humérales et disjonctions",
+          "bullets": [
+            "Ligament = relie 2 os (stabilisation) ; Tendon = relie muscle et os (mobilisation). Entorse = 3 stades (étirement, rupture partielle d'un faisceau, rupture complète).",
+            "Luxation gléno-humérale antérieure (95 % des cas) : mécanisme indirect (chute en rétropulsion-rotation externe). Clinique : signe de l'épaulette, vacuité sous-acromiale, coup de hache externe, saillie antérieure de la tête humérale.",
+            "Complications à rechercher AVANT et APRÈS réduction : nerf axillaire (moignon de l'épaule) et artère axillaire.",
+            "Prise en charge : réduction en urgence aux urgences +++ (manœuvres de Milch ou Kocher ; au bloc seulement si fracture associée ou irréductibilité), radio de contrôle montrant l'encoche postérieure de MALGAIGNE (Hill-Sachs), immobilisation Dujarrier 3 semaines, rééducation (échographie coiffe si > 40 ans).",
+            "Luxation postérieure (rare, souvent méconnue) : crise comitiale ou électrocution, bras en adduction-rotation interne avec rotation externe impossible ; encoche céphalique antérieure de Mac Laughlin.",
+            "Instabilité antérieure chronique : lésion capsulo-labrale de Bankart (+/- bony Bankart), test d'appréhension, test de Gagey (instabilité inférieure) ; chirurgie : Bankart (retension) ou Latarjet (butée coracoïdienne).",
+            "Disjonction acromio-claviculaire : classification de Rockwood (stades 1 à 5), signe de la touche de piano ; chirurgie discutée à partir du stade 3. Disjonction sterno-claviculaire postérieure : risque de lésion des gros vaisseaux médiastinaux !",
+            "Coude (luxation postérieure : saillie olécranienne, réduction au bloc) & Hanche (syndrome du tableau de bord : flexion-adduction-RI-raccourcissement, risque nerf sciatique, réduction urgente sous AG au bloc)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges Annale 2024-2025 (QCM 5)",
+            "text": "95 % des luxations d'épaule sont ANTÉRIEURES (et réduites aux urgences, pas au bloc). L'encoche de Malgaigne est POSTÉRIEURE sur la tête humérale."
+          }
+        },
+        {
+          "heading": "Genou : LCA, LCP, plans collatéraux et luxation",
+          "bullets": [
+            "Rupture du LCA : torsion genou pied au sol (sport pivot-contact), craquement, hémarthrose, instabilité/dérobement. Examen : test de LACHMAN avec ARRÊT MOU, TIROIR ANTÉRIEUR positif, Jerk test (ressaut). Radio : fracture de Segond (avulsion externe). IRM (T2 Fat-Sat) : diagnostic de certitude et lésions méniscales. Chirurgie : ligamentoplastie (ischio-jambiers, tendon rotulien ou quadricipital), sport en ligne à 3 mois, pivot à 6-9 mois.",
+            "Rupture du LCP : traumatisme haute cinétique / syndrome du tableau de bord. Clinique : avalement de la tubérosité tibiale antérieure (TTA), tiroir postérieur positif à 70°.",
+            "Plans collatéraux (stabilité frontale) : LCM -> laxité en VALGUS ; LCL -> laxité en VARUS.",
+            "Rupture du ligament patellaire : dépression palpable, ascension de la rotule, perte de l'extension active du genou.",
+            "Luxation du genou : haute cinétique, lésions multi-ligamentaires, URGENCE VASCULAIRE majeure (artère poplitée -> pouls, angioscanner, ischémie de membre) et nerveuse (sciatique) ; réduction en urgence au bloc."
+          ]
+        },
+        {
+          "heading": "Cheville : entorse, critères d'Ottawa et syndesmose",
+          "bullets": [
+            "Mécanisme habituel : INVERSION forcée (équin + varus + supination) lésant le ligament collatéral latéral (3 faisceaux) dans l'ordre : LTFA (talo-fibulaire antérieur +++) -> LCF (calcanéo-fibulaire) -> LTFP.",
+            "Signes de gravité : craquement/déboîtement, hématome en « œuf de pigeon », impossibilité d'appui.",
+            "Critères d'Ottawa (indication de radiographie cheville F+P) : âge < 18 ans ou > 55 ans ; douleur à la palpation des malléoles sur 6 cm ; douleur à la palpation de la base du 5e métatarsien ou de l'os naviculaire ; impossibilité de faire 4 pas en plein appui.",
+            "Diagnostics différentiels à éliminer : fracture malléolaire, base du 5e métatarsien, lésion ostéochondrale du dôme du talus (LODA), entorse de Chopart (arrière-pied/médio-pied) ou de Lisfranc (médio-pied/avant-pied).",
+            "Traitement : bénigne/moyenne -> fonctionnel (RICE : Repos, Glace, Contention/strapping ou orthèse 3 semaines, Surélévation + rééducation) ; grave -> orthopédique (attelle/botte sans appui 6 semaines + thromboprophylaxie + rééducation ; échographie systématique). Complications : instabilité chronique, arthrose, algodystrophie, thrombose.",
+            "Fractures bimalléolaires & syndesmose : infra-syndesmotique (inversion/adduction, syndesmose intacte), trans-syndesmotique (rotation externe), supra-syndesmotique (éversion/abduction, lésion syndesmose +/- membrane interosseuse, fracture de Maisonneuve)."
+          ],
+          "table": {
+            "headers": ["Test / Critère", "Structure évaluée", "Signe positif"],
+            "rows": [
+              ["Lachman & Tiroir antérieur", "LCA (genou)", "Arrêt mou / translation antérieure du tibia"],
+              ["Tiroir postérieur 70°", "LCP (genou)", "Avalement TTA / translation postérieure"],
+              ["Laxité valgus / varus", "LCM / LCL (genou)", "Bâillement médial (valgus) / latéral (varus)"],
+              ["Critères d'Ottawa", "Cheville traumatique", "Indication de radiographie (âge, 6 cm malléoles, M5/naviculaire, 4 pas)"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Épaule : 95 % luxation antérieure, nerf axillaire, réduction aux urgences, encoche postérieure de Malgaigne.",
+        "Genou : LCA = Lachman arrêt mou + tiroir antérieur ; luxation genou = urgence artère poplitée (angioscanner).",
+        "Cheville : inversion -> LTFA +++ ; connaître les 4 critères d'Ottawa ; Chopart (arrière/médio) vs Lisfranc (médio/avant-pied)."
+      ]
+    },
+    {
+      "id": "polytraumatismes",
+      "title": "Polytraumatismes : prise en charge préhospitalière & hospitalière",
+      "teacher": "Dr Nicolas Vari (2025) / Dr Rémi Sylvie",
+      "durationMin": 22,
+      "priority": "high",
+      "summary": "Définition, épidémiologie, interférences lésionnelles, gestes préhospitaliers (Protéger-Alerter-Secourir, état de choc), bilan au déchocage (FAST écho, ISS) et chronologie des 4 phases hospitalières.",
+      "sections": [
+        {
+          "heading": "Définition, 3 interférences et épidémiologie",
+          "bullets": [
+            "Polytraumatisme : traumatisme GRAVE associant au moins DEUX lésions dont au moins UNE met en jeu le PRONOSTIC VITAL (immédiatement ou dans les jours suivants). Différent du polyfracturé (pas de menace vitale).",
+            "3 interférences lésionnelles : Sommation (ex. hémorragie fémur + bassin), Occultation (ex. coma masquant un trauma du rachis), Amplification (ex. détresse respiratoire aggravant un coma).",
+            "Épidémiologie : 1re cause de décès chez le jeune adulte (25-35 ans / < 45 ans), forte prédominance MASCULINE ; AVP = étiologie la plus fréquente (80 %) ; 6 à 7 lésions en moyenne.",
+            "Facteurs aggravants : alcool et toxiques (relâchement musculaire, énergie cinétique maximale), accident nocturne (> 60 %).",
+            "Mortalité : ≈ 15 % aujourd'hui (vs 60 % années 40-50) ; 50 % des décès surviennent dans la 1re heure (« Golden Hour ») ; 1/3 pré-cliniques, 2/3 hospitaliers dont 80 % précoces (< 48 h : choc hémorragique + traumatismes crâniens sévères) et 20 % tardifs (SDRA, défaillance multi-viscérale)."
+          ]
+        },
+        {
+          "heading": "Prise en charge préhospitalière (Secouriste & SAMU)",
+          "bullets": [
+            "Rôle du secouriste — ordre impératif : PROTÉGER (baliser, éviter le sur-accident ; ne jamais déplacer un blessé sauf danger immédiat -> dégagement d'urgence) -> ALERTER (15 SAMU : lieu, type, heure, nombre/gravité, menace) -> SECOURIR (axe tête-cou-tronc, libération VAS, compression directe des hémorragies, prévention hypothermie ; garrot LE MOINS POSSIBLE).",
+            "3 urgences vitales évaluées par le SAMU : Cardio-circulatoire (état de choc), Respiratoire (détresse respiratoire), Neurologique (score de Glasgow de 3 à 15, coma si GCS ≤ 7, réflexes pupillaires).",
+            "Signes cliniques d'état de choc : pâleur, marbrures, pouls rapide et filant (TACHYCARDIE, jamais bradycardie !), TRC > 3 s, hypotension artérielle.",
+            "Manipulation : tout polytraumatisé est suspect de lésion du rachis jusqu'à preuve du contraire (1/2 polytraumatisé) -> minerve cervicale systématique, rectitude axe tête-cou-tronc, matelas coquille, 2 VVP gros calibre, O2, antalgie, couverture de survie."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges Annales 2024-2025 & 2025-2026",
+            "text": "1) En préhospitalier : PROTÉGER en premier (pas secourir en premier). 2) État de choc = TACHYCARDIE (pouls rapide/filant), pas bradycardie. 3) Garrot = jamais systématique (compression directe d'abord)."
+          }
+        },
+        {
+          "heading": "Prise en charge hospitalière : bilan au déchocage et 4 phases",
+          "bullets": [
+            "Bilan d'imagerie minimal au déchocage (patient instable ou non) : Radiographie de THORAX + Radiographie de BASSIN + FAST ÉCHO abdominale (recherche d'épanchement dans l'espace de Morisson et le cul-de-sac de Douglas).",
+            "Body-TDM (scanner corps entier) : réalisé UNIQUEMENT si le patient est STABLE ou stabilisable ! Si instable non stabilisable -> bloc opératoire immédiat (chirurgie de sauvetage / Damage Control).",
+            "Score ISS (Injury Severity Score) : 6 systèmes cotés de 0 à 5 ; ISS = somme des carrés des 3 coefficients les plus élevés (25-40 = sévère avec risque vital ; > 40 = survie incertaine).",
+            "Pertes sanguines fracturaires : Bassin jusqu'à 3 000 mL, Fémur 1 000–2 000 mL, Jambe 700 mL, Humérus 300–400 mL (fémur + bassin = 1/2 masse sanguine).",
+            "Embolie graisseuse (> 80 % après fracture de diaphyse fémorale) : intervalle libre caractéristique 24-48 h, SDRA + troubles neurologiques + purpura/hémorragies sous-conjonctivales + hémorragies rétiniennes au FO ; prévention = réduction/stabilisation précoce (attelle de Donway, traction trans-osseuse)."
+          ],
+          "table": {
+            "headers": ["Phase hospitalière", "Délai", "Objectifs prioritaires"],
+            "rows": [
+              ["Phase aiguë", "H1 – H3", "Urgences VITALES (choc, détresse respiratoire/neuro, déchocage, Damage Control)"],
+              ["Phase primaire", "H3 – H72", "Urgences FONCTIONNELLES (ischémie, rachis neuro, fracture ouverte, luxation, loges), Day One Surgery"],
+              ["Phase secondaire", "J3 – J8", "Phase inflammatoire critique / fragilité multi-viscérale : ÉVITER la chirurgie (sauf vitale), réanimation"],
+              ["Phase tertiaire", "> J8", "Gestes différés (fractures articulaires majeures, fermetures cutanées), nursing, rééducation, soutien psy"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Polytraumatisme = ≥ 2 lésions dont ≥ 1 menace le pronostic vital ; AVP 80 %, homme jeune, Golden Hour = 50 % décès 1re heure.",
+        "État de choc : pâleur, marbrures, pouls rapide/filant, TRC > 3 s, hypotension.",
+        "Bilan initial au déchocage : Rx thorax + Rx bassin + FAST écho ; Body-TDM uniquement si patient STABLE.",
+        "4 phases : Aiguë (H1-H3 vitale), Primaire (H3-H72 fonctionnelle), Secondaire (J3-J8 éviter chir), Tertiaire (> J8 différée)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-annale-2026-01",
+      "sheetId": "arthropathies-microcristallines",
+      "source": "Annale Session 1 2025-2026 — QCM 1",
+      "isAnnale": true,
+      "question": "À propos des arthropathies microcristallines :",
+      "options": [
+        "La goutte est le rhumatisme inflammatoire le plus fréquent dans le monde",
+        "Le dépôt de cristaux d'urate de sodium dans les articulations donne des tophus",
+        "La goutte donne typiquement une arthrite de la 1re articulation métatarsophalangienne",
+        "La chondrocalcinose articulaire touche classiquement 3 articulations : la symphyse pubienne, les poignets et les genoux",
+        "La maladie à hydroxyapatite touche les tendons soit la partie abarticulaire de l'articulation"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles : A, C, D, E. Piège sur B : le dépôt d'urate de sodium dans les articulations donne des crises de goutte ; ce sont les dépôts dans le tissu sous-cutané qui forment des tophus (et dans le rein : lithiases / néphropathie interstitielle).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2026-02",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "source": "Annale Session 1 2025-2026 — QCM 2",
+      "isAnnale": true,
+      "question": "À propos des pathologies osseuses :",
+      "options": [
+        "L'hyperparathyroïdie primitive est la cause la plus fréquente d'hypercalcémie",
+        "L'hyperparathyroïdie primitive résulte d'un dysfonctionnement des glandes parathyroïdes et se manifeste par une PTH effondrée",
+        "L'hyperparathyroïdie donne classiquement une chondrocalcinose articulaire",
+        "La calcémie est régulée par 2 hormones : la PTH et la vitamine D",
+        "Une augmentation de la calcémie entraîne physiologiquement une diminution de sécrétion de PTH"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles : A, C, D, E. B est faux : l'hyperparathyroïdie primitive (adénome 85-90 %) entraîne une sécrétion inappropriée et donc une AUGMENTATION de la PTH (avec hypercalcémie et hypophosphorémie), et non une PTH effondrée.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2026-03",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "source": "Annale Session 1 2025-2026 — QCM 3",
+      "isAnnale": true,
+      "question": "Quelle(s) est/sont la (les) caractéristique(s) radiologique(s) et/ou clinique(s) en faveur d'une tumeur osseuse maligne ?",
+      "options": [
+        "Les limites de la tumeur sont typiquement nettes en radiographie",
+        "La corticale apparaît rompue",
+        "Il existe en radiographie des appositions périostées",
+        "Les parties molles sont envahies",
+        "Elles sont caractérisées par une évolution souvent rapide"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "Réponses officielles : B, C, D, E. A est faux : une tumeur osseuse maligne présente typiquement des limites FLOUES en radiographie (les limites nettes et l'évolution lente orientent vers une lésion bénigne).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-04",
+      "sheetId": "rhumatismes-inflammatoires-auto-immuns",
+      "source": "Annale Session 1 2025-2026 — QCM 4",
+      "isAnnale": true,
+      "question": "Concernant les spondyloarthrites :",
+      "options": [
+        "Les AINS sont le traitement de 1re intention des spondyloarthrites",
+        "Les médicaments synthétiques n'ont aucune place dans les spondyloarthrites",
+        "Les biomédicaments sont le traitement de 2e intention des spondyloarthrites avec atteinte périphérique",
+        "Le travail respiratoire est utile à tous les stades de la maladie",
+        "Le travail de correction de posture est utile à tous les stades de la maladie"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "Réponses officielles : A, D. Les AINS constituent le traitement de 1re intention et le travail respiratoire (ampliation thoracique) est utile à tous les stades. B et C sont faux car les traitements de fond synthétiques (csDMARD) ont une place en 2e intention dans les formes avec atteinte périphérique (les biomédicaments venant après échec). E est faux car au stade ankylosé tardif, la correction posturale n'est plus possible.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-annale-2026-05",
+      "sheetId": "rhumatismes-inflammatoires-auto-immuns",
+      "source": "Annale Session 1 2025-2026 — QCM 5",
+      "isAnnale": true,
+      "question": "Concernant la polyarthrite rhumatoïde, quelles sont les propositions exactes ?",
+      "options": [
+        "Elle se manifeste souvent par une arthrite du genou",
+        "Elle provoque des gonflements articulaires",
+        "Elle touche entre autres les petites articulations",
+        "Elle donne une atteinte classiquement bilatérale et symétrique",
+        "Le risque est la destruction articulaire"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "Réponses officielles : B, C, D, E. A est faux : la PR se manifeste typiquement par une polyarthrite bilatérale et symétrique des petites articulations des mains (poignets, MCP, IPP en épargnant les IPD) et des pieds, avec synovites/gonflements et risque de destruction articulaire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-06",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2025-2026 — QCM 6",
+      "isAnnale": true,
+      "question": "Concernant la définition du polytraumatisme :",
+      "options": [
+        "Traumatisme grave avec au moins deux lésions dont une met en jeu le pronostic vital",
+        "Traumatisme grave avec au moins une lésion osseuse",
+        "Toute association de deux lésions même bénignes",
+        "Elle est identique à celle du polyfracturé",
+        "Toutes les réponses sont fausses"
+      ],
+      "correctIndices": [0],
+      "explanation": "Réponse officielle : A. Le polytraumatisme associe au moins deux lésions traumatiques dont au moins une met en jeu le pronostic vital (immédiatement ou de façon différée). Il se distingue du polyfracturé (plusieurs fractures sans menace vitale).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-07",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2025-2026 — QCM 7",
+      "isAnnale": true,
+      "question": "Concernant l'épidémiologie des polytraumatisés :",
+      "options": [
+        "L'AVP est l'étiologie la plus fréquente",
+        "La prédominance est féminine",
+        "Le traumatisme est une cause majeure de décès chez le jeune adulte",
+        "Le choc hémorragique et les traumatismes crâniens sévères représentent 50 % des décès précoces",
+        "Toutes les réponses sont fausses"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Réponses officielles : A, C, D. B est faux car il existe une forte prédominance MASCULINE. Les AVP représentent 80 % des cas, le polytraumatisme est la 1re cause de décès du jeune adulte, et les chocs hémorragiques + TC sévères dominent la mortalité précoce.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-08",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2025-2026 — QCM 8",
+      "isAnnale": true,
+      "question": "Quelles sont les caractéristiques cliniques d'un état de choc ?",
+      "options": [
+        "Pâleur",
+        "Bradycardie",
+        "Marbrures",
+        "Pouls rapide et filant",
+        "Toutes les réponses sont fausses"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Réponses officielles : A, C, D. L'état de choc s'accompagne d'une TACHYCARDIE (pouls rapide et filant), d'une pâleur, de marbrures, d'un TRC allongé (> 3 s) et d'une hypotension artérielle — jamais d'une bradycardie typique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-09",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2025-2026 — QCM 9",
+      "isAnnale": true,
+      "question": "Concernant la prise en charge préhospitalière d'un polytraumatisé :",
+      "options": [
+        "Ne jamais déplacer un blessé sauf danger immédiat",
+        "Maintien impératif de l'axe tête-cou-tronc",
+        "Pose systématique d'un garrot",
+        "Appeler le 15 en précisant lieu et type d'accident",
+        "Toutes les réponses sont fausses"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "Réponses officielles : A, B, D. C est faux : le contrôle des hémorragies externes se fait par compression directe ; le garrot doit être utilisé le moins possible (uniquement si compression impossible ou inefficace).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2026-10",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2025-2026 — QCM 10",
+      "isAnnale": true,
+      "question": "Concernant le polytraumatisé, quel est le bilan d'imagerie initial au déchocage ?",
+      "options": [
+        "Radiographie de thorax",
+        "Radiographie de bassin",
+        "FAST écho",
+        "Scanner corps entier uniquement si patient instable",
+        "Toutes les réponses sont fausses"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Réponses officielles : A, B, C. Le bilan minimal au déchocage comprend : radiographie de thorax, radiographie de bassin et FAST écho abdominale. D est faux : le scanner corps entier (Body-TDM) se fait uniquement si le patient est STABLE ou stabilisable.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2025-01",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2024-2025 — QCM 1",
+      "isAnnale": true,
+      "question": "Concernant le polytraumatisme :",
+      "options": [
+        "Il s'agit d'un traumatisme bénin",
+        "Au minimum 3 lésions",
+        "Le pronostic vital n'est pas toujours mis en jeu",
+        "Les toxiques / l'alcool sont des facteurs aggravants",
+        "En préhospitalier, il faut toujours secourir le ou les patients en premier"
+      ],
+      "correctIndices": [3],
+      "explanation": "Seule D est vraie : l'intoxication alcoolique ou toxique est un facteur aggravant majeur (relâchement musculaire, énergie cinétique maximale). A faux (traumatisme grave), B faux (au moins 2 lésions), C faux (par définition au moins 1 lésion menace le pronostic vital), E faux (il faut d'abord PROTÉGER pour éviter le sur-accident, puis Alerter, puis Secourir).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2025-02",
+      "sheetId": "polytraumatismes",
+      "source": "Annale Session 1 2024-2025 — QCM 2",
+      "isAnnale": true,
+      "question": "Concernant la mortalité dans le polytraumatisme :",
+      "options": [
+        "Le traumatisme est la première cause de décès chez les moins de 45 ans",
+        "L'hémorragie est la première étiologie de détresse circulatoire",
+        "Les lésions du système nerveux central sont la première étiologie de décès précoce",
+        "Les lésions du système respiratoire sont la première étiologie",
+        "La défaillance multi-viscérale est la première étiologie"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "A est vrai : le polytraumatisme est la 1re cause de décès du sujet jeune (< 45 ans, pic 25-35 ans). B est vrai : l'hémorragie représente 80 % des détresses circulatoires et la cause majeure de décès précoce évitable (avec les TC sévères). Les lésions respiratoires et le SDMV (20 % tardifs) ne sont pas la première cause.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-annale-2025-03",
+      "sheetId": "semiologie-pathologies-traumatiques",
+      "source": "Annale Session 1 2024-2025 — QCM 3",
+      "isAnnale": true,
+      "question": "Concernant les fractures :",
+      "options": [
+        "Lors d'une fracture déplacée en valgus, le segment de membre se déplace vers l'extérieur par rapport à l'axe du corps",
+        "Une fracture induit souvent un raccourcissement du membre touché",
+        "Lors d'une fracture déplacée en recurvatum, la déformation est en flexion",
+        "La principale complication à rechercher après une fracture de jambe est le syndrome des loges",
+        "Les fractures pathologiques sont les fractures les plus fréquentes"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "A vrai (valgus = vers l'extérieur, varus = vers l'intérieur). B vrai (par chevauchement des fragments). C faux : recurvatum = déformation en EXTENSION (vers l'avant) ; c'est le flessum qui est en flexion. D vrai : le syndrome des loges (urgence < 6 h) est la complication fonctionnelle majeure des fractures de jambe/tibia. E faux : les fractures sur os sain sont les plus fréquentes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2025-04",
+      "sheetId": "semiologie-pathologies-traumatiques",
+      "source": "Annale Session 1 2024-2025 — QCM 4",
+      "isAnnale": true,
+      "question": "Concernant les fractures de l'extrémité proximale du fémur :",
+      "options": [
+        "Elles touchent plus fréquemment les femmes",
+        "La mortalité est importante, de l'ordre de 30 % à 1 an",
+        "Elles nécessitent le plus souvent une intervention chirurgicale",
+        "Elles touchent principalement la femme d'âge intermédiaire (50-60 ans)",
+        "Les fractures cervicales vraies sont plus fréquentes que les fractures du massif trochantérien"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "A, B et C sont vrais : les fractures de l'extrémité supérieure du fémur touchent préférentiellement la femme âgée ostéoporotique (> 75-80 ans, donc D est faux), grèvent le pronostic vital (~25-30 % de mortalité à 1 an) et requièrent quasi systématiquement une chirurgie (ostéosynthèse ou prothèse) pour un lever précoce. E est faux : les fractures du massif trochantérien sont au moins aussi fréquentes voire plus fréquentes chez le sujet très âgé.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2025-05",
+      "sheetId": "pathologies-ligamentaires",
+      "source": "Annale Session 1 2024-2025 — QCM 5",
+      "isAnnale": true,
+      "question": "À propos de la pathologie ligamentaire :",
+      "options": [
+        "La luxation postérieure d'épaule est plus fréquente que la luxation antérieure",
+        "Les luxations antérieures sont le plus souvent réduites au bloc opératoire",
+        "L'encoche de Malgaigne se situe à la partie postérieure de la tête humérale",
+        "En cas d'atteinte complète du ligament croisé antérieur du genou, il sera retrouvé au test de Lachman un arrêt mou",
+        "En cas d'atteinte complète du ligament croisé antérieur du genou, il sera retrouvé un tiroir antérieur"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "C, D, E sont vrais : l'encoche de Malgaigne (Hill-Sachs) est postérieure sur la tête humérale ; la rupture du LCA donne un arrêt mou au test de Lachman et un tiroir antérieur. A est faux (95 % des luxations GH sont antérieures). B est faux (réduction aux urgences par manœuvre externe le plus souvent).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2025-06",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "source": "Annale Session 1 2024-2025 — QCM 6",
+      "isAnnale": true,
+      "question": "À propos de la tendinopathie de la coiffe des rotateurs :",
+      "options": [
+        "La douleur réveille spontanément la nuit",
+        "Le traitement repose en première intention sur de la chirurgie",
+        "Le repos est le seul traitement à faire",
+        "L'épaule est typiquement gonflée et rouge",
+        "La kinésithérapie est au centre de la prise en charge"
+      ],
+      "correctIndices": [0, 4],
+      "explanation": "A et E sont vrais : la tendinopathie de la coiffe entraîne classiquement des douleurs nocturnes (notamment à l'appui sur l'épaule) et sa prise en charge repose avant tout sur la kinésithérapie/rééducation (traitement médical en 1re intention, B faux). C est faux (rééducation active + antalgiques/infiltrations). D est faux : c'est une pathologie mécanique abarticulaire, sans rougeur ni gonflement typique (contrairement à une arthrite septique ou microcristalline).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-annale-2025-07",
+      "sheetId": "nosologie-rhumatologie",
+      "source": "Annale Session 1 2024-2025 — QCM 7",
+      "isAnnale": true,
+      "question": "Un patient de 50 ans consulte pour des douleurs chroniques au niveau des genoux. Il décrit une douleur présente principalement au réveil, accompagnée d'une raideur matinale de 45 minutes, diminuant après quelques mouvements et s'intensifiant la nuit. Quel est le type de douleur présenté par ce patient ?",
+      "options": [
+        "Douleur mécanique, car elle est exacerbée par l'effort physique",
+        "Douleur inflammatoire, car elle est associée à une raideur matinale prolongée",
+        "Douleur inflammatoire, car elle s'intensifie au repos et pendant la nuit",
+        "Douleur mécanique, car elle touche une articulation portante comme le genou",
+        "Douleur mixte, car elle combine des caractéristiques inflammatoires et mécaniques"
+      ],
+      "correctIndices": [1, 2],
+      "explanation": "B et C sont vrais : tous les critères décrits sont ceux d'une douleur INFLAMMATOIRE pure : dérouillage matinal prolongé (> 30 min, ici 45 min), amélioration à l'activité/mouvement et aggravation nocturne/au repos.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2025-08",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "source": "Annale Session 1 2024-2025 — QCM 8",
+      "isAnnale": true,
+      "question": "Parmi les propositions suivantes, lesquelles correspondent à des facteurs de risque de l'ostéoporose ?",
+      "options": [
+        "Ménopause précoce",
+        "Corticothérapie prolongée",
+        "Tabac et alcool",
+        "Hypertension artérielle",
+        "Activité physique modérée"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "A, B et C sont des facteurs de risque classiques d'ostéoporose. L'HTA n'est pas un facteur de risque d'ostéoporose, et l'activité physique modérée est au contraire un facteur PROTECTEUR (recommandé dans la prévention).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2025-09",
+      "sheetId": "nosologie-rhumatologie",
+      "source": "Annale Session 1 2024-2025 — QCM 9",
+      "isAnnale": true,
+      "question": "À propos des différences entre arthrose et arthrite :",
+      "options": [
+        "Les douleurs sont d'horaire inflammatoire dans l'arthrose et d'horaire mécanique dans l'arthrite",
+        "Dans l'arthrose, le bilan biologique montre souvent un syndrome inflammatoire",
+        "L'arthrose peut parfois s'accompagner d'un gonflement articulaire",
+        "L'arthrite fait partie des manifestations des rhumatismes inflammatoires",
+        "L'arthrite peut se voir à tout âge alors que l'arthrose touche plutôt les sujets âgés"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "C, D, E sont vrais : l'arthrose peut présenter des poussées congestives avec épanchement/gonflement (ex. choc rotulien), l'arthrite caractérise les rhumatismes inflammatoires et survient à tout âge. A est inversé (arthrose = mécanique, arthrite = inflammatoire). B est faux : pas de syndrome inflammatoire biologique (CRP/VS normales) dans l'arthrose.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-annale-2025-10",
+      "sheetId": "nosologie-rhumatologie",
+      "source": "Annale Session 1 2024-2025 — QCM 10",
+      "isAnnale": true,
+      "question": "À propos des irradiations des rachialgies :",
+      "options": [
+        "Une irradiation à la face postérieure de la cuisse et du mollet jusqu'au 5e orteil évoque une sciatique L5",
+        "Une irradiation à la face latérale de la cuisse jusqu'au gros orteil évoque une cruralgie L3",
+        "La manœuvre de Lasègue accentue ou réveille les douleurs en rapport avec une lombosciatique L5 ou S1",
+        "L'association à un déficit moteur ≤ 3/5 est une urgence",
+        "Des troubles vésico-sphinctériens (incontinence urinaire et fécale par exemple) doivent être recherchés devant un tableau de sciatique L5 ou S1"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "C, D, E sont vrais : le signe de Lasègue explore les racines L5/S1 ; un déficit moteur ≤ 3/5 définit une sciatique paralysante (urgence chirurgicale) ; les troubles sphinctériens font rechercher un syndrome de la queue de cheval (urgence absolue). A est faux : face postérieure + 5e orteil = trajet S1. B est faux : face latérale jusqu'au gros orteil = sciatique L5 (la cruralgie L3/L4 irradie à la face antérieure de la cuisse).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-01",
+      "sheetId": "fractures-extremite-inferieure-radius",
+      "source": "Cours Dr Granjou 2026 — Fractures EIR",
+      "isAnnale": false,
+      "question": "Concernant les fractures de l'extrémité inférieure du radius (EIR) :",
+      "options": [
+        "Il s'agit de la lésion osseuse traumatique la plus fréquente",
+        "C'est la première localisation fracturaire liée à l'ostéoporose",
+        "La fracture de Pouteau-Colles est une fracture extra-articulaire à déplacement postérieur par compression-extension",
+        "Sur une radiographie normale de profil, l'antéversion de la glène radiale est de 10° à 12°",
+        "La fracture de Goyrand-Smith correspond à un déplacement palmaire par compression-flexion"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "A, C, D, E sont vrais. B est faux : les fractures de l'EIR constituent la 2e localisation fracturaire liée à l'ostéoporose (la 1re étant le rachis).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-02",
+      "sheetId": "fractures-extremite-inferieure-radius",
+      "source": "Cours Dr Granjou 2026 — Fractures EIR",
+      "isAnnale": false,
+      "question": "Devant une fracture de l'extrémité inférieure du radius, quels éléments doivent être recherchés ou connus ?",
+      "options": [
+        "Une compression du nerf médian lors de l'examen neurologique",
+        "Une perte de l'extension active de l'interphalangienne du pouce lors du bilan tendineux",
+        "Une fracture de la styloïde ulnaire (Gérard-Marchant) parmi les lésions associées",
+        "Un délai moyen de consolidation de 6 semaines",
+        "Une bascule dorsale > 20° et un âge > 60 ans sont des critères de stabilité permettant toujours un traitement fonctionnel"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : une bascule dorsale > 20°, un âge > 60 ans, une comminution dorsale importante, une atteinte articulaire ou une fracture de l'ulna sont au contraire des critères d'INSTABILITÉ et de gravité.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-03",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "source": "Cours Dr Lucena — Pathologies dégénératives",
+      "isAnnale": false,
+      "question": "Concernant la coxarthrose :",
+      "options": [
+        "La douleur siège typiquement au pli de l'aine mais peut être projetée au genou",
+        "La manœuvre de FADRI (Flexion-Adduction-Rotation Interne) est douloureuse et/ou limitée",
+        "Les radiographies de référence sont le bassin debout de face et le faux profil de Lequesne",
+        "Les 4 signes radiographiques cardinaux (POGO) incluent le pincement articulaire, l'ostéophytose, les géodes et l'ostéocondensation sous-chondrale",
+        "En cas de coxarthrose unilatérale, la canne se porte du côté homolatéral (côté malade)"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : dans la coxarthrose, la canne se porte du côté CONTROLATÉRAL (côté sain) pour soulager les contraintes sur la hanche malade.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-cours-04",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "source": "Cours Dr Lucena — Pathologies dégénératives",
+      "isAnnale": false,
+      "question": "Concernant la gonarthrose et l'omarthrose :",
+      "options": [
+        "Un genu varum entraîne une surcharge du compartiment fémoro-tibial interne (médial)",
+        "Le cliché en Schuss (face en charge à 30° de flexion) explore le compartiment postérieur, le plus précocement atteint",
+        "L'examen des hanches doit être systématique devant toute douleur du genou",
+        "L'omarthrose excentrée est secondaire à une rupture de la coiffe des rotateurs et se traite chirurgicalement par prothèse inversée",
+        "La ponction d'un épanchement de gonarthrose retrouve typiquement un liquide inflammatoire > 2 000 GB/mm³"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : le liquide articulaire de l'arthrose est un liquide MÉCANIQUE (< 2 000 GB/mm³).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-05",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "source": "Cours Dr Viala 2026 — Ostéoporose",
+      "isAnnale": false,
+      "question": "Concernant le diagnostic et le traitement de l'ostéoporose :",
+      "options": [
+        "Une ostéoporose densitométrique est définie par un T-score ≤ -2,5 DS à la DXA",
+        "Les bisphosphonates oraux se prennent le matin à jeun avec un grand verre d'eau du robinet sans se coucher pendant 30 minutes",
+        "Le tériparatide est un traitement ostéoformateur (analogue de la PTH) réservé aux ostéoporoses sévères",
+        "Une fracture vertébrale ostéoporotique bénigne siège au-dessus de T5 et s'accompagne d'une atteinte de l'arc postérieur",
+        "L'ostéonécrose mandibulaire est un effet indésirable rare mais connu des bisphosphonates et du dénosumab"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C, E sont vrais. D est faux : une fracture vertébrale ostéoporotique bénigne siège EN DESSOUS de T5, sans complication neurologique et sans atteinte de l'arc postérieur (sinon suspecter une fracture maligne !).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-06",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "source": "Cours Dr Viala 2026 — Ostéomalacie & Paget",
+      "isAnnale": false,
+      "question": "Concernant l'ostéomalacie et la maladie de Paget :",
+      "options": [
+        "L'ostéomalacie correspond à un défaut de minéralisation de la matrice osseuse néoformée (équivalent du rachitisme chez l'enfant)",
+        "Les stries de Looser-Milkman sont des fissures osseuses caractéristiques de l'ostéomalacie à la radiographie",
+        "La biologie de l'ostéomalacie carentielle montre typiquement une 25-OH-vitamine D basse, une hypocalcémie, une hypophosphorémie et des PAL élevées",
+        "Dans la maladie de Paget, les phosphatases alcalines sont élevées et le traitement repose sur les bisphosphonates",
+        "La maladie de Paget se propage progressivement à de nouveaux os au cours du temps"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : la maladie de Paget s'étend au sein d'un ou plusieurs os déjà touchés, mais n'en atteint jamais de nouveaux.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-07",
+      "sheetId": "nosologie-rhumatologie",
+      "source": "Cours Dr Viala 2026 — Arthrites infectieuses",
+      "isAnnale": false,
+      "question": "Concernant les arthrites infectieuses :",
+      "options": [
+        "L'arthrite bactérienne est une urgence diagnostique",
+        "La localisation la plus fréquente de l'arthrite bactérienne est le genou",
+        "L'arthrite bactérienne donne typiquement une atteinte mono-articulaire",
+        "Le diagnostic d'arthrite bactérienne repose sur l'analyse du liquide articulaire",
+        "Les arthrites virales donnent typiquement une monoarthrite destructrice nécessitant une chirurgie urgente"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : les arthrites virales sont fréquentes, spontanément résolutives en quelques semaines sous traitement symptomatique, et donnent un tableau de polyarthrite périphérique symétrique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-cours-08",
+      "sheetId": "pathologies-ligamentaires",
+      "source": "Cours Dr Tiercelin 2025 — Cheville",
+      "isAnnale": false,
+      "question": "Concernant l'entorse de la cheville et les critères d'Ottawa :",
+      "options": [
+        "Le mécanisme habituel est une inversion forcée (équin, varus, supination) touchant en premier le faisceau talo-fibulaire antérieur (LTFA)",
+        "Un âge < 18 ans ou > 55 ans fait partie des critères d'Ottawa indiquant une radiographie",
+        "Une douleur à la palpation de la base du 5e métatarsien ou de l'os naviculaire indique une radiographie selon Ottawa",
+        "L'impossibilité de faire 4 pas en plein appui fait partie des critères d'Ottawa",
+        "Une entorse grave de cheville se traite toujours par chirurgie en urgence"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais (sans oublier la douleur sur les 6 cm postérieurs des malléoles). E est faux : l'entorse grave se traite par immobilisation orthopédique (attelle/botte sans appui 6 semaines + thromboprophylaxie + rééducation) ; la chirurgie n'est envisagée qu'à distance en cas d'instabilité chronique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-cours-09",
+      "sheetId": "polytraumatismes",
+      "source": "Cours Dr Vari 2025 — Polytraumatismes",
+      "isAnnale": false,
+      "question": "Concernant la prise en charge hospitalière du polytraumatisé et ses complications :",
+      "options": [
+        "Une fracture du bassin peut entraîner une perte sanguine allant jusqu'à 3 000 mL",
+        "L'embolie graisseuse survient majoritairement (> 80 %) après une fracture de la diaphyse fémorale, après un intervalle libre de 24-48 h",
+        "L'effet d'occultation correspond à une lésion au premier plan qui en masque une autre (ex. coma masquant un traumatisme du rachis)",
+        "La phase secondaire (J3-J8) est la période idéale pour réaliser toutes les chirurgies orthopédiques non urgentes",
+        "La prévention de l'embolie graisseuse repose sur la réduction et la stabilisation précoce du foyer de fracture"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C, E sont vrais. D est faux : la phase secondaire (J3-J8) est une phase inflammatoire critique de fragilité multi-viscérale durant laquelle il faut ÉVITER la chirurgie (sauf urgence vitale secondaire).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-cours-10",
+      "sheetId": "semiologie-pathologies-traumatiques",
+      "source": "Cours Dr Justo — Sémiologie traumatique",
+      "isAnnale": false,
+      "question": "Concernant la sémiologie des lésions traumatiques de l'appareil locomoteur :",
+      "options": [
+        "Une fracture par mécanisme indirect (ex. torsion) donne typiquement un trait oblique long ou spiroïde",
+        "Une fracture de la diaphyse humérale peut se compliquer d'une paralysie du nerf radial avec perte d'extension du poignet",
+        "Une rupture complète du tendon d'Achille entraîne l'impossibilité de se mettre sur la pointe des pieds et la disparition de l'équin physiologique",
+        "Contrairement au claquage, l'élongation musculaire ne s'accompagne pas de saignement (échographie souvent négative)",
+        "Une luxation du genou est une lésion bénigne ne nécessitant pas de bilan vasculaire"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "A, B, C, D sont vrais. E est faux : la luxation du genou est une urgence chirurgicale et vasculaire majeure en raison du risque de lésion de l'artère poplitée (ischémie de membre -> angioscanner).",
+      "difficulty": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "sheetId": "nosologie-rhumatologie",
+      "front": "Quels sont les 5 critères opposant douleur inflammatoire et douleur mécanique ?",
+      "back": "Inflammatoire : dérouillage > 30 min, réveils nocturnes, aggravation au repos, amélioration à l'activité, liquide > 2 000 GB/mm³. Mécanique : l'inverse (< 30 min, pas de réveils nocturnes, amélioration au repos, aggravation à l'effort, liquide < 2 000 GB/mm³).",
+      "tag": "Nosologie"
+    },
+    {
+      "id": "fc-02",
+      "sheetId": "nosologie-rhumatologie",
+      "front": "Quels sont les signes biologiques d'un syndrome inflammatoire chronique ?",
+      "back": "Élévation de la CRP et du fibrinogène, anémie inflammatoire et thrombocytose à la NFS, hypergammaglobulinémie polyclonale à l'EPP.",
+      "tag": "Inflammation"
+    },
+    {
+      "id": "fc-03",
+      "sheetId": "nosologie-rhumatologie",
+      "front": "Quelles sont les caractéristiques clés d'une arthrite infectieuse bactérienne ?",
+      "back": "Urgence diagnostique, atteinte mono-articulaire +++, localisation la plus fréquente = genou, diagnostic par ponction et analyse du liquide articulaire.",
+      "tag": "Infectieux"
+    },
+    {
+      "id": "fc-04",
+      "sheetId": "arthropathies-microcristallines",
+      "front": "Quels sont les 3 sites de dépôts des cristaux d'urate de sodium dans la goutte ?",
+      "back": "1) Articulations -> crises de goutte (1re MTP typique) ; 2) Tissu sous-cutané -> tophus ; 3) Rein -> lithiases / néphropathie interstitielle.",
+      "tag": "Goutte"
+    },
+    {
+      "id": "fc-05",
+      "sheetId": "arthropathies-microcristallines",
+      "front": "Quelles sont les 3 localisations classiques de la chondrocalcinose articulaire (CCA) et son cristal ?",
+      "back": "Cristaux de pyrophosphates de calcium (courts, carrés/rectangulaires, faiblement biréfringents). 3 sites classiques : symphyse pubienne, poignets, genoux.",
+      "tag": "CCA"
+    },
+    {
+      "id": "fc-06",
+      "sheetId": "arthropathies-microcristallines",
+      "front": "Quel tissu touche la maladie à hydroxyapatite et quel est son tableau typique ?",
+      "back": "Les tendons = partie ABARTICULAIRE de l'articulation. Tableau typique : tendinite calcifiante aiguë de l'épaule chez la femme jeune (traitement : infiltration, glaçage, AINS).",
+      "tag": "Apatite"
+    },
+    {
+      "id": "fc-07",
+      "sheetId": "rhumatismes-inflammatoires-auto-immuns",
+      "front": "Quelle est la seule portion du rachis touchée par la polyarthrite rhumatoïde (PR) ? Et quelles articulations des doigts sont épargnées ?",
+      "back": "Rachis : uniquement C1-C2. Doigts : les IPD (interphalangiennes distales) sont épargnées.",
+      "tag": "PR"
+    },
+    {
+      "id": "fc-08",
+      "sheetId": "rhumatismes-inflammatoires-auto-immuns",
+      "front": "Quelles sont les 3 atteintes extra-articulaires classiques des spondyloarthrites (SpA) ?",
+      "back": "Uvéites, Psoriasis, MICI (Maladies Inflammatoires Chroniques de l'Intestin).",
+      "tag": "SpA"
+    },
+    {
+      "id": "fc-09",
+      "sheetId": "rhumatismes-inflammatoires-auto-immuns",
+      "front": "Quel est le traitement de 1re intention des spondyloarthrites et quelle rééducation est utile à tous les stades ?",
+      "back": "Traitement de 1re intention : AINS. Rééducation utile à tous les stades : le travail respiratoire (entretien de l'ampliation thoracique).",
+      "tag": "SpA"
+    },
+    {
+      "id": "fc-10",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quelle est la calcémie normale et quelles 2 hormones la régulent sur quels 3 organes ?",
+      "back": "Calcémie normale : 2,2 à 2,6 mmol/L (corrigée à l'albumine). Régulée par la PTH et la vitamine D sur 3 organes : rein, intestin, os.",
+      "tag": "Phosphocalcique"
+    },
+    {
+      "id": "fc-11",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quel est le profil biologique de l'hyperparathyroïdie primitive ?",
+      "back": "Hypercalcémie (> 2,60 mmol/L), hypophosphorémie, PTH ÉLEVÉE (inappropriée). Cause la plus fréquente d'hypercalcémie (60 %, adénome 85-90 %) ; donne une chondrocalcinose.",
+      "tag": "HPT"
+    },
+    {
+      "id": "fc-12",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quels sont les seuils du T-score à l'ostéodensitométrie (DXA) ?",
+      "back": "> -1 DS : normal | entre -1 et -2,5 DS : ostéopénie | ≤ -2,5 DS : ostéoporose. Sites : rachis lombaire (trabéculaire) et ESF (cortical).",
+      "tag": "Ostéoporose"
+    },
+    {
+      "id": "fc-13",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quels sont les 3 critères d'une fracture vertébrale ostéoporotique bénigne ?",
+      "back": "1) Siège en dessous de T5 ; 2) Absence de complication neurologique ; 3) Absence d'atteinte de l'arc postérieur.",
+      "tag": "Ostéoporose"
+    },
+    {
+      "id": "fc-14",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quelle image radiographique est caractéristique de l'ostéomalacie et quel est son traitement ?",
+      "back": "Stries de Looser-Milkman (fissures osseuses) + flou cotonneux / déminéralisation diffuse. Traitement : supplémentation en vitamine D.",
+      "tag": "Ostéomalacie"
+    },
+    {
+      "id": "fc-15",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quels sont les 5 signes radiocliniques en faveur d'une tumeur osseuse maligne ?",
+      "back": "Limites floues, rupture de la corticale, appositions périostées (plurilamellaires/spiculées), envahissement des parties molles, évolution souvent rapide.",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-16",
+      "sheetId": "metabolisme-phosphocalcique-osteopathies",
+      "front": "Quels sont les 5 cancers primitifs les plus ostéophiles (métastases osseuses) ?",
+      "back": "Sein, Prostate, Poumon, Rein, Thyroïde (mnémotechnique : PPRST).",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-17",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "front": "Que signifie l'acronyme POGO dans l'arthrose ?",
+      "back": "Pincement de l'interligne articulaire, Ostéophytes, Géodes sous-chondrales, Ostéocondensation (sclérose) sous-chondrale.",
+      "tag": "Arthrose"
+    },
+    {
+      "id": "fc-18",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "front": "Quelles sont les valeurs normales de la coxométrie (hanche) ?",
+      "back": "VCE > 25° (couverture externe), HTE < 10° (obliquité du toit), CC'D entre 130° et 135°, VCA > 25° (couverture antérieure sur le faux profil de Lequesne).",
+      "tag": "Coxarthrose"
+    },
+    {
+      "id": "fc-19",
+      "sheetId": "pathologies-degeneratives-arthrose",
+      "front": "Quelle est la différence entre omarthrose excentrée et centrée (et leur prothèse) ?",
+      "back": "Excentrée : rupture de coiffe + ascension tête humérale -> prothèse INVERSÉE. Centrée : sans ascension (PR, CCA) -> prothèse totale anatomique.",
+      "tag": "Omarthrose"
+    },
+    {
+      "id": "fc-20",
+      "sheetId": "fractures-extremite-inferieure-radius",
+      "front": "Quels sont les 4 repères radiologiques normaux du poignet (EIR) ?",
+      "back": "Face : inclinaison radiale 25°, index radio-ulnaire distal -2 mm, ligne bi-styloïdienne 15°. Profil : antéversion radiale 10° à 12°.",
+      "tag": "Radius"
+    },
+    {
+      "id": "fc-21",
+      "sheetId": "fractures-extremite-inferieure-radius",
+      "front": "Différence entre fracture de Pouteau-Colles et de Goyrand-Smith ?",
+      "back": "Pouteau-Colles : compression-extension -> déplacement POSTÉRIEUR (dorsal, dos de fourchette, le + fréquent). Goyrand-Smith : compression-flexion -> déplacement ANTÉRIEUR (palmaire, plaque antérieure).",
+      "tag": "Radius"
+    },
+    {
+      "id": "fc-22",
+      "sheetId": "semiologie-pathologies-traumatiques",
+      "front": "Définir Valgus, Varus, Flessum et Recurvatum lors d'une fracture déplacée.",
+      "back": "Valgus : vers l'extérieur | Varus : vers l'intérieur | Flessum : en flexion (arrière) | Recurvatum : en extension (avant).",
+      "tag": "Traumatologie"
+    },
+    {
+      "id": "fc-23",
+      "sheetId": "semiologie-pathologies-traumatiques",
+      "front": "Quelle complication fonctionnelle urgente (< 6 h) redouter après une fracture de jambe (tibia) ?",
+      "back": "Le syndrome des loges : saignement/œdème dans une loge aponévrotique inextensible -> hyperpression -> compression artérielle et nerveuse -> ischémie.",
+      "tag": "Complications"
+    },
+    {
+      "id": "fc-24",
+      "sheetId": "pathologies-ligamentaires",
+      "front": "Quels sont les signes cliniques et la lésion osseuse typique de la luxation antérieure d'épaule ?",
+      "back": "Signe de l'épaulette, vacuité sous-acromiale, coup de hache externe, saillie antérieure de la tête. Complication : nerf axillaire. Radio post-réduction : encoche postérieure de Malgaigne (Hill-Sachs).",
+      "tag": "Épaule"
+    },
+    {
+      "id": "fc-25",
+      "sheetId": "pathologies-ligamentaires",
+      "front": "Quels tests cliniques signent une rupture du LCA du genou ?",
+      "back": "Test de Lachman avec arrêt mou, Tiroir antérieur positif, Jerk test (ressaut) + hémarthrose.",
+      "tag": "Genou"
+    },
+    {
+      "id": "fc-26",
+      "sheetId": "pathologies-ligamentaires",
+      "front": "Quels sont les 4 critères d'Ottawa indiquant une radiographie de cheville ?",
+      "back": "1) Âge < 18 ans ou > 55 ans ; 2) Douleur sur les 6 cm des malléoles ; 3) Douleur base du 5e métatarsien ou os naviculaire ; 4) Impossibilité de faire 4 pas en plein appui.",
+      "tag": "Cheville"
+    },
+    {
+      "id": "fc-27",
+      "sheetId": "polytraumatismes",
+      "front": "Quel est le bilan d'imagerie minimal au déchocage d'un polytraumatisé et quand fait-on le Body-TDM ?",
+      "back": "Déchocage : Radiographie de thorax + Radiographie de bassin + FAST écho abdominale. Body-TDM : UNIQUEMENT si le patient est STABLE ou stabilisable.",
+      "tag": "Polytrauma"
+    },
+    {
+      "id": "fc-28",
+      "sheetId": "polytraumatismes",
+      "front": "Quelles sont les 3 interférences lésionnelles du polytraumatisé et les 4 phases hospitalières ?",
+      "back": "Interférences : Sommation, Occultation, Amplification. Phases : Aiguë (H1-H3 vitale), Primaire (H3-H72 fonctionnelle), Secondaire (J3-J8 critique, éviter chir), Tertiaire (> J8 différée).",
+      "tag": "Polytrauma"
+    }
+  ]
+}

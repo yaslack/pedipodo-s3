@@ -1,0 +1,1268 @@
+{
+  "id": "uec-10",
+  "code": "UEC 10",
+  "title": "Gérontologie",
+  "shortTitle": "Gérontologie",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "reste-2h",
+  "color": "cyan",
+  "coverageNote": "Il restera 2 h de cours après la sem. 50. Cours Dr Mommeja 2026 verrouillé sur Moodle (version 2025 incluse). Annale 2025-2026 en quiz Moodle interactif.",
+  "sheets": [
+    {
+      "id": "vieillissement-egs",
+      "title": "Vieillissement, fragilité et Évaluation Gériatrique Standardisée (EGS)",
+      "teacher": "Dr Marine Gorrée",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Démographie du vieillissement, âgisme, hétérogénéité des 3 populations gériatriques (robuste, fragile, dépendant), concept réversible de fragilité (5 critères de Fried), dépendance iatrogène évitable et outils validés de l'EGS et du programme ICOPE.",
+      "sections": [
+        {
+          "heading": "Généralités, démographie et âgisme",
+          "bullets": [
+            "Vieillissement : ensemble de processus physiologiques et psychologiques modifiant structure et fonctions à partir de l'âge mûr, résultant du vieillissement intrinsèque (génétique) et extrinsèque (environnemental), distinct des maladies.",
+            "Seuils selon les besoins : OMS > 65 ans (3e âge), économie sociale / retraite / EHPAD > 60 ans, service de gériatrie âge moyen = 85 ans.",
+            "France 2026 (INSEE) : 69,1 millions d'habitants ; 15,3 millions > 65 ans (~22 %) ; 4,2 millions > 80 ans (6 %, dont 2/3 de femmes) ; 4 % des > 65 ans vivent en EHPAD ; 10 % des > 70 ans sont dépendants.",
+            "Espérance de vie à la naissance en 2025 : femmes = 85,9 ans ; hommes = 80,3 ans.",
+            "Âgisme : toute forme de discrimination fondée sur l'âge envers les personnes âgées ; en médecine, ne tenir compte que de l'âge civil sans considérer antécédents, comorbidités et autonomie (ex. accès réanimation ou examens invasifs)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège d'annale : âge d'entrée en gériatrie",
+            "text": "L'OMS fixe le 3e âge à > 65 ans et les prestations sociales en France débutent à > 60 ans, mais il n'existe pas d'âge minimum légal à 65 ans pour entrer en service de gériatrie (l'âge moyen y est de 85 ans)."
+          }
+        },
+        {
+          "heading": "Hétérogénéité du vieillissement et fragilité",
+          "bullets": [
+            "3 populations gériatriques : Robustes (60-70 %, autonomes à domicile), Fragiles (20-30 %, autonomes mais diminution des réserves, à risque de dépendance), Vieillissement pathologique / Dépendants (10 %, EHPAD/USLD).",
+            "Vulnérabilité liée au vieillissement des organes, modification corporelle (hausse masse grasse, baisse masse musculaire), état pro-inflammatoire (IL-6), rigidité vasculaire (schéma de Bouchon).",
+            "Fragilité (consensus) : état de vulnérabilité à un stress secondaire à de multiples déficiences conduisant à une diminution des réserves physiologiques. C'est un état POTENTIELLEMENT RÉVERSIBLE par interventions ciblées (nutrition, activité physique, thymie, social, traitements)."
+          ],
+          "table": {
+            "headers": ["Critères phénotypiques de Fried (5 critères)", "Stades de fragilité"],
+            "rows": [
+              ["1. Perte de poids involontaire", "0 critère : Non fragile (Robuste)"],
+              ["2. Sensation subjective d'épuisement", "1 à 2 critères : Pré-fragile"],
+              ["3. Faiblesse musculaire", "≥ 3 critères : Fragile"],
+              ["4. Vitesse de marche lente", "Stress → risque de bascule vers la dépendance (irréversible)"],
+              ["5. Activité physique réduite", "Intervention ciblée → retour possible vers la robustesse"]
+            ]
+          }
+        },
+        {
+          "heading": "Dépendance iatrogène évitable à l'hôpital",
+          "bullets": [
+            "Définition : part le plus souvent évitable de la dépendance acquise durant l'hospitalisation en relation avec les soins.",
+            "6 causes principales : changes complets inappropriés, repos au lit immérité (alitement prolongé sans kinésithérapie ni transferts aux WC), sondage urinaire injustifié ou maintenu, psychotropes injustifiés, gestion insuffisante des douleurs, infections nosocomiales.",
+            "Prévention : mobilisation précoce, réévaluation régulière des dispositifs (sonde urinaire, cathéters IV), responsabilité de chaque professionnel."
+          ]
+        },
+        {
+          "heading": "Évaluation Gériatrique Standardisée (EGS) et programme ICOPE",
+          "bullets": [
+            "EGS = gériatrie moderne, multidimensionnelle, interdisciplinaire, utilisant des scores validés. Prouvée efficace (Rubenstein 1984 : baisse mortalité 23,8 % vs 48,3 %, baisse institutionnalisation 12,7 % vs 30 %, baisse coûts et durée d'hospitalisation).",
+            "Programme national ICOPE : prévention de la perte d'autonomie en 5 étapes, évaluant 5 capacités intrinsèques : mobilité, vue/audition, thymie, cognition, état nutritionnel."
+          ],
+          "table": {
+            "headers": ["Domaine EGS", "Outils / Échelles validés", "Seuils & points clés"],
+            "rows": [
+              ["Cognition", "MMSE, test de l'horloge, 5 mots de Dubois", "MMSE normal > 26 (pondéré par niveau socio-culturel)"],
+              ["Humeur / Thymie", "GDS (Geriatric Depression Scale), mini-GDS", "Dépistage de la dépression"],
+              ["Autonomie", "ADL (/6, Katz) et IADL (Lawton)", "ADL : hygiène, habillage, WC, locomotion, continence, alimentation"],
+              ["Marche / Chute", "Appui monopodal, vitesse de marche (4 m), SPPB", "Appui monopodal < 5 s ; marche lente si > 5 s sur 4 m (< 0,8 m/s)"],
+              ["Nutrition", "MNA (18 items, ou Short Form 6 items)", "< 17 dénutrition ; 17-23,5 risque ; > 23,5 normal"],
+              ["Risque d'escarre", "Échelle de Norton", "Prévention cutanée"],
+              ["Fardeau de l'aidant", "Échelle de Zarit / mini-Zarit", "Évalue l'épuisement du proche aidant"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "La population âgée est majoritairement robuste (60-70 %), pas majoritairement fragile (20-30 %).",
+        "La fragilité (5 critères de Fried) est un état RÉVERSIBLE contrairement à la dépendance installée.",
+        "L'EGS évalue systématiquement cognition (MMSE), autonomie (ADL/IADL), marche (vitesse 4 m), nutrition (MNA), thymie (GDS), traitements, risque d'escarre (Norton) et fardeau de l'aidant (Zarit).",
+        "ICOPE évalue 5 capacités intrinsèques : mobilité, vue/audition, thymie, cognition, nutrition."
+      ]
+    },
+    {
+      "id": "pharmacologie-iatrogenie",
+      "title": "Pharmacologie et iatrogénie médicamenteuse",
+      "teacher": "Mathilde Strumia (PHU)",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Définitions officielles (iatrogénie, EI, EIM, EIG, erreur de médication), cascade iatrogène, pharmacovigilance, modifications pharmacocinétiques et pharmacodynamiques du sujet âgé, overuse/underuse/misuse, critères de Beers/Laroche et adhésion thérapeutique.",
+      "sections": [
+        {
+          "heading": "Définitions clés et pharmacovigilance",
+          "bullets": [
+            "Iatrogénie (Ministère de la Santé, 2016) : ensemble des conséquences néfastes pour la santé, potentielles ou avérées, résultant de l'intervention médicale, du recours aux soins ou de l'utilisation d'un produit de santé.",
+            "Évènement indésirable : réaction nocive non recherchée chez l'Homme exposé à un produit de santé SANS préjuger d'un lien de cause à effet.",
+            "Effet indésirable médicamenteux (EI) : réaction nocive et non voulue à un médicament (utilisation conforme à l'AMM ou hors AMM : surdosage, mésusage, abus, erreur), en préjugeant d'un lien de cause à effet. Peut survenir pendant l'utilisation (ulcère sous aspirine) ou à l'arrêt (sevrage d'antidépresseur).",
+            "Effet indésirable grave (EIG) : létal, mise en jeu du pronostic vital, invalidité/incapacité, prolongation d'hospitalisation, tératogénicité.",
+            "Erreur de médication : événement évitable susceptible de provoquer un usage inapproprié ou de nuire au malade (prescription, transcription, étiquetage, délivrance, administration, suivi). Toutes les erreurs ne conduisent pas à un EI.",
+            "Pharmacovigilance : déclaration au CRPV ou sur le Portail de signalement (obligation pour médecins, dentistes, sages-femmes, pharmaciens). L'imputabilité intrinsèque repose sur la chronologie et la sémiologie de l'événement."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Épidémiologie et cascade iatrogène",
+            "text": "1 hospitalisation sur 10 du sujet âgé est liée à un EIM (taux d'hospitalisation 7x supérieur aux jeunes). Top 3 aux urgences : Anticoagulants (17,6 %), Antibiotiques (16,1 %), Antidiabétiques (13,3 %). Digoxine = plus fort taux d'hospitalisation. Cascade iatrogène : traiter un EI par un nouveau médicament (ex. Amlodipine → œdèmes MI → Furosémide → hypokaliémie → Diffu-K)."
+          }
+        },
+        {
+          "heading": "Modifications pharmacocinétiques et pharmacodynamiques",
+          "bullets": [
+            "Pharmacocinétique = comportement du médicament dans le corps (ADME) : Absorption (malabsorption), Distribution (baisse poids/eau mais AUGMENTATION masse grasse), Métabolisme hépatique diminué, Élimination rénale diminuée (insuffisance rénale = modification PHARMACOCINÉTIQUE, pas pharmacodynamique).",
+            "Pharmacodynamique = effet du médicament sur le corps : diminution sensibilité des barorécepteurs (risque d'hypotension orthostatique), altération de la barrière hémato-encéphalique (sensibilité accrue aux substances psychoactives comme les benzodiazépines)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège classique QCM Strumia",
+            "text": "L'insuffisance rénale est une modification pharmacocinétique (élimination), PAS pharmacodynamique. De même, la masse graisseuse AUGMENTE avec l'âge (elle ne diminue pas au profit de la masse osseuse)."
+          }
+        },
+        {
+          "heading": "Polymédication, prescriptions suboptimales et outils",
+          "bullets": [
+            "Polypathologie : ≥ 2 maladies chroniques simultanées. Polymédication : principal facteur de risque iatrogène (souvent ≥ 5 médicaments). Essais cliniques avant AMM excluent les polypathologiques/âges extrêmes.",
+            "Overuse (surconsommation) : médicament sans indication ou efficacité démontrée (ex. benzodiazépines au long cours, IPP sans réévaluation).",
+            "Underuse (sous-consommation) : absence de traitement efficace pourtant indiqué (ex. vaccinations, anticoagulants oraux dans la FA non valvulaire, antidépresseurs dans la dépression).",
+            "Misuse (mauvais usage) : mauvaise balance bénéfice/risque (ex. anticholinergiques chez parkinsonien, biguanides/metformine si IRC avancée, anticoagulant à demi-dose).",
+            "Médicament Potentiellement Inapproprié (MPI, Beers années 90) : mauvais rapport bénéfice/risque alors qu'existent des thérapeutiques plus sûres (attention : potentiellement inapproprié ≠ contre-indiqué). Critères explicites : Liste de Laroche (2021). Programme HAS : Alerte et Maîtrise de l'Iatrogénie (AMI)."
+          ]
+        },
+        {
+          "heading": "Adhésion thérapeutique et facteurs socio-environnementaux",
+          "bullets": [
+            "Mauvaise adhésion thérapeutique (fréquence identique à la population générale) : omission, erreur de posologie, non-respect des conditions de prise, automédication.",
+            "Facteurs de risque de mauvaise adhésion : polymédication, multiplication/changements d'ordonnances (post-hospitalisation), galénique inadaptée (troubles de déglutition), troubles cognitifs, déficits fonctionnels. NB : l'insuffisance hépatique et l'institutionnalisation ne sont PAS des facteurs de risque de mauvaise adhésion thérapeutique.",
+            "Contexte socio-environnemental à risque iatrogène : isolement social/géographique, dépendance, changement de mode de vie, conditions climatiques extrêmes (canicule/déshydratation)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Évènement indésirable = sans préjuger du lien de cause à effet ; Effet indésirable = lien de cause à effet présumé (pendant le traitement OU à l'arrêt).",
+        "Top 3 des classes amenant aux urgences pour EIM : Anticoagulants, Antibiotiques, Antidiabétiques.",
+        "Imputabilité intrinsèque en pharmacovigilance = chronologie + sémiologie.",
+        "MPI (Beers / Laroche) ≠ contre-indication absolue ; réévaluation régulière de la balance bénéfice/risque et lutte contre la cascade iatrogène."
+      ]
+    },
+    {
+      "id": "troubles-neurocognitifs",
+      "title": "Troubles neurocognitifs (MA, DCL, Démence vasculaire)",
+      "teacher": "Dr Davide Angioni",
+      "durationMin": 35,
+      "priority": "high",
+      "summary": "Distinction diagnostic syndromique vs étiologique, épidémiologie, vieillissement cognitif normal, TNC mineur vs majeur (ADL/IADL), tests neuropsychologiques (MMSE, 5 mots de Dubois, horloge), maladie d'Alzheimer, démence vasculaire et démence à corps de Lewy.",
+      "sections": [
+        {
+          "heading": "Diagnostic syndromique vs étiologique et épidémiologie",
+          "bullets": [
+            "Diagnostic syndromique = tableau clinique (identifier/caractériser le trouble neurocognitif et son retentissement sur l'autonomie). Diagnostic étiologique = identifier la pathologie responsable (ex. Maladie d'Alzheimer).",
+            "Répartition étiologique des démences : Maladie d'Alzheimer (~70-77 %, principale cause), Démence à corps de Lewy (~26 %), Démence vasculaire (~17 %), Sclérose hippocampique (~13 %), DFT (~5 %) (pathologies souvent mixtes).",
+            "Épidémiologie : prévalence > 65 ans en Europe = 7,6 % ; > 75 ans en France = 17,8 %. Incidence MA en France = 11,7 pour 1 000 personnes-années (> 65 ans), augmente de manière exponentielle avec l'âge. Prévalence globale en hausse (vieillissement démographique) malgré une baisse par tranche d'âge. Retard diagnostique fréquent (MMSE < 21).",
+            "Prévention : 14 facteurs de risque identifiés ; 45 % du risque est potentiellement modifiable/réversible (importance de la réserve cognitive et du Brain Health)."
+          ]
+        },
+        {
+          "heading": "Vieillissement cognitif normal vs TNC mineur et majeur",
+          "bullets": [
+            "Vieillissement cognitif normal : hétérogène (dépend de la réserve cognitive), baisse vitesse de traitement, baisse attention divisée et sélective (sensibilité à l'interférence/inhibition), mémoire de travail moins efficace. Les connaissances générales du monde (mémoire sémantique) ne diminuent pas.",
+            "TNC mineur (MCI / DSM-5) : déclin cognitif modeste objectivé par tests standardisés, SANS interférence avec l'indépendance dans les activités quotidiennes, hors confusion, sans autre cause. Peut être un stade précoce de maladie d'Alzheimer.",
+            "TNC majeur (Démence / DSM-5) : déclin cognitif significatif interférant avec l'indépendance dans les activités quotidiennes, hors confusion.",
+            "Point clé : la distinction TNC mineur vs majeur repose sur la perte d'indépendance attribuable au déclin cognitif (ADL/IADL), PAS sur le score MMSE seul."
+          ],
+          "table": {
+            "headers": ["ADL — Activités de base (Katz, /6)", "IADL — Activités instrumentales (Lawton, /8)"],
+            "rows": [
+              ["Se laver, s'habiller", "Téléphone, transports"],
+              ["Utilisation des toilettes, continence", "Courses, préparation des repas, entretien du domicile, lessive"],
+              ["Transferts, alimentation", "Gestion des médicaments, gestion des finances"],
+              ["Préservées aux stades précoces", "Altérées précocement dans l'évolution d'un TNC"]
+            ]
+          }
+        },
+        {
+          "heading": "Bilan diagnostique et outils neuropsychologiques",
+          "bullets": [
+            "Bilan de base (systématique chez tous) : anamnèse +/- hétéroanamnèse, bilan neuropsychologique (tous domaines), évaluation de l'autonomie (ADL/IADL), prise de sang (dont bilan thyroïdien), IRM cérébrale (ou scanner si CI).",
+            "Bilan complémentaire (au cas par cas, NON systématique) : imagerie nucléaire (TEP-FDG, DaTSCAN pour voies dopaminergiques), biomarqueurs MA (ponction lombaire LCR : baisse Aβ42 ou Aβ42/40, hausse Tau/Phospho-Tau ; TEP-amyloïde).",
+            "MMSE (/30) : évaluation globale des fonctions cognitives (NON dédié uniquement à la mémoire) : 21-30 légère, 15-20 modérée, 11-14 modérément sévère, 0-10 sévère.",
+            "Étapes de la mémorisation : Encodage (attention/mémoire de travail) → Stockage (cortex temporal interne / hippocampes) → Récupération (fonctions exécutives).",
+            "Test des 5 mots de Dubois (et RL/RI-16) : rappel libre diminué NORMALISÉ par l'indiçage → trouble de récupération (dysexécutif, TNC vasculaire). Rappel libre diminué NON normalisé par l'indiçage → trouble du stockage mnésique (atteinte hippocampique, Maladie d'Alzheimer).",
+            "Test de l'horloge (11h10) : 4 points (emplacement nombres, ordonnancement, 2 aiguilles, emplacement de l'heure). Fonctions exécutives : planification (figure de Rey), inhibition, flexibilité mentale, mémoire de travail. Fonctions instrumentales : langage, praxies (Mahieux), gnosies, visuospatiales (VOSP)."
+          ]
+        },
+        {
+          "heading": "Maladie d'Alzheimer, Démence vasculaire et Maladie à corps de Lewy",
+          "bullets": [
+            "Maladie d'Alzheimer : motif de consultation n°1 = trouble de la mémoire (87,3 %), devant AVQ (69,6 %), désorientation (50,9 %), troubles du comportement (42,7 %). Atteinte préférentielle mémoire épisodique + mémoire de travail, préservation mémoire sémantique. Lésions : plaques amyloïdes extracellulaires (Aβ42) + dégénérescences neurofibrillaires intracellulaires (protéine Tau).",
+            "Traitements MA : anticholinestérasiques (donépézil/Aricept, rivastigmine/Exelon, galantamine/Reminyl) et antagoniste NMDA (mémantine/Ebixa). Recherche actuelle : anticorps anti-amyloïdes IV (Lecanemab étude CLARITY AD, Donanemab).",
+            "Démence vasculaire : progression en marche d'escalier (ou progressive si lacunes/leucopathie), évolution fluctuante, signes neurologiques focaux, conscience des troubles longtemps conservée, troubles psycho-affectifs (apathie, hyperémotivité, dépression tardive).",
+            "Démence à corps de Lewy (DCL) : profil cognitif = trouble attentionnel, syndrome dysexécutif, troubles visuospatiaux/perceptifs. 4 critères cliniques cardinaux : (1) Parkinsonisme, (2) Trouble du comportement en sommeil paradoxal (parasomnie sans atonie, mime ses rêves, souvent très précoce), (3) Hallucinations visuelles récurrentes, précoces, complexes et bien formées, (4) Fluctuations cognitives."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "TNC mineur = autonomie préservée ; TNC majeur = perte d'indépendance dans les AVQ liée au déclin cognitif.",
+        "5 mots de Dubois : indiçage efficace = trouble de récupération (vasculaire/dysexécutif) ; indiçage inefficace = trouble de stockage (hippocampique / Alzheimer).",
+        "Ponction lombaire (LCR) et TEP-amyloïde ne sont JAMAIS systématiques (bilan complémentaire au cas par cas).",
+        "4 critères cardinaux de la DCL : parkinsonisme, fluctuations cognitives, hallucinations visuelles récurrentes, troubles du comportement en sommeil paradoxal."
+      ]
+    },
+    {
+      "id": "douleur-personne-agee",
+      "title": "Douleur chez la personne âgée : diagnostic et prise en charge",
+      "teacher": "Dr Mélanie Sarraut",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Prévalence, types de douleurs (aiguë/chronique, nociceptive/neuropathique/nociplastique), neurophysiologie (transduction, transmission, perception, modulation), présentations atypiques, étiologies gériatriques, échelles d'auto- et hétéro-évaluation et stratégies multimodales.",
+      "sections": [
+        {
+          "heading": "Définitions, types de douleur et neurophysiologie",
+          "bullets": [
+            "Prévalence élevée : 40 à 75 % des PA à domicile, près de 90 % en institution. Souvent sous-détectée, sous-évaluée et sous-traitée → avoir un « réflexe douleur ».",
+            "Cadre légal : Loi du 4 mars 2002 (droit fondamental au soulagement de la douleur), Loi de santé publique 2004 (priorité de santé publique). Traçabilité obligatoire.",
+            "Douleur aiguë (« douleur symptôme ») : excès de nociception, durée limitée, signal d'alarme utile, réversible si cause traitée (inclut les douleurs procédurales liées aux soins : toilette, change, pansements).",
+            "Douleur chronique (« douleur maladie ») : persistante/récurrente > 3 mois, invalidante, auto-aggravation, impact AVQ/anxiété/dépression, approche interdisciplinaire.",
+            "3 mécanismes : Nociceptive (activation nocicepteurs, rythme mécanique ou inflammatoire, examen neuro normal), Neuropathique (lésion système somato-sensoriel, brûlure/décharge électrique/fourmillements, hypoesthésie ou allodynie), Dysfonctionnelle / Nociplastique (plasticité SNC sans lésion objective : fibromyalgie, SDRC, glossodynie).",
+            "4 étapes neurophysiologiques : Transduction (nocicepteurs périphériques + soupe inflammatoire), Transmission (1er neurone → corne dorsale moelle → 2e neurone → thalamus → 3e neurone → cortex), Perception (composantes sensori-discriminative, affective/émotionnelle, cognitive/comportementale), Modulation (Gate Control médullaire, contrôles inhibiteurs descendants/CIDN, sensibilisation centrale via glutamate/NMDA)."
+          ]
+        },
+        {
+          "heading": "Présentations atypiques et étiologies particulières",
+          "bullets": [
+            "Présentations atypiques chez la PA : syndrome confusionnel, agitation, dépression, apathie, perte d'autonomie, repli sur soi, « syndrome de glissement » → toujours rechercher une douleur !",
+            "Étiologies aiguës fréquentes : fractures ostéoporotiques, globe urinaire (rétention aiguë d'urine, masse sus-pubienne mate, cause majeure de confusion/agitation), fécalome (accumulation selles dures ampoule rectale, fausses diarrhées, confusion/agitation).",
+            "Étiologies chroniques : musculo-squelettiques (arthrose, lombalgies), membres inférieurs (AOMI, diabète), cutanées (escarres, ulcères), neuropathiques (diabète, AVC, zona).",
+            "Focus Zona : réactivation du VZV dans les ganglions sensitifs, éruption + douleur neuropathique le long d'un dermatome, risque de douleurs post-zostériennes invalidantes (formes graves : zona ophtalmique, immunodéprimé ; vaccination dès 65 ans)."
+          ]
+        },
+        {
+          "heading": "Évaluation : le bon outil pour le bon patient",
+          "bullets": [
+            "Auto-évaluation toujours en 1re intention chez le patient communicant. Croire le patient sans jugement.",
+            "EVS (Échelle Verbale Simple) : à privilégier en gériatrie +++ (tracer les qualificatifs retenus). EN (Échelle Numérique 0-10). EVA (Échelle Visuelle Analogique) : à éviter en gériatrie.",
+            "Hétéro-évaluation (échelles comportementales) chez le patient non communicant. Questionnaire DN4 pour la composante neuropathique (l'allodynie reste le signe le plus facilement évaluable chez la PA)."
+          ],
+          "table": {
+            "headers": ["Échelle d'hétéro-évaluation", "Cotation & Seuil", "Indication principale"],
+            "rows": [
+              ["Algoplus", "5 items oui/non ; seuil ≥ 2/5 (< 1 min)", "Douleur aiguë (et repérage rapide ; si < 2 → Doloplus)"],
+              ["Doloplus", "10 items cotés 0 à 3 ; seuil ≥ 5/30", "Douleur chronique"],
+              ["ECPA", "8 items cotés 0 à 4 (/32) ; pas de seuil", "Douleurs chroniques et/ou récurrentes pendant les soins"]
+            ]
+          }
+        },
+        {
+          "heading": "Stratégie thérapeutique multimodale",
+          "bullets": [
+            "Objectifs : douleur de fond absente/faible, sommeil respecté, AVQ préservées, < 4 accès douloureux/jour, EI mineurs/absents, prévention systématique de la constipation sous opioïdes.",
+            "Communication thérapeutique (hypnose conversationnelle) : pas de négation (« n'ayez pas peur »), images positives (« êtes-vous confortable ? »), présent, importance du non-verbal/para-verbal et de la proxémie.",
+            "Stratégies non médicamenteuses (épargne médicamenteuse, peu d'EI) : kinésithérapie/TENS/APA, positionnement antalgique et ergothérapie, massages, acupuncture, hypnose/relaxation/TCC, socio-esthétique.",
+            "Classification Lussier & Beaulieu (IASP 2010) : Antinociceptifs (paracétamol, AINS, codéine, morphine/oxycodone/fentanyl), Antihyperalgésiques (kétamine, gabapentine, prégabaline, néfopam), Modulateurs contrôles descendants (tricycliques, IRSNA : duloxétine, venlafaxine), Modulateurs périphériques (lidocaïne, carbamazépine, capsaïcine), Mixtes (tramadol, tapentadol).",
+            "Règles de prescription chez la PA : commencer à la plus petite dose possible (« start low, go slow »), monothérapie initiale, espacer les prises, vigilance en période de canicule (hydratation, fonction rénale, hyperthermie sous ISRS/IRSNA, guide PAPA)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Toujours privilégier l'auto-évaluation en 1re intention (EVS +++ en gériatrie ; éviter l'EVA).",
+        "Patient non communicant : Algoplus (seuil 2/5, aiguë), Doloplus (seuil 5/30, chronique), ECPA (pas de seuil, soins/chronique).",
+        "Globe urinaire et fécalome sont deux causes majeures de douleur et de confusion/agitation chez la PA.",
+        "La prise en charge de la douleur est multimodale (médicamenteuse + non médicamenteuse + communication thérapeutique)."
+      ]
+    },
+    {
+      "id": "marche-equilibre-chutes",
+      "title": "Troubles de la marche, de l'équilibre et chutes",
+      "teacher": "Dr Marie Mommeja (version 2025)",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Définitions, épidémiologie lourde des chutes, physiopathologie (afférences, contrôle central, effecteurs), facteurs prédisposants et précipitants, conséquences (station prolongée au sol, syndrome post-chute), tests cliniques (TUG, 5STS, Romberg, HO), types de troubles de la marche et prise en charge.",
+      "sections": [
+        {
+          "heading": "Définitions, épidémiologie et physiopathologie",
+          "bullets": [
+            "Chute (OMS) : fait de se retrouver involontairement sur le sol ou dans une position de niveau inférieur par rapport à la position de départ.",
+            "Épidémiologie : > 65 ans = 1/3 chute au moins 1 fois/an ; > 85 ans = 1/2 chute/an. 1 chute sur 2 au domicile (salle de bain ++). Conséquences : risque x20 de rechuter, 40 % d'institutionnalisation, 25 % de décès dans l'année. Chutes récurrentes si > 2 en 12 mois.",
+            "3 piliers de la marche : Afférences (vue, proprioception via voie lemniscale, sensibilité cutanée plantaire ++, système vestibulaire), Contrôle moteur cérébral (aires motrices, cervelet), Effecteurs / système antigravitaire (muscles extenseurs MI, paravertébraux, articulations).",
+            "Vieillissement physiologique (source de risque de chute) : ralentissement traitement infos, baisse acuité visuelle et récepteurs cutanés, mise au repos vestibulaire, sarcopénie → ralentissement vitesse de marche (prédictif mortalité dès 70 ans), pas plus courts/bas, hausse temps de double appui, hausse oscillations debout, baisse ballant des bras."
+          ]
+        },
+        {
+          "heading": "Facteurs de risque et conséquences post-chute",
+          "bullets": [
+            "Facteurs prédisposants (vulnérabilité chronique) : âge > 80 ans, sexe féminin, antécédent de chute / peur de tomber / sédentarité, sarcopénie, dénutrition, iatrogénie (polymédication > 4 médicaments, psychotropes/sédatifs, antihypertenseurs/bêtabloquants), troubles cognitifs (troubles exécutifs = risque x2), pathologies chroniques (AVC, Parkinson, arthrose, ostéoporose, cataracte, dépression).",
+            "Facteurs précipitants : intrinsèques (événement somatique aigu CV/neuro/métabolique, comportement à risque, alcool) et extrinsèques (environnement : chaussage, tapis, éclairage, sol, mobilier).",
+            "Conséquences traumatiques : fracture de l'extrémité supérieure du fémur (1/4 institutionnalisés ; 1/3 des hommes et 1/5 des femmes décèdent dans l'année).",
+            "Station prolongée au sol > 1 heure : rhabdomyolyse (CPK élevées), insuffisance rénale aiguë, hyperkaliémie, déshydratation, escarres (sacrum, talons), infections pulmonaire/urinaire.",
+            "Syndrome post-chute (15-20 %, désadaptation psychomotrice) : rétropulsion assise et à la verticalisation, anxiété majeure debout, marche à petits pas avec appui talonnier et élargissement du polygone de sustentation, altération des réflexes posturaux → risque de régression psychomotrice (clinophilie, perte d'autonomie). Urgence de kinésithérapie + prise en charge psychologique."
+          ]
+        },
+        {
+          "heading": "Évaluation clinique, tests de marche et hypotension orthostatique",
+          "bullets": [
+            "Tests de marche et d'équilibre (seuils pathologiques) : Appui unipodal impossible > 5 s ; Timed Up and Go (TUG : se lever, 3 m, demi-tour, s'asseoir) > 20 s ; Five Time Sit-to-Stand (5 levers de chaise sans les bras) > 15 s (faiblesse musculaire) ; Stop walking while talking test (double tâche = contrôle moteur cérébral / troubles attentionnels).",
+            "Hypotension orthostatique (après 5 min allongé, mesures debout à T0, 1, 3, 5 min) : baisse > 20 mmHg de la PAS ou > 10 mmHg de la PAD (et/ou PAS < 90 mmHg). Si hausse FC < 10 bpm → évoque dysautonomie (Parkinson, diabète) ou bêtabloquants.",
+            "Bilan complet après chute : biologie (ionogramme/K+, fonction rénale, CPK, glycémie, NFS, CRP), ECG, test d'HO, imagerie selon trauma, EGS (MMSE, GDS, MNA)."
+          ]
+        },
+        {
+          "heading": "Grands types de troubles de la marche et prise en charge",
+          "bullets": [
+            "Prise en charge multifactorielle : révision de l'ordonnance ++, correction visuelle/auditive, nutrition/lutte sarcopénie, vitamine D + traitement ostéoporose, aménagement du domicile (MaPrimeAdapt', ergothérapeute, chaussage thérapeutique, canne/déambulateur, téléassistance), kinésithérapie motrice pluri-hebdomadaire (équilibre, renforcement, transferts, relevé du sol) et activité physique régulière."
+          ],
+          "table": {
+            "headers": ["Type de trouble", "Mécanisme / Étiologie", "Sémiologie caractéristique"],
+            "rows": [
+              ["Ataxie vestibulaire", "Atteinte oreille interne / système vestibulaire", "Grand vertige rotatoire, Romberg positif avec déviation unilatérale, polygone élargi"],
+              ["Ataxie proprioceptive", "Neuropathies (diabète, etc.)", "Romberg positif yeux fermés, troubles sensitifs pieds/MI, polygone élargi"],
+              ["Ataxie cérébelleuse", "Atteinte cervelet", "Romberg multidirectionnel, réflexes posturaux préservés, polygone élargi"],
+              ["Marche parkinsonienne", "Maladie de Parkinson", "Posture antéfléchie rigide, polygone normal/rétréci, trouble initiation, petits pas, perte du ballant des bras"],
+              ["Marche parétique / spastique", "L4-L5/SPE (parétique) ; AVC (spastique)", "Steppage (pointe du pied ballante) vs Fauchage (raideur/spasticité MI)"],
+              ["Leucopathie / HPN", "Atteinte cérébrale sous-corticale", "Polygone de sustentation élargi + marche à petits pas"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Un trouble de la marche n'est JAMAIS normal chez la PA : il doit toujours être exploré.",
+        "Seuils clés : appui unipodal < 5 s, TUG > 20 s, 5 levers de chaise > 15 s, HO = baisse PAS > 20 ou PAD > 10 mmHg.",
+        "Station au sol > 1 h → rechercher rhabdomyolyse (CPK), IRA, hyperkaliémie, escarres et syndrome post-chute (rétropulsion).",
+        "Ataxie vestibulaire = grand vertige rotatoire + déviation unilatérale au Romberg (≠ marche à petits pas / posture antéfléchie du Parkinson)."
+      ]
+    },
+    {
+      "id": "nutrition-denutrition",
+      "title": "Nutrition, vieillissement et dénutrition (HAS 2021 & ICOPE)",
+      "teacher": "Dr Briand / Pr Sophie Guyonnet (archive PDF)",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Enjeux nutritionnels du sujet âgé, besoins énergétiques et protéiques, conseils PNNS et activité physique, dépistage ICOPE/MNA, critères diagnostiques et de sévérité HAS 2021 pour les ≥ 70 ans et stratégie de prise en charge (enrichissement, CNO, nutrition entérale).",
+      "sections": [
+        {
+          "heading": "Enjeux nutritionnels et besoins du sujet âgé",
+          "bullets": [
+            "Modifications corporelles : quantitatives (hausse progressive de la masse grasse, baisse masse musculaire et osseuse, puis baisse masse grasse et maigre après 75-80 ans) et qualitatives (perte de force musculaire / sarcopénie, évaluable par force de préhension ou test lever de chaise).",
+            "Facteurs de risque nutritionnel : isolement social, difficultés financières/d'approvisionnement, diminution d'activité physique, baisse du goût/odorat, troubles dentaires/mastication/déglutition, régimes restrictifs inappropriés, effets secondaires médicamenteux.",
+            "Besoins du sujet âgé en bonne santé : Énergie = 30 kcal/kg/j (identique à l'adulte ; majoré à 30-40 kcal/kg/j si dénutrition ou hypercatabolisme) ; Protéines = 1 à 1,2 g/kg/j (augmenté avec l'âge ; 1,2 à 1,5 g/kg/j si dénutrition) ; Eau = 40 ml/kg/j ; Fibres = 30 g/j ; Calcium = 1 000 mg/j ; Vitamine D = 15 µg/j.",
+            "Seuil micronutriments : consommer au moins 1 500 kcal/j ; carences fréquentes en vitamines D, C, B9 et B12. La nutrition est le 1er facteur de risque de perte d'années de vie en bonne santé (devant tabac et alcool).",
+            "Repères PNNS : pesée mensuelle (poids stable = apports couvrant les besoins), privilégier Nutri-Score A et B (limiter D et E), activité physique d'intensité modérée ≥ 30 min la plupart des jours de la semaine."
+          ]
+        },
+        {
+          "heading": "Dépistage, surveillance et programme ICOPE",
+          "bullets": [
+            "Prévalence de la dénutrition : 4 à 10 % à domicile, 15 à 38 % en institution, 30 à 70 % à l'hôpital.",
+            "Fréquence de surveillance du poids : 1 fois/mois en ville et à chaque consultation ; 1 fois/mois en EHPAD/USLD ; à l'entrée, 1 fois/semaine et à la sortie en MCO/SSR. Rapprocher à 1 fois/semaine en cas d'événement aigu.",
+            "Évaluation taille impossible debout → formule de Chumlea (hauteur talon-genou). Attention : les œdèmes peuvent masquer une perte de poids, et un IMC normal ou élevé n'exclut pas une dénutrition (obésité sarcopénique).",
+            "ICOPE Étape 1 (dépistage) : perte involontaire ≥ 3 kg en 3 mois OU perte d'appétit récente → si ≥ 1 OUI, passer à l'Étape 2 (MNA complet : 24-30 normal ; 17-23,5 risque de malnutrition ; < 17 malnutrition)."
+          ]
+        },
+        {
+          "heading": "Diagnostic et sévérité de la dénutrition ≥ 70 ans (HAS 2021)",
+          "bullets": [
+            "Diagnostic obligatoire préalable à la sévérité : nécessite la présence d'au moins 1 critère PHÉNOTYPIQUE (exclusivement NON biologique) ET 1 critère ÉTIOLOGIQUE.",
+            "Critères phénotypiques (≥ 70 ans) : perte de poids (≥ 5 % en 1 mois ou ≥ 10 % en 6 mois ou ≥ 10 % par rapport au poids habituel), OU IMC < 22 kg/m², OU sarcopénie confirmée (EWGSOP 2019 : baisse force + baisse masse musculaire).",
+            "Critères étiologiques : réduction de la prise alimentaire, malabsorption/maldigestion, situation d'agression (maladie aiguë, chronique évolutive ou maligne).",
+            "Critères de sévérité (≥ 70 ans) : établis selon l'IMC (< 20 kg/m²), OU le pourcentage de perte de poids (≥ 10 % en 1 mois ou ≥ 15 % en 6 mois), OU l'albuminémie ≤ 30 g/L.",
+            "Point clé suivi : si le critère étiologique disparaît, le diagnostic de dénutrition persiste tant que persiste le critère phénotypique."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège d'annale HAS 2021",
+            "text": "L'hypoalbuminémie (≤ 30 g/L) N'EST PAS un critère diagnostique (les critères phénotypiques sont exclusivement NON biologiques) mais un critère de SÉVÉRITÉ ! De même, IMC < 22 kg/m² permet le diagnostic de dénutrition modérée (sévère = IMC < 20)."
+          }
+        },
+        {
+          "heading": "Stratégie de prise en charge nutritionnelle",
+          "bullets": [
+            "Prise en charge globale et personnalisée : lever les régimes restrictifs inutiles, soins bucco-dentaires, fractionner les repas (2-3 collations à 10h/16h), maintenir le plaisir et le lien social, associer activité physique.",
+            "Enrichissement calorique ET protidique (ex. lait en poudre, fromage, jaune d'œuf, huile, jambon — éviter la poudre de protéines seule qui n'apporte que 20 kcal/cuillère).",
+            "Compléments Nutritionnels Oraux (CNO) : 400 kcal/j et/ou 30 g de protéines/j, EN PLUS et non à la place des repas (en 1re intention si dénutrition sévère ou apports < 50 %, sinon après échec de l'enrichissement).",
+            "Nutrition entérale (NE) : si tube digestif fonctionnel et apports effondrés / dénutrition sévère ou échec CNO. Nutrition parentérale uniquement si occlusion, malabsorption sévère ou échec NE."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Besoins PA en bonne santé : 30 kcal/kg/j et 1 à 1,2 g/kg/j de protéines (augmentés avec l'âge, pas diminués !).",
+        "HAS 2021 (≥ 70 ans) : diagnostic = ≥ 1 critère phénotypique (NON biologique : perte poids, IMC < 22, sarcopénie confirmée) + ≥ 1 critère étiologique.",
+        "Albuminémie ≤ 30 g/L = critère de dénutrition SÉVÈRE (pas de diagnostic).",
+        "Les CNO s'ajoutent aux repas (400 kcal/j et/ou 30 g protéines/j) pour combler la dette ou créer un surplus."
+      ]
+    },
+    {
+      "id": "sociologie-vieillissement",
+      "title": "Sociologie du vieillissement et concept de déprise",
+      "teacher": "Yves Morales & Pascale Manuello",
+      "durationMin": 25,
+      "priority": "medium",
+      "summary": "Vieillissement entre donnée biologique et construction sociale, fragilité biologique vs vulnérabilité sociale, gradients sociaux de fragilité (enquête SHARE), évolution sociohistorique (vieillard, retraité, 3e âge, 4e âge), politiques de l'autonomie et concept de déprise.",
+      "sections": [
+        {
+          "heading": "Fragilité biologique vs vulnérabilité sociale et gradients sociaux",
+          "bullets": [
+            "Approche biomédicale dominante : fragilité = cumul de déficits biologiques / sénescence. Critiquée car trop réductrice (Richards et al., 2013 ; Hudebine, 2013) : néglige trajectoires de vie, capitaux économiques/culturels, ressources sociales et lieux de vie.",
+            "Vulnérabilité (OMS, 2002 ; Brodiez-Dolino) : degré d'incapacité à anticiper, s'adapter, résister et sortir des impacts d'une crise ; notion-pivot réversible entre autonomie (empowerment) et assistance (dépendance).",
+            "Aborder la fragilité comme un FAIT SOCIAL et un enjeu de santé publique : déséquilibre entre pertes et ressources globales, marqué par un gradient social de santé et des « inégalités sociales de fragilité » (enquête SHARE, Arnault et al., 2024).",
+            "3 échelles d'analyse sociologique du vieillissement : macrosociale (construction sociétale, politiques publiques), mésosociale (statistiques des groupes d'âge, ISS, modèle Lifecourse Epidemiology), microsociale (vécu qualitatif, transitions biographiques)."
+          ]
+        },
+        {
+          "heading": "Construction sociohistorique de la vieillesse",
+          "bullets": [
+            "Jusqu'au milieu du XIXe siècle : image dominante négative du « vieillard » (décrépitude, improductivité, Hôtel-Dieu mouroir) en tension avec l'image de sagesse.",
+            "Depuis 1945 (institutionnalisation de la retraite) : apparition des « retraités » ; contraste entre désignation statistique (> 60 ans) et refus subjectif d'être qualifié de « vieux » (Caradec, 2022).",
+            "Années 1970 — L'invention du « 3e âge » (Rémi Lenoir, 1979) : construit en opposition à la vieillesse, valorise jeunesse, activité, loisirs (clubs/universités du 3e âge, retraite à 60 ans en 1982, modèle du retraité actif des classes moyennes).",
+            "Années 1980 — Scission entre 3e âge (logique de DYNAMISME) et 4e âge (logique de MAINTIEN DE L'AUTONOMIE et ciblage du risque sanitaire ; Hummel, 2007).",
+            "Politiques publiques contemporaines : passage des « politiques de la dépendance » aux « politiques de l'autonomie » (APA en 2002, loi ASV 2016 avec droit au répit des aidants, création de la 5e/branche autonomie de la Sécurité sociale gérée par la CNSA en 2021). Gériatrie = spécialité médicale en France depuis 2004."
+          ]
+        },
+        {
+          "heading": "Transitions biographiques et concept de déprise",
+          "bullets": [
+            "Transitions majeures : cap de la retraite (tournant biographique pouvant accroître les inégalités), veuvage (expérience du vide, coping genré), entrée en EHPAD (de plus en plus tardive ; I. Mallon : 3 modes d'adaptation au « dernier chez-soi »).",
+            "Concept de déprise (Serge Clément & Marcel Drulhe, 1988) : travail de négociation de l'individu avançant en âge pour MAINTENIR SON IDENTITÉ malgré les effets biologiques et sociaux du temps. Il ne s'agit PAS d'abandonner toute prise sur le monde, mais de reconvertir/substituer ses activités à moindre échelle.",
+            "Caractéristiques de la déprise : changement identitaire progressif ou brutal (selon les ruptures : retraite, veuvage, chute, perte du permis), trajectoires singulières façonnées par les positions sociales antérieures, processus « normal » du vieillissement mais NON homogène.",
+            "Déprise maîtrisée vs « déprises inquiètes » (Clément, Drulhe, Mantovani, 1999) : lorsque la personne subit les changements (sentiment d'inutilité, insécurité, dépression).",
+            "Étrangeté du monde (Lalive d'Epinay & Spini, 2008) et stratégie du « contraste descendant » (se comparer à quelqu'un jugé moins bien loti que soi pour préserver son estime de soi)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Définition exacte de la déprise (Annale 2024-2025)",
+            "text": "La déprise ne signifie PAS que les PA n'ont plus aucune prise sur leur environnement ! C'est un processus normal mais non homogène de maintien identitaire, progressif ou brutal, façonné par les positions sociales antérieures."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "La fragilité est aussi un fait social soumis au gradient social (inégalités sociales de fragilité).",
+        "Évolution sémantique : vieillard (XIXe) → retraité (1945) → 3e âge actif (Lenoir, années 70) → scission 3e/4e âge (années 80).",
+        "Déprise (Clément & Drulhe) : réaménagement/reconversion des activités pour maintenir son identité (processus normal mais non homogène)."
+      ]
+    },
+    {
+      "id": "environnement-social-aides",
+      "title": "Environnement social, dispositifs d'aides et mesures de protection",
+      "teacher": "Sonia Caubit (Assistante de Service Social)",
+      "durationMin": 25,
+      "priority": "medium",
+      "summary": "Aides au maintien à domicile (soins, PAP/OSCAR, APA selon grille AGGIR), entrée en établissement (EHPA, EHPAD, PASA, UHR, USLD, ViaTrajectoire, ASH), maltraitance (3133, obligation de signalement) et mesures de protection juridique.",
+      "sections": [
+        {
+          "heading": "Aides au maintien à domicile",
+          "bullets": [
+            "Repères : 1 personne > 60 ans sur 3 vit seule (45 % chez les > 80 ans). Le nombre de PA dépendantes doublera entre 2010 et 2060.",
+            "Aides en lien avec le soin (prescrites par médecin, prises en charge par l'Assurance maladie) : IDE, aides-soignants (SSIAD), kinésithérapeutes, orthophonistes, matériel médical.",
+            "Aides d'intendance et d'aide à la personne (> 60 ans) : choisies selon 2 critères : le degré de dépendance (Grille AGGIR : GIR 1 le plus dépendant à GIR 6 autonome) et les revenus.",
+            "Compléments : téléassistance, portage des repas, accueil de jour, halte répit, hébergement temporaire, plateforme d'accompagnement et de répit des aidants. Reste à charge ouvrant droit au crédit d'impôt (CESU possible tous GIR)."
+          ],
+          "table": {
+            "headers": ["Dispositif", "Financeur & GIR éligibles", "Prestations couvertes"],
+            "rows": [
+              ["PAP ou OSCAR", "Caisses de retraite — GIR 5 & 6", "Aide-ménagère, auxiliaire de vie (repas, déplacements, courses)"],
+              ["Aide Sociale", "Conseil Départemental — GIR 5 & 6", "Sous conditions de faibles ressources"],
+              ["APA (Allocation Personnalisée d'Autonomie)", "Conseil Départemental — GIR 1 à 4", "Aide-ménagère, lever/coucher, habillage, repas, aménagement logement, accueil de jour, répit aidants, protections intimes"]
+            ]
+          }
+        },
+        {
+          "heading": "Entrée en établissement médico-social et financements",
+          "bullets": [
+            "Structures de répit : CHT (Centres d'Hébergement Temporaire), lits temporaires en EHPAD.",
+            "Structures pérennes : EHPA (autonomes), EHPAD (avec ou sans secteur protégé, PASA = Pôle d'Activités et de Soins Adaptés, UHR = Unité d'Hébergement Renforcé), USLD (Unité de Soins de Longue Durée, soins médicaux lourds).",
+            "ViaTrajectoire Grand Âge : application unique nationale remplaçant les dossiers papier (dossier administratif + Cerfa + grille autonomie), utilisable par l'entourage médical/social/personnel pour candidatures multiples. Limite : pas d'info sur les disponibilités en temps réel.",
+            "Aides en établissement : APA (Conseil Départemental), Allocation Logement (CAF, selon revenus), Aide Sociale à l'Hébergement (ASH, Conseil Départemental : subsidiaire en cas d'insuffisance de revenus, implique l'obligation alimentaire ascendants/descendants et la récupération sur l'actif successoral)."
+          ]
+        },
+        {
+          "heading": "Maltraitance, mesures de protection juridique et partenaires",
+          "bullets": [
+            "Maltraitance : touche 1 personne âgée sur 6 (négligence, violence psy/physique, abus financiers). Obligation légale de signalement pour les professionnels du secteur médico-social même soumis au secret professionnel (art. 434-3 Code pénal, art. L119-1 CASF).",
+            "Numéro national d'écoute maltraitance : le 3133 (gratuit, 7j/7 de 9h à 19h, remplace/complète le 3977).",
+            "Si la personne est encore capable d'exprimer sa volonté : Mandat de protection future (sous-seing privé ou notarié) pour désigner à l'avance son futur représentant.",
+            "Si la personne n'est plus en capacité d'exprimer sa volonté : Habilitations (entre époux ou familiale : spéciale ou générale, sans ouvrir de tutelle/curatelle) ou Mesures judiciaires (sauvegarde de justice, curatelle, tutelle).",
+            "Principes communs : avis/consentement du protégé toujours recherché, accord du juge des tutelles pour les grandes décisions, comptes rendus 1x/an, la personne reste libre du choix de son lieu de vie (sauf mise en danger attestée par certificat circonstancié d'un médecin expert au juge). Fin automatique au décès.",
+            "Partenaires de terrain : CCAS/CIAS, service social des caisses de retraite, Conseil Départemental (service PA-PH/APA), CLIC, Plateforme de répit, DAC (Dispositif d'Appui à la Coordination pour situations complexes), SAAD."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "GIR 5-6 → Caisses de retraite (PAP/OSCAR) ; GIR 1-4 → Conseil Départemental (APA).",
+        "L'ASH est subsidiaire et entraîne l'obligation alimentaire ainsi que la récupération sur succession.",
+        "ViaTrajectoire Grand Âge centralise les demandes d'EHPAD mais n'affiche pas les places disponibles en temps réel.",
+        "Le 3133 est le numéro gratuit contre la maltraitance ; les professionnels médico-sociaux ont une obligation légale de signalement."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uec10-annale24-q1",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 1",
+      "isAnnale": true,
+      "question": "Concernant la fragilité des personnes âgées :",
+      "options": [
+        "La fragilité reflète les réserves fonctionnelles d'un individu",
+        "Les personnes âgées sont majoritairement fragiles",
+        "La fragilité est un état réversible",
+        "Il existe 5 critères phénotypiques de fragilité",
+        "La vitesse de marche n'est pas un critère de fragilité"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "La fragilité traduit une diminution des réserves physiologiques/fonctionnelles (A), est potentiellement réversible (C) et se définit par les 5 critères phénotypiques de Fried dont la vitesse de marche lente (D vrai, E faux). Les personnes âgées sont majoritairement robustes (60-70 %), seulement 20-30 % sont fragiles (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q2",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 2",
+      "isAnnale": true,
+      "question": "Concernant l'évaluation gériatrique standardisée (EGS) :",
+      "options": [
+        "Le MMSE (Mini-Mental State Examination) permet d'évaluer la dimension cognitive",
+        "L'ADL et l'IADL sont des échelles assez peu utilisées en pratique courante",
+        "La vitesse de marche a une forte valeur prédictive de morbi-mortalité en gériatrie",
+        "Les traitements sont systématiquement évalués lors de l'évaluation gériatrique standardisée",
+        "Le fardeau de l'aidant est évalué par l'échelle de Zarit"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "L'EGS évalue la cognition (MMSE), la marche (vitesse de marche sur 4 m, fortement prédictive de morbi-mortalité), la polymédication/iatrogénie et le fardeau de l'aidant (Zarit). L'ADL et l'IADL sont au contraire très largement utilisées en pratique courante (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q3",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 3",
+      "isAnnale": true,
+      "question": "Concernant la dépendance iatrogène :",
+      "options": [
+        "Il s'agit de la part de dépendance évitable liée aux soins",
+        "À l'hôpital, cette dépendance est responsable d'hospitalisations prolongées, de complications nosocomiales par exemple",
+        "Il incombe à chaque professionnel d'éviter au maximum cette dépendance",
+        "Il faut réévaluer régulièrement les dispositifs du patient tels que la sonde urinaire ou les cathéters intraveineux",
+        "Il faut mobiliser dès que possible le patient afin de maintenir son autonomie le plus possible"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "Toutes les propositions sont exactes : la dépendance iatrogène hospitalière est en grande partie évitable en limitant l'alitement prolongé, les sondages urinaires injustifiés, les protections inadaptées et les psychotropes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q4",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 4",
+      "isAnnale": true,
+      "question": "En gérontologie :",
+      "options": [
+        "L'OMS considère le 3ème âge à partir de 65 ans",
+        "L'âge > 60 ans donne accès aux prestations sociales en France",
+        "L'âge d'entrée dans un service de gériatrie est de 65 ans minimum",
+        "L'âgisme est toute forme de discrimination liée à l'âge",
+        "L'espérance de vie à la naissance stagne depuis quelques années"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "A, B et D sont exacts. En service de gériatrie, l'âge moyen est de 85 ans sans seuil rigide à 65 ans (C faux). L'espérance de vie continue de progresser sur le long terme (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q5",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 5",
+      "isAnnale": true,
+      "question": "Au sujet d'un évènement iatrogène médicamenteux :",
+      "options": [
+        "Un évènement iatrogène médicamenteux peut être lié à un médicament ou à un soin (ex : réfection de pansements, etc.)",
+        "Certains évènements iatrogènes médicamenteux sont en lien avec des omissions de médicament",
+        "Les erreurs médicamenteuses induisent toujours un évènement iatrogène médicamenteux",
+        "Un évènement iatrogène médicamenteux peut être en lien avec la prescription du médicament ou encore le terrain du patient",
+        "Contrairement à l'évènement indésirable, on préjuge d'un lien de cause à effet quand on parle d'effet indésirable médicamenteux"
+      ],
+      "correctIndices": [1, 3, 4],
+      "explanation": "Un évènement iatrogène MÉDICAMENTEUX concerne uniquement le médicament (A faux : un pansement relève de l'iatrogénie liée aux soins). Toutes les erreurs médicamenteuses ne conduisent pas à un EIM (C faux). B, D et E sont conformes au cours de M. Strumia.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q6",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 6",
+      "isAnnale": true,
+      "question": "Au sujet de l'iatrogénie médicamenteuse, quelles classes médicamenteuses sont les plus retrouvées dans les hospitalisations aux urgences pour effets indésirables médicamenteux ?",
+      "options": [
+        "Les benzodiazépines",
+        "Les antidiarrhéiques",
+        "Les anticoagulants",
+        "Les antibiotiques",
+        "Les antidiabétiques"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "Les 3 classes médicamenteuses conduisant le plus aux urgences sont les anticoagulants (17,6 %), les antibiotiques (16,1 %) et les antidiabétiques (13,3 %).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q7",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 7",
+      "isAnnale": true,
+      "question": "Quels sont les critères pris en compte pour analyser l'imputabilité intrinsèque d'un évènement indésirable en pharmacovigilance ?",
+      "options": [
+        "La chronologie de l'évènement",
+        "La sémiologie de l'évènement",
+        "L'âge du patient",
+        "Le sexe du patient",
+        "Le poids du patient"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "L'imputabilité intrinsèque en pharmacovigilance repose sur deux critères : la chronologie (délai d'apparition, évolution à l'arrêt/réintroduction) et la sémiologie (signes cliniques/biologiques évocateurs, élimination d'autres causes).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q9",
+      "sheetId": "douleur-personne-agee",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 9",
+      "isAnnale": true,
+      "question": "Vous discutez en équipe pluridisciplinaire de quelques éléments de stratégie thérapeutique à propos de douleurs invalidantes liées à des fractures vertébrales (d'origine ostéoporotique) chez une patiente de 84 ans :",
+      "options": [
+        "L'un des objectifs thérapeutiques peut être de préserver le sommeil de la patiente",
+        "Seule l'intensité de la douleur de fond sera à évaluer, sans se préoccuper des pics douloureux",
+        "Dans cette situation clinique, les stratégies non médicamenteuses ont toutes leurs places",
+        "La posture et le langage non verbal du soignant n'ont pas d'impact sur le vécu douloureux de la patiente",
+        "On veillera à travailler au positionnement et à l'environnement de la patiente, en faisant par exemple appel à une expertise ergothérapeutique"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Les objectifs incluent le respect du sommeil (A), la limitation des pics/accès douloureux à < 4/j (B faux), les stratégies non médicamenteuses (C) dont le positionnement/ergothérapie (E). Le langage non verbal et la posture du soignant ont un impact majeur sur le vécu douloureux (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q10",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 10",
+      "isAnnale": true,
+      "question": "Concernant le trouble neurocognitif mineur :",
+      "options": [
+        "Il correspond à la présence d'un trouble cognitif objectif (déficit dans les tests cognitifs standardisés)",
+        "Les déficits cognitifs interfèrent avec l'accomplissement autonome des activités quotidiennes",
+        "Les déficits cognitifs ne sont pas observés dans le contexte d'une confusion",
+        "Un trouble neurocognitif mineur ne peut pas être dû à une maladie d'Alzheimer",
+        "Le trouble neurocognitif mineur n'est pas une maladie mais une entité syndromique"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Le TNC mineur est une entité syndromique (E) avec déficit cognitif objectif (A), hors confusion (C), mais SANS interférence avec l'autonomie (B faux). Il peut tout à fait constituer un stade précoce de maladie d'Alzheimer (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q11",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 11",
+      "isAnnale": true,
+      "question": "Concernant la mémoire :",
+      "options": [
+        "Les trois processus de mémorisation sont l'encodage, le stockage et la récupération",
+        "Un problème de récupération est en lien avec une atteinte des hippocampes",
+        "Le test MMSE (Mini-Mental State Examination) est un test dédié à l'évaluation de la mémoire",
+        "Un trouble de la mémoire est le motif de consultation le plus fréquent chez les patients présentant une maladie d'Alzheimer",
+        "Un trouble de la mémoire est toujours responsable d'une perte d'autonomie dans les actes de la vie quotidienne"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "Encodage, stockage, récupération sont les 3 étapes (A), et le trouble mnésique est le motif de consultation n°1 dans la MA (87,3 %, D). L'atteinte hippocampique entraîne un trouble du STOCKAGE (B faux) ; le MMSE évalue la cognition globale (C faux) ; le TNC mineur préserve l'autonomie (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q12",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 12",
+      "isAnnale": true,
+      "question": "Concernant la démarche diagnostique d'un trouble cognitif :",
+      "options": [
+        "Un examen d'imagerie cérébrale est indispensable au bilan d'un trouble cognitif objectif",
+        "Un bilan biologique comprenant un bilan thyroïdien est indispensable au bilan d'un trouble cognitif objectif",
+        "Les biomarqueurs du liquide céphalorachidien sont réalisés de manière systématique",
+        "Une évaluation de l'ensemble des domaines cognitifs est nécessaire",
+        "Une évaluation de l'autonomie est nécessaire dans le cadre de la démarche diagnostique d'un bilan cognitif"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "Le bilan de base systématique inclut imagerie cérébrale (IRM ou scanner), prise de sang (dont bilan thyroïdien), bilan neuropsychologique complet et évaluation de l'autonomie (ADL/IADL). Les biomarqueurs du LCR sont réalisés au cas par cas, jamais systématiquement (C faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q13",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 13",
+      "isAnnale": true,
+      "question": "À propos des chutes :",
+      "options": [
+        "À 85 ans, une personne sur deux chute",
+        "Le risque de chute est plus fréquent quand on est déjà tombé",
+        "Il n'y a pas davantage d'institutionnalisation après une chute",
+        "La vitesse de marche n'influence pas le risque de chute",
+        "Le vieillissement physiologique est à l'origine d'un risque de chute"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "Après 85 ans, 1/2 personne chute par an (A) ; un antécédent de chute multiplie par 20 le risque de rechuter (B) ; le vieillissement physiologique (sarcopénie, baisse visuelle, vestibulaire et cutanée) expose aux chutes (E). 40 % des chuteurs sont institutionnalisés (C faux) et une vitesse de marche lente prédit la chute (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q14",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 14",
+      "isAnnale": true,
+      "question": "Lors d'une ataxie vestibulaire, les symptômes sont :",
+      "options": [
+        "Un grand vertige rotatoire",
+        "Un tremblement de repos",
+        "Une déviation unilatérale à la manœuvre de Romberg",
+        "Une marche à petits pas",
+        "Une posture antéfléchie"
+      ],
+      "correctIndices": [0, 2],
+      "explanation": "L'ataxie vestibulaire associe un grand vertige rotatoire et une manœuvre de Romberg positive avec déviation unilatérale (A, C). Tremblement de repos, marche à petits pas et posture antéfléchie caractérisent la maladie de Parkinson (B, D, E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q15",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 15",
+      "isAnnale": true,
+      "question": "La prise en charge après une chute comporte :",
+      "options": [
+        "Un traitement par vitamine D",
+        "Une évaluation nutritionnelle",
+        "Un bilan cognitif",
+        "Une prise en charge en kinésithérapie",
+        "Une évaluation de l'aménagement du domicile"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "La prise en charge post-chute est globale et multifactorielle : supplémentation en vitamine D, évaluation nutritionnelle (lutte contre la sarcopénie), bilan cognitif (EGS), kinésithérapie motrice et aménagement du domicile.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q16",
+      "sheetId": "sociologie-vieillissement",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 16",
+      "isAnnale": true,
+      "question": "Le concept de déprise en sociologie du vieillissement signifie :",
+      "options": [
+        "Que les personnes avançant en âge n'ont plus aucune prise sur leur environnement",
+        "Que l'un des enjeux des personnes avançant en âge est le maintien de leur identité en dépit des éventuelles implications biologiques et sociales du passage du temps",
+        "Un changement identitaire qui peut être progressif ou brutal selon les évènements de vie",
+        "Des trajectoires singulières façonnées par les positions occupées dans la vie sociale antérieure",
+        "Un processus normal dans le processus de vieillissement sans pour autant être homogène"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "Selon Clément et Drulhe (1988), la déprise vise justement à conserver une prise sur soi et le monde en réaménageant ses activités (A faux). B, C, D et E définissent exactement la déprise.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-annale24-q18",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 18",
+      "isAnnale": true,
+      "question": "Concernant les enjeux nutritionnels spécifiques chez les sujets âgés :",
+      "options": [
+        "Le vieillissement se caractérise par des modifications de la composition corporelle avec des modifications quantitatives et qualitatives",
+        "Les modifications quantitatives observées incluent une augmentation progressive de la masse grasse, une diminution de la masse musculaire et osseuse, puis une diminution progressive de la masse grasse et maigre au-delà de 75-80 ans",
+        "Les modifications qualitatives de tissu musculaire sont associées à une perte de la force musculaire",
+        "La force musculaire peut être évaluée en mesurant la force de préhension ou en réalisant un test lever de chaise",
+        "Les modifications du mode de vie (isolement social, difficultés financières, difficultés d'approvisionnement) peuvent contribuer à modifier les comportements alimentaires et augmenter le risque nutritionnel"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "Toutes ces propositions sont directement issues du cours sur les enjeux nutritionnels spécifiques du sujet âgé.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-annale24-q19",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 19",
+      "isAnnale": true,
+      "question": "À propos du diagnostic de dénutrition pour les 70 ans et + (recommandations HAS 2021) :",
+      "options": [
+        "Le diagnostic de dénutrition nécessite la présence d'un critère phénotypique et d'un critère étiologique",
+        "Les critères phénotypiques reposent exclusivement sur des critères biologiques",
+        "La sévérité de la dénutrition est établie selon les seuils d'IMC, ou le pourcentage de perte de poids, ou l'albuminémie",
+        "Une albuminémie inférieure ou égale à 30 g/L permet de diagnostiquer une dénutrition sévère",
+        "Un IMC < 22 kg/m² correspond à une dénutrition à un stade sévère"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Diagnostic = ≥ 1 critère phénotypique (exclusivement NON biologique, B faux) + ≥ 1 critère étiologique (A vrai). La sévérité repose sur IMC, % perte de poids ou albuminémie ≤ 30 g/L (C, D vrais). Un IMC < 22 kg/m² correspond à une dénutrition modérée ; le seuil sévère est < 20 kg/m² (E faux).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec10-annale24-q20",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale Session 1 UEC 10 (2024-2025) — QCM 20",
+      "isAnnale": true,
+      "question": "Concernant les conseils génériques sur la santé et le mode de vie ou les soins habituels :",
+      "options": [
+        "L'alimentation n'est pas considérée comme un facteur de risque de nombreuses maladies",
+        "La nutrition représente le premier facteur de risque de perte d'années de vie en bonne santé devant le tabac et l'alcool",
+        "Un poids stable est le témoin que les apports énergétiques comblent les besoins ; les repères de consommation du PNNS mettent en avant la nécessité de se peser une fois tous les mois",
+        "Il est important d'insister sur la pratique d'activité physique : l'objectif des recommandations à atteindre est une activité physique d'intensité modérée d'une durée d'environ 30 minutes ou plus, tous les jours de la semaine",
+        "Le Nutri-Score recommande de ne consommer qu'occasionnellement et en petites quantités des aliments A et B"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "B, C et D sont exacts. L'alimentation est un facteur majeur de maladies chroniques (A faux) et le Nutri-Score recommande de privilégier les aliments A et B et de limiter D et E (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-strumia-q1",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Cours Pharmacologie & Iatrogénie (M. Strumia, 2026) — QCM 1",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions exactes au sujet d'un effet indésirable médicamenteux ?",
+      "options": [
+        "Il s'agit d'une réaction nocive et non voulue à un médicament",
+        "L'effet indésirable médicamenteux survient pendant l'utilisation d'un médicament mais jamais après l'arrêt",
+        "L'effet indésirable médicamenteux est toujours évitable",
+        "L'effet indésirable médicamenteux fait partie intégrante des évènements indésirables médicamenteux",
+        "Contrairement à l'évènement indésirable, on préjuge d'un lien de cause à effet quand on parle d'effet indésirable médicamenteux"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Réponses exactes officielles : A, D, E. Un EI peut survenir à l'arrêt du médicament (ex. syndrome de sevrage, B faux) et n'est pas toujours évitable (C faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-strumia-q2",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Cours Pharmacologie & Iatrogénie (M. Strumia, 2026) — QCM 2",
+      "isAnnale": false,
+      "question": "Au sujet de l'iatrogénie médicamenteuse, quelles sont les réponses vraies ?",
+      "options": [
+        "Toutes les erreurs médicamenteuses conduisent à un effet indésirable médicamenteux",
+        "Les anticoagulants font partie de la classe de médicaments la plus pourvoyeuse d'hospitalisation pour évènement iatrogène",
+        "L'iatrogénie peut être une conséquence néfaste d'une intervention médicale",
+        "La personne âgée a beaucoup plus de risque d'être exposée à un effet indésirable que l'adulte jeune",
+        "Un effet indésirable ne peut survenir que dans le cadre d'une utilisation hors Autorisation de Mise sur le Marché (AMM)"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Réponses exactes officielles : B, C, D. Toutes les erreurs ne provoquent pas un EI (A faux) et un EI survient aussi bien dans le cadre conforme à l'AMM que hors AMM (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-strumia-q3",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Cours Pharmacologie & Iatrogénie (M. Strumia, 2026) — QCM 3",
+      "isAnnale": false,
+      "question": "Au sujet des facteurs d'iatrogénie chez la personne âgée, quelles sont les réponses vraies ?",
+      "options": [
+        "L'insuffisance rénale est une modification pharmacodynamique fréquente chez la personne âgée",
+        "Dans la modification de la masse corporelle chez la personne âgée, la masse graisseuse diminue au profit de la masse osseuse",
+        "L'altération de la barrière hématoencéphalique induit une sensibilité accrue des personnes âgées notamment aux benzodiazépines",
+        "La polymédication est un facteur de risque d'iatrogénie médicamenteuse",
+        "L'évaluation de l'effet des médicaments chez la personne âgée est toujours bien analysée dans les essais cliniques avant la mise sur le marché du médicament"
+      ],
+      "correctIndices": [2, 3],
+      "explanation": "Réponses exactes officielles : C, D. L'insuffisance rénale est une modification pharmacocinétique (A faux), la masse graisseuse augmente (B faux) et les essais cliniques excluent souvent les sujets âgés polypathologiques (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-strumia-q4",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Cours Pharmacologie & Iatrogénie (M. Strumia, 2026) — QCM 4",
+      "isAnnale": false,
+      "question": "Quels sont, parmi les éléments suivants, ceux qui NE SONT PAS des facteurs de risque de mauvaise adhésion thérapeutique ?",
+      "options": [
+        "Polymédication",
+        "Insuffisance hépatique",
+        "Troubles cognitifs",
+        "Galénique mal adaptée",
+        "Institutionnalisation"
+      ],
+      "correctIndices": [1, 4],
+      "explanation": "Réponses exactes officielles : B, E. Polymédication, troubles cognitifs et galénique inadaptée altèrent l'adhésion, contrairement à l'insuffisance hépatique (modification pharmacocinétique) et à l'institutionnalisation (prise en charge encadrée).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec10-strumia-q5",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Cours Pharmacologie & Iatrogénie (M. Strumia, 2026) — QCM 5",
+      "isAnnale": false,
+      "question": "Au sujet de l'iatrogénie médicamenteuse chez la personne âgée, quelles sont les réponses exactes ?",
+      "options": [
+        "L'éducation thérapeutique vise à favoriser l'adhésion thérapeutique et à diminuer l'iatrogénie médicamenteuse",
+        "L'iatrogénie médicamenteuse n'arrive que dans le milieu hospitalier",
+        "Pour diminuer l'iatrogénie médicamenteuse chez la personne âgée, il faut réévaluer régulièrement la balance bénéfice/risque de chaque médicament prescrit",
+        "Pour améliorer la qualité de la prise en charge du sujet âgé, la Haute Autorité de Santé a développé le programme Alerte et Maîtrise de l'Iatrogénie",
+        "Les médicaments potentiellement inappropriés sont contre-indiqués chez la personne âgée"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Réponses exactes officielles : A, C, D. L'iatrogénie survient aussi bien en ville qu'à l'hôpital (B faux) et les MPI ne sont pas formellement contre-indiqués mais présentent une balance bénéfice/risque défavorable (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-angioni-q1",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 1",
+      "isAnnale": false,
+      "question": "Concernant le diagnostic des troubles neurocognitifs :",
+      "options": [
+        "Le diagnostic syndromique permet d'identifier et de caractériser les troubles cognitifs",
+        "Le diagnostic étiologique vise à identifier la maladie responsable des troubles cognitifs",
+        "Le diagnostic d'un trouble neurocognitif majeur signifie nécessairement que le patient présente une maladie d'Alzheimer",
+        "Le diagnostic syndromique permet d'évaluer le retentissement des troubles cognitifs sur l'autonomie"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "Grille officielle Dr Angioni : A, B, D vrais ; C faux (un TNC majeur peut être dû à une DCL, une démence vasculaire, une DFT, etc.).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q2",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 2",
+      "isAnnale": false,
+      "question": "Concernant l'épidémiologie des troubles neurocognitifs :",
+      "options": [
+        "La maladie d'Alzheimer est la principale cause de démence chez les personnes âgées",
+        "Le diagnostic de troubles neurocognitifs est rare, voire exceptionnel, chez la personne âgée",
+        "La maladie à corps de Lewy est la principale cause de démence chez les personnes âgées",
+        "L'incidence des troubles neurocognitifs augmente de manière exponentielle avec l'âge"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "Grille officielle Dr Angioni : A et D vrais (MA ≈ 70-77 % des démences ; incidence exponentielle avec l'âge). B et C faux.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q3",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 3",
+      "isAnnale": false,
+      "question": "Concernant le bilan d'un patient présentant des troubles cognitifs :",
+      "options": [
+        "L'interrogatoire du patient et, éventuellement, de son entourage est nécessaire",
+        "L'évaluation de l'autonomie fait partie du bilan initial",
+        "Une ponction lombaire doit être systématiquement réalisée chez tous les patients présentant un trouble neurocognitif",
+        "Une TEP-amyloïde doit systématiquement être réalisée chez tous les patients"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "Grille officielle Dr Angioni : A et B vrais. Ponction lombaire et TEP-amyloïde relèvent du bilan complémentaire au cas par cas (C et D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q4",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 4",
+      "isAnnale": false,
+      "question": "Concernant le diagnostic de la maladie d'Alzheimer :",
+      "options": [
+        "Les troubles de la mémoire sont fréquents dans la maladie d'Alzheimer",
+        "Un trouble du stockage mnésique peut être mis en évidence par le test des 5 mots de Dubois et le RL/RI-16",
+        "Les inhibiteurs de l'acétylcholinestérase ne sont pas disponibles en France",
+        "Les inhibiteurs de l'acétylcholinestérase sont disponibles en France, mais ne sont plus remboursés par l'Assurance maladie"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "Grille officielle Dr Angioni : A et B vrais (C et D cotés faux dans la grille officielle du Dr Angioni).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-angioni-q5",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 5",
+      "isAnnale": false,
+      "question": "Concernant la démence à corps de Lewy, quelles propositions relatives aux critères cliniques cardinaux sont exactes ?",
+      "options": [
+        "Les hallucinations visuelles récurrentes font partie des critères cliniques cardinaux",
+        "Les fluctuations des performances cognitives font partie des critères cliniques cardinaux",
+        "Un syndrome parkinsonien fait partie des critères cliniques cardinaux",
+        "Les troubles du comportement en sommeil paradoxal excluent le diagnostic"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Grille officielle Dr Angioni : A, B, C vrais. Les troubles du comportement en sommeil paradoxal font au contraire partie des 4 critères cardinaux (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q6",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 6",
+      "isAnnale": false,
+      "question": "Concernant les activités instrumentales de la vie quotidienne (IADL) :",
+      "options": [
+        "Les IADL peuvent être altérées précocement au cours de l'évolution d'un trouble neurocognitif",
+        "L'utilisation du téléphone fait partie des IADL",
+        "L'utilisation des moyens de transport fait partie des IADL",
+        "Les IADL ne sont jamais évaluées dans le cadre du bilan diagnostique d'un trouble neurocognitif"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Grille officielle Dr Angioni : A, B, C vrais. Les IADL (téléphone, transports, courses, repas, ménage, lessive, médicaments, finances) font partie du bilan initial d'autonomie (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q7",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 7",
+      "isAnnale": false,
+      "question": "Concernant les activités de base de la vie quotidienne (ADL) :",
+      "options": [
+        "Parmi les ADL, on évalue la capacité à se laver et à s'habiller",
+        "La gestion des médicaments fait partie des ADL",
+        "Les ADL peuvent rester préservées aux stades précoces d'un trouble neurocognitif",
+        "Les ADL sont systématiquement altérées en cas de trouble neurocognitif mineur"
+      ],
+      "correctIndices": [0, 2],
+      "explanation": "Grille officielle Dr Angioni : A et C vrais. La gestion des médicaments fait partie des IADL (B faux) et l'autonomie est préservée dans le TNC mineur (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-angioni-q8",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "QSM Troubles neurocognitifs (Dr D. Angioni, 2026) — QSM 8",
+      "isAnnale": false,
+      "question": "Concernant les troubles neurocognitifs mineurs et majeurs :",
+      "options": [
+        "Le trouble neurocognitif mineur se caractérise par un déclin cognitif avec préservation de l'indépendance dans les activités quotidiennes",
+        "Le trouble neurocognitif majeur entraîne une perte d'indépendance dans les activités quotidiennes liée aux troubles cognitifs",
+        "Un patient présentant un déclin cognitif objectivé, sans autre cause explicative et conservant son indépendance dans les activités quotidiennes, peut présenter un trouble neurocognitif mineur",
+        "Aucune des réponses précédentes n'est exacte"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Grille officielle Dr Angioni : A, B, C vrais ; D faux.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-cours-q1",
+      "sheetId": "douleur-personne-agee",
+      "source": "Cours Douleur chez la personne âgée (Dr M. Sarraut, 2026)",
+      "isAnnale": false,
+      "question": "Concernant l'évaluation de la douleur chez la personne âgée :",
+      "options": [
+        "L'auto-évaluation est toujours privilégiée en première intention chez le patient communicant",
+        "L'Échelle Visuelle Analogique (EVA) est l'outil d'auto-évaluation à privilégier en gériatrie",
+        "L'échelle Algoplus possède un score seuil de 2/5 et est validée pour la douleur aiguë chez le patient non communicant",
+        "L'échelle Doloplus possède un score seuil de 5/30 et est réservée à la douleur chronique",
+        "L'échelle ECPA n'a pas de score seuil et évalue les douleurs chroniques ou liées aux soins"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "En gériatrie, c'est l'Échelle Verbale Simple (EVS) qui est à privilégier en auto-évaluation, tandis que l'EVA est à éviter (B faux). A, C, D et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-cours-q2",
+      "sheetId": "environnement-social-aides",
+      "source": "Cours Dispositifs d'aides PA (S. Caubit, 2026)",
+      "isAnnale": false,
+      "question": "Concernant les dispositifs d'aides financières pour les personnes âgées de plus de 60 ans :",
+      "options": [
+        "L'APA (Allocation Personnalisée d'Autonomie) est financée par le Conseil Départemental pour les GIR 1 à 4",
+        "Les dispositifs PAP et OSCAR des caisses de retraite concernent les GIR 5 et 6",
+        "L'Aide Sociale à l'Hébergement (ASH) entraîne l'obligation alimentaire et une récupération sur l'actif successoral",
+        "L'application ViaTrajectoire Grand Âge affiche les disponibilités de places en EHPAD en temps réel",
+        "Les interventions infirmières prescrites par un médecin sont prises en charge par l'Assurance maladie"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C et E sont exacts. La limite principale de ViaTrajectoire Grand Âge est justement l'absence d'information sur les disponibilités en temps réel (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-cours-q3",
+      "sheetId": "environnement-social-aides",
+      "source": "Cours Dispositifs d'aides PA (S. Caubit, 2026)",
+      "isAnnale": false,
+      "question": "Concernant la maltraitance et les mesures de protection juridique de la personne âgée :",
+      "options": [
+        "Le 3133 est le numéro national gratuit d'écoute et d'accompagnement contre la maltraitance",
+        "Les professionnels du secteur médico-social ont une obligation légale de signalement en cas de maltraitance avérée ou suspectée, même soumis au secret professionnel",
+        "Le mandat de protection future peut être mis en place alors que la personne est encore en capacité d'exprimer pleinement sa volonté",
+        "Une personne placée sous mesure de protection perd automatiquement le libre choix de son lieu de vie",
+        "La mesure de protection juridique prend automatiquement fin au décès du protégé"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Quel que soit le degré de mise sous protection, la personne reste libre du choix de son lieu de vie sauf mise en danger constatée par un médecin expert transmise au juge (D faux). A, B, C et E sont exacts.",
+      "difficulty": "medium"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uec10-fc1",
+      "sheetId": "vieillissement-egs",
+      "front": "Quelles sont les 3 populations gériatriques et leurs proportions ?",
+      "back": "Robustes : 60-70 % (autonomes) ; Fragiles : 20-30 % (réserves diminuées, réversible) ; Vieillissement pathologique / Dépendants : 10 % (EHPAD/USLD).",
+      "tag": "Vieillissement"
+    },
+    {
+      "id": "uec10-fc2",
+      "sheetId": "vieillissement-egs",
+      "front": "Citer les 5 critères phénotypiques de fragilité de Fried et les 3 stades.",
+      "back": "5 critères : perte de poids involontaire, épuisement subjectif, faiblesse musculaire, vitesse de marche lente, activité physique réduite. Stades : 0 = robuste, 1-2 = pré-fragile, ≥ 3 = fragile.",
+      "tag": "Fragilité"
+    },
+    {
+      "id": "uec10-fc3",
+      "sheetId": "vieillissement-egs",
+      "front": "Quelles sont les 5 capacités intrinsèques évaluées dans le programme ICOPE ?",
+      "back": "Mobilité, Vue et Audition, Thymie (humeur), Cognition, État nutritionnel.",
+      "tag": "ICOPE / EGS"
+    },
+    {
+      "id": "uec10-fc4",
+      "sheetId": "vieillissement-egs",
+      "front": "Quelles échelles composent l'EGS pour la thymie, la nutrition, l'escarre et le fardeau de l'aidant ?",
+      "back": "Thymie : GDS / mini-GDS ; Nutrition : MNA ; Risque d'escarre : Norton ; Fardeau de l'aidant : Zarit / mini-Zarit.",
+      "tag": "EGS"
+    },
+    {
+      "id": "uec10-fc5",
+      "sheetId": "vieillissement-egs",
+      "front": "Qu'est-ce que l'âgisme en pratique médicale ?",
+      "back": "Toute discrimination fondée sur l'âge : ne tenir compte que de l'âge civil sans considérer les antécédents, comorbidités et l'autonomie du patient.",
+      "tag": "Vieillissement"
+    },
+    {
+      "id": "uec10-fc6",
+      "sheetId": "pharmacologie-iatrogenie",
+      "front": "Quelle différence entre « évènement indésirable » et « effet indésirable médicamenteux » ?",
+      "back": "Évènement indésirable : réaction nocive SANS préjuger d'un lien de cause à effet. Effet indésirable : réaction nocive et non voulue EN PRÉJUGEANT d'un lien de cause à effet avec le médicament (pendant ou à l'arrêt).",
+      "tag": "Iatrogénie"
+    },
+    {
+      "id": "uec10-fc7",
+      "sheetId": "pharmacologie-iatrogenie",
+      "front": "Quelles sont les 3 classes médicamenteuses les plus pourvoyeuses d'hospitalisations aux urgences pour EIM ?",
+      "back": "1. Anticoagulants (17,6 %) ; 2. Antibiotiques (16,1 %) ; 3. Antidiabétiques (13,3 %). (La digoxine induit le plus fort taux d'hospitalisation).",
+      "tag": "Iatrogénie"
+    },
+    {
+      "id": "uec10-fc8",
+      "sheetId": "pharmacologie-iatrogenie",
+      "front": "Qu'est-ce qu'une cascade iatrogène ? Donner l'exemple du cours.",
+      "back": "Traiter un effet indésirable par un nouveau médicament, majorant la polymédication. Ex : Amlodipine → œdèmes des MI → Furosémide → hypokaliémie → Diffu-K.",
+      "tag": "Iatrogénie"
+    },
+    {
+      "id": "uec10-fc9",
+      "sheetId": "pharmacologie-iatrogenie",
+      "front": "Quels sont les 2 critères de l'imputabilité intrinsèque en pharmacovigilance ?",
+      "back": "1. La chronologie de l'évènement ; 2. La sémiologie de l'évènement.",
+      "tag": "Pharmacovigilance"
+    },
+    {
+      "id": "uec10-fc10",
+      "sheetId": "pharmacologie-iatrogenie",
+      "front": "Définir Overuse, Underuse et Misuse chez le sujet âgé.",
+      "back": "Overuse = surconsommation sans indication (BZD, IPP). Underuse = sous-consommation d'un traitement efficace indiqué (vaccins, ACO dans la FA). Misuse = mauvais usage / balance B/R défavorable (metformine si IRC sévère, anticholinergiques si Parkinson).",
+      "tag": "Prescription"
+    },
+    {
+      "id": "uec10-fc11",
+      "sheetId": "troubles-neurocognitifs",
+      "front": "Sur quoi repose la distinction entre TNC mineur et TNC majeur ?",
+      "back": "Sur le retentissement sur l'autonomie (perte d'indépendance dans les activités quotidiennes attribuable au déclin cognitif : préservée dans le TNC mineur, altérée dans le TNC majeur), et NON sur le score MMSE seul.",
+      "tag": "TNC"
+    },
+    {
+      "id": "uec10-fc12",
+      "sheetId": "troubles-neurocognitifs",
+      "front": "Comment interpréter le test des 5 mots de Dubois ?",
+      "back": "Rappel libre bas NORMALISÉ par l'indiçage → trouble de récupération (dysexécutif / vasculaire). Rappel libre bas NON normalisé par l'indiçage → trouble du stockage mnésique (atteinte hippocampique / Maladie d'Alzheimer).",
+      "tag": "Cognition"
+    },
+    {
+      "id": "uec10-fc13",
+      "sheetId": "troubles-neurocognitifs",
+      "front": "Quels sont les 4 critères cliniques cardinaux de la Démence à Corps de Lewy (DCL) ?",
+      "back": "1. Parkinsonisme ; 2. Fluctuations cognitives ; 3. Hallucinations visuelles récurrentes, précoces et bien formées ; 4. Troubles du comportement en sommeil paradoxal.",
+      "tag": "DCL"
+    },
+    {
+      "id": "uec10-fc14",
+      "sheetId": "troubles-neurocognitifs",
+      "front": "Quels examens composent le bilan de base systématique d'un TNC vs le bilan complémentaire ?",
+      "back": "Base (tous) : anamnèse/hétéroanamnèse, bilan neuropsy, éval autonomie (ADL/IADL), prise de sang (dont TSH), IRM cérébrale (ou scanner). Complémentaire (au cas par cas) : TEP-FDG, DaTSCAN, biomarqueurs LCR, TEP-amyloïde.",
+      "tag": "TNC"
+    },
+    {
+      "id": "uec10-fc15",
+      "sheetId": "troubles-neurocognitifs",
+      "front": "Quels sont les 6 items de l'ADL (Katz) et les 8 items de l'IADL (Lawton) ?",
+      "back": "ADL (base) : se laver, s'habiller, toilettes, transferts, continence, alimentation. IADL (instrumentales, altérées précocement) : téléphone, courses, repas, ménage, lessive, transports, médicaments, finances.",
+      "tag": "Autonomie"
+    },
+    {
+      "id": "uec10-fc16",
+      "sheetId": "douleur-personne-agee",
+      "front": "Quelle échelle d'auto-évaluation privilégier en gériatrie et laquelle éviter ?",
+      "back": "Privilégier l'EVS (Échelle Verbale Simple, en traçant les qualificatifs). Éviter l'EVA (Échelle Visuelle Analogique).",
+      "tag": "Douleur"
+    },
+    {
+      "id": "uec10-fc17",
+      "sheetId": "douleur-personne-agee",
+      "front": "Comparer Algoplus, Doloplus et ECPA (indication et score seuil).",
+      "back": "Algoplus : douleur aiguë (< 1 min), seuil ≥ 2/5. Doloplus : douleur chronique, seuil ≥ 5/30. ECPA : douleurs chroniques et/ou pendant les soins, pas de score seuil (/32).",
+      "tag": "Douleur"
+    },
+    {
+      "id": "uec10-fc18",
+      "sheetId": "douleur-personne-agee",
+      "front": "Quelles sont les 4 grandes étapes neurophysiologiques de la douleur ?",
+      "back": "1. Transduction (nocicepteurs périphériques) ; 2. Transmission (moelle → thalamus → cortex) ; 3. Perception (sensori-discriminative, affective, cognitive) ; 4. Modulation (Gate Control, contrôles inhibiteurs descendants/CIDN, sensibilisation).",
+      "tag": "Douleur"
+    },
+    {
+      "id": "uec10-fc19",
+      "sheetId": "marche-equilibre-chutes",
+      "front": "Quels sont les seuils pathologiques des 4 tests de marche/équilibre chez la PA ?",
+      "back": "Appui unipodal < 5 s ; Vitesse de marche sur 4 m > 5 s (< 0,8 m/s) ; Timed Up and Go (TUG) > 20 s ; Five Time Sit-to-Stand > 15 s.",
+      "tag": "Marche & Chutes"
+    },
+    {
+      "id": "uec10-fc20",
+      "sheetId": "marche-equilibre-chutes",
+      "front": "Comment définit-on l'hypotension orthostatique ?",
+      "back": "Après 5 min allongé, lors du passage debout (T0, 1, 3, 5 min) : baisse > 20 mmHg de la PAS ou > 10 mmHg de la PAD (et/ou PAS < 90 mmHg). Hausse FC < 10 bpm = dysautonomie ou bêtabloquants.",
+      "tag": "Marche & Chutes"
+    },
+    {
+      "id": "uec10-fc21",
+      "sheetId": "marche-equilibre-chutes",
+      "front": "Quels signes définissent le syndrome post-chute (15-20 % des chutes) ?",
+      "back": "Rétropulsion assise et à la verticalisation, anxiété majeure debout, marche à petits pas avec appui talonnier et élargissement du polygone de sustentation, altération des réflexes posturaux → risque de régression psychomotrice.",
+      "tag": "Chutes"
+    },
+    {
+      "id": "uec10-fc22",
+      "sheetId": "marche-equilibre-chutes",
+      "front": "Quelles complications rechercher après une station prolongée au sol (> 1 heure) ?",
+      "back": "Rhabdomyolyse (CPK), insuffisance rénale aiguë, hyperkaliémie, déshydratation, escarres (sacrum, talons), infections pulmonaire et urinaire.",
+      "tag": "Chutes"
+    },
+    {
+      "id": "uec10-fc23",
+      "sheetId": "nutrition-denutrition",
+      "front": "Quels sont les critères diagnostiques de la dénutrition ≥ 70 ans (HAS 2021) ?",
+      "back": "Au moins 1 critère phénotypique (NON biologique : perte de poids ≥ 5 % en 1 mois ou ≥ 10 % en 6 mois, OU IMC < 22 kg/m², OU sarcopénie confirmée) + au moins 1 critère étiologique (baisse ingesta, malabsorption, agression).",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc24",
+      "sheetId": "nutrition-denutrition",
+      "front": "Quels sont les 3 seuils de dénutrition SÉVÈRE ≥ 70 ans (HAS 2021) ?",
+      "back": "IMC < 20 kg/m², OU perte de poids ≥ 10 % en 1 mois (≥ 15 % en 6 mois), OU albuminémie ≤ 30 g/L (critère de sévérité uniquement, pas de diagnostic).",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc25",
+      "sheetId": "nutrition-denutrition",
+      "front": "Quels sont les besoins énergétiques et protéiques du sujet âgé en bonne santé vs dénutri ?",
+      "back": "Bonne santé : 30 kcal/kg/j et 1 à 1,2 g/kg/j de protéines (≥ 1 500 kcal/j pour les micronutriments). Dénutri : 30-40 kcal/kg/j et 1,2 à 1,5 g/kg/j de protéines.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc26",
+      "sheetId": "sociologie-vieillissement",
+      "front": "Que désigne le concept de « déprise » (Clément & Drulhe, 1988) ?",
+      "back": "Travail de négociation de la personne avançant en âge pour maintenir son identité en réaménageant/reconvertissant ses activités malgré le passage du temps (processus normal mais non homogène ; opposé aux « déprises inquiètes »).",
+      "tag": "Socio vieillissement"
+    },
+    {
+      "id": "uec10-fc27",
+      "sheetId": "environnement-social-aides",
+      "front": "Quels financeurs et dispositifs correspondent aux GIR 5-6 vs GIR 1-4 ?",
+      "back": "GIR 5 & 6 : Caisses de retraite (PAP ou OSCAR) ou Aide Sociale. GIR 1 à 4 : Conseil Départemental via l'APA (Allocation Personnalisée d'Autonomie).",
+      "tag": "Aides sociales"
+    },
+    {
+      "id": "uec10-fc28",
+      "sheetId": "environnement-social-aides",
+      "front": "Qu'est-ce que le 3133 et quelle est l'obligation des professionnels médico-sociaux ?",
+      "back": "Le 3133 est le numéro national gratuit d'écoute contre la maltraitance (7j/7, 9h-19h). Les professionnels médico-sociaux ont une obligation légale de signalement en cas de maltraitance avérée ou suspectée, même soumis au secret professionnel.",
+      "tag": "Protection"
+    }
+  ]
+}

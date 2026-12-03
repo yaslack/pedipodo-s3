@@ -1,0 +1,1428 @@
+{
+  "id": "uem-2-3",
+  "code": "UEM 2-3",
+  "title": "Pédicurie (Épreuve orale)",
+  "shortTitle": "Pédicurie",
+  "examDate": "2027-01-04",
+  "examLocation": "PREFMS",
+  "examFormat": "Oral",
+  "status": "termine",
+  "color": "teal",
+  "coverageNote": "Épreuve orale de 15 minutes (5 minutes de préparation) face à un jury au PREFMS, basée sur le livret d'épreuves orales 2025 et les 10 cours de pédicurie (turbine, dyshidrose, Raynaud, phlyctènes, hématome sous-unguéal, tumeurs cutanées et unguéales, engelures/gelures, œdèmes/lymphœdème, varices, topiques).",
+  "sheets": [
+    {
+      "id": "livret-oral-methodo",
+      "title": "Méthodologie de l'épreuve orale & Synthèse du Livret 2025",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Déroulement officiel de l'oral d'UEM 2-3 (tirage au sort, 5 min de préparation, 15 min au total), plan type obligatoire en 8 étapes et repères essentiels des grandes thématiques du livret 2025.",
+      "sections": [
+        {
+          "heading": "Déroulement et plan type attendu (8 points)",
+          "bullets": [
+            "Tirage au sort d'une pathologie ou thématique parmi les 25 sujets du livret.",
+            "Temps de préparation : 5 minutes. Durée totale de l'épreuve face au jury : 15 minutes.",
+            "Plan type obligatoire à suivre pour chaque pathologie : 1) Introduction / contexte ; 2) Étiologie et facteurs de risque ; 3) Physiopathologie ; 4) Signes cliniques et symptômes ; 5) Diagnostic (et diagnostics différentiels) ; 6) Traitement et prise en charge ; 7) Pronostic ; 8) Prévention et dépistage."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Structure d'or à l'oral",
+            "text": "Écris les 8 titres du plan sur ton brouillon dès la 1re seconde de préparation pour ne jamais oublier le pronostic, la prévention ou le rôle spécifique du pédicure-podologue."
+          }
+        },
+        {
+          "heading": "Grandes thématiques complémentaires du Livret 2025",
+          "bullets": [
+            "Hyperkératoses : cor (nucléus central, surface osseuse réduite), durillon (plantaire sous têtes métatarsiennes, non nucléé, signature d'un trouble statique), callosité (large, talon, risque de rhagades). Traitement au bistouri (lames 10, 15, 20/21), gouge/turbine, éviter les kératolytiques.",
+            "Onychomycoses (50 % des consultations unguéales) : dermatophytes (les plus fréquents), levures (Candida, mains + périonyxis), moisissures (hallux isolé post-choc, ne répondent pas à la terbinafine). 5 formes cliniques (disto-latérale, proximale → sérologie VIH, superficielle crayeuse, endonyx, dystrophique totale).",
+            "Mal Perforant Plantaire (MPP) : ulcération plantaire indolore avec halo hyperkératosique chez le diabétique neuropathique. Priorité absolue : décharge stricte, bilan vasculaire (TcPO2 < 30 mmHg = ischémie → revascularisation urgente), prise en charge multidisciplinaire.",
+            "Syndrome Mains-Pieds (SMP) : toxicité des chimiothérapies (5-FU, capécitabine/Xeloda, taxanes) et thérapies ciblées (-mab, -nib). Grades OMS 1 à 3 (grade 3 = arrêt du traitement). Soins doux, eau froide, pas d'abrasion sur lésions inflammatoires sous thérapies ciblées.",
+            "Érysipèle (Streptococcus pyogenes, grosse jambe rouge aiguë fébrile 39-40 °C, porte d'entrée intertrigo/plaie dans 50-70 % des cas, amoxicilline 14 jours, pas de compression en phase aiguë) vs Phlébite/TVP (mollet douloureux, œdème unilatéral, Homans, score de Wells, D-dimères, écho-Doppler veineux, anticoagulation).",
+            "Antiseptiques : majeurs (chlorhexidine, dérivés iodés, alcools), intermédiaires (ammoniums quaternaires), mineurs (hexamidine, acide borique). Règle des 5 temps : nettoyage → rinçage → séchage → application → laisser sécher. Ne jamais associer deux antiseptiques. Validité après ouverture : noter la date (souvent 15 j à 4 semaines selon le produit)."
+          ],
+          "table": {
+            "headers": ["Famille / Médicament", "Exemples du livret", "Points clés podologiques"],
+            "rows": [
+              ["Antifongiques locaux", "Ciclopirox (Mycoster/Onytec 1x/j), Amorolfine (Loceryl/Curanail 1x/sem), Bifonazole (Amycor 1x/j)", "Vernis 9-12 mois aux pieds ; crèmes + poudres pour intertrigo"],
+              ["Antifongiques oraux", "Terbinafine (Lamisil 1x/j), Griséofulvine", "Sur avis médical si > 1 ongle, atteinte matricielle ou échec (3-6 mois aux pieds)"],
+              ["AINS (non prescrits par PP)", "Voie orale (ibuprofène, kétoprofène) ; topiques (kétoprofène gel, diclofénac gel)", "Jamais sur peau lésée/plaie (retard de cicatrisation, vigilance diabétique), photosensibilisation avec kétoprofène gel"],
+              ["Antiseptiques", "Bétadine 10 % (15 j sans bouchon réducteur / 6 mois avec), Chlorhexidine alc. 2 % (4 sem), Hexomédine transcutanée (15 j / 5 j en bains), Dakin (1 mois)", "Chlorhexidine incompatible avec les savons ; dérivés iodés contre-indiqués au 2e-3e T grossesse et nouveau-né < 1 mois"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Oral = 5 min de préparation + 10 min de passage/questions (15 min au total).",
+        "Toujours structurer sa réponse en 8 parties : Intro, Étiologie/FdR, Physiopathologie, Clinique, Diagnostic/DD, Traitement/PEC, Pronostic, Prévention/Dépistage.",
+        "Ne jamais associer deux antiseptiques et toujours respecter le protocole en 5 temps.",
+        "Le pédicure-podologue ne prescrit pas d'AINS mais doit connaître leurs contre-indications (peau lésée, diabétique, photosensibilisation)."
+      ]
+    },
+    {
+      "id": "turbine",
+      "title": "L'utilisation de la turbine en pédicurie-podologie",
+      "teacher": "Sophie Quémerais",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Pièce à main rotative à très haute vitesse (300 000 à 450 000 tr/min) fonctionnant à l'air comprimé : anatomie, indications, choix des fraises, ergonomie, sécurité, erreurs fréquentes et entretien.",
+      "sections": [
+        {
+          "heading": "Définition, anatomie et vitesses comparées",
+          "bullets": [
+            "Pièce à main rotative fonctionnant à l'air comprimé, convertissant l'énergie d'un fluide en énergie de rotation.",
+            "Vitesse de rotation : entre 300 000 et 450 000 tr/min pour un travail très rapide et net.",
+            "Anatomie : tête contenant une hélice (rotor), roulements de haute précision, système de serrage de la fraise, arrivée d'air comprimé, système de spray (air et/ou eau) pour le refroidissement.",
+            "L'air comprimé met en rotation le rotor qui entraîne directement la fraise."
+          ],
+          "table": {
+            "headers": ["Appareil rotatif", "Vitesse de rotation", "Usage principal"],
+            "rows": [
+              ["Micromoteur classique", "0 à 35 000 tr/min", "Soins généraux de la peau et des ongles (fraises céramique plutôt sur micromoteur)"],
+              ["Contre-angle", "Souvent 100 000 tr/min", "Soins intermédiaires"],
+              ["Turbine", "300 000 à 450 000 tr/min", "Gestes très précis (cors profonds, ongles épais/mycosiques, sillons, orthonyxies, orthoplasties)"]
+            ]
+          }
+        },
+        {
+          "heading": "Indications, limites et choix des fraises",
+          "bullets": [
+            "Indications : cors profonds et/ou douloureux, exérèse des hyperkératoses localisées, travail de l'ongle (ongles épais, mycoses, ongles incarnés), fraisages, orthonyxies, orthoplasties.",
+            "Objectifs : précision, rapidité, confort du patient, économie gestuelle.",
+            "Limites / contre-indications : peau très fragile, peau inflammatoire, lésions infectées, plaies.",
+            "Critères de choix de la fraise : objectif du soin, zone anatomique, épaisseur de la lésion, sensibilité du patient, besoin de finition ou de dégrossissage."
+          ],
+          "table": {
+            "headers": ["Matériau / Forme", "Action / Indications"],
+            "rows": [
+              ["Diamantée (boule, cylindre, olive)", "Abrasion et finition : ongles, sillons, hyperkératoses"],
+              ["Carbure de tungstène", "Coupe efficace et très utilisée : cors, kératoses épaisses, réduction importante"],
+              ["Céramique", "Réduction importante (plutôt fraise à micromoteur)"],
+              ["Forme Boule", "Accès localisé, cavités, zones précises (sillons ou cors)"],
+              ["Forme Flamme", "Ongles"],
+              ["Forme Cylindre", "Réduction (hyperkératose)"]
+            ]
+          }
+        },
+        {
+          "heading": "Ergonomie, sécurité, erreurs fréquentes et entretien",
+          "bullets": [
+            "Ergonomie : prise en stylo, appui des doigts et stabilisation ; avant-bras soutenu, épaules relâchées, regard perpendiculaire, aspiration efficace.",
+            "Sécurité — TOUJOURS : lunettes, masque, aspiration, spray (refroidissement air/eau), désinfection, stérilisation.",
+            "Sécurité — NE JAMAIS : travailler sans visibilité, utiliser une fraise usée, exercer une pression excessive, rester immobile au même endroit.",
+            "4 erreurs fréquentes : 1) Pression excessive → brûlure ; 2) Vitesse trop faible → accrochage ; 3) Vitesse trop élevée → échauffement ; 4) Mauvaise fraise → inefficacité.",
+            "Entretien rigoureux (prévenir infections croisées, garantir durée de vie, conserver efficacité de rotation) : pour les fraises = nettoyage après usage → désinfection → séchage → stérilisation."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Règle d'or de la turbine",
+            "text": "Une turbine se maîtrise, ne force jamais, coupe grâce à sa vitesse et demande un geste léger. Pression excessive = brûlure ; vitesse trop faible = accrochage."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Turbine = air comprimé, 300 000 à 450 000 tr/min, spray air/eau indispensable pour éviter l'échauffement.",
+        "Fraises : diamantée (abrasion/finition), carbure de tungstène (coupe efficace, cors, kératoses épaisses), boule (sillons/cors), flamme (ongles), cylindre (réduction).",
+        "Ne jamais utiliser sur peau très fragile, inflammatoire, lésion infectée ou plaie.",
+        "Entretien des fraises en 4 étapes : nettoyage → désinfection → séchage → stérilisation."
+      ]
+    },
+    {
+      "id": "dyshidrose",
+      "title": "Dyshidrose palmo-plantaire",
+      "teacher": "Sophie Quémerais",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Dermatose spongiotique chronique et récurrente (forme topographique d'eczéma) caractérisée par des vésicules enchâssées en « grains de sagou / tapioca » sur les mains et les pieds.",
+      "sections": [
+        {
+          "heading": "Définition, étiologie et facteurs favorisants",
+          "bullets": [
+            "Dermatose chronique récurrente, souvent bilatérale, altérant la qualité de vie. C'est une dermatose spongiotique représentant une forme topographique d'eczéma.",
+            "Étiologie multifactorielle (souvent professionnelle). Âge de survenue : entre 10 et 50 ans.",
+            "Facteurs locaux : sensibilisations de contact aux allergènes, agents infectieux (notamment intertrigos dermatophytiques à Trichophyton rubrum).",
+            "Facteurs aggravants (non déterminants) : tabac, médicaments, stress.",
+            "Facteurs favorisants : hormonaux (puberté, cycle menstruel, grossesse, ménopause), psychiques/émotions, toxiques (tabagisme), antécédents personnels ou familiaux d'atopie, hyperhidrose (aggrave mais ne cause pas la maladie), temps chaud, sport."
+          ]
+        },
+        {
+          "heading": "Clinique, formes et évolution",
+          "bullets": [
+            "Topographie : faces latérales des doigts et des orteils, paumes des mains et plantes des pieds, de façon symétrique.",
+            "Forme classique : petites vésicules enchâssées (≤ 1 mm), à liquide jaune citron, aspect typique de « grains de sagou » ou « perles de tapioca ». Peut devenir bulleuse (bulles confluentes et symétriques).",
+            "Symptômes : lésions douloureuses précédées d'un prurit intense.",
+            "4 formes étiologiques : dyshidrose de contact (professionnelle), dyshidrose de contact systémique, dyshidrose atopique, dyshidrose par allergie fongique ou microbienne.",
+            "Évolution immédiate (2 à 3 semaines) : dessèchement puis desquamation en collerette, sans rupture spontanée des vésicules.",
+            "Évolution à long terme : poussées récidivantes volontiers saisonnières (printemps, automne)."
+          ],
+          "callout": {
+            "type": "mnemonic",
+            "title": "Image clé : Grains de sagou / Tapioca",
+            "text": "Vésicules enchâssées ≤ 1 mm, liquide jaune citron, prurit intense préalable, évolution en 2-3 semaines vers dessèchement et desquamation en collerette sans rupture spontanée."
+          }
+        },
+        {
+          "heading": "Diagnostics différentiels et prise en charge",
+          "bullets": [
+            "Psoriasis pustuleux palmo-plantaire de Barber (pustules stériles sur la plante des pieds).",
+            "Pustules kératogènes du syndrome de Fiessinger-Leroy-Reiter.",
+            "Syndrome SAPHO : Synovite, Acné (sévère), Pustulose (palmo-plantaire), Hyperostose, Ostéite (souvent sterno-claviculaire).",
+            "Traitement : aucun traitement systématique ; repose avant tout sur l'identification et la suppression de l'agent de contact et le traitement d'une mycose associée.",
+            "Prévention : bonne hygiène au savon pH alcalin (ex. Béta Scrub), hydratation avec crème pour les pieds.",
+            "En crise : traiter l'hyperhidrose (antitranspirant type Sudine, Quenoa), dermocorticoïde (pommade/crème cortisonée pour réduire inflammation, rougeurs et prurit), badigeon à l'éosine aqueuse ou Bétadine, huile essentielle de tea tree (pure sur les lésions), PUVA-thérapie dans les cas les plus graves."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "La dyshidrose est une forme topographique d'eczéma spongiotique, bilatérale et symétrique (10-50 ans).",
+        "Aspect pathognomonique : vésicules enchâssées ≤ 1 mm à liquide jaune citron (« grains de sagou » / « tapioca »).",
+        "Diagnostics différentiels : psoriasis pustuleux de Barber, Fiessinger-Leroy-Reiter, syndrome SAPHO.",
+        "PEC : supprimer l'allergène de contact, traiter toute mycose associée, dermocorticoïdes et antitranspirants en crise, PUVA-thérapie si grave."
+      ]
+    },
+    {
+      "id": "raynaud",
+      "title": "Le phénomène de Raynaud",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Acrosyndrome vasculaire paroxystique fréquent (vasospasme digital transitoire induit par le froid) : diagnostic clinique en 3 phases, distinction primaire vs secondaire, signaux d'alerte et thérapie.",
+      "sections": [
+        {
+          "heading": "Définition, épidémiologie et physiopathologie",
+          "bullets": [
+            "Arrêt brutal mais très transitoire de la circulation artérielle digitale (vasospasme périphérique épisodique des extrémités, souvent induit par le froid ou les émotions).",
+            "Épidémiologie : 8 à 10 % des femmes, 3 à 5 % des hommes ; prévalence > 60 ans = 0,1 à 1 %.",
+            "Raynaud primaire = maladie bénigne, la plus fréquente (75 à 80 % des cas), débute entre 15 et 30 ans, surtout jeunes femmes, terrain familial fréquent. Rémission possible (64 % dans une étude prospective sur 7 ans).",
+            "Physiopathologie multifactorielle (anomalies vasculaires, intravasculaires, neurales ; hypersensibilité des récepteurs et perturbation endothéliale des médiateurs vasoactifs). Lors du refroidissement systémique, le flux capillaire digital est légèrement réduit dans le Raynaud primaire mais presque aboli dans le secondaire."
+          ]
+        },
+        {
+          "heading": "Diagnostic clinique et phases successives",
+          "bullets": [
+            "Repose sur l'interrogatoire et l'observation d'une ischémie transitoire en 3 phases successives (changement de couleur triphasique) :",
+            "1) Phase syncopale (« blanche ») : blanchiment paroxystique, douleur, sensation de doigts morts avec perte de sensibilité (phase ischémique).",
+            "2) Phase asphyxique (« bleue ») : cyanose (désoxygénation), fait suite à la phase blanche, inconstante.",
+            "3) Phase hyperémique (« rouge ») : érythème, phase de reperfusion.",
+            "3 questions de sélection diagnostique : 1) Vos doigts sont-ils particulièrement sensibles au froid ? 2) Changent-ils de couleur au froid ? 3) Deviennent-ils blancs, bleus ou les deux ? (Diagnostic confirmé si réponse positive).",
+            "Signaux d'alerte imposant un écho-Doppler artériel : apparition > 40 ans, sexe masculin."
+          ],
+          "table": {
+            "headers": ["Critère", "Raynaud Primaire (75-80 %)", "Raynaud Secondaire"],
+            "rows": [
+              ["Terrain / Étiologies", "Jeune femme (15-30 ans), idiopathique, familial, évolution > 2 ans", "Professionnel (engins vibrants/percutants), médicaments (bêtabloquants, antimigraineux), toxiques (tabac, cocaïne, cannabis), connectivites"],
+              ["Crises", "Symétriques, épisodiques (< 1h), au froid/émotions", "Fréquentes, douloureuses, asymétriques"],
+              ["Lésions tissulaires", "Aucune (pas d'ulcération, pas de gangrène, marqueurs inflammatoires normaux)", "Ulcérations digitales, cicatrices/piqûres digitales, nécrose, gangrène, auto-amputation, infection → ostéomyélite → chirurgie"]
+            ]
+          }
+        },
+        {
+          "heading": "Prise en charge et prévention",
+          "bullets": [
+            "L'éducation thérapeutique du patient est la principale thérapie recommandée.",
+            "Mesures préventives : éviter les froids soudains et les changements rapides de température ; garder mains, pieds et tout le corps au chaud ; éviter/diminuer le tabac et la caféine.",
+            "Traitement médicamenteux : inhibiteurs calciques (vasodilatateurs) = traitement le plus courant et le plus pratique."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Signaux d'alerte à ne pas manquer",
+            "text": "Un phénomène de Raynaud débutant après 40 ans, chez un homme, ou présentant des crises asymétriques avec ulcérations digitales impose un bilan approfondi (écho-Doppler artériel) pour écarter une forme secondaire."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Triade chromatique : Blanc (ischémie/syncopal) → Bleu (cyanose/asphyxique, inconstant) → Rouge (reperfusion/hyperémique).",
+        "Raynaud primaire = 75-80 %, jeune femme 15-30 ans, symétrique, bénin, aucune lésion trophique.",
+        "Raynaud secondaire = asymétrique, douloureux, ulcérations/nécrose ; rechercher engins vibrants, bêtabloquants, tabac/cannabis/cocaïne ; alerte si homme ou > 40 ans (écho-Doppler).",
+        "Traitement : éducation thérapeutique (protection thermique, arrêt tabac/caféine) ± inhibiteurs calciques."
+      ]
+    },
+    {
+      "id": "phlyctenes",
+      "title": "Les phlyctènes (ampoules)",
+      "teacher": "Sophie Quémerais",
+      "durationMin": 12,
+      "priority": "high",
+      "summary": "Soulèvement bulleux de l'épiderme rempli de liquide séreux (ou hémorragique) : mécanisme, étiologies, protocole préventif du sportif (tannage) et conduite curative selon l'état de la bulle et le terrain.",
+      "sections": [
+        {
+          "heading": "Définition, étiologies et mécanisme",
+          "bullets": [
+            "Soulèvement bulleux de l'épiderme créant une cavité localisée remplie de liquide séreux, généralement transparent ou parfois coloré par des éléments sanguins (phlyctène hémorragique).",
+            "Étiologies : frottement répété (chaussure), coup de soleil ou gel (brûlure thermique/froid), infection (staphylocoque ou streptocoque), contact avec produits chimiques corrosifs, réaction allergique médicamenteuse.",
+            "Mécanisme en 4 étapes : frottement → peau devient rouge → décollement entre couche cornée et corps muqueux de Malpighi → formation de la vésicule/bulle remplie de liquide séreux.",
+            "Une phlyctène asséchée peut évoluer vers un durillon si les frottements persistent."
+          ]
+        },
+        {
+          "heading": "Traitement préventif (sportif & population générale)",
+          "bullets": [
+            "Choix des chaussures adaptées (attention aux coutures internes), chaussettes sans couture.",
+            "Règle clé chez le sportif : PAS de pansement préventif.",
+            "Protocole de préparation de la peau chez le sportif (avant une course / trail) :",
+            "• 3 semaines avant la course : soin de pédicurie.",
+            "• Entre 3 semaines et quelques jours avant l'activité : tanner ses pieds (acide citrique / jus de citron ou produit spécial Tano) + crème hydratante (crème Nok).",
+            "• Quelques jours avant la course : arrêter le tannage mais maintenir l'hydratation quotidienne des pieds."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège chez le sportif et le diabétique",
+            "text": "Pas de pansement préventif chez le sportif ! Chez le patient diabétique, artéritique ou immunodéprimé : risque infectieux majeur ++ → ne JAMAIS percer la phlyctène."
+          }
+        },
+        {
+          "heading": "Traitement curatif selon l'état de la phlyctène",
+          "bullets": [
+            "Phlyctène fermée sans risque de se percer : pansement hydrocolloïde (type Compeed) → auto-guérison en environ 5 jours.",
+            "Phlyctène à risque de se percer : on perce (aiguille stérile) + antiseptique asséchant + pansement protecteur/hydrocolloïde — SAUF patient diabétique et artéritique.",
+            "Phlyctène ouverte : traitement comme une plaie classique (antiseptique + pansement cicatrisant ou asséchant selon le cas)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Phlyctène = décollement épidermique rempli de liquide séreux (ou hémorragique).",
+        "Protocole sportif : soin de pédicurie à J-21, tannage (Tano / acide citrique) + Nok, arrêt du tannage quelques jours avant en gardant l'hydratation ; pas de pansement préventif.",
+        "Curatif : fermée → hydrocolloïde (5 jours) ; à risque de rupture → ponction + antiseptique asséchant + pansement (contre-indiqué chez diabétique/artéritique) ; ouverte → soin de plaie."
+      ]
+    },
+    {
+      "id": "hematome-sous-ungueal",
+      "title": "Hématome sous-unguéal",
+      "teacher": "Sophie Quémerais",
+      "durationMin": 12,
+      "priority": "high",
+      "summary": "Épanchement sanguin entre la tablette et le lit unguéal : formes cliniques, diagnostic différentiel vital (mélanome sous-unguéal) et conduite à tenir stricte selon le délai (< 48h vs > 48h).",
+      "sections": [
+        {
+          "heading": "Définition, clinique et diagnostic différentiel",
+          "bullets": [
+            "Épanchement sanguin entre l'ongle et le lit de l'ongle (zone richement vascularisée), évoluant du rouge foncé/bleu-brunâtre vers le noir.",
+            "Étiologies : choc violent direct ou microtraumatismes répétés (course en descente, randonnée, football, chaussures trop petites ou de sécurité). Rechercher une fracture de la phalange associée et surveiller le risque d'infection.",
+            "Petit hématome (atteinte partielle, non douloureux) : disparition progressive / élimination spontanée.",
+            "Hématome important (> 20 % de la surface) : douleur intense et pulsatile (hyperpression dans un espace clos) → risque de chute de l'ongle.",
+            "Diagnostic différentiel CAPITAL : MÉLANOME SOUS-UNGUÉAL (diagnostic doit être juste et précoce sinon risque de propagation cutanée et ganglionnaire). Autres DD : naevus, onychomycose pigmentée, hématome chronique, paronychie."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Urgence diagnostique : éliminer un mélanome",
+            "text": "Toute pigmentation noire sous-unguéale sans notion claire de traumatisme ou qui ne migre pas avec la pousse de l'ongle doit faire suspecter un mélanome sous-unguéal → orientation dermatologique urgente."
+          }
+        },
+        {
+          "heading": "Conduite à tenir selon la taille et le délai",
+          "bullets": [
+            "Petit hématome : pas de traitement symptomatique (élimination spontanée). Chercher et éliminer la cause des microtraumatismes : chaussage adapté, morphologie, laçage (monter le lacet jusqu'aux œillets supérieurs pour éviter le glissement vers l'avant).",
+            "Hématome important (> 20 %) vu à MOINS de 48 heures : désinfection ou trempage (Hexomédine transcutanée) → perçage de 2 petits trous pour évacuer la poche de sang (soulagement immédiat) → pansement compressif et protecteur + antiseptique pendant 3 à 5 jours → discuter radiographie si suspicion de fracture. L'ongle poursuit sa croissance et peut se recoller ; suivre la repousse.",
+            "Hématome important vu à PLUS de 48 heures : le sang a coagulé (évacuation inefficace), risque de chute de l'ongle. Conserver l'ongle le plus longtemps possible pour guider la pousse du suivant (attention au risque d'infection s'il est trop décollé). Si besoin : découpe de l'ongle → désinfection → cicatrisation → onychoplastie."
+          ],
+          "table": {
+            "headers": ["Situation", "Conduite à tenir"],
+            "rows": [
+              ["Petit hématome non douloureux", "Abstention symptomatique, élimination spontanée, correction chaussage & laçage"],
+              ["Hématome > 20 % vu < 48 h", "Hexomédine transcutanée → perçage de 2 trous → pansement compressif + antiseptique 3-5 j → radio si doute fracture"],
+              ["Hématome > 20 % vu > 48 h", "Sang coagulé → ne pas percer ; conserver l'ongle en guide de repousse (surveiller infection) ; découpe + onychoplastie si trop décollé"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Délai clé = 48 heures : avant 48 h (hématome > 20 %), évacuation par 2 petits trous après Hexomédine transcutanée = soulagement immédiat.",
+        "Après 48 h, le sang est coagulé : conserver la tablette comme guide de repousse tant qu'elle ne favorise pas l'infection, puis onychoplastie si nécessaire.",
+        "Diagnostic différentiel vital : mélanome sous-unguéal."
+      ]
+    },
+    {
+      "id": "tumeurs-cutanees",
+      "title": "Tumeurs cutanées et unguéales (bénignes et malignes)",
+      "teacher": "Sophie Quémerais",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Différences bénin/malin, principales tumeurs cutanées bénignes (botryomycome, pseudokyste mucoïde, chéloïde, histiocytofibrome, porome eccrine, naevus), cancers cutanés (mélanome, carcinomes basocellulaire et épidermoïde, Bowen) et tumeurs de l'appareil unguéal.",
+      "sections": [
+        {
+          "heading": "Généralités : bénigne vs maligne & démarche diagnostique",
+          "bullets": [
+            "Tumeur = prolifération cellulaire excessive issue d'un déséquilibre de l'homéostasie, classée selon l'organe et la cellule d'origine (histologie).",
+            "Diagnostic : clinique + dermatoscopie (loupe grossissante non invasive) + histologie/anatomopathologie (+++, seul examen de certitude) + imagerie (IRM pour l'extension).",
+            "Traitement principal : chirurgie ++."
+          ],
+          "table": {
+            "headers": ["Critère", "Tumeur bénigne", "Tumeur maligne"],
+            "rows": [
+              ["Limites / Capsule", "Bien limitée, encapsulée", "Mal limitée, non encapsulée"],
+              ["Cellules / Croissance", "Bien différenciée, cellules régulières, croissance lente", "Cellules irrégulières (cancéreuses), croissance rapide"],
+              ["Évolution locale", "Refoule sans détruire, pas de récidive après exérèse complète", "Envahissement des tissus voisins, récidive possible"],
+              ["Extension à distance", "Jamais de métastase", "Métastases possibles"]
+            ]
+          }
+        },
+        {
+          "heading": "Tumeurs cutanées bénignes du pied",
+          "bullets": [
+            "Botryomycome (granulome pyogénique / hémangiome capillaire) : tumeur vasculaire du derme superficiel, masse molle charnue rouge luisante (0,5-2 cm) saignant facilement, grossit en 1-3 sem. Favorisée par traumatisme, ongle incarné, médicaments (isotrétinoïne, antiprotéases). TTT : Vercid, nitrate d'argent, curetage + électrocoagulation. DD : mélanome, carcinome épidermoïde.",
+            "Pseudokyste mucoïde : dégénérescence du collagène en substance gélatineuse, lisse et translucide (face dorsale P2-P3). TTT : cryothérapie, incision/exérèse, sclérose (récidive). EN PÉDICURIE ON N'Y TOUCHE PAS (risque infectieux ++).",
+            "Chéloïde : prolifération fibroblastique + surproduction de collagène, masse dure rouge en pattes de crabe + prurit (peau noire ++). DD : cicatrice hypertrophique. TTT : cryothérapie, corticoïdes, compression, gel de silicone, chirurgie toujours associée à une autre technique.",
+            "Histiocytofibrome (dermatofibrome / fibrome en pastille) : nodule intradermique ferme (5-6 mm) sur les MI, échappe à la palpation bidigitale. TTT : chirurgie ou abstention.",
+            "Porome eccrine : origine glandes sudoripares, tumeur bourgeonnante rougeâtre cerclée d'un anneau de kératine ; 70 % en région plantaire/péritalonnière. TTT : chirurgie pour risque de transformation maligne. DD : botryomycome, mélanome achromique.",
+            "Naevus (grain de beauté) : hyperplasie mélanocytaire. Congénital (< 1 %, géant > 20 cm = risque malin 5-20 %) vs Acquis (apparaît 4-5 ans, plateau 30 ans ~20 naevus, régression > 60 ans). Modifications NON malignes : halo naevus, eczématisation, folliculite sous/intra-naevique, traumatisme (n'induit pas de transformation maligne). Transformation maligne exceptionnelle (< 1/100 000) ; la majorité des mélanomes naissent en peau saine."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pseudokyste mucoïde & lésion qui saigne",
+            "text": "On ne touche JAMAIS un pseudokyste mucoïde en pédicurie (risque infectieux ++). Une lésion pigmentée qui saigne spontanément sans raison est très suspecte de mélanome et doit être enlevée."
+          }
+        },
+        {
+          "heading": "Tumeurs cutanées malignes (Mélanome, Carcinomes, Bowen)",
+          "bullets": [
+            "MÉLANOME : tumeur maligne des mélanocytes (exceptionnel chez l'enfant). FdR : ATCD personnel (risque 2nd mélanome 5-8 %), familial (10 %), exposition solaire intermittente/brûlures (mais mélanomes palmo-plantaires et muqueux non liés au soleil).",
+            "Physiopathologie du mélanome : extension horizontale intra-épidermique (au-dessus de la membrane basale) puis verticale (derme/hypoderme → risque métastatique dès franchissement de la membrane basale).",
+            "Règle ABCDE : Asymétrie, Bords irréguliers, Couleur non homogène, Diamètre > 6 mm, Évolution. Signes d'alerte : halo érythémateux, saignement spontané, signe du « vilain petit canard ».",
+            "4 formes : SSM (Superficial Spreading), acral (5-10 % peaux blanches, 40-50 % peaux noires), nodulaire (croissance verticale d'emblée, plus agressif), achromique (aspect bourgeon charnu, retard diagnostique).",
+            "Pronostic anatomopathologique du mélanome : indice de BRESLOW (épaisseur en mm = principal critère pronostique), niveau de CLARK (invasion en profondeur dans le derme), ulcération/régression. Exérèse complète systématique.",
+            "CARCINOME BASOCELLULAIRE : kératinocytes de la couche basale ; tumeur humaine la plus fréquente mais exceptionnelle aux MI ; aspect nodulaire perlé ; évolution lente, pronostic excellent.",
+            "CARCINOME ÉPIDERMOÏDE : kératinocytes de la couche épineuse ; 4x moins fréquent que basocellulaire mais plus fréquent aux MI ; tumeur bourgeonnante, indurée, croûteuse/ulcérée ; plus agressif (métastases ganglionnaires possibles).",
+            "MALADIE DE BOWEN : cancer intra-épidermique (in situ), sujet > 60 ans (soleil, arsenic, HPV/immunodépression) ; plaque rouge squameuse persistante ; risque de transformation en carcinome épidermoïde infiltrant (3-5 %)."
+          ]
+        },
+        {
+          "heading": "Tumeurs de l'appareil unguéal (penser tumeur si onychopathie monodactylique)",
+          "bullets": [
+            "Bénignes : pseudokyste mucoïde (sillon longitudinal), botryomycome, tumeur de Koenen (angiokératome pathognomonique de la sclérose tubéreuse de Bourneville), onychomatricome (bande jaune striée), tumeur glomique (douleurs intenses au moindre choc), naevus (mélanonychie longitudinale isolée), exostose sous-unguéale (tumeur ostéocartilagineuse récidivante → chirurgie en conservant l'ongle).",
+            "Malignes : Mélanome unguéal (mélanonychie longitudinale > 4 mm, foncée, polychrome, évolution rapide, signe de Hutchinson = pigmentation péri-unguéale ; ex. célèbre : Bob Marley décédé le 11 mai 1981 à 36 ans), Maladie de Bowen péri-unguéale (lésion verruqueuse du lit), Carcinome épidermoïde (tuméfaction hyperkératosique détruisant la tablette).",
+            "Règle d'or : devant toute lésion cutanée traînante, verruqueuse, évolutive ou monodactylique, adresser pour discussion d'une biopsie."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "ABCDE + signe du vilain petit canard + saignement spontané → suspicion de mélanome → exérèse complète + anatomopathologie (Breslow = critère pronostique principal).",
+        "Onychopathie monodactylique traînante ou mélanonychie > 4 mm / signe de Hutchinson → adresser pour biopsie (éliminer mélanome unguéal).",
+        "Basocellulaire (couche basale, perlé, rare aux MI) vs Épidermoïde (couche épineuse, bourgeonnant/croûteux, plus fréquent aux MI et plus agressif).",
+        "Pseudokyste mucoïde : ne pas y toucher en pédicurie (risque infectieux ++)."
+      ]
+    },
+    {
+      "id": "engelures-gelures",
+      "title": "Engelures et gelures",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Lésions liées au froid : engelures (froid modéré humide 0-10 °C, non gelantes, bénignes) et gelures (froid < 0 °C, formation de cristaux intracellulaires, classification en 4 degrés / Cauchy, recommandations WMS 2024).",
+      "sections": [
+        {
+          "heading": "Les engelures (froid modéré 0 à 10 °C, lésion non gelante)",
+          "bullets": [
+            "Définition : hypersensibilité au froid survenant entre 0 et 10 °C (aggravée par vent et humidité jusqu'à 15 °C), souvent associée à une acrocyanose ou un Raynaud.",
+            "Terrain (1,5 % population générale) : femmes (poids < moyenne), enfants/ados (sports extérieurs), personnes âgées à peau fine. Facteurs : mauvais chaussage, travail/sport en milieu froid et humide, médicaments vasoconstricteurs.",
+            "Mécanisme : vasoconstriction périphérique (spasme artériolo-veinulaire) → hypoxie cutanée → œdème épidermique et/ou dermique.",
+            "Clinique : plaques érythémateuses violacées aux orteils (++), peu douloureuses, prurit intense majoré au passage chaud-froid, aspect pré-bulleux ou ulcérations superficielles possibles mais JAMAIS de nécrose. Guérison spontanée sans cicatrice en 1 à 3 semaines (récidives saisonnières ; séquelles pigmentées brunes à posteriori).",
+            "Diagnostics différentiels : Lupus (jeune femme, mains + Raynaud + photosensibilisation), Maladie de Buerger (homme jeune fumeur tabac/cannabis + Raynaud + claudication), embolie de cholestérol (> 60 ans polyartériel/anticoagulants/HTA), gelures, pied d'immersion (< 15 °C plusieurs jours dans chaussettes humides, non gelant, douleurs neuropathiques possibles).",
+            "Conduite à tenir : immerger dans l'eau TIÈDE et sécher sans frotter (jamais d'eau chaude, ni source de chaleur directe, ni frottement), chaussage adapté, oxyde de zinc / Akilenjur, prévention.",
+            "Niveau de preuve (revue systématique) : nifédipine (20-60 mg/j) et pentoxifylline = preuves modérées pour formes sévères/réfractaires. Corticoïdes topiques, tadalafil, trinitrine, diltiazem, vitamine D = preuves insuffisantes.",
+            "Aromathérapie (HE circulatoires) : cyprès toujours vert (CI : cancer, phlébite, grossesse, enfant < 6 ans), cèdre de l'Atlas (CI : cancer hormono-dépendant), lentisque pistachier, dans HV de calophylle inophylle."
+          ]
+        },
+        {
+          "heading": "Les gelures (froid < 0 °C, lésion gelante)",
+          "bullets": [
+            "Définition : lésions localisées par action directe du froid < 0 °C (première description par Larrey, guerres napoléoniennes). Touche surtout skieurs de fond et randonneurs (20 % des accidentés en montagne, âge moyen 27 ans, 57 % aux pieds).",
+            "Physiopathologie : froid → 1) hyperviscosité sanguine + vasoconstriction locale → acidose métabolique et anoxie ; 2) gel des tissus (cristaux de glace intra/extracellulaires) → choc osmotique et déshydratation cellulaire → mort cellulaire.",
+            "Pronostic : difficile précocement ; attendre J3-J4 pour différencier superficielle vs profonde. Imagerie entre 4h et 24h post-dégel : scintigraphie Tc-99m pyrophosphate ou angio-IRM. Classification de Cauchy (grades 1 à 4) prédit la perte osseuse et le niveau d'amputation.",
+            "Amputation : attendre la démarcation complète (1 à 3 mois) ; amputation précoce uniquement en cas de sepsis. Sympathectomie non recommandée."
+          ],
+          "table": {
+            "headers": ["Stade / Degré", "Aspect clinique", "Profondeur (Terrain)"],
+            "rows": [
+              ["Frostnip (superficielle)", "Atteinte non gelante (joues, nez, oreilles), sans lésion durable", "Épiderme"],
+              ["1er degré", "Engourdissement, érythème, œdème, plaque blanche/jaune surélevée", "Superficielle"],
+              ["2e degré", "Érythème, œdème, phlyctènes claires superficielles", "Superficielle"],
+              ["3e degré", "Phlyctènes hémorragiques, anesthésie", "Derme réticulaire (Profonde)"],
+              ["4e degré", "Atteinte toute épaisseur, nécrose jusqu'au muscle et à l'os", "Sous-cutané, muscle, os (Profonde)"]
+            ]
+          }
+        },
+        {
+          "heading": "Prise en charge des gelures (recommandations WMS 2024) & séquelles",
+          "bullets": [
+            "Réchauffement rapide contrôlé : bain d'eau à 37-39 °C au thermomètre pendant ~30 min jusqu'à tissu souple et rouge/violacé (recommandation forte). Sur le terrain : réchauffer seulement si soins > 2 h ET aucun risque de regel.",
+            "Après bain : tamponner sans frotter, pansement volumineux, surélévation. Oxygène uniquement si hypoxie ou altitude > 4 000 m (l'hyperoxémie est vasoconstrictrice).",
+            "Médicaments & soins locaux : ibuprofène 12 mg/kg/j (max 2 400 mg/j) 4-6 sem (ou aspirine, référence en France EMC) ; drainage/ponction des phlyctènes claires mais laisser INTACTES les phlyctènes hémorragiques ; gel d'Aloe vera local toutes les 6 h ; prévention antitétanique, PAS d'antibioprophylaxie systématique.",
+            "Séquelles podologiques : hypersensibilité au froid (53 %), engourdissement (40 %), hypoesthésie tactile (33 %), douleurs neuropathiques, arthrose, ulcères chroniques (risque de dégénérescence maligne). Chaussage et orthèses essentiels sur membres insensibles.",
+            "Prévention : peau sèche, moufles > gants, éviter chaussures serrées et alcool/tabac/bêtabloquants, PAS d'émollient (ne protège pas et pourrait majorer le risque), ne pas marcher sur un pied dégelé."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "3 règles d'or WMS 2024 sur les gelures",
+            "text": "1) Bain à 37-39 °C contrôlé au thermomètre (~30 min), jamais si risque de regel. 2) Phlyctènes claires = drainage possible ; phlyctènes hémorragiques = laisser intactes. 3) Pas d'émollient en prévention et pas d'antibioprophylaxie systématique."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Engelures (0-10 °C, humide) : bénignes, prurit au réchauffement, jamais de nécrose, guérison en 1-3 semaines ; eau tiède sans frotter ; nifédipine si sévère.",
+        "Gelures (< 0 °C) : 57 % aux pieds, 4 degrés (superficielles 1-2 vs profondes 3-4), bain à 37-39 °C ~30 min, ibuprofène/aspirine, phlyctènes hémorragiques intactes.",
+        "Amputation de gelure : attendre la démarcation complète (1-3 mois) sauf sepsis."
+      ]
+    },
+    {
+      "id": "oedemes-mi",
+      "title": "Œdèmes des membres inférieurs : insuffisance veineuse & lymphœdème",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Physiopathologie des œdèmes, signes d'alerte vitaux (TVP, EP, érysipèle, ischémie), insuffisance veineuse (CEAP), lymphœdème (stades ISL, signe de Stemmer), sécurité de la compression et rôle du pédicure-podologue.",
+      "sections": [
+        {
+          "heading": "Définition, mécanismes et signes d'alerte (priorité clinique)",
+          "bullets": [
+            "Œdème = augmentation du volume interstitiel par accumulation de liquide. C'est un SIGNE CLINIQUE, jamais un diagnostic à lui seul.",
+            "4 mécanismes (pouvant se combiner) : hausse de la pression hydrostatique, baisse de la pression oncotique, augmentation de la perméabilité capillaire, obstruction/dysfonction lymphatique.",
+            "Une insuffisance veineuse chronique peut surcharger le système lymphatique → œdème mixte phlébo-lymphatique.",
+            "SIGNES D'ALERTE — Orientation urgente :",
+            "• Œdème unilatéral récent + douleur, chaleur ou rougeur → suspicion de TVP → évaluation médicale urgente le jour même.",
+            "• Dyspnée brutale, douleur thoracique, malaise ou hémoptysie → suspicion d'embolie pulmonaire → urgence immédiate.",
+            "• Jambe rouge, chaude, douloureuse + fièvre → infection (érysipèle/cellulite) → évaluation urgente.",
+            "• Pied froid/pâle/cyanosé, douleur intense, déficit sensitivo-moteur → urgence vasculaire.",
+            "Règle de sécurité : ne JAMAIS masser ni initier une compression non évaluée devant une suspicion de TVP ou une situation aiguë non clarifiée."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Erreur critique à éviter",
+            "text": "Ne jamais attribuer automatiquement un œdème à des varices visibles, et ne jamais masser ou bander un œdème unilatéral aigu douloureux (risque de mobilisation d'un thrombus de TVP → embolie pulmonaire)."
+          }
+        },
+        {
+          "heading": "Lymphœdème : signes, stades ISL et prise en charge",
+          "bullets": [
+            "Définition : capacité de transport lymphatique insuffisante par rapport à la charge interstitielle. Primaire (anomalie constitutionnelle) ou Secondaire (chirurgie/curage ganglionnaire, radiothérapie, cancer, infection, traumatisme).",
+            "Clinique : gonflement persistant progressif, souvent asymétrique, touchant fréquemment le pied et les orteils. Signe de Stemmer (impossibilité de pincer un pli cutané à la base d'un orteil) parfois positif, mais un Stemmer négatif n'exclut PAS le diagnostic.",
+            "Évolution du godet : au début souple et prenant le godet ; chroniquement ferme, fibreux et moins prenant le godet (hyperkératose, papillomatose, infections récidivantes).",
+            "Prise en charge globale : Thérapie Décongestive Complexe (soins de peau, compression, activité physique adaptée, drainage lymphatique manuel selon indication) en 2 phases : réduction du volume puis maintien."
+          ],
+          "table": {
+            "headers": ["Stade ISL", "Description clinique"],
+            "rows": [
+              ["Stade 0", "Transport lymphatique altéré, gonflement absent ou très discret"],
+              ["Stade I", "Accumulation liquidienne précoce, œdème prenant le godet, régressant à l'élévation"],
+              ["Stade II", "L'élévation seule ne suffit plus ; fibrose et remaniements tissulaires progressifs"],
+              ["Stade III", "Éléphantiasis lymphostatique avec modifications cutanées/tissulaires marquées"]
+            ]
+          }
+        },
+        {
+          "heading": "Diagnostics différentiels, sécurité de la compression et rôle du PP",
+          "bullets": [
+            "Repères différentiels : Œdème veineux (déclive, lourdeur, stase) ; Lymphœdème (pied/orteils atteints, peau épaissie) ; Lipœdème (symétrique, douloureux, ecchymoses faciles, PIEDS CLASSIQUEMENT ÉPARGNÉS) ; Œdèmes systémiques (cardiaque, rénal, hépatique, hypoalbuminémie) ; Médicaments (inhibiteurs calciques).",
+            "Sécurité de la compression : ne pas enseigner « classe II ou III pour tous » ; prescription individualisée. TOUJOURS rechercher une artériopathie périphérique (bilan vasculaire / IPS) avant compression soutenue (CI si artériopathie sévère, insuffisance cardiaque décompensée). Si douleur nouvelle, engourdissement ou changement de couleur/température sous compression → retirer et avis médical rapide.",
+            "Rôle du pédicure-podologue : observer/documenter, repérer les signes d'alerte et orienter, prévenir les portes d'entrée (hygiène douce, séchage interdigital, hydratation hors espaces interdigitaux si macération, soin des mycoses/fissures), éduquer (exercices de cheville, chaussage, observance), travailler en réseau pluridisciplinaire."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Œdème = signe clinique (4 mécanismes : hydrostatique, oncotique, perméabilité capillaire, lymphatique).",
+        "Œdème unilatéral aigu douloureux = suspecter TVP (ne pas masser/compresser) ; dyspnée/douleur thoracique = urgence immédiate.",
+        "Lipœdème : pieds classiquement épargnés (contrairement au lymphœdème). Signe de Stemmer négatif n'exclut pas un lymphœdème.",
+        "Avant toute compression significative : évaluer l'état artériel (IPS)."
+      ]
+    },
+    {
+      "id": "varices-oedeme-veineux",
+      "title": "Varices des membres inférieurs et œdème veineux",
+      "teacher": "Julie Coquemont",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Anatomie veineuse des MI, physiopathologie des varices et de l'œdème veineux, classification CEAP complète (C0 à C6), bilan écho-Doppler, traitements et complications.",
+      "sections": [
+        {
+          "heading": "Anatomie, physiopathologie et facteurs de risque",
+          "bullets": [
+            "Réseau veineux profond : assure 90 % du retour veineux (accompagne les artères principales).",
+            "Réseau veineux superficiel : veines saphènes, responsables des varices par incompétence valvulaire.",
+            "Varices = dilatation permanente et tortueuse des veines causée par le cercle vicieux : insuffisance valvulaire → reflux veineux → hyperpression veineuse → dilatation progressive.",
+            "Œdème veineux : hypertension hydrostatique (reflux) → perméabilité capillaire altérée → passage accru et accumulation de liquide dans l'espace extracellulaire.",
+            "4 facteurs de risque principaux : sexe féminin (hormones, grossesse), âge (dégénérescence des valvules), hérédité familiale, station debout / piétinement prolongé."
+          ]
+        },
+        {
+          "heading": "Clinique, classification CEAP et diagnostic",
+          "bullets": [
+            "Symptômes typiques : lourdeur des jambes (surtout en fin de journée), crampes nocturnes, prurit et gonflement.",
+            "Signes cutanés avancés : dermite ocre (hémosidérine), eczéma de stase, hypodermite (lipodermatosclérose), atrophie blanche, ulcères variqueux (souvent péri-malléolaires médiaux).",
+            "Diagnostic : 1) Examen clinique (inspection, palpation, signes cutanés) ; 2) Doppler Duplex veineux = examen de référence pour confirmer l'incompétence valvulaire, visualiser le reflux et planifier le traitement."
+          ],
+          "table": {
+            "headers": ["Classe CEAP", "Signification clinique"],
+            "rows": [
+              ["C0", "Aucun signe visible ou palpable de maladie veineuse"],
+              ["C1", "Télangiectasies ou veines réticulaires"],
+              ["C2", "Varices visibles (≥ 3 mm en position debout)"],
+              ["C3", "Œdème permanent (localisé cheville)"],
+              ["C4", "Altérations cutanées / sous-cutanées (dermite ocre, eczéma de stase, hypodermite)"],
+              ["C5", "Ulcère veineux cicatrisé"],
+              ["C6", "Ulcère veineux actif"]
+            ]
+          }
+        },
+        {
+          "heading": "Complications, traitements et rôle du podologue",
+          "bullets": [
+            "Complications : ulcère variqueux (plaie chronique, douloureuse, difficile à cicatriser, récidivante, fréquente, invalidante), thrombophlébites superficielles, hémorragies brutales.",
+            "Mesures conservatrices : élévation des membres inférieurs, marche active, renforcement de la pompe musculaire du mollet.",
+            "Compression veineuse : bas de contention (classes II-III selon indication/bilan) pour soulagement symptomatique efficace.",
+            "Traitements invasifs : sclérothérapie, ablation laser / radiofréquence, chirurgie selon gravité (une étude 2024 montre que traiter les varices réduit l'œdème local ET généralisé).",
+            "Rôle du pédicure-podologue en première ligne : dépistage précoce des œdèmes et anomalies cutanées, éducation (élévation, marche, port optimal des bas), coordination médecin/phlébologue pour Doppler si complications."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Réseau profond = 90 % du retour veineux ; réseau superficiel (saphènes) = siège des varices.",
+        "Classification CEAP : C1 télangiectasies, C2 varices ≥ 3 mm, C3 œdème, C4 signes cutanés, C5 ulcère cicatrisé, C6 ulcère actif.",
+        "Examen de référence = Écho-Doppler Duplex veineux.",
+        "Complications : ulcère variqueux, thrombophlébite superficielle, hémorragie brutale."
+      ]
+    },
+    {
+      "id": "topiques",
+      "title": "Les topiques en pédicurie",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 10,
+      "priority": "medium",
+      "summary": "Définition d'un topique (principe actif + excipient), niveaux de pénétration cutanée, formes galéniques adaptées à l'épaisseur de la peau plantaire et modalités d'application.",
+      "sections": [
+        {
+          "heading": "Principe thérapeutique et intérêt",
+          "bullets": [
+            "Topique = Principe Actif (PA = médicament) + Excipient (mélange complexe assurant le transport et la galénique).",
+            "Intérêt : administration locale directe sur les lésions cutanées.",
+            "Action très locale sur les couches superficielles : émollients, kératolytiques.",
+            "Molécules pénétrant plus en profondeur dans le derme (ex. dermocorticoïdes) : vigilance particulière requise."
+          ]
+        },
+        {
+          "heading": "Formes galéniques et spécificité de la peau du pied",
+          "bullets": [
+            "Un produit est toujours formulé pour une zone précise du corps en fonction de l'épaisseur cutanée :",
+            "• Baume pour pied : adapté à une épaisseur de peau d'environ 5 mm.",
+            "• Crème pour corps : adaptée à une épaisseur de peau d'environ 0,6 mm.",
+            "Des préparations magistrales peuvent être réalisées dans un cadre bien précis."
+          ],
+          "table": {
+            "headers": ["Forme galénique", "Caractéristiques", "Indications / Application"],
+            "rows": [
+              ["Formes liquides (lotions)", "Fluides, pénétration rapide", "Zones pileuses, lésions suintantes ou étendues"],
+              ["Crèmes", "Moins grasses, émulsion huile dans eau, non lavables à l'eau", "Plus facilement absorbées par la peau"],
+              ["Pommades", "Corps gras ++", "Lésions squameuses, sèches ou kératosiques"],
+              ["Onguents", "Très gras / occlusifs", "Application en couche épaisse, possible sous pansement"]
+            ]
+          },
+          "callout": {
+            "type": "clinical",
+            "title": "Pourquoi un baume spécifique pour les pieds ?",
+            "text": "La peau plantaire mesure environ 5 mm d'épaisseur contre 0,6 mm sur le reste du corps : une crème corps classique est insuffisamment formulée pour hydrater ou traiter efficacement les hyperkératoses plantaires."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Topique = Principe Actif + Excipient.",
+        "Peau du pied (~5 mm) vs peau du corps (~0,6 mm) : choisir une galénique dédiée (baume pied).",
+        "Pommades = corps gras ++ (lésions sèches, squameuses, kératosiques) ; crèmes = mieux absorbées ; onguent = couche épaisse possible sous pansement."
+      ]
+    }
+  ],
+  "oralTopics": [
+    {
+      "id": "oral-engelures-gelures",
+      "title": "Engelures et gelures",
+      "category": "Pathologies liées au froid",
+      "prompt": "Vous tirez au sort le sujet « Engelures et gelures ». Présentez ces deux pathologies en suivant le plan type de l'épreuve orale (5 min de préparation, 15 min d'épreuve).",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Distinguer les températures : engelures (0 à 10 °C, humide, non gelantes) vs gelures (< 0 °C, cristaux de glace).",
+        "Citer la physiopathologie des deux (vasoconstriction/hypoxie vs gel tissulaire/choc osmotique/anoxie).",
+        "Donner les signes cliniques et la classification des gelures (1er au 4e degré + superficielle/profonde + Cauchy).",
+        "Citer les diagnostics différentiels des engelures (Lupus, Buerger, embolie de cholestérol, pied d'immersion).",
+        "Détailler le traitement actuel des gelures (bain 37-39 °C 30 min, ibuprofène/aspirine, phlyctènes claires vs hémorragiques, pas d'antibioprophylaxie systématique).",
+        "Mentionner les séquelles podologiques (hypersensibilité au froid 53 %, engourdissement 40 %, hypoesthésie 33 %) et la prévention (pas d'émollient)."
+      ],
+      "modelAnswer": [
+        "Introduction : Deux acrosyndromes induits par le froid mais de gravité très différente : l'engelure (froid modéré 0-10 °C, humide, bénigne) et la gelure (froid < 0 °C, lésion gelante pouvant conduire à l'amputation).",
+        "Étiologie / FdR : Engelures (1,5 % pop., femmes minces, enfants/ados, mauvais chaussage, humidité, vasoconstricteurs). Gelures (skieurs/randonneurs, 57 % aux pieds, vent, hypoxie d'altitude, chaussures serrées, alcool/tabac).",
+        "Physiopathologie : Engelure = vasoconstriction prolongée → hypoxie cutanée → œdème. Gelure = hyperviscosité + vasoconstriction (anoxie) + formation de cristaux de glace intra/extracellulaires (choc osmotique et mort cellulaire).",
+        "Clinique : Engelures = plaques érythémato-violacées aux orteils, prurit intense au réchauffement, jamais de nécrose. Gelures = 4 degrés (1er érythème/plaque blanche, 2e phlyctènes claires, 3e phlyctènes hémorragiques/profond, 4e nécrose muscle/os).",
+        "Diagnostic : Clinique selon le contexte ; pour les gelures, pronostic impossible tôt (attendre J3-J4, scintigraphie Tc-99m ou angio-IRM à 4-24h, classification de Cauchy). DD engelures : Lupus, Buerger, embolie de cholestérol, pied d'immersion.",
+        "PEC : Engelures = eau tiède sans frotter, chaussage, oxyde de zinc/Akilenjur, nifédipine si sévère. Gelures (WMS 2024) = bain 37-39 °C ~30 min (seulement si pas de risque de regel), tamponner, pansement volumineux, ibuprofène ou aspirine, drainer phlyctènes claires mais laisser intactes les hémorragiques, prévention antitétanique, amputation différée 1-3 mois sauf sepsis.",
+        "Pronostic & Prévention : Engelures = guérison en 1-3 semaines sans cicatrice mais récidives. Gelures = séquelles fréquentes (hypersensibilité 53 %, hypoesthésie 33 % → chaussage/orthèses). Prévention : peau sèche, vêtements amples, moufles, pas d'émollient avant exposition au froid."
+      ],
+      "traps": [
+        "Confondre les températures seuils (0-10 °C pour engelures vs < 0 °C pour gelures).",
+        "Proposer de frotter ou d'utiliser de l'eau chaude (> 39 °C) ou un radiateur.",
+        "Percer des phlyctènes hémorragiques de gelure (à laisser intactes) ou conseiller un émollient avant le froid."
+      ]
+    },
+    {
+      "id": "oral-raynaud",
+      "title": "Le phénomène de Raynaud",
+      "category": "Pathologies vasculaires",
+      "prompt": "Vous tirez au sort « Le phénomène de Raynaud ». Présentez cette pathologie en insistant sur la distinction entre forme primaire et forme secondaire et sur la conduite du pédicure-podologue.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir l'acrosyndrome vasculaire paroxystique (vasospasme artériel digital transitoire).",
+        "Décrire les 3 phases chromatiques (syncopale blanche, asphyxique bleue inconstante, hyperémique rouge).",
+        "Citer les 3 questions de dépistage clinique.",
+        "Opposer Raynaud primaire (75-80 %, jeune femme 15-30 ans, symétrique, bénin) et secondaire (asymétrique, ulcérations/nécrose, causes pro/médicaments/toxiques).",
+        "Identifier les signaux d'alerte (> 40 ans, homme → écho-Doppler artériel).",
+        "Présenter la prise en charge (éducation thérapeutique en 1re intention + inhibiteurs calciques)."
+      ],
+      "modelAnswer": [
+        "Introduction : Acrosyndrome vasculaire paroxystique fréquent (8-10 % femmes, 3-5 % hommes) correspondant à un arrêt brutal et transitoire de la circulation artérielle digitale.",
+        "Étiologie / FdR : Primaire (75-80 %, 15-30 ans, jeunes femmes, familial). Secondaire : engins vibrants/percutants, médicaments (bêtabloquants, antimigraineux), toxiques (tabac, cannabis, cocaïne), maladies vasculaires/auto-immunes.",
+        "Physiopathologie : Hypersensibilité des récepteurs et perturbation endothéliale des médiateurs vasoactifs → contraction excessive des artères digitales (flux capillaire légèrement réduit si primaire, presque aboli si secondaire).",
+        "Clinique : Changement triphasique : 1) Phase blanche syncopale (ischémie, douleur, doigts morts) ; 2) Phase bleue asphyxique (cyanose, inconstante) ; 3) Phase rouge hyperémique (reperfusion).",
+        "Diagnostic : Interrogatoire (3 questions : sensibilité au froid ? changement de couleur ? blanc/bleu ?). Alerte si homme ou > 40 ans → écho-Doppler artériel.",
+        "PEC & Prévention : Éducation thérapeutique = traitement principal (éviter froids soudains, protéger extrémités et corps entier, arrêter tabac et caféine) ± inhibiteurs calciques (vasodilatateurs).",
+        "Pronostic : Excellent et rémission possible (64 %) dans le primaire ; risque d'ulcérations, nécrose, gangrène, ostéomyélite et auto-amputation dans le secondaire."
+      ],
+      "traps": [
+        "Oublier que la phase bleue (cyanose) est inconstante.",
+        "Ne pas mentionner les signaux d'alerte (homme, > 40 ans, asymétrie, ulcérations) imposant un écho-Doppler."
+      ]
+    },
+    {
+      "id": "oral-dyshidrose",
+      "title": "Dyshidrose palmo-plantaire",
+      "category": "Dermatologie",
+      "prompt": "Vous tirez au sort « Dyshidrose palmo-plantaire ». Exposez la clinique, les diagnostics différentiels et la prise en charge en pédicurie.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir comme une dermatose spongiotique (forme topographique d'eczéma) chronique et récurrente.",
+        "Citer les facteurs locaux (allergènes de contact, Trichophyton rubrum) et généraux (atopie, stress, hyperhidrose, tabac, hormones).",
+        "Décrire l'aspect clinique typique (vésicules enchâssées ≤ 1 mm, liquide jaune citron, grains de sagou/tapioca, prurit intense).",
+        "Préciser l'évolution en 2-3 semaines (dessèchement, desquamation en collerette sans rupture) et les poussées saisonnières.",
+        "Citer les 3 diagnostics différentiels (psoriasis pustuleux de Barber, Fiessinger-Leroy-Reiter, syndrome SAPHO).",
+        "Détailler le traitement préventif et de crise (hygiène pH alcalin, antitranspirants, dermocorticoïdes, éosine/Bétadine, tea tree, PUVA si grave)."
+      ],
+      "modelAnswer": [
+        "Introduction : Dermatose spongiotique chronique et récurrente, souvent bilatérale, touchant paumes, plantes et faces latérales des doigts/orteils (forme topographique d'eczéma).",
+        "Étiologie / FdR : Multifactorielle (10-50 ans) : allergènes de contact (professionnels), intertrigo dermatophytique (Trichophyton rubrum), atopie, hyperhidrose (aggravante mais non causale), stress, tabac, hormones, chaleur/sport.",
+        "Physiopathologie : Spongiose intra-épidermique (œdème intercellulaire) formant des vésicules profondes en zones palmo-plantaires.",
+        "Clinique : Petites vésicules enchâssées ≤ 1 mm à liquide jaune citron (grains de sagou / tapioca), parfois bulles confluentes, prurit intense préalable. Évolution en 2-3 semaines vers dessèchement et desquamation en collerette sans rupture spontanée ; poussées saisonnières (printemps/automne).",
+        "Diagnostic & DD : Clinique. DD : psoriasis pustuleux palmo-plantaire de Barber, pustules kératogènes de Fiessinger-Leroy-Reiter, syndrome SAPHO (Synovite, Acné, Pustulose, Hyperostose, Ostéite).",
+        "PEC & Prévention : Identifier/supprimer l'allergène, traiter toute mycose associée. Hygiène au savon pH alcalin (Béta Scrub) + hydratation. En crise : antitranspirant (Sudine, Quenoa), dermocorticoïdes, éosine aqueuse/Bétadine, HE tea tree, PUVA-thérapie dans les formes graves."
+      ],
+      "traps": [
+        "Dire que l'hyperhidrose est la cause directe (elle est un facteur aggravant, pas la cause).",
+        "Oublier de développer l'acronyme SAPHO si le jury pose la question."
+      ]
+    },
+    {
+      "id": "oral-phlyctenes",
+      "title": "Les phlyctènes",
+      "category": "Pathologies cutanées mécaniques",
+      "prompt": "Vous tirez au sort « Les phlyctènes ». Décrivez leur physiopathologie, la conduite curative selon le stade et la prévention spécifique chez le sportif et le patient à risque.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir la phlyctène (soulèvement bulleux épidermique à liquide séreux ou hémorragique).",
+        "Citer les étiologies (frottement, brûlure thermique/froid, infection staphylo/strepto, chimique, allergie médicamenteuse).",
+        "Décrire les 3 cas curatifs : fermée sans risque, à risque de rupture, ouverte.",
+        "Rappeler la contre-indication absolue de la ponction chez le diabétique et l'artéritique.",
+        "Détailler le protocole sportif avant course (J-21 soin de pédicurie, tannage Tano/citron + Nok, arrêt tannage quelques jours avant, pas de pansement préventif)."
+      ],
+      "modelAnswer": [
+        "Introduction : Soulèvement bulleux de l'épiderme formant une cavité remplie de liquide séreux clair (ou hémorragique), très fréquent chez le sportif.",
+        "Étiologie / Physiopathologie : Frottements répétés (chaussures/coutures), brûlure/gel, infection (staphylocoque/streptocoque), produits corrosifs, allergie médicamenteuse. Frottement → rougeur → décollement entre couche cornée et corps muqueux de Malpighi → bulle séreuse.",
+        "Clinique & Diagnostic : Inspection d'une bulle tendue douloureuse à la pression ; rechercher des signes de surinfection (pus, rougeur étendue, fièvre).",
+        "Traitement curatif : 1) Fermée sans risque de rupture → pansement hydrocolloïde (Compeed), auto-guérison en ~5 jours ; 2) À risque de rupture → ponction stérile + antiseptique asséchant + pansement protecteur/hydrocolloïde (SAUF diabétique et artéritique) ; 3) Ouverte → soin de plaie (antiseptique + pansement cicatrisant ou asséchant).",
+        "Pronostic & Prévention : Guérison en 3-7 jours (risque d'infection ou de durillon si frottement persistant). Sportif : pas de pansement préventif ; soin de pédicurie 3 semaines avant, tannage (acide citrique/Tano) + crème Nok jusqu'à quelques jours avant la course, puis hydratation seule. Diabétique : surveillance quotidienne et consultation rapide."
+      ],
+      "traps": [
+        "Conseiller des pansements préventifs avant un trail (expressément déconseillé dans le cours).",
+        "Percer une phlyctène chez un patient diabétique ou artéritique."
+      ]
+    },
+    {
+      "id": "oral-hematome",
+      "title": "Hématome sous-unguéal",
+      "category": "Pathologies unguéales",
+      "prompt": "Vous tirez au sort « Hématome sous-unguéal ». Quelle est votre démarche diagnostique et votre prise en charge podologique selon le délai de consultation ?",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir l'épanchement sanguin entre tablette et lit unguéal (évolution bleu/brun → noir).",
+        "Citer les causes (choc direct, microtraumatismes : descente, chaussures inadaptées, laçage).",
+        "Insister sur le diagnostic différentiel vital : mélanome sous-unguéal.",
+        "Distinguer petit hématome (abstention + correction cause) vs hématome > 20 %.",
+        "Opposer PEC < 48 h (Hexomédine transcutanée + perçage de 2 trous + pansement compressif 3-5 j + radio ?) et > 48 h (sang coagulé, conserver la tablette comme guide, surveiller infection, onychoplastie)."
+      ],
+      "modelAnswer": [
+        "Introduction : Accumulation de sang entre la tablette et le lit unguéal richement vascularisé, suite à un choc direct ou des microtraumatismes répétés.",
+        "Clinique : Petit hématome indolore vs hématome > 20 % très douloureux et pulsatile (hyperpression), coloration rouge foncé/bleu-brun puis noire, risque de décollement/chute de l'ongle et d'infection.",
+        "Diagnostic & DD : Interrogatoire (choc, sport, chaussage). DD capital : MÉLANOME SOUS-UNGUÉAL (orientation urgente si doute), naevus, onychomycose pigmentée, paronychie.",
+        "PEC : Petit hématome = pas de traitement symptomatique, élimination spontanée, corriger chaussage et laçage (monter jusqu'aux derniers œillets). Hématome > 20 % < 48 h = désinfection/trempage Hexomédine transcutanée, perçage de 2 petits trous (soulagement immédiat), pansement compressif + antiseptique 3-5 jours, discuter radiographie si suspicion de fracture. Hématome > 48 h = sang coagulé (ne pas percer), garder l'ongle le plus longtemps possible comme guide de repousse (attention infection si trop décollé), puis découpe/désinfection/onychoplastie.",
+        "Prévention : Chaussage adapté (longueur/largeur), laçage bloquant le talon, coupe d'ongle droite non trop courte, bilan statique/orthèses."
+      ],
+      "traps": [
+        "Tenter de percer un hématome de plus de 48 heures (sang déjà coagulé).",
+        "Oublier le diagnostic différentiel du mélanome sous-unguéal et la recherche d'une fracture de phalange."
+      ]
+    },
+    {
+      "id": "oral-tumeurs-melanome",
+      "title": "Tumeurs cutanées et unguéales (bénignes & malignes)",
+      "category": "Onco-dermatologie",
+      "prompt": "Vous tirez au sort « Tumeurs cutanées et unguéales ». Exposez les critères de suspicion d'une tumeur maligne, les principales tumeurs du pied et la conduite à tenir en pédicurie.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Opposer tumeur bénigne et tumeur maligne (limites, croissance, récidive, métastases).",
+        "Citer les principales tumeurs bénignes (botryomycome, pseudokyste mucoïde = ne pas toucher, chéloïde, porome eccrine, naevus).",
+        "Détailler le mélanome : règle ABCDE, vilain petit canard, 2 phases (horizontale/verticale), formes (SSM, acral, nodulaire, achromique), pronostic anapath (Breslow, Clark).",
+        "Opposer carcinome basocellulaire (couche basale, perlé, rare MI) et carcinome épidermoïde (couche épineuse, bourgeonnant, plus fréquent MI) + Maladie de Bowen.",
+        "Citer les signes d'alerte unguéaux (onychopathie monodactylique, mélanonychie > 4 mm, signe de Hutchinson) et la règle d'orientation pour biopsie."
+      ],
+      "modelAnswer": [
+        "Introduction : Prolifération cellulaire excessive bénigne ou maligne ; le diagnostic de certitude est toujours anatomopathologique (aidé de la clinique, dermatoscopie et IRM pour l'extension).",
+        "Tumeurs bénignes fréquentes : Botryomycome (vasculaire rouge saignant, TTT Vercid/nitrate d'argent/curetage), Pseudokyste mucoïde (translucide P2-P3, NE PAS TOUCHER en pédicurie : risque infectieux ++), Chéloïde, Histiocytofibrome, Porome eccrine (70 % plantaire/péritalonnière, chirurgie car risque malin), Naevus (transformation exceptionnelle < 1/100 000).",
+        "Mélanome : Mélanocytes, 2 phases (horizontale intra-épidermique puis verticale invasive → métastases). Règle ABCDE + saignement spontané + vilain petit canard. Formes : SSM, acral (40-50 % peaux noires), nodulaire, achromique. Exérèse complète + anapath (indice de Breslow = principal facteur pronostique, niveau de Clark).",
+        "Cancers épithéliaux : Basocellulaire (couche basale, perlé, exceptionnel aux MI, lent) vs Épidermoïde (couche épineuse, bourgeonnant/croûteux, plus fréquent aux MI, agressif). Maladie de Bowen = cancer in situ > 60 ans (risque transformation 3-5 %).",
+        "Appareil unguéal : Toute onychopathie monodactylique fait évoquer une tumeur. Bénignes : exostose sous-unguéale, tumeur glomique, Koenen, onychomatricome. Malignes : mélanome unguéal (mélanonychie > 4 mm, polychrome, signe de Hutchinson), Bowen, épidermoïde.",
+        "Conduite du PP : Devant toute lésion traînante, verruqueuse, monodactylique ou suspecte, ne pas banaliser → adresser au dermatologue pour biopsie/exérèse."
+      ],
+      "traps": [
+        "Dire qu'un traumatisme sur un naevus provoque un mélanome (faux : un traumatisme n'induit pas de transformation maligne).",
+        "Toucher à un pseudokyste mucoïde en soin de pédicurie."
+      ]
+    },
+    {
+      "id": "oral-oedemes-varices",
+      "title": "Varices, œdème de stase et lymphœdème",
+      "category": "Pathologies veino-lymphatiques",
+      "prompt": "Vous tirez au sort « Varices, œdème de stase et lymphœdème ». Présentez la physiopathologie, les classifications (CEAP et ISL), les signes d'alerte et le rôle du pédicure-podologue.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Rappeler que l'œdème est un signe clinique (4 mécanismes) et que réseau profond = 90 % du retour veineux.",
+        "Exposer les signes d'alerte urgents (TVP, EP, érysipèle, ischémie) et l'interdiction de masser/compresser avant bilan.",
+        "Citer la classification CEAP (C0 à C6) et l'examen de référence (écho-Doppler veineux).",
+        "Décrire le lymphœdème (primaire/secondaire, signe de Stemmer non absolu, stades ISL 0 à III, thérapie décongestive complexe) et le lipœdème (pieds épargnés).",
+        "Rappeler la sécurité de la compression (bilan artériel/IPS préalable, pas de classe II-III systématique pour tous).",
+        "Détailler le rôle du PP (prévention portes d'entrée, éducation, chaussage, orientation)."
+      ],
+      "modelAnswer": [
+        "Introduction : L'œdème est une accumulation de liquide interstitiel (signe clinique, non un diagnostic). Insuffisance veineuse et lymphœdème peuvent coexister (œdème phlébo-lymphatique).",
+        "Physiopathologie : Varices (réseau superficiel/saphènes) par incompétence valvulaire → reflux → hyperpression hydrostatique → perméabilité capillaire accrue → œdème veineux. Lymphœdème = insuffisance de transport lymphatique (primaire ou secondaire à curage/radiothérapie/cancer).",
+        "Clinique & Classifications : Veineux = lourdeur fin de journée, crampes nocturnes, CEAP (C1 télangiectasies, C2 varices ≥ 3 mm, C3 œdème, C4 signes cutanés/dermite ocre, C5 ulcère cicatrisé, C6 actif). Lymphœdème = pied/orteils atteints, signe de Stemmer parfois positif, stades ISL 0 à III (I régresse à l'élévation, II fibrose, III éléphantiasis). DD : lipœdème (pieds épargnés), causes cardiaques/rénales/hépatiques/médicaments (inhibiteurs calciques).",
+        "Signes d'alerte : Œdème unilatéral aigu douloureux/chaud = TVP (urgence jour même, ne pas masser/compresser) ; dyspnée/douleur thoracique = EP (urgence immédiate) ; fièvre + placard rouge = érysipèle.",
+        "PEC & Rôle du PP : Écho-Doppler veineux de référence. Compression individualisée après bilan artériel (IPS). Traitements invasifs veineux (sclérothérapie, laser/RF, chirurgie) et thérapie décongestive complexe pour le lymphœdème. PP : prévention des portes d'entrée (hygiène, séchage interdigital, soin des mycoses/fissures), éducation (marche, pompe du mollet, chaussage) et orientation."
+      ],
+      "traps": [
+        "Affirmer qu'un signe de Stemmer négatif élimine un lymphœdème.",
+        "Prescrire ou poser une compression forte sans vérifier l'état artériel (IPS) ou en cas de suspicion de TVP."
+      ]
+    },
+    {
+      "id": "oral-turbine",
+      "title": "Utilisation, sécurité et entretien de la turbine",
+      "category": "Instrumentation & Techniques",
+      "prompt": "Présentez l'utilisation de la turbine en pédicurie-podologie : fonctionnement, choix des fraises, sécurité, erreurs fréquentes et entretien.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir la turbine (air comprimé, 300 000 à 450 000 tr/min, spray air/eau) et comparer au micromoteur et contre-angle.",
+        "Citer les indications (cors profonds, hyperkératoses, ongles épais/mycoses/incarnés, orthonyxies, orthoplasties) et les limites (peau fragile, inflammatoire, infectée, plaie).",
+        "Distinguer les matériaux (diamantée, carbure de tungstène, céramique) et formes (boule, flamme, cylindre).",
+        "Citer les règles d'ergonomie et de sécurité (EPI, aspiration, spray, ne jamais rester immobile).",
+        "Énumérer les 4 erreurs fréquentes et les 4 étapes d'entretien des fraises."
+      ],
+      "modelAnswer": [
+        "Définition & Anatomie : Pièce à main rotative à air comprimé atteignant 300 000 à 450 000 tr/min (vs micromoteur 0-35 000 tr/min et contre-angle ~100 000 tr/min). Comprend tête avec rotor, roulements, serrage fraise, arrivée d'air et spray air/eau.",
+        "Indications & Limites : Indiquée pour cors profonds, hyperkératoses localisées, travail de l'ongle (mycoses, ongles épais/incarnés), orthonyxies et orthoplasties. Contre-indiquée sur peau très fragile, inflammatoire, lésion infectée ou plaie.",
+        "Fraises : Diamantée (abrasion/finition), carbure de tungstène (coupe efficace, cors/kératoses épaisses), céramique (plutôt micromoteur). Formes : boule (sillons/cors), flamme (ongles), cylindre (réduction).",
+        "Ergonomie & Sécurité : Prise en stylo, appui digital stable, avant-bras soutenu, regard perpendiculaire. Toujours : lunettes, masque, aspiration, spray, désinfection, stérilisation. Jamais : sans visibilité, fraise usée, pression excessive, immobilité.",
+        "Erreurs & Entretien : Pression excessive → brûlure ; vitesse trop faible → accrochage ; vitesse trop élevée → échauffement ; mauvaise fraise → inefficacité. Entretien fraises : nettoyage → désinfection → séchage → stérilisation."
+      ],
+      "traps": [
+        "Confondre les vitesses de rotation (micromoteur 35 000 vs turbine 300 000-450 000 tr/min).",
+        "Oublier le refroidissement par spray ou les 4 étapes de retraitement des fraises."
+      ]
+    },
+    {
+      "id": "oral-topiques-antiseptiques",
+      "title": "Topiques, antiseptiques et AINS en pédicurie",
+      "category": "Pharmacologie podologique",
+      "prompt": "Exposez les principes d'utilisation des topiques, des antiseptiques et des AINS en pratique de pédicurie-podologie.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir un topique (principe actif + excipient) et distinguer les formes galéniques (lotion, crème, pommade, onguent).",
+        "Expliquer la différence d'épaisseur cutanée (pied 5 mm vs corps 0,6 mm).",
+        "Classer les antiseptiques (majeurs, intermédiaires, mineurs), citer les 5 temps d'antisepsie et l'interdiction d'association.",
+        "Donner les contre-indications clés (chlorhexidine/savons, iode/grossesse 2e-3e T et nouveau-né, alcool/plaies) et délais de conservation.",
+        "Préciser le rôle du PP vis-à-vis des AINS (ne prescrit pas, connaît les CI : peau lésée, diabétique, photosensibilisation kétoprofène)."
+      ],
+      "modelAnswer": [
+        "Topiques : PA + excipient. Action superficielle (émollients, kératolytiques) ou profonde (dermocorticoïdes → vigilance). Galénique adaptée à la zone : baume pied pour peau de 5 mm (vs crème corps 0,6 mm). Pommades = corps gras ++ pour lésions sèches/squameuses/kératosiques ; crèmes = absorption rapide ; onguents = couche épaisse sous pansement.",
+        "Antiseptiques : Élimination/inactivation momentanée des micro-organismes sur tissus vivants. Majeurs (chlorhexidine, dérivés iodés/chlorés, alcools), intermédiaires (ammoniums quaternaires), mineurs (hexamidine, acide borique). Protocole 5 temps : nettoyage → rinçage → séchage → application → laisser sécher. Ne jamais associer deux antiseptiques ; noter la date d'ouverture.",
+        "Précautions antiseptiques : Chlorhexidine incompatible avec savons/anioniques (validité 4 sem à 2 %) ; Bétadine CI au 2e-3e T de grossesse et < 1 mois (15 j sans bouchon réducteur / 6 mois avec) ; Hexomédine transcutanée 15 j (5 j en bains) ; Dakin 1 mois.",
+        "AINS : Action antalgique, anti-inflammatoire, antipyrétique. Le PP ne les prescrit pas mais adapte ses soins : jamais de gel AINS sur peau lésée/plaie (retard cicatrisation, vigilance diabétique), risque de photosensibilisation avec le kétoprofène gel ; CI générales (allergie, ulcère gastrique, IR/IC sévère, 3e T grossesse, asthme aux AINS)."
+      ],
+      "traps": [
+        "Dire que le pédicure-podologue peut prescrire des AINS.",
+        "Oublier l'incompatibilité entre chlorhexidine et savons ou la photosensibilisation au kétoprofène gel."
+      ]
+    },
+    {
+      "id": "oral-mpp",
+      "title": "Mal Perforant Plantaire (MPP)",
+      "category": "Pied diabétique",
+      "prompt": "Vous tirez au sort « Mal perforant plantaire ». Présentez la physiopathologie, le bilan indispensable, la prise en charge et la prévention podologique.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir le MPP (ulcération plantaire indolore neuropathique chez le diabétique, 1re cause d'amputation non traumatique).",
+        "Expliquer les 3 composantes de la neuropathie (sensitive, motrice, végétative) et la cascade mécanique.",
+        "Citer les signes cliniques (plaie indolore profonde avec halo hyperkératosique).",
+        "Détailler le bilan (monofilament/diapason, pouls + TcPO2 < 30 mmHg = ischémie, radio ostéite, biologie).",
+        "Insister sur la priorité thérapeutique : DÉCHARGE STRICTE + prise en charge multidisciplinaire.",
+        "Exposer la prévention (dépistage annuel, éducation, ne jamais marcher pieds nus, suivi podologique 1x à 5-8x/an selon risque)."
+      ],
+      "modelAnswer": [
+        "Introduction : Ulcération indolore de la plante du pied chez le diabétique, complication grave et principale cause d'amputation non traumatique.",
+        "Étiologie / Physiopathologie : Neuropathie diabétique ± artériopathie. Neuropathie sensitive (perte de sensibilité protectrice) + motrice (déformations : griffes, pied creux → hyperpressions) + végétative (xérose, fissures) → hyperkératose → ischémie locale → ulcération profonde indolore → infection/ostéite/gangrène.",
+        "Clinique & Bilan : Plaie plantaire profonde, indolore, cerclée d'un halo hyperkératosique. Bilan des 2 pieds obligatoire : neuropathie (monofilament, diapason), vasculaire (pouls, pression d'orteil, TcPO2 < 30 mmHg = ischémie → revascularisation urgente), biologie (NFS, CRP, HbA1c), radio (ostéite), prélèvement si infection.",
+        "PEC : En 1re intention : supprimer le conflit et DÉCHARGE STRICTE (repos, plâtre, botte amovible, CHUT/CHUP), soins locaux (détersion douce, pansements adaptés), équilibre glycémique, antibiothérapie/revascularisation si besoin, équipe pluridisciplinaire.",
+        "Prévention : Bilan annuel systématique, inspection quotidienne, hydratation, ne jamais marcher pieds nus, chaussures adaptées, suivi podologique (1x/an risque faible à 5-8x/an risque élevé), orthèses."
+      ],
+      "traps": [
+        "Oublier la mise en décharge stricte comme traitement de première intention.",
+        "Négliger le bilan vasculaire (TcPO2 < 30 mmHg) qui conditionne la cicatrisation."
+      ]
+    },
+    {
+      "id": "oral-erysipele-phlebite",
+      "title": "Érysipèle et Phlébite (TVP)",
+      "category": "Urgences des membres inférieurs",
+      "prompt": "Exposez les éléments clés de l'érysipèle et de la thrombose veineuse profonde (TVP) : comment les reconnaître, les différencier et réagir au cabinet ?",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Définir l'érysipèle (dermo-hypodermite bactérienne aiguë non nécrosante à Streptococcus pyogenes).",
+        "Décrire la clinique de l'érysipèle (grosse jambe rouge aiguë fébrile 39-40 °C, placard bien circonscrit, porte d'entrée 50-70 %).",
+        "Citer le traitement de l'érysipèle (amoxicilline 14 j, pas de compression en phase aiguë, repos/surélévation, soin porte d'entrée).",
+        "Définir la TVP (caillot veine profonde, risque d'embolie pulmonaire) et ses facteurs (triade : stase, atteinte pariétale, hypercoagulabilité).",
+        "Décrire la clinique TVP (douleur mollet, Homans, œdème unilatéral, perte du ballottement) et EP (dyspnée, douleur thoracique).",
+        "Citer le diagnostic TVP (score de Wells, D-dimères, écho-Doppler veineux) et le traitement (anticoagulation 3-6 mois + contention)."
+      ],
+      "modelAnswer": [
+        "Érysipèle : Dermo-hypodermite bactérienne aiguë non nécrosante due à Streptococcus pyogenes (adulte > 40 ans, MI +++). Porte d'entrée (intertrigo, plaie, ulcère) dans 50-70 % des cas. Tableau : début brutal, fièvre 39-40 °C, frissons, « grosse jambe rouge aiguë fébrile », placard chaud/douloureux bien circonscrit. Diagnostic clinique (écarter fasciite nécrosante). TTT : amoxicilline (ou pristinamycine si allergie) 2 semaines, repos, jambe surélevée, PAS de compression en phase aiguë, contour au marqueur, traitement de la porte d'entrée.",
+        "Phlébite (TVP) : Thrombus dans une veine profonde (risque vital d'embolie pulmonaire). Facteurs : stase (immobilisation, plâtre, chirurgie), lésion pariétale, hypercoagulabilité (cancer, thrombophilie, grossesse, pilule œstroprogestative). Clinique : douleur du mollet, signe de Homans, œdème unilatéral chaud/rouge, perte du ballottement. Diagnostic : score de Wells, D-dimères (excluent si faible proba), écho-Doppler veineux de référence. TTT : anticoagulation (HBPM puis AVK/AOD 3-6 mois), contention élastique, mobilisation précoce.",
+        "Conduite du PP : Urgence médicale dans les deux cas ; ne jamais masser ni poser de contention non prescrite ; rôle majeur en prévention (traitement des intertrigos/plaies pour l'érysipèle)."
+      ],
+      "traps": [
+        "Prescrire/poser une contention en phase aiguë d'érysipèle ou devant une TVP non diagnostiquée.",
+        "Oublier la porte d'entrée cutanée (intertrigo inter-orteils) dans l'érysipèle."
+      ]
+    },
+    {
+      "id": "oral-onychomycoses-hyperkeratoses",
+      "title": "Onychomycoses et Hyperkératoses",
+      "category": "Motifs fréquents en pédicurie",
+      "prompt": "Présentez la démarche clinique et la prise en charge en pédicurie face à une onychomycose et face aux différentes hyperkératoses.",
+      "prepTimeMin": 5,
+      "checklist": [
+        "Citer les 3 agents des onychomycoses (dermatophytes, levures/Candida, moisissures) et les 5 formes cliniques.",
+        "Préciser le traitement antifongique (vernis 9-12 mois pieds : ciclopirox 1x/j, amorolfine 1x/sem ; oral si matrice/>1 ongle) et la résistance des moisissures à la terbinafine.",
+        "Distinguer cor (nucléus, surface réduite), durillon (plantaire sous têtes métatarsiennes, trouble statique) et callosité (large, talon, rhagades).",
+        "Décrire le traitement pédicural des hyperkératoses (bistouri lames 10/15/20/21, gouge/turbine, éviter kératolytiques) et orthétique.",
+        "Rappeler les mesures de prévention (hygiène, séchage, alternance chaussures, décontamination)."
+      ],
+      "modelAnswer": [
+        "Onychomycoses : 50 % des consultations unguéales. 3 agents : dermatophytes (les plus fréquents, souvent intertrigo), Candida (mains + périonyxis), moisissures (hallux isolé post-choc, ne répondent pas à la terbinafine). 5 formes : disto-latérale (la plus fréquente), proximale (immunodéprimé → sérologie VIH), superficielle (plages blanches crayeuses), endonyx, dystrophique totale. PEC : débridement pédicural + vernis antifongique 9-12 mois aux pieds (ciclopirox 1x/j ou amorolfine 1x/sem) ± oral (terbinafine 3-6 mois) si atteinte matricielle ou > 1 ongle.",
+        "Hyperkératoses : Épaississement réactionnel de la couche cornée par hyperpression. Cor (nucléus central douloureux sur surface osseuse réduite), durillon (plantaire sous têtes métatarsiennes, non nucléé, signature d'un trouble statique), callosité (plaque large au talon, risque de rhagades). PEC : ablation mécanique au bistouri (lames 10, 15, 20/21), gouge/turbine, éviter les kératolytiques, orthèses plantaires/orthoplasties, conseils de chaussage et hydratation."
+      ],
+      "traps": [
+        "Oublier que l'onychomycose sous-unguéale proximale impose une sérologie VIH.",
+        "Conseiller des kératolytiques (coricides) pour traiter un cor ou un durillon."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-2-3-01",
+      "sheetId": "turbine",
+      "source": "Cours Turbine TD A2 — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quelle est la vitesse de rotation caractéristique d'une turbine en pédicurie-podologie ?",
+      "options": [
+        "0 à 35 000 tr/min",
+        "50 000 à 100 000 tr/min",
+        "300 000 à 450 000 tr/min",
+        "Plus d'un million de tr/min"
+      ],
+      "correctIndices": [2],
+      "explanation": "La turbine fonctionne à l'air comprimé entre 300 000 et 450 000 tr/min (contre 0-35 000 tr/min pour un micromoteur classique et ~100 000 tr/min pour un contre-angle).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-02",
+      "sheetId": "turbine",
+      "source": "Cours Turbine TD A2 — S. Quémerais",
+      "isAnnale": false,
+      "question": "Parmi les erreurs fréquentes lors de l'utilisation de la turbine, quelle association est exacte ?",
+      "options": [
+        "Pression excessive → accrochage",
+        "Vitesse trop faible → accrochage",
+        "Vitesse trop faible → brûlure",
+        "Pression excessive → inefficacité sans risque thermique"
+      ],
+      "correctIndices": [1],
+      "explanation": "Les 4 erreurs du cours sont : pression excessive → brûlure ; vitesse trop faible → accrochage ; vitesse trop élevée → échauffement ; mauvaise fraise → inefficacité.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-03",
+      "sheetId": "dyshidrose",
+      "source": "Cours Dyshidrose — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quel aspect clinique est typique de la forme classique de la dyshidrose palmo-plantaire ?",
+      "options": [
+        "Vésicules enchâssées ≤ 1 mm à liquide jaune citron en « grains de sagou » ou « tapioca »",
+        "Plaques érythémato-squameuses sèches sans prurit",
+        "Pustules purulentes unilatérales avec fièvre à 39 °C",
+        "Ulcérations profondes indolores à halo hyperkératosique"
+      ],
+      "correctIndices": [0],
+      "explanation": "La dyshidrose classique associe des petites vésicules enchâssées (≤ 1 mm) à liquide jaune citron évoquant des grains de sagou ou perles de tapioca, précédées d'un prurit intense.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-04",
+      "sheetId": "dyshidrose",
+      "source": "Cours Dyshidrose — S. Quémerais",
+      "isAnnale": false,
+      "question": "Que signifie l'acronyme SAPHO, diagnostic différentiel de la dyshidrose ?",
+      "options": [
+        "Syndrome Arthritique Plantaire Hyperkératosique et Osseux",
+        "Synovite, Acné, Pustulose, Hyperostose, Ostéite",
+        "Spongiose, Atopie, Prurit, Hyperhidrose, Œdème",
+        "Sclérose, Angiokératome, Psoriasis, Hypodermite, Onycholyse"
+      ],
+      "correctIndices": [1],
+      "explanation": "SAPHO = Synovite, Acné (formes sévères), Pustulose (notamment palmo-plantaire), Hyperostose, Ostéite (souvent sterno-claviculaire).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-05",
+      "sheetId": "raynaud",
+      "source": "Cours Phénomène de Raynaud",
+      "isAnnale": false,
+      "question": "Dans le phénomène de Raynaud, quel est l'ordre classique des 3 phases chromatiques et laquelle est inconstante ?",
+      "options": [
+        "Rouge → Blanc → Bleu (phase rouge inconstante)",
+        "Blanc → Bleu → Rouge (phase bleue/asphyxique inconstante)",
+        "Bleu → Blanc → Rouge (phase blanche inconstante)",
+        "Blanc → Rouge → Bleu (phase bleue inconstante)"
+      ],
+      "correctIndices": [1],
+      "explanation": "L'évolution triphasique est : phase syncopale blanche (ischémie) → phase asphyxique bleue (cyanose, inconstante) → phase hyperémique rouge (reperfusion).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-06",
+      "sheetId": "raynaud",
+      "source": "Cours Phénomène de Raynaud",
+      "isAnnale": false,
+      "question": "Quels signaux d'alerte devant un phénomène de Raynaud imposent la réalisation d'un écho-Doppler artériel pour rechercher une forme secondaire ?",
+      "options": [
+        "Femme de 20 ans avec crises symétriques",
+        "Apparition après 40 ans et sexe masculin",
+        "Antécédents familiaux de maladie de Raynaud",
+        "Crises déclenchées par le froid et les émotions depuis plus de 2 ans"
+      ],
+      "correctIndices": [1],
+      "explanation": "L'apparition après 40 ans et le sexe masculin (ainsi que l'asymétrie ou les ulcérations digitales) sont des signaux d'alerte imposant un écho-Doppler artériel.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-07",
+      "sheetId": "phlyctenes",
+      "source": "Cours Les phlyctènes — S. Quémerais",
+      "isAnnale": false,
+      "question": "Concernant la prévention des phlyctènes chez le sportif avant une course, quelle affirmation est exacte ?",
+      "options": [
+        "Appliquer systématiquement des pansements préventifs le matin de la course",
+        "Réaliser un soin de pédicurie la veille de la course",
+        "Faire un soin de pédicurie 3 semaines avant, tanner les pieds (Tano/citron + Nok) puis arrêter le tannage quelques jours avant en gardant l'hydratation",
+        "Percer toute rougeur avant qu'elle ne devienne une bulle"
+      ],
+      "correctIndices": [2],
+      "explanation": "Le protocole sportif comprend : soin de pédicurie 3 semaines avant, tannage (acide citrique/Tano) + crème Nok, arrêt du tannage quelques jours avant en maintenant l'hydratation, et PAS de pansement préventif.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-08",
+      "sheetId": "hematome-sous-ungueal",
+      "source": "Cours Hématome sous-unguéal — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quelle est la conduite à tenir face à un hématome sous-unguéal important (> 20 %) vu à MOINS de 48 heures ?",
+      "options": [
+        "Abstention totale et attente de la chute spontanée de l'ongle",
+        "Désinfection/trempage (Hexomédine transcutanée), perçage de 2 petits trous pour évacuer le sang, pansement compressif + antiseptique 3 à 5 jours",
+        "Avulsion chirurgicale immédiate de la tablette unguéale",
+        "Application de vernis antifongique pendant 9 mois"
+      ],
+      "correctIndices": [1],
+      "explanation": "Avant 48 h, le sang n'est pas encore coagulé : après désinfection/trempage à l'Hexomédine transcutanée, le perçage de 2 petits trous procure un soulagement immédiat, suivi d'un pansement compressif antiseptique 3-5 jours.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-09",
+      "sheetId": "hematome-sous-ungueal",
+      "source": "Cours Hématome sous-unguéal — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quel est le diagnostic différentiel majeur et urgent à éliminer devant un hématome sous-unguéal ?",
+      "options": [
+        "La koïlonychie",
+        "Le mélanome sous-unguéal",
+        "L'onychogryphose",
+        "La leuconychie ponctuée"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le mélanome sous-unguéal est le diagnostic différentiel vital devant toute pigmentation noire sous-unguéale : tout retard diagnostique expose à une propagation cutanée et ganglionnaire.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-10",
+      "sheetId": "tumeurs-cutanees",
+      "source": "Cours Tumeurs cutanées — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quelle tumeur bénigne ne doit JAMAIS être manipulée ou incisée en soin de pédicurie en raison d'un risque infectieux majeur ?",
+      "options": [
+        "Le durillon plantaire",
+        "Le pseudokyste mucoïde",
+        "L'histiocytofibrome",
+        "Le naevus acquis"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le cours précise expressément pour le pseudokyste mucoïde (dégénérescence du collagène en face dorsale P2-P3) : « En pédicurie on n'y touche pas : risque infectieux ++ ».",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-11",
+      "sheetId": "tumeurs-cutanees",
+      "source": "Cours Tumeurs cutanées — S. Quémerais",
+      "isAnnale": false,
+      "question": "Quel est le principal critère pronostique anatomopathologique du mélanome ?",
+      "options": [
+        "Le diamètre en surface (règle D)",
+        "L'indice de Breslow (mesure de l'épaisseur en mm)",
+        "Le nombre total de naevus du patient",
+        "La présence d'un halo achromique"
+      ],
+      "correctIndices": [1],
+      "explanation": "L'examen anatomopathologique évalue le pronostic par l'indice de Breslow (épaisseur en mm = principal critère pronostique), le niveau de Clark (invasion dermique) et la présence d'une ulcération.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-12",
+      "sheetId": "tumeurs-cutanees",
+      "source": "Cours Tumeurs cutanées — S. Quémerais",
+      "isAnnale": false,
+      "question": "Parmi ces signes unguéaux, lesquels font évoquer un mélanome unguéal ?",
+      "options": [
+        "Mélanonychie longitudinale > 4 mm, polychrome, à évolution rapide",
+        "Pigmentation cutanée péri-unguéale associée (signe de Hutchinson)",
+        "Ongles en dés à coudre bilatéraux",
+        "Double bande blanche transversale symétrique (Muehrcke)"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "Le mélanome unguéal se manifeste par une mélanonychie longitudinale large (> 4 mm), foncée, polychrome, d'évolution rapide, associée à une pigmentation péri-unguéale (signe de Hutchinson).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-13",
+      "sheetId": "engelures-gelures",
+      "source": "Cours Engelures et gelures 2026",
+      "isAnnale": false,
+      "question": "Selon les recommandations actuelles (WMS 2024) pour le réchauffement d'une gelure, quelle est la conduite correcte ?",
+      "options": [
+        "Bain d'eau à 37-39 °C contrôlée au thermomètre pendant ~30 min, uniquement s'il n'y a aucun risque de regel",
+        "Friction vigoureuse avec de la neige puis réchauffement près d'un radiateur",
+        "Bain d'eau très chaude à 45-50 °C pendant 10 minutes",
+        "Application préalable d'un émollient gras pour protéger la peau du froid"
+      ],
+      "correctIndices": [0],
+      "explanation": "Recommandation forte WMS 2024 : bain à 37-39 °C au thermomètre ~30 min jusqu'à assouplissement, seulement si le regel est évité. Ne pas frotter, ne pas utiliser d'émollient en prévention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-14",
+      "sheetId": "engelures-gelures",
+      "source": "Cours Engelures et gelures 2026",
+      "isAnnale": false,
+      "question": "Concernant les soins locaux des gelures (WMS 2024), quelle conduite est recommandée pour les phlyctènes ?",
+      "options": [
+        "Percer systématiquement toutes les phlyctènes, qu'elles soient claires ou hémorragiques",
+        "Drainage/ponction des phlyctènes claires ; laisser intactes les phlyctènes hémorragiques",
+        "Laisser intactes les phlyctènes claires et exciser les phlyctènes hémorragiques",
+        "Instaurer une antibioprophylaxie systématique par voie orale"
+      ],
+      "correctIndices": [1],
+      "explanation": "Les phlyctènes claires peuvent être drainées/ponctionnées, mais les phlyctènes hémorragiques doivent être laissées intactes. Pas d'antibioprophylaxie systématique (mais prévention antitétanique).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-2-3-15",
+      "sheetId": "oedemes-mi",
+      "source": "Cours Œdèmes des MI",
+      "isAnnale": false,
+      "question": "Un patient consulte pour un œdème unilatéral récent du mollet, douloureux, chaud et rouge. Quelle est la conduite immédiate du pédicure-podologue ?",
+      "options": [
+        "Réaliser un drainage lymphatique manuel pour soulager la tension",
+        "Poser immédiatement un bandage compressif classe III",
+        "Ne pas masser ni compresser et orienter vers une évaluation médicale urgente le jour même (suspicion de TVP)",
+        "Rassurer le patient et lui conseiller de surélever la jambe 48 heures"
+      ],
+      "correctIndices": [2],
+      "explanation": "Un œdème unilatéral récent avec douleur, chaleur ou rougeur fait suspecter une thrombose veineuse profonde (TVP) : évaluation médicale urgente le jour même, interdiction de masser ou de compresser avant bilan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-16",
+      "sheetId": "oedemes-mi",
+      "source": "Cours Œdèmes des MI",
+      "isAnnale": false,
+      "question": "Parmi les affirmations suivantes sur le lymphœdème et ses diagnostics différentiels, lesquelles sont exactes ?",
+      "options": [
+        "Un signe de Stemmer négatif exclut formellement un lymphœdème",
+        "Dans le lipœdème, les pieds sont classiquement épargnés",
+        "Au stade I (ISL), l'œdème prend souvent le godet et peut régresser avec l'élévation",
+        "Un bilan artériel (IPS) est important avant d'instaurer une compression soutenue"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Le signe de Stemmer n'est pas un test parfait : sa négativité n'exclut pas un lymphœdème. En revanche, les pieds sont épargnés dans le lipœdème, le stade I ISL régresse à l'élévation, et l'état artériel doit être évalué avant compression soutenue.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-2-3-17",
+      "sheetId": "varices-oedeme-veineux",
+      "source": "Cours Varices MI — J. Coquemont",
+      "isAnnale": false,
+      "question": "Dans la classification CEAP de l'insuffisance veineuse, à quoi correspondent respectivement C2, C3 et C6 ?",
+      "options": [
+        "C2 = télangiectasies ; C3 = varices ; C6 = ulcère cicatrisé",
+        "C2 = varices visibles (≥ 3 mm) ; C3 = œdème ; C6 = ulcère veineux actif",
+        "C2 = œdème ; C3 = dermite ocre ; C6 = thrombophlébite",
+        "C2 = varices ; C3 = ulcère cicatrisé ; C6 = éléphantiasis"
+      ],
+      "correctIndices": [1],
+      "explanation": "CEAP : C0 aucun signe, C1 télangiectasies, C2 varices ≥ 3 mm, C3 œdème, C4 altérations cutanées, C5 ulcère cicatrisé, C6 ulcère actif.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-2-3-18",
+      "sheetId": "topiques",
+      "source": "Cours Topiques",
+      "isAnnale": false,
+      "question": "Pourquoi les baumes pour pieds ont-ils une formulation différente des crèmes pour le corps ?",
+      "options": [
+        "Parce que la peau du pied mesure environ 5 mm d'épaisseur contre 0,6 mm sur le corps",
+        "Parce que les pommades ne contiennent pas de principe actif",
+        "Parce que la peau plantaire ne possède pas de couche cornée",
+        "Parce que les crèmes ne pénètrent jamais la peau"
+      ],
+      "correctIndices": [0],
+      "explanation": "Un topique est formulé pour une zone précise : baume pour pied adapté à une épaisseur cutanée d'environ 5 mm, contre 0,6 mm pour une crème corps.",
+      "difficulty": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-2-3-01",
+      "sheetId": "livret-oral-methodo",
+      "front": "Quelles sont les durées de l'épreuve orale d'UEM 2-3 et les 8 parties du plan type ?",
+      "back": "5 min de préparation, 15 min au total. Plan : 1) Intro/contexte, 2) Étiologie/FdR, 3) Physiopathologie, 4) Clinique, 5) Diagnostic/DD, 6) Traitement/PEC, 7) Pronostic, 8) Prévention/Dépistage.",
+      "tag": "Oral"
+    },
+    {
+      "id": "fc-2-3-02",
+      "sheetId": "livret-oral-methodo",
+      "front": "Quelles sont les 5 étapes obligatoires d'une antisepsie cutanée ?",
+      "back": "Nettoyage → Rinçage → Séchage → Application → Laisser sécher. Ne jamais associer deux antiseptiques.",
+      "tag": "Antiseptiques"
+    },
+    {
+      "id": "fc-2-3-03",
+      "sheetId": "turbine",
+      "front": "Vitesses de rotation : Micromoteur vs Contre-angle vs Turbine ?",
+      "back": "Micromoteur : 0 à 35 000 tr/min. Contre-angle : ~100 000 tr/min. Turbine (air comprimé) : 300 000 à 450 000 tr/min.",
+      "tag": "Turbine"
+    },
+    {
+      "id": "fc-2-3-04",
+      "sheetId": "turbine",
+      "front": "Quelles sont les 4 erreurs fréquentes à la turbine et leurs conséquences ?",
+      "back": "1) Pression excessive → brûlure ; 2) Vitesse trop faible → accrochage ; 3) Vitesse trop élevée → échauffement ; 4) Mauvaise fraise → inefficacité.",
+      "tag": "Turbine"
+    },
+    {
+      "id": "fc-2-3-05",
+      "sheetId": "turbine",
+      "front": "Quelles sont les 4 contre-indications / limites d'utilisation de la turbine ?",
+      "back": "Peau très fragile, peau inflammatoire, lésions infectées, plaies.",
+      "tag": "Turbine"
+    },
+    {
+      "id": "fc-2-3-06",
+      "sheetId": "turbine",
+      "front": "Indications des formes de fraises : Boule, Flamme, Cylindre ?",
+      "back": "Boule : accès localisé, cavités, sillons ou cors. Flamme : ongles. Cylindre : réduction (hyperkératose).",
+      "tag": "Turbine"
+    },
+    {
+      "id": "fc-2-3-07",
+      "sheetId": "dyshidrose",
+      "front": "Quel est l'aspect clinique typique de la dyshidrose et son évolution immédiate ?",
+      "back": "Vésicules enchâssées ≤ 1 mm à liquide jaune citron (« grains de sagou / tapioca »), prurit intense préalable. Évolution en 2-3 semaines vers dessèchement et desquamation en collerette sans rupture spontanée.",
+      "tag": "Dyshidrose"
+    },
+    {
+      "id": "fc-2-3-08",
+      "sheetId": "dyshidrose",
+      "front": "Citez les 3 diagnostics différentiels de la dyshidrose palmo-plantaire.",
+      "back": "1) Psoriasis pustuleux palmo-plantaire de Barber ; 2) Pustules kératogènes du syndrome de Fiessinger-Leroy-Reiter ; 3) Syndrome SAPHO (Synovite, Acné, Pustulose, Hyperostose, Ostéite).",
+      "tag": "Dyshidrose"
+    },
+    {
+      "id": "fc-2-3-09",
+      "sheetId": "raynaud",
+      "front": "Quelles sont les 3 phases du phénomène de Raynaud ?",
+      "back": "1) Phase syncopale blanche (ischémie, doigts morts) ; 2) Phase asphyxique bleue (cyanose, inconstante) ; 3) Phase hyperémique rouge (reperfusion).",
+      "tag": "Raynaud"
+    },
+    {
+      "id": "fc-2-3-10",
+      "sheetId": "raynaud",
+      "front": "Quels signaux d'alerte font suspecter un Raynaud secondaire et quel examen demandent-ils ?",
+      "back": "Homme, âge > 40 ans, crises asymétriques/douloureuses, ulcérations/nécrose digitales → écho-Doppler artériel.",
+      "tag": "Raynaud"
+    },
+    {
+      "id": "fc-2-3-11",
+      "sheetId": "raynaud",
+      "front": "Quelle est la principale thérapie du phénomène de Raynaud et le médicament le plus courant ?",
+      "back": "Principale thérapie : éducation thérapeutique (protection contre le froid, arrêt tabac et caféine). Médicament : inhibiteurs calciques (vasodilatateurs).",
+      "tag": "Raynaud"
+    },
+    {
+      "id": "fc-2-3-12",
+      "sheetId": "phlyctenes",
+      "front": "Quel est le protocole préventif des phlyctènes avant un trail / une course ?",
+      "back": "J-21 : soin de pédicurie. De J-21 à quelques jours avant : tannage (acide citrique/Tano) + crème Nok. Quelques jours avant : arrêter le tannage, maintenir l'hydratation. Pas de pansement préventif.",
+      "tag": "Phlyctènes"
+    },
+    {
+      "id": "fc-2-3-13",
+      "sheetId": "phlyctenes",
+      "front": "Conduite curative devant une phlyctène fermée, à risque de rupture, ou ouverte ?",
+      "back": "Fermée sans risque : hydrocolloïde (~5 j). À risque de rupture : ponction + antiseptique asséchant + pansement (SAUF diabétique et artéritique). Ouverte : soin de plaie (antiseptique + pansement cicatrisant/asséchant).",
+      "tag": "Phlyctènes"
+    },
+    {
+      "id": "fc-2-3-14",
+      "sheetId": "hematome-sous-ungueal",
+      "front": "Hématome sous-unguéal > 20 % : quelle différence de prise en charge avant et après 48 h ?",
+      "back": "< 48 h : trempage/désinfection Hexomédine transcutanée + perçage de 2 petits trous (soulagement immédiat) + pansement compressif antiseptique 3-5 j. > 48 h : sang coagulé, ne pas percer, conserver la tablette comme guide de repousse (surveiller infection) → onychoplastie si besoin.",
+      "tag": "Ongles"
+    },
+    {
+      "id": "fc-2-3-15",
+      "sheetId": "tumeurs-cutanees",
+      "front": "Que signifie la règle ABCDE dans le dépistage du mélanome ?",
+      "back": "A = Asymétrie ; B = Bords irréguliers ; C = Couleur non homogène ; D = Diamètre > 6 mm ; E = Évolution récente.",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-2-3-16",
+      "sheetId": "tumeurs-cutanees",
+      "front": "Quelle est la différence entre indice de Breslow et niveau de Clark ?",
+      "back": "Indice de Breslow = mesure de l'épaisseur du mélanome en mm (principal critère pronostique). Niveau de Clark = niveau d'invasion en profondeur dans les couches du derme.",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-2-3-17",
+      "sheetId": "tumeurs-cutanees",
+      "front": "Comparez carcinome basocellulaire et carcinome épidermoïde.",
+      "back": "Basocellulaire : couche basale, aspect nodulaire perlé, exceptionnel aux MI, évolution lente. Épidermoïde : couche épineuse, bourgeonnant/induré/croûteux, plus fréquent aux MI, plus agressif (métastases ganglionnaires possibles).",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-2-3-18",
+      "sheetId": "tumeurs-cutanees",
+      "front": "Qu'est-ce que le signe de Hutchinson ?",
+      "back": "Pigmentation cutanée péri-unguéale associée à une mélanonychie longitudinale : signe d'alerte majeur de mélanome unguéal.",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-2-3-19",
+      "sheetId": "tumeurs-cutanees",
+      "front": "Quelle est la localisation préférentielle du porome eccrine et son traitement ?",
+      "back": "70 % en région plantaire et péri-talonnière (tumeur rougeâtre cerclée d'un anneau de kératine, origine glandes sudoripares). Traitement : chirurgie pour risque de transformation maligne.",
+      "tag": "Tumeurs"
+    },
+    {
+      "id": "fc-2-3-20",
+      "sheetId": "engelures-gelures",
+      "front": "Différence de température et d'évolution entre engelure et gelure ?",
+      "back": "Engelure : 0 à 10 °C (+ humidité), non gelante, jamais de nécrose, guérison en 1-3 sem sans cicatrice. Gelure : < 0 °C, cristaux de glace, 4 degrés, risque de nécrose et d'amputation.",
+      "tag": "Froid"
+    },
+    {
+      "id": "fc-2-3-21",
+      "sheetId": "engelures-gelures",
+      "front": "Protocole de réchauffement d'une gelure selon WMS 2024 ?",
+      "back": "Bain d'eau à 37-39 °C contrôlée au thermomètre ~30 min (seulement si aucun risque de regel), tamponner sans frotter, pansement volumineux, surélévation. Ibuprofène 12 mg/kg/j ou aspirine.",
+      "tag": "Froid"
+    },
+    {
+      "id": "fc-2-3-22",
+      "sheetId": "engelures-gelures",
+      "front": "Quel traitement pharmacologique a un niveau de preuve modéré pour les engelures sévères ou réfractaires ?",
+      "back": "La nifédipine (20 à 60 mg/j) et la pentoxifylline. Les corticoïdes topiques n'ont pas de preuve suffisante contre placebo.",
+      "tag": "Froid"
+    },
+    {
+      "id": "fc-2-3-23",
+      "sheetId": "oedemes-mi",
+      "front": "Quels sont les 4 mécanismes physiopathologiques d'un œdème ?",
+      "back": "1) Hausse de la pression hydrostatique ; 2) Baisse de la pression oncotique ; 3) Augmentation de la perméabilité capillaire ; 4) Obstruction ou dysfonction lymphatique.",
+      "tag": "Œdèmes"
+    },
+    {
+      "id": "fc-2-3-24",
+      "sheetId": "oedemes-mi",
+      "front": "Qu'est-ce que le signe de Stemmer et quelle est sa limite ?",
+      "back": "Impossibilité de pincer un pli cutané à la base d'un orteil (évocateur de lymphœdème). Limite : un signe de Stemmer négatif n'exclut pas un lymphœdème.",
+      "tag": "Œdèmes"
+    },
+    {
+      "id": "fc-2-3-25",
+      "sheetId": "oedemes-mi",
+      "front": "Comment différencier cliniquement un lipœdème d'un lymphœdème au niveau des pieds ?",
+      "back": "Dans le lipœdème (symétrique, douloureux, ecchymoses faciles), les pieds sont classiquement épargnés, contrairement au lymphœdème qui atteint fréquemment le pied et les orteils.",
+      "tag": "Œdèmes"
+    },
+    {
+      "id": "fc-2-3-26",
+      "sheetId": "varices-oedeme-veineux",
+      "front": "Récitez la classification CEAP (C0 à C6).",
+      "back": "C0 : aucun signe ; C1 : télangiectasies ; C2 : varices ≥ 3 mm ; C3 : œdème ; C4 : altérations cutanées (dermite ocre, eczéma de stase, hypodermite) ; C5 : ulcère cicatrisé ; C6 : ulcère actif.",
+      "tag": "Varices"
+    },
+    {
+      "id": "fc-2-3-27",
+      "sheetId": "topiques",
+      "front": "Quelle différence galénique entre pommade, crème et onguent ?",
+      "back": "Pommade : corps gras ++ (lésions sèches, squameuses, kératosiques). Crème : moins grasse, émulsion H/E, mieux absorbée. Onguent : couche épaisse possible sous pansement.",
+      "tag": "Topiques"
+    },
+    {
+      "id": "fc-2-3-28",
+      "sheetId": "livret-oral-methodo",
+      "front": "Quelles sont les 3 différences clés entre cor, durillon et callosité ?",
+      "back": "Cor : induration localisée sur surface osseuse réduite avec nucléus central très douloureux. Durillon : plantaire sous têtes métatarsiennes, non nucléé, signe d'un trouble statique. Callosité : plaque large uniforme (talon), souvent indolore sauf rhagades.",
+      "tag": "Hyperkératoses"
+    }
+  ]
+}

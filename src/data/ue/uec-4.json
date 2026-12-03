@@ -1,0 +1,1248 @@
+{
+  "id": "uec-4",
+  "code": "UEC 4",
+  "title": "Pharmacologie générale",
+  "shortTitle": "Pharmaco",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "termine",
+  "color": "indigo",
+  "coverageNote": "Couvre l'intégralité des 5 cours 2026-2027 (Intro PK/PD, Galénique & voies d'administration, Développement & règles de prescription actualisées 2026, Pharmacovigilance, Addictovigilance), les Annales 2025-2026 et 2024-2025 ainsi que les QCM d'entraînement corrigés.",
+  "sheets": [
+    {
+      "id": "uec4-intro-pk",
+      "title": "Introduction à la pharmacologie & Pharmacocinétique (ADME)",
+      "teacher": "Pr. Fabien Despas",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Définitions réglementaires (médicament, DM, cosmétique), catégories de médicaments et devenir du principe actif dans l'organisme (Absorption, Distribution, Métabolisation, Excrétion).",
+      "sections": [
+        {
+          "heading": "Définitions réglementaires (Code de la Santé Publique)",
+          "bullets": [
+            "Étymologie : pharmakon (poison et remède) + logos (discours, rationalité).",
+            "Médicament (CSP Art. L.5111-1) : toute substance ou composition présentée comme possédant des propriétés curatives ou préventives à l'égard des maladies humaines (ou animales), ainsi que tout produit pouvant être administré en vue d'établir un diagnostic médical (ex : produit de contraste radiologique) ou de restaurer, corriger ou modifier des fonctions organiques.",
+            "Spécialité pharmaceutique = Principe(s) actif(s) + Excipient(s) + Forme galénique + AMM (≈ 4 500 spécialités pour ≈ 1 500 principes actifs en France). Autres catégories : préparations hospitalières/officinales et préparations magistrales.",
+            "Dénomination (CSP R.5121-2) : nom de fantaisie (commercial, protégé) ou Dénomination Commune Internationale (DCI = nom générique/scientifique mondial).",
+            "Dispositif Médical (DM, CSP Art. L.5211-1) : instrument, appareil ou produit à fin médicale dont l'action principale voulue n'est PAS pharmacologique (lecteur de glycémie, orthèses, attelles, prothèses, stents, stérilet). Classe III = risque élevé (DM implantables cœur/SNC/circulation sanguine, tissus animaux, ou incorporant une substance active comme les stents actifs).",
+            "Cosmétique (CSP Art. L.5131-1) : contact avec les parties superficielles (épiderme, ongles, cheveux, dents, muqueuses buccales) pour nettoyer, parfumer, protéger ou modifier l'aspect. Ne pas confondre avec les médicaments topiques superficiels (dermocorticoïdes, antifongiques locaux, vernis/pommades antibiotiques)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège d'annale : Médicament vs DM vs Aliment",
+            "text": "Un produit de contraste radiologique et un vaccin SONT des médicaments (visée diagnostique ou préventive). En revanche, un défibrillateur implantable est un DM (classe III), et un aliment enrichi (beurre aux oméga 3) n'est pas un médicament. Toute substance vendue en pharmacie ou inhalée n'est pas forcément un médicament."
+          }
+        },
+        {
+          "heading": "Absorption et Biodisponibilité",
+          "bullets": [
+            "Pharmacocinétique (PK) : étude du devenir du principe actif (PA) dans l'organisme (effets de l'organisme sur le médicament). Les 4 phases A, D, M, E coexistent dans le temps.",
+            "Absorption : quantité de médicament atteignant la circulation systémique.",
+            "Voie intraveineuse (IV) : absorption immédiate et totale (biodisponibilité F = 100%).",
+            "Voie orale (per os) : absorption non immédiate et potentiellement partielle. Le PA franchit la barrière intestinale (grande surface d'échange dans l'intestin grêle, gradient de pH) puis rejoint la veine porte : effet de 1er passage hépatique OBLIGATOIRE (+ métabolisation entérocytaire possible = métabolisation présystémique).",
+            "Paramètres voie orale : Cmax (concentration plasmatique maximale) et Tmax (temps pour atteindre Cmax, témoin de la vitesse d'absorption et du délai d'action ; ex : paracétamol 30-60 min, amlodipine 6-12 h).",
+            "Biodisponibilité (F) : fraction de la dose administrée atteignant la circulation systémique et vitesse à laquelle elle l'atteint. F (%) = (SSC voie étudiée / SSC IV) × 100, où SSC (AUC) = Surface Sous la Courbe, proportionnelle à la quantité absorbée.",
+            "Exemples de biodisponibilité orale : paracétamol ≈ 90%, amlodipine ≈ 70%, morphine ≈ 30%."
+          ]
+        },
+        {
+          "heading": "Distribution et Volume de distribution (Vd)",
+          "bullets": [
+            "Distribution : diffusion du PA du secteur vasculaire (volume sanguin ≈ 5 L, volume plasmatique ≈ 3 L) vers les tissus de l'organisme, dont le tissu cible.",
+            "Volume de distribution (Vd) : volume fictif (apparent, NON réel) dans lequel serait dissoute la quantité administrée de PA (mg) pour obtenir la concentration mesurée dans le compartiment sanguin (mg/L). Formule : Vd = Dose / C0.",
+            "Interprétation : plus le Vd est ÉLEVÉ, plus le PA diffuse largement en dehors du secteur vasculaire (forte diffusion extravasculaire, souvent molécules très lipophiles). Un Vd faible (≈ 3 L) indique un médicament confiné au compartiment plasmatique.",
+            "Propriétés : le Vd dépend des propriétés physico-chimiques du PA et est INDÉPENDANT de la voie d'administration chez un sujet normal."
+          ],
+          "table": {
+            "headers": [
+              "Compartiment / Exemple",
+              "Vd approximatif (pour 70 kg)",
+              "Vd (L/kg)",
+              "Interprétation"
+            ],
+            "rows": [
+              [
+                "Volume plasmatique (Vd1)",
+                "≈ 3 L",
+                "≈ 0,04 L/kg",
+                "Reste dans le secteur vasculaire"
+              ],
+              [
+                "Volume extra-cellulaire (Vd2)",
+                "≈ 14 L (Ac. salicylique 12 L, Gentamicine 18 L)",
+                "≈ 0,2 L/kg",
+                "Diffusion limitée au secteur extracellulaire"
+              ],
+              [
+                "Eau totale (Vd3)",
+                "≈ 42 L (Diazépam 77 L)",
+                "≈ 0,6 L/kg",
+                "Diffusion intracellulaire large"
+              ],
+              [
+                "Volume non anatomique (Vd4)",
+                "≈ 1 500 L (Chloroquine 18 450 L)",
+                "≈ 20 L/kg (235 L/kg)",
+                "Fixation tissulaire massive (très lipophile)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Métabolisation, Excrétion et Demi-vie (t½)",
+          "bullets": [
+            "Élimination = Métabolisation + Excrétion.",
+            "Métabolisation (principalement hépatique) : transformation des xénobiotiques en 2 phases. Phase I (fonctionnalisation/oxydation) : Cytochromes P450 (CYP, 17 familles, 57 isoformes humaines, ex : CYP2C9*1, forte variabilité inter-individuelle), MAO, alcool/aldéhyde déshydrogénase. Phase II (conjugaison, PAS d'oxydation) : NAT1/NAT2, TPMT, SULT1A1, UGT (glucuronoconjugaison).",
+            "Devenir métabolique : certains médicaments ne sont PAS métabolisés (pénicilline G, lithium) ; d'autres sont inactivés (barbituriques), génèrent des métabolites actifs (benzodiazépines, codéine), sont des pro-médicaments activés par métabolisation (clopidogrel), ou forment un métabolite toxique en surdosage (paracétamol).",
+            "Excrétion : rein (urine, clairance rénale normale = 60-90 mL/min), foie (bile), poumons, peau, lait maternel, phanères. Clairance = volume virtuel de plasma totalement épuré par unité de temps (Cl totale = Cl rénale + Cl hépatique).",
+            "Demi-vie d'élimination (t½) : temps nécessaire pour que la concentration plasmatique diminue de moitié. C(t) = C0 · e^(-ke·t) avec ke = ln(2) / t½. La t½ dépend des propriétés physico-chimiques du PA et n'est pas influencée par la voie d'administration (sauf cas particuliers LP).",
+            "Règle des 7 demi-vies : 1 t½ = 50% éliminé, 3 t½ = 87%, 5 t½ = 97%, 7 t½ = 99% éliminé. Durée d'exposition = durée du traitement + 7 t½.",
+            "Exemples de t½ : paracétamol = 2 h (jusqu'à 4 fois/j), amlodipine = 40 h (1 fois/j), amiodarone = 20 à 100 jours (200 mg tous les 2 jours)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Chiffres d'or de l'élimination",
+            "text": "5 demi-vies = 97% d'élimination (ou 97% de l'état d'équilibre atteint). 7 demi-vies = 99% de la dose absorbée éliminée."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Médicament (L.5111-1) : curatif, préventif, diagnostique ou modifiant une fonction organique.",
+        "Voie IV = biodisponibilité 100% ; Voie orale = 1er passage hépatique obligatoire, F = SSC vo / SSC iv.",
+        "Vd = volume fictif, indépendant de la voie d'administration ; plus Vd est grand, plus la diffusion tissulaire est large.",
+        "Phase I = oxydation (CYP450) ; Phase II = conjugaison (UGT, NAT, SULT, TPMT).",
+        "7 t½ nécessaires pour éliminer 99% de la dose absorbée."
+      ]
+    },
+    {
+      "id": "uec4-pk-avancee-pd",
+      "title": "Barrières physiologiques, posologie répétée & Pharmacodynamie",
+      "teacher": "Pr. Fabien Despas",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Barrière hémato-encéphalique et placenta, administration en doses répétées et perfusion continue (état d'équilibre, dose de charge), cibles pharmacologiques et mécanismes d'activation (agoniste/antagoniste).",
+      "sections": [
+        {
+          "heading": "Barrières physiologiques : BHE et Placenta",
+          "bullets": [
+            "Barrière Hémato-Encéphalique (BHE) : épaississement de la paroi vasculaire du SNC + manchon d'astrocytes + transporteurs d'efflux rejetant certains xénobiotiques dans le sang.",
+            "La BHE n'est PAS totalement imperméable aux médicaments. Sa perméabilité est augmentée chez le nouveau-né (BHE immature) et en cas de fièvre ou d'inflammation méningée/cérébrale (augmente l'efficacité de la pénicilline dans les méningites).",
+            "Barrière placentaire : en pharmacocinétique, le placenta N'EST PAS une barrière imperméable ! Sa surface d'échange et sa perméabilité augmentent tout au long de la grossesse.",
+            "TOUS les principes actifs traversent le placenta (hydrosolubles comme liposolubles, acides ou bases faibles, et même les grosses molécules/protéines thérapeutiques par endocytose ou macrophagie). Jusqu'à preuve de son innocuité, un médicament est déconseillé chez la femme enceinte."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège classique d'examen",
+            "text": "Les items affirmant que « la BHE est imperméable », « le placenta est une barrière imperméable » ou « les PA hydrophiles ne traversent jamais le placenta » sont TOUJOURS FAUX."
+          }
+        },
+        {
+          "heading": "Administrations répétées et perfusion continue",
+          "bullets": [
+            "Posologie définie par la dose D et l'intervalle d'administration τ (tau).",
+            "Doses répétées SANS cumul de dose : lorsque τ > 7 t½ (la dose précédente est totalement éliminée avant la suivante -> profil de pics successifs).",
+            "Doses répétées AVEC cumul de dose : lorsque τ < 7 t½ -> accumulation jusqu'à un état d'équilibre (Cmoy, eq) où quantité absorbée = quantité éliminée.",
+            "Concentration moyenne à l'équilibre : Cmoy, eq = (Dose / τ) / Cl totale.",
+            "Perfusion continue : à l'état d'équilibre, vitesse de perfusion (Qp) = vitesse d'élimination (Qe). 90% de Cmoy, eq est atteint en 3,3 t½ et 97% en 5 t½. Le niveau de Cmoy, eq dépend de la vitesse de perfusion.",
+            "Dose de charge : indispensable pour les médicaments à t½ très longue (ex : Amiodarone, t½ = 20 à 100 jours) afin d'atteindre rapidement Cmoy, eq sans attendre 5 t½. La dose de charge dépend de Vd et de Cmoy, eq, suivie d'une posologie d'entretien (ex : Amiodarone attaque 3 × 200 mg/j pendant 8-10 j, puis entretien 200 mg tous les 2 j)."
+          ]
+        },
+        {
+          "heading": "Pharmacodynamie (PD) : cibles et mécanismes d'activation",
+          "bullets": [
+            "Pharmacodynamie (dynamis = puissance, pouvoir) : étude des effets des principes actifs sur l'organisme et de leurs mécanismes d'action (activité thérapeutique et effets indésirables).",
+            "Relation PK/PD : un médicament agit s'il est présent au site d'action (cible pharmacologique), pendant une durée de contact suffisante et à une concentration optimale.",
+            "Cibles non spécifiques : pas d'interaction avec une cible moléculaire cellulaire. Ex : agents modifiant le pH par neutralisation chimique (bicarbonate de sodium : HCl + NaHCO3 -> NaCl + H2O + CO2).",
+            "Cibles spécifiques : majoritaires. Peuvent être endogènes (récepteurs membranaires dont les récepteurs couplés aux protéines G [RCPG], très fréquents ; enzymes ; canaux ioniques ; transporteurs) ou exogènes à l'organisme humain (ex : bactéries, champignons, virus pour les antibiotiques/antifongiques/antiviraux).",
+            "Cibles en partie inconnues : tous les médicaments n'ont pas un mécanisme d'action complètement élucidé ! Ex : Paracétamol (acétaminophène, AMM USA 1957) : effet antalgique impliquant notamment le canal TRPA1 (disparition de l'effet chez la souris TRPA1-/-), mais mécanisme antipyrétique encore incomplètement connu."
+          ],
+          "table": {
+            "headers": [
+              "Type de ligand",
+              "Activité intrinsèque",
+              "Effet sur le récepteur"
+            ],
+            "rows": [
+              [
+                "Agoniste plein",
+                "+1 (maximale)",
+                "Active le récepteur et produit l'effet maximal"
+              ],
+              [
+                "Agoniste partiel",
+                "Entre 0 et +1",
+                "Active partiellement le récepteur (effet sous-maximal)"
+              ],
+              [
+                "Antagoniste neutre",
+                "0",
+                "Se fixe sur le récepteur sans l'activer, bloque l'agoniste"
+              ],
+              [
+                "Agoniste inverse (partiel / plein)",
+                "Entre 0 et -1 (jusqu'à -1)",
+                "Diminue l'activité constitutive basale du récepteur"
+              ]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "La BHE est plus perméable en cas d'inflammation méningée ; le placenta n'est pas une barrière (tous les PA traversent).",
+        "Cumul de dose si τ < 7 t½ ; état d'équilibre atteint à 90% en 3,3 t½ et 97% en 5 t½.",
+        "Dose de charge (fonction de Vd et Cmoy, eq) utilisée pour les t½ longues (ex : amiodarone).",
+        "La PD étudie les effets du médicament sur l'organisme (cibles spécifiques endogènes/exogènes, non spécifiques ou partiellement inconnues comme le paracétamol)."
+      ]
+    },
+    {
+      "id": "uec4-galenique",
+      "title": "Voies d'administration et formes galéniques",
+      "teacher": "Pr. Fabien Despas & Dalil Boulefaa",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Distinction voies entérale vs parentérale, visée systémique vs locale, caractéristiques des 10 voies d'administration et formes à libération modifiée (LP, gastro-résistantes).",
+      "sections": [
+        {
+          "heading": "Les deux grilles de lecture : Entérale/Parentérale & Systémique/Locale",
+          "bullets": [
+            "Voie entérale (enteron = intestin) : le PA franchit ou traite la barrière digestive (entérocyte). À visée systémique -> 1er passage hépatique OBLIGATOIRE (complet pour la voie orale, partiel pour la voie rectale). À visée locale -> absence d'absorption attendue.",
+            "Voies parentérales (para- = à l'inverse de) : TOUTES les autres voies ne franchissant pas la barrière digestive (injectables, sublinguale, vaginale, cutanée, percutanée, respiratoires, oculaire, auriculaire). Absence de 1er passage hépatique.",
+            "Visée systémique : traite l'organisme dans son ensemble (ex : patch transdermique de nicotine).",
+            "Visée locale : traite la zone mise en contact sans franchir les barrières physiologiques (ex : pommade antifongique). ATTENTION : une voie à visée locale peut provoquer des effets indésirables systémiques (peau lésée, grande surface, occlusion)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Point clinique podologique : voie cutanée & occlusion",
+            "text": "Sur une peau lésée, hydratée ou sous pansement occlusif, l'absorption d'un topique cutané (AINS en gel, dermocorticoïde, antifongique) peut être multipliée par 10 à 100, exposant à des effets indésirables systémiques !"
+          }
+        },
+        {
+          "heading": "Synthèse des 10 voies d'administration",
+          "bullets": [
+            "Voie orale (per os, une fois dégluti) : entérale, systémique (1er passage hépatique complet : ibuprofène, amlodipine, amiodarone) ou locale (sels d'aluminium). Galéniques : comprimés, gélules, sirops, suspensions buvables.",
+            "Voies injectables : parentérales, sans 1er passage hépatique. IV (directe ou perfusion), IM (suspensions possibles, CONTRE-INDIQUÉE chez l'hémophile ou sous anticoagulants), IA, intra-articulaire, ID (intradermoréaction BCG), SC, intrathécale, intracardiaque (adrénaline), intraoculaire.",
+            "Sublinguale et perbuccolinguale : parentérales, transmuqueuses, systémiques sans 1er passage hépatique. Le comprimé ne doit être NI croqué NI dégluti (≠ voie orale). Ex : trinitrine (Natispray®).",
+            "Rectale : mixte (entérale + parentérale), systémique avec 1er passage hépatique PARTIEL (1/3 via veines hémorroïdaires supérieures) ou locale (laxatifs glycérine). Utile chez l'enfant ou en cas de vomissements, mais absorption irrégulière et risque d'ulcération.",
+            "Vaginale : locale surtout (ovules, capsules, crèmes, ex : éconazole Gyno-Pevaryl®).",
+            "Cutanée (locale, absorption nulle attendue : pommades, crèmes, gels) vs Percutanée/transcutanée (systémique, sans 1er passage hépatique : patchs nicotine, fentanyl Durogesic®, Oestrogel®).",
+            "Respiratoires : le lieu de dépôt dépend de la taille des particules (plus petites = plus profondes). Nasale (locale ou systémique : sprays), Trachéo-bronchique (locale surtout : aérosols-doseurs, poudres, ex : salbutamol Ventoline®), Pulmonaire (systémique : gaz anesthésiant sévoflurane).",
+            "Oculaire (collyres/pommades unidose ou multidose : stérilité, isotonie, pH neutre) et Auriculaire (gouttes locales ex : Polydexa® ; attention à la température tiède pour éviter les troubles labyrinthiques)."
+          ],
+          "table": {
+            "headers": [
+              "Voie",
+              "Entérale / Parentérale",
+              "1er passage hépatique",
+              "Visée principale"
+            ],
+            "rows": [
+              [
+                "Orale (per os)",
+                "Entérale",
+                "Oui (complet si systémique)",
+                "Systémique ou locale"
+              ],
+              [
+                "Injectables (IV, IM, SC, ID...)",
+                "Parentérale",
+                "Non",
+                "Systémique surtout"
+              ],
+              [
+                "Sublinguale / perbuccale",
+                "Parentérale",
+                "Non",
+                "Systémique (rapide)"
+              ],
+              [
+                "Rectale",
+                "Entérale & Parentérale",
+                "Partiel (1/3)",
+                "Systémique ou locale"
+              ],
+              [
+                "Cutanée / Percutanée",
+                "Parentérale",
+                "Non",
+                "Locale (cutanée) / Systémique (percutanée)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Formes à libération modifiée (LP et gastro-résistantes)",
+          "bullets": [
+            "Principe : tant qu'un PA n'est pas dissous, il n'est pas absorbé. Un comprimé classique est à Libération Immédiate (LI : délitement < 15 min).",
+            "Libération Prolongée (LP) : augmente la durée de la phase d'absorption (libération continue sur 24 h) -> réduction du nombre de prises et moins de fluctuations plasmatiques. Entraîne une augmentation artéfactuelle de la durée d'élimination (chevauchement absorption/élimination) : t½ apparente LP > t½ réelle.",
+            "Galéniques LP : comprimé multicouche (Xatral® LP), pompes osmotiques OROS (Lopressor® OROS, système push-pull Chronadalate®), comprimé matriciel (Glucophage® 1000 mg), gélule de granules à dissolution pH-dépendante (Skenan® LP).",
+            "Libération différée (gastro-résistante) : protège les PA détruits en milieu acide gastrique ; l'enrobage se dissout à pH neutre-basique dans le duodéno-jéjunum. Ex : Videx® (didanosine), Inexium® (ésoméprazole), Créon® (pancréatine).",
+            "RÈGLE D'OR : ne JAMAIS piler ou écraser un médicament LP ou gastro-résistant sans vérifier le RCP ou la liste OMéDIT des médicaments écrasables (risque de surdosage brutal en LP ou d'inactivation en gastro-résistant)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Seule la voie orale impose un 1er passage hépatique complet (rectale = partiel ; parentérales = aucun).",
+        "Voie IM contre-indiquée chez les hémophiles et patients sous anticoagulants.",
+        "Occlusion cutanée = absorption × 10 à × 100.",
+        "LP : t½ apparente LP > t½ réelle ; ne jamais écraser LP ni gastro-résistants sans vérifier le RCP/OMéDIT."
+      ]
+    },
+    {
+      "id": "uec4-dev-prescription",
+      "title": "Développement du médicament & Règles de prescription (2026)",
+      "teacher": "Pr. Fabien Despas & Dalil Boulefaa",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Études précliniques et essais cliniques (Phases I à IV), limites des essais (« les 5 trop »), prescripteurs (dont actualisations 2026 pour podologues, IDE, IPA, pharmaciens, kinés) et règles de rédaction/validité des ordonnances.",
+      "sections": [
+        {
+          "heading": "Développement préclinique et clinique (Phases I à IV)",
+          "bullets": [
+            "Développement préclinique (in vitro + in vivo animal) : préalable obligatoire avant l'administration chez l'homme (modèles de maladies, toxicité, détermination de la NOAEL = dose sans effet nocif observable). Limite : extrapolation animal -> homme (risque de laisser passer un toxique ou d'arrêter un médicament efficace comme l'aspirine, tératogène chez la souris).",
+            "Médecine fondée sur les preuves (Evidence Based Medicine) : l'évaluation chez l'homme comporte 4 phases avant et après l'AMM.",
+            "Les « 5 trop » (limites des essais cliniques pré-AMM) : 1. Trop petit nombre de sujets (pas de détection des EI rares/très rares), 2. Trop simples (excluent polypathologies/polymédications), 3. Trop standardisés (excluent âges extrêmes), 4. Trop étroits (critères d'inclusion stricts), 5. Trop brefs (durée courte vs traitements chroniques)."
+          ],
+          "table": {
+            "headers": [
+              "Phase",
+              "Population & Effectif",
+              "Objectifs principaux",
+              "Méthodologie / Remarques"
+            ],
+            "rows": [
+              [
+                "Phase I (pré-AMM)",
+                "Volontaires sains, quelques dizaines, courte durée (qq jours)",
+                "Sécurité/acceptabilité, dose max tolérée, paramètres PK (Vd, t½, voies) et PD",
+                "1ère administration homme (dose selon NOAEL), lieux agréés, vs placebo recommandé (ex : sildénafil)"
+              ],
+              [
+                "Phase II (pré-AMM)",
+                "Sujets malades, quelques centaines",
+                "Preuve d'activité/efficacité à court terme, relation dose-effet, posologie, EI court terme",
+                "IIa (preuve de concept), IIb (go/no-go), critère intermédiaire acceptable, vs placebo ou référence"
+              ],
+              [
+                "Phase III (pré-AMM)",
+                "Large population malade (plusieurs milliers), longue durée (mois), multicentrique",
+                "1ère estimation du rapport bénéfice/risque, pertinence clinique, interactions",
+                "Essais comparatifs contrôlés vs placebo/référence ; critères cliniques durs (morbi-mortalité, PAS de critère intermédiaire)"
+              ],
+              [
+                "Phase IV (post-AMM)",
+                "Population générale en vie réelle",
+                "Pharmacovigilance, pharmaco-épidémiologie (cohortes, cas-témoins), pharmaco-économie",
+                "Détection des EI rares et évaluation en conditions réelles d'utilisation"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Les prescripteurs et actualisations réglementaires 2026",
+          "bullets": [
+            "Médecins : principaux prescripteurs (tout médicament sauf statuts particuliers), inscrits à l'Ordre. Internes/FFI = prescripteurs délégués.",
+            "Chirurgiens-dentistes : actes et produits nécessaires à l'art dentaire (antibiotiques, antalgiques...).",
+            "Sages-femmes : médicaments sur liste JO (femmes, nouveau-nés 0-30 j, partenaire IST, entourage substituts nicotiniques), renouvellements, vaccins (arrêté 2023), urgence.",
+            "Pédicures-podologues (actualisé 2026) : topiques à usage externe (antiseptiques, antifongiques...) SAUF substances classées vénéneuses (listées, psychotropes, stupéfiants) ; pansements, chaussures thérapeutiques de série, orthèses plantaires en 1re intention (loi Rist 2023) ; renouvellement pansements diabétiques et orthèses < 3 ans (avec adaptation) ; gradation du risque podologique et prescription des séances de prévention chez le diabétique (loi Rist 2023) ; depuis le 09/07/2026 : traitement de toutes les verrues du pied, y compris par cryothérapie après formation.",
+            "Infirmier(e)s (2025-2026) : vaccins dès 11 ans, pansements/contention, renouvellement contraceptifs oraux (6 mois max), substituts nicotiniques, antalgiques palier 1, certains examens (INR, NFS, HbA1c...). IPA (décret 2025) : accès direct en structure coordonnée/établissement et primo-prescription sur listes.",
+            "Pharmaciens d'officine : antibiotiques après TROD/bandelette (angine > 10 ans, cystite simple 16-65 ans), renouvellement ordonnance expirée chronique jusqu'à 3 mois, vaccins dès 11 ans. Masseurs-kinésithérapeutes (arrêté 14/09/2026) : 58 produits (DM + antalgiques palier 1, myorelaxants hors injectables...)."
+          ]
+        },
+        {
+          "heading": "Règles de rédaction, classification PMO/PMF et supports d'ordonnance",
+          "bullets": [
+            "Mentions obligatoires (Art. R.5132-3) : datée, signée, lisible ; infos prescripteur (nom, qualité, RPPS/identifiant, adresse « France », tél « +33 », mail), infos patient (nom, prénom, sexe, date de naissance ; taille/poids si nécessaire et obligatoire en pédiatrie), infos médicament (DCI obligatoire, forme/voie, dosage, posologie, durée ou nb d'unités, renouvellements).",
+            "PMF (Prescription Médicale Facultative) : médicaments hors liste ou à dose exonérée (en libre accès / OTC ou derrière le comptoir, ex : Advil® 200 mg × 20 cp = 4 g < 5 g max).",
+            "PMO (Prescription Médicale Obligatoire) : Liste II (ordonnance simple, renouvelable sauf mention contraire, max 12 mois, délivrance 28 j max), Liste I (ordonnance simple, NON renouvelable sauf mention « à renouveler n fois », max 12 mois, délivrance 28 j max sauf contraceptifs 3 mois), Stupéfiants (ordonnance sécurisée obligatoire, rédigée en toutes lettres, max 28 j [ou 14/7 j], carré de microlettres), et médicaments à prescription restreinte (hospitalière, initiale hospitalière, réservée spécialistes, surveillance particulière ex : isotrétinoïne).",
+            "Validité : cadre général = valable 1 an, 1ère délivrance dans les 3 mois. Stupéfiants = délai de carence de 3 jours pour présenter l'ordonnance (au-delà, délivrance décomptée au prorata de la durée restante).",
+            "Rédactions particulières : dépassement posologie (« je dis... »), hors-AMM (mention « NR » non remboursable), « Non substituable » uniquement avec justification médicale obligatoire depuis 2020 : MTE (marge thérapeutique étroite), EFG (enfant < 6 ans sans galénique générique adaptée), CIF (contre-indication formelle à un excipient à effet notoire).",
+            "Supports : papier libre/pré-imprimé, e-prescription, ordonnance sécurisée (stupéfiants, tramadol et codéine depuis 2025, zolpidem, buprénorphine), ordonnance bizone (ALD 100% en haut / hors ALD en bas), ordonnance de médicaments d'exception (Cerfa, ex : Kaftrio®)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Rôle du pharmacien lors de la dispensation",
+            "text": "Le pharmacien partage la responsabilité avec le prescripteur : analyse pharmaceutique, vérification d'authenticité/validité/conformité, et devoir de REFUS de dispensation si danger (dépassement dose max Pharmacopée, association dangereuse, contre-indication, ordonnance falsifiée)."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Phase I = volontaires sains (sécurité/PK) ; Phase II = malades (dose-effet) ; Phase III = grande cohorte malade (bénéfice/risque) ; Phase IV = post-AMM.",
+        "Pédicure-podologue : topiques externes hors substances vénéneuses, orthèses 1re intention et soins diabétiques (loi Rist 2023), toutes verrues du pied dont cryothérapie (09/07/2026).",
+        "Liste I = non renouvelable sauf mention ; Liste II = renouvelable sauf mention ; Stupéfiants = ordonnance sécurisée, 28 j max, délai de carence 3 jours.",
+        "Mention « non substituable » strictement limitée à 3 motifs : MTE, EFG, CIF."
+      ]
+    },
+    {
+      "id": "uec4-pharmacovigilance",
+      "title": "Pharmacovigilance et effets indésirables",
+      "teacher": "Pr. François Montastruc",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Histoire (Thalidomide), définitions (EI vs événement indésirable, attendu/inattendu, grave, type A/B), notification spontanée, imputabilité et organisation (CRPV, ANSM, EMA-PRAC).",
+      "sections": [
+        {
+          "heading": "Histoire, objectifs et champ d'application",
+          "bullets": [
+            "Réflexe clinique : « Et si c'était le médicament ? » En France, les effets indésirables médicamenteux sont responsables d'environ 5 fois plus de décès que les accidents de la route.",
+            "Drame du Thalidomide (naissance de la pharmacovigilance) : commercialisé en 1956 comme sédatif, utilisé hors-AMM comme anti-nauséeux chez la femme enceinte -> malformations rares (phocomélie/amélie, Dr Lenz en Allemagne). Études de tératogenèse faites chez une seule espèce insensible (le rat). Retrait mondial en 1961 (4 000 à 6 000 cas, 40% de létalité).",
+            "Conséquences : création du programme OMS (1963), centre mondial OMS (1971), centre national et 6 premiers centres en France (1973) -> aujourd'hui 30 Centres Régionaux de Pharmacovigilance (CRPV) en France.",
+            "Objectif : surveillance, évaluation, prévention et gestion du risque d'effet indésirable des médicaments APRÈS l'AMM (en vie réelle) pour affiner la balance bénéfices/risques.",
+            "Champ d'application : TOUS les médicaments à usage humain, prescrits ou NON prescrits (automédication, spécialités, préparations magistrales/hospitalières, vaccins, homéopathie, radiopharmaceutiques, thérapies cellulaires/géniques avec AMM)."
+          ]
+        },
+        {
+          "heading": "Définitions et classification des effets indésirables",
+          "bullets": [
+            "Effet indésirable (EI) : réaction nocive et non voulue suspectée d'être due à un médicament (usage conforme ou non : hors-AMM, surdosage, mésusage, abus, erreur médicamenteuse, interaction, grossesse, allaitement, exposition professionnelle).",
+            "Distinction clé : Événement indésirable (dans les essais cliniques, sans lien causal établi) ≠ Effet indésirable (en vie réelle, notion de relation/imputabilité).",
+            "EI attendu = listé dans le Résumé des Caractéristiques du Produit (RCP) ; EI inattendu = non listé dans le RCP.",
+            "EI GRAVE (6 critères réglementaires) : 1. Décès, 2. Mise en jeu du pronostic vital, 3. Invalidité/incapacité significative, 4. Hospitalisation ou prolongation d'hospitalisation, 5. Anomalie ou malformation congénitale, 6. Médicalement significatif (jugé grave par un médecin).",
+            "Incidence : très fréquent (> 10%), fréquent (1-10%), peu fréquent (0,1-1%), rare (0,01-0,1%), très rare (< 0,01%)."
+          ],
+          "table": {
+            "headers": [
+              "Critère",
+              "EI de Type A (« Augmented »)",
+              "EI de Type B (« Bizarre »)"
+            ],
+            "rows": [
+              [
+                "Mécanisme",
+                "Lié à une propriété pharmacologique connue du PA",
+                "Sans rapport avec les propriétés pharmacologiques connues (souvent immuno-allergique)"
+              ],
+              [
+                "Dose-dépendance",
+                "Dose-dépendant",
+                "Non dose-dépendant"
+              ],
+              [
+                "Fréquence & Gravité",
+                "Fréquent",
+                "Rare, souvent grave"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Notification spontanée, imputabilité et organisation",
+          "bullets": [
+            "Notification spontanée : méthode passive de recueil des EI post-AMM, centralisés dans la Base Nationale de Pharmacovigilance (France), EudraVigilance (Europe) et VigiBase (OMS).",
+            "Comment déclarer ? Au CRPV de sa région (et NON à la HAS, l'ARS ou la firme uniquement) par le portail officiel de signalement (signalement.social-sante.gouv.fr), téléphone (CRPV Toulouse : 05 61 25 51 12), mail, courrier... Sources fiables d'information : CRPV, Base de Données Publique des Médicaments (BDPM), Thériaque.",
+            "Limites de la notification spontanée : sous-notification massive (seuls 5 à 10% des EI sont déclarés), données hétérogènes, et NE PERMET PAS d'estimer/quantifier la fréquence ou le risque réel. Mais elle est IRREMPLACABLE pour détecter les signaux et alertes. C'est la pharmaco-épidémiologie (cohortes, cas-témoins) qui confirme et quantifie le risque détecté par la pharmacovigilance.",
+            "Imputabilité : méthode permettant de grader le lien causal entre la prise du médicament et l'EI. Elle repose notamment sur la chronologie (délai, évolution), la sémiologie (signes cliniques) et les connaissances pharmacologiques/mécanisme d'action.",
+            "Organisation : 30 CRPV (recueil, validation, imputabilité, transmission à l'ANSM, centre d'information / BIP Occitanie) -> ANSM (Comité Scientifique de Pharmacovigilance) -> EMA / PRAC (Pharmacovigilance Risk Assessment Committee au niveau européen).",
+            "Mesures possibles : information (lettres aux prescripteurs), restrictions de prescription/délivrance, suspension provisoire d'AMM/exploitation, retrait immédiat et définitif du marché."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges d'annales sur la Pharmacovigilance",
+            "text": "1) On déclare les EI au CRPV (pas à la HAS ni à l'ARS ; et les DM relèvent de la matériovigilance, pas du CRPV). 2) Un patient hospitalisé pour un EI mentionné dans le RCP = EI ATTENDU et GRAVE (car hospitalisation). 3) La pharmacovigilance DÉTECTE le signal, la pharmaco-épidémiologie le QUANTIFIE/CONFIRME (ne pas inverser !)."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Thalidomide (1956-1961, phocomélie) = acte fondateur de la pharmacovigilance.",
+        "EI = réaction nocive non voulue (médicaments prescrits ou non) ; grave si décès, pronostic vital, hospitalisation, invalidité, malformation ou médicalement significatif.",
+        "Type A = pharmacologique, fréquent, dose-dépendant ; Type B = immuno-allergique, rare, non dose-dépendant, souvent grave.",
+        "Déclaration au CRPV (30 en France -> ANSM -> EMA/PRAC) ; 5-10% seulement déclarés ; imputabilité intègre chronologie, sémiologie et mécanisme."
+      ]
+    },
+    {
+      "id": "uec4-addictovigilance",
+      "title": "Addictovigilance et troubles de l'usage",
+      "teacher": "Dr. Maryse Lapeyre-Mestre",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Définitions (addiction, craving, mésusage vs usage détourné, critères DSM-5), réseau CEIP-A, substances concernées (médicaments, produits industriels, NPS) et signaux d'alerte.",
+      "sections": [
+        {
+          "heading": "Définitions : pharmacodépendance, addiction, mésusage et DSM-5",
+          "bullets": [
+            "Addictovigilance : vigilance sanitaire portant sur la surveillance (identification, prévention, évaluation) de l'abus, de la dépendance et des usages détournés de toutes les substances ou plantes ayant un effet psychoactif (médicaments ou non).",
+            "Substance psychoactive : toute substance modifiant le fonctionnement du SNC (médicaments, produits naturels/synthétiques, alcool/tabac, produits industriels comme protoxyde d'azote ou GHB/GBL, substances illicites comme héroïne, cocaïne, cannabis). Point commun : activation directe ou indirecte du circuit de la récompense via la DOPAMINE (renforcement positif et motivation).",
+            "Craving : besoin compulsif et irrésistible de prise de la substance.",
+            "Addiction = perte de contrôle, définie par 3 caractéristiques : impossibilité répétée de contrôler un comportement, poursuite malgré la connaissance des conséquences négatives, recherche de plaisir ou d'écartement d'un malaise interne.",
+            "Mésusage (ANSM) : utilisation non conforme aux conditions recommandées (dose/usage différent d'une prescription valide, ou médicament non prescrit même à visée thérapeutique). À distinguer de l'usage détourné : usage d'un médicament ou produit non destiné à l'usage humain pour un effet non thérapeutique (« récréatif »).",
+            "Troubles de l'Usage de Substances (TUS, DSM-5, 11 critères incluant craving, tolérance, sevrage, perte de contrôle, impact social/danger) : 2-3 critères = TUS léger ; 4-5 = TUS modéré ; ≥ 6 critères = TUS sévère (Addiction)."
+          ]
+        },
+        {
+          "heading": "Organisation (CEIP-A), périmètre et différence avec la toxicovigilance",
+          "bullets": [
+            "Réseau français d'Addictovigilance (créé en 1990) : 13 centres régionaux CEIP-A (Centres d'Évaluation et d'Information sur la Pharmacodépendance-Addictovigilance, dont celui de Toulouse), qui remontent les informations à l'ANSM.",
+            "Périmètre : TOUTES les substances psychoactives (médicaments, stupéfiants inclus même si leur potentiel addictif est connu, substances illicites, produits industriels/domestiques/vétérinaires détournés), HORS tabac et alcool (législation et réglementation spécifiques).",
+            "Qui peut déclarer ? Tous les professionnels de santé (pas seulement les médecins !) mais aussi les patients/usagers via le portail de signalement.",
+            "À ne pas confondre avec la Toxicovigilance : surveille les effets indésirables suite à l'exposition à des produits de consommation, plantes, champignons ou animaux, via les 8 Centres Antipoison (CAP) et 3 dispositifs ultramarins (réponse téléphonique d'urgence 24h/24)."
+          ]
+        },
+        {
+          "heading": "Signaux d'alerte et actualités d'addictovigilance (2024-2026)",
+          "bullets": [
+            "Deux contextes d'implication des médicaments : usage détourné (antitussifs, psychostimulants) ET dépendance primaire survenant après un usage thérapeutique (antalgiques opioïdes, benzodiazépines) -> le potentiel addictif ne nécessite PAS un motif récréatif initial !",
+            "Signaux d'abus/mésusage : nomadisme médical (« doctor shopping ») ou pharmaceutique, ordonnances falsifiées ou modifiées, obtention illicite, usages à risque (injection, sniff).",
+            "Tramadol : 2ème place juste après la morphine dans les décès liés aux antalgiques en France depuis 2019 -> prescription obligatoire sur ordonnances sécurisées (changement réglementaire fin 2024 / mars 2025 pour tramadol et codéine).",
+            "Protoxyde d'azote (produit industriel détourné) : explosion des complications notifiées (47 en 2018-2019 -> 522 en 2024).",
+            "Nouveaux Produits de Synthèse (NPS) : ex. de fleurs vendues comme CBD adultérées avec un cannabinoïde de synthèse stupéfiant (MDMB-4en-PINACA, identifié par le dispositif SINTES), responsable de myocardite aiguë toxique."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges d'annales sur l'Addictovigilance",
+            "text": "FAUX : « centrée uniquement sur les substances illicites », « tous les médicaments du SNC ont un risque d'abus », « les stupéfiants ne sont pas déclarés car déjà connus », « seuls les médecins peuvent déclarer », « le potentiel addictif ne s'exerce qu'en usage récréatif ». VRAI : la falsification d'ordonnance et le nomadisme médical sont des signaux de mésusage/abus."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "13 CEIP-A en France -> ANSM ; toutes substances psychoactives (médicaments, stupéfiants, produits industriels, NPS) sauf tabac et alcool.",
+        "Dopamine = activation du circuit de la récompense ; TUS sévère (addiction) = ≥ 6 critères DSM-5.",
+        "Signaux d'alerte : doctor shopping (nomadisme médical), fausses ordonnances, dépendance primaire même après usage thérapeutique.",
+        "Tramadol et codéine : ordonnance sécurisée obligatoire ; Protoxyde d'azote : explosion des complications."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uec4-q01",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la définition d'un médicament selon le Code de la Santé Publique, quelle(s) proposition(s) correspond(ent) à cette définition ?",
+      "options": [
+        "Toute substance visant à restaurer une fonction organique",
+        "Toute substance permettant d'établir un diagnostic",
+        "Toute substance préventive ou curative d'une maladie humaine",
+        "Toute substance inhalée par voie respiratoire",
+        "Toute substance vendue en pharmacie"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Selon l'Art. L.5111-1 du CSP, un médicament possède des propriétés curatives ou préventives (C), ou permet d'établir un diagnostic médical (B) ou de restaurer, corriger ou modifier des fonctions organiques (A). Toute substance vendue en pharmacie (cosmétiques, DM...) ou inhalée n'est pas un médicament (D et E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q02",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant la distribution d'un médicament, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Le volume de distribution (Vd) est un volume réel circulant",
+        "Un volume de distribution (Vd) élevé traduit un pouvoir de diffusion important du principe actif (PA)",
+        "Le volume de distribution (Vd) dépend des propriétés physico-chimiques du PA",
+        "Un médicament très lipophile tend à présenter un volume de distribution élevé",
+        "Le volume de distribution (Vd) est influencé par la voie d'administration"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Le Vd est un volume fictif/apparent (A faux) qui estime le pouvoir de diffusion extravasculaire : plus il est élevé, plus le PA diffuse dans les tissus, notamment s'il est très lipophile (B et D vrais). Il dépend des propriétés physico-chimiques du PA (C vrai) et est indépendant de la voie d'administration (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q03",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant la métabolisation des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les cytochromes P450 sont des enzymes impliquées dans la métabolisation des médicaments",
+        "Tous les médicaments nécessitent une métabolisation pour être actifs",
+        "Certains médicaments ont des métabolites plus actifs que la molécule mère",
+        "Les cytochromes peuvent présenter une variabilité inter-individuelle",
+        "La phase II correspond à des réactions d'oxydation"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Les CYP450 sont des enzymes clés de phase I (oxydation) présentant une variabilité inter-individuelle (A et D vrais). Certains médicaments ne sont pas métabolisés (pénicilline G, lithium -> B faux), d'autres donnent des métabolites plus actifs ou sont des pro-médicaments (codéine, clopidogrel -> C vrai). La phase II correspond à des réactions de conjugaison, pas d'oxydation (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q04",
+      "sheetId": "uec4-pk-avancee-pd",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant les barrières physiologiques, BHE (Barrière Hémato-Encéphalique) et placenta, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La BHE est une barrière imperméable aux médicaments",
+        "La BHE est plus perméable en cas d'inflammation méningée",
+        "Le placenta est une barrière imperméable aux médicaments",
+        "La perméabilité placentaire augmente au fil de la grossesse",
+        "Les principes actifs hydrophiles ne traversent jamais le placenta"
+      ],
+      "correctIndices": [1, 3],
+      "explanation": "Ni la BHE ni le placenta ne sont imperméables aux médicaments (A et C faux). La perméabilité de la BHE augmente en cas de fièvre ou d'inflammation méningée (B vrai). La surface d'échange et la perméabilité placentaire augmentent au fil de la grossesse (D vrai), et TOUS les PA (hydrosolubles comme liposolubles) traversent le placenta (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q05",
+      "sheetId": "uec4-pk-avancee-pd",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la pharmacodynamie, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les cibles spécifiques incluent les récepteurs membranaires",
+        "Tous les médicaments ont une cible connue",
+        "Un médicament peut agir sur une cible exogène et être administré à l'homme",
+        "Les récepteurs couplés à une protéine G sont des cibles fréquentes",
+        "La pharmacodynamie étudie le devenir du principe actif dans l'organisme"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Les cibles spécifiques incluent les récepteurs membranaires, notamment les RCPG très fréquents (A et D vrais), ainsi que des cibles exogènes comme les bactéries/champignons (C vrai). Certains médicaments ont une cible partiellement inconnue comme le paracétamol (B faux). C'est la pharmacocinétique (et non la PD) qui étudie le devenir du PA dans l'organisme (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q06",
+      "sheetId": "uec4-dev-prescription",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant le développement clinique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La phase I évalue l'efficacité clinique chez le malade",
+        "La phase II recherche la relation dose-effet",
+        "La phase III évalue la balance bénéfices/risques",
+        "Les phases II et III sont réalisées chez le volontaire sain",
+        "La phase I peut être réalisée avec un placebo"
+      ],
+      "correctIndices": [1, 2, 4],
+      "explanation": "La phase I évalue la sécurité/tolérance et la PK chez le volontaire sain, souvent contre placebo (A faux, E vrai). Les phases II et III sont réalisées chez des sujets malades (D faux) : la phase II étudie l'activité et la relation dose-effet (B vrai), et la phase III établit la 1ère estimation du rapport bénéfice/risque (C vrai).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q07",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la pharmacovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La pharmacovigilance permet d'identifier les effets indésirables des médicaments",
+        "Un effet indésirable est une réaction nocive et non voulue se produisant lors de la prise d'un médicament",
+        "Les effets indésirables des médicaments non prescrits par un médecin ne relèvent pas de la pharmacovigilance",
+        "En France, les effets indésirables des médicaments sont recueillis par les centres régionaux de pharmacovigilance (CRPV)",
+        "En France, les effets indésirables des médicaments sont responsables de 5 fois plus de décès que les accidents de la route"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "Toutes les propositions sont vraies sauf C : la pharmacovigilance concerne TOUS les médicaments à usage humain, qu'ils soient prescrits par un médecin ou pris en automédication (PMF).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q08",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la pharmacovigilance et des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "En pharmacovigilance, la méthode d'imputabilité permet de grader l'association entre la prise d'un médicament et la survenue de l'effet indésirable",
+        "Les déclarations des effets indésirables d'un médicament A permettent de mieux connaître le profil de risque de ce médicament A",
+        "La suspension provisoire de l'AMM d'un médicament est une des mesures possibles suite à un signal de pharmacovigilance",
+        "En France, la déclaration des effets indésirables des médicaments se fait seulement par téléphone",
+        "La pharmacovigilance permet de quantifier le risque d'effet indésirable détecté avec la pharmaco-épidémiologie"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "A, B et C sont exactes. D est faux : la déclaration peut se faire via le portail officiel internet, par mail, courrier, téléphone, etc. E est inversé et donc faux : c'est la pharmacovigilance qui détecte le signal et la pharmaco-épidémiologie qui permet de confirmer/quantifier le risque.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q09",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Votre patient vient d'être hospitalisé suite à un effet indésirable médicamenteux : des maux de tête à la suite de la prise du médicament X. Cet effet indésirable est déjà mentionné dans le RCP de X. À propos de ce cas :",
+      "options": [
+        "Vous devez déclarer l'effet indésirable à la Haute Autorité de Santé (HAS)",
+        "La chronologie de l'effet indésirable (délai, évolution) n'intervient pas dans l'analyse de l'imputabilité en pharmacovigilance",
+        "La connaissance du mécanisme d'action du médicament X n'intervient pas dans l'analyse de l'imputabilité en pharmacovigilance",
+        "C'est un effet indésirable attendu",
+        "C'est un effet indésirable « non grave »"
+      ],
+      "correctIndices": [3],
+      "explanation": "Mentionné dans le RCP = effet indésirable ATTENDU (D vrai). Il y a hospitalisation = effet indésirable GRAVE (E faux). On déclare au CRPV, pas à la HAS (A faux). La chronologie, la sémiologie et le mécanisme d'action interviennent dans l'imputabilité (B et C faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q10",
+      "sheetId": "uec4-addictovigilance",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de l'addictovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les médicaments classés comme stupéfiants ne font pas l'objet de signalement en addictovigilance car leur potentiel addictif est bien connu",
+        "Le potentiel addictif de la cocaïne est le plus important en cas d'utilisation par voie intraveineuse",
+        "Le potentiel addictif d'une substance donnée ne peut s'exercer que lorsque le motif d'utilisation est récréatif (par ex. hors douleur pour le tramadol)",
+        "La falsification d'une ordonnance pour obtenir un médicament constitue un signal de mésusage",
+        "Seuls les professionnels de santé médecins peuvent déclarer des cas de mésusage, d'abus et de dépendance en addictovigilance"
+      ],
+      "correctIndices": [3],
+      "explanation": "La falsification d'ordonnance (comme le nomadisme médical) est un signal d'alerte de mésusage/abus (D vrai). Les stupéfiants font bien l'objet de signalements (A faux), une dépendance primaire peut survenir après un usage thérapeutique (C faux), tous les professionnels de santé et les patients peuvent déclarer (E faux), et selon la correction officielle B est faux.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec4-q11",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La dénomination commune internationale (DCI) correspond au nom commercial du médicament",
+        "La Dénomination Commune Internationale (DCI) est le nom générique d'un médicament reconnu mondialement",
+        "Un médicament peut être produit par un industriel sans avoir de numéro d'autorisation de mise sur le marché (AMM)",
+        "Les médicaments sont composés uniquement de substances actives",
+        "L'étude des effets indésirables des médicaments se fait principalement avant l'autorisation de mise sur le marché (AMM)"
+      ],
+      "correctIndices": [1],
+      "explanation": "La DCI est le nom générique/scientifique reconnu mondialement (B vrai, A faux). Une spécialité pharmaceutique industrielle nécessite une AMM (C faux) et contient des principes actifs + des excipients (D faux). L'étude des EI se poursuit et se fait massivement après l'AMM en vie réelle via la pharmacovigilance (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q12",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Quel(s) est (sont) le(s) produit(s) considéré(s) comme un (des) médicament(s) ?",
+      "options": [
+        "Un comprimé d'ibuprofène 200 mg",
+        "Un produit de contraste pour examen radiologique",
+        "Le beurre enrichi en oméga 3",
+        "Un défibrillateur automatique implantable",
+        "Un vaccin"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "Sont des médicaments selon le CSP : l'ibuprofène (curatif), le produit de contraste (diagnostique) et le vaccin (préventif, médicament immunologique). Le beurre enrichi est un aliment et le défibrillateur implantable est un Dispositif Médical de classe III.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q13",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Concernant la pharmacocinétique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "L'absorption se définit comme la quantité de principe actif dans la circulation systémique",
+        "Plus le volume de distribution est petit, plus le médicament diffuse largement en dehors du secteur vasculaire",
+        "Tous les médicaments peuvent être métabolisés par l'organisme humain",
+        "Certains médicaments présentent des métabolites avec une plus grande activité pharmacologique que la molécule administrée",
+        "Les cytochromes P450 sont des hémoprotéines présentes dans le sang"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "L'absorption est la quantité de PA atteignant la circulation systémique (A vrai). Plus le Vd est GRAND, plus le médicament diffuse hors du secteur vasculaire (B faux). Certains médicaments ne sont pas métabolisés comme la pénicilline G ou le lithium (C faux). Certains ont des métabolites plus actifs comme la codéine ou le clopidogrel (D vrai). Les CYP450 sont principalement hépatiques, pas sanguins (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q14",
+      "sheetId": "uec4-intro-pk",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Concernant la pharmacocinétique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La vitesse d'élimination d'un médicament se quantifie par la mesure du temps de demi-vie",
+        "Après sept demi-vies, il est éliminé 99% de la dose absorbée",
+        "La biodisponibilité d'un médicament administré par voie orale est toujours supérieure à 90%",
+        "Le Tmax d'un médicament administré par voie orale permet d'estimer la durée d'élimination du médicament",
+        "Peu de médicaments franchissent le filtre placentaire"
+      ],
+      "correctIndices": [0, 1],
+      "explanation": "La demi-vie (t½) quantifie l'élimination et 7 t½ éliminent 99% de la dose absorbée (A et B vrais). La biodisponibilité orale varie de 0 à 100% (ex : morphine ≈ 30% -> C faux). Le Tmax estime la vitesse d'absorption et le délai d'action, pas l'élimination (D faux). Tous les PA traversent le placenta (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q15",
+      "sheetId": "uec4-pk-avancee-pd",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Concernant la pharmacocinétique et la pharmacodynamie des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Tous les médicaments présents sur le marché ont un mécanisme d'action clairement identifié",
+        "Pour qu'un médicament produise des effets pharmacologiques, il est nécessaire qu'il soit métabolisé au niveau hépatique",
+        "Un médicament administré à l'homme peut présenter une cible exogène à l'organisme humain",
+        "Il existe des médicaments présents sur le marché qui présentent comme cible pharmacologique un récepteur couplé à une protéine G",
+        "Il existe une relation entre la pharmacocinétique et les effets pharmacologiques"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "Un médicament peut agir sur une cible exogène (antibiotiques, antifongiques), sur un RCPG, et il existe une relation PK/PD (C, D, E vrais). Le paracétamol a un mécanisme encore partiellement inconnu (A faux) et de nombreux médicaments agissent sans métabolisation hépatique préalable (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q16",
+      "sheetId": "uec4-dev-prescription",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos du développement clinique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les essais de phase I sont réalisés le plus souvent chez les volontaires malades",
+        "Les essais de Phase II ont pour objectif notamment de déterminer la relation dose-effet",
+        "Les études de Phase III sont généralement réalisées sur quelques dizaines de sujets",
+        "Les essais cliniques permettent de détecter les effets indésirables médicamenteux très rares",
+        "Les essais cliniques permettent d'apprécier l'utilisation du médicament à l'échelle de la population"
+      ],
+      "correctIndices": [1],
+      "explanation": "La phase II détermine la relation dose-effet et la posologie (B vrai). La phase I est réalisée chez des volontaires sains (A faux), la phase III inclut plusieurs milliers de sujets (C faux). En raison des « 5 trop » (trop petit nombre, trop étroits...), les essais cliniques ne détectent pas les EI très rares et n'évaluent pas l'usage en population réelle (rôle de la phase IV / pharmacovigilance -> D et E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q17",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos de la pharmacovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Un effet indésirable est une réaction nocive et non voulue se produisant lors de la prise d'un médicament",
+        "Les effets indésirables des médicaments non prescrits par un médecin ne relèvent pas de la pharmacovigilance",
+        "En France, les déclarations des effets indésirables des médicaments sont recueillies par la Haute Autorité de Santé (HAS)",
+        "En France, les effets indésirables des médicaments sont responsables de plus de décès que les accidents de la route",
+        "Lorsqu'un médicament obtient une autorisation de mise sur le marché, il n'est plus nécessaire de déclarer les effets indésirables médicamenteux"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "A et D sont exactes (5 fois plus de décès que les accidents de la route). Les médicaments non prescrits relèvent bien de la pharmacovigilance (B faux), les déclarations sont recueillies par les CRPV (C faux), et la pharmacovigilance s'exerce justement APRÈS l'AMM (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q18",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos des médicaments et de la pharmacovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il est impossible de suspendre l'autorisation de mise sur le marché d'un médicament (AMM) après un signal de pharmacovigilance",
+        "En France, la déclaration des effets indésirables des médicaments se fait seulement par téléphone",
+        "En pharmacovigilance, la méthode d'imputabilité permet de grader l'association entre la prise d'un médicament et la survenue de l'effet indésirable",
+        "Les déclarations des effets indésirables d'un médicament A permettent de mieux connaître le profil de risque de ce médicament A",
+        "La pharmaco-épidémiologie permet de confirmer le risque d'effet indésirable détecté avec la pharmacovigilance"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "C, D et E sont exactes (notez le sens correct de E : la pharmaco-épidémiologie confirme/quantifie le risque détecté par la pharmacovigilance). La suspension provisoire ou le retrait d'AMM sont possibles (A faux) et la déclaration se fait par portail web, mail, téléphone, etc. (B faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q19",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Votre patient vient d'être hospitalisé suite à un saignement cérébral (AVC hémorragique) imputé à un anticoagulant (apixaban). Cet effet indésirable est déjà mentionné dans le RCP. À propos de ce cas :",
+      "options": [
+        "C'est un effet indésirable attendu",
+        "C'est un effet indésirable « grave »",
+        "Vous devez déclarer l'effet indésirable à l'Agence Régionale de Santé (ARS)",
+        "La chronologie de l'effet indésirable (délai, évolution) intervient dans l'analyse de l'imputabilité en pharmacovigilance",
+        "La sémiologie de l'effet indésirable (signes cliniques) n'intervient pas dans l'analyse de l'imputabilité en pharmacovigilance"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "Déjà mentionné dans le RCP -> attendu (A vrai). Entraîne une hospitalisation (et met en jeu le pronostic vital) -> grave (B vrai). La chronologie ET la sémiologie interviennent dans l'imputabilité (D vrai, E faux). La déclaration se fait au CRPV, pas à l'ARS (C faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q20",
+      "sheetId": "uec4-intro-pk",
+      "source": "QCM Moodle",
+      "isAnnale": true,
+      "question": "Parmi les propositions suivantes concernant les médicaments, laquelle ou lesquelles sont exactes ?",
+      "options": [
+        "Le Résumé des Caractéristiques du Produit (RCP) d'un médicament peut être consulté sur la Base de Données Publique des Médicaments",
+        "Les médicaments sont composés uniquement de substances actives",
+        "Tous les médicaments sont inscrits sur la liste des prescriptions médicales obligatoires",
+        "L'effet d'un médicament dépend uniquement de ses propriétés intrinsèques",
+        "Pour qu'un médicament soit commercialisé, il lui faut obtenir une autorisation de mise sur le marché (AMM)"
+      ],
+      "correctIndices": [0, 4],
+      "explanation": "A et E sont exactes. Les médicaments contiennent aussi des excipients (B faux), certains sont en Prescription Médicale Facultative / PMF (C faux), et l'effet dépend aussi de la PK, de la galénique, du terrain du patient et des interactions (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q21",
+      "sheetId": "uec4-intro-pk",
+      "source": "QCM Moodle",
+      "isAnnale": true,
+      "question": "Concernant la pharmacocinétique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "L'absorption se définit comme la quantité de principe actif qui atteint la circulation systémique",
+        "Plus le volume de distribution est petit, plus le médicament diffuse largement en dehors du secteur vasculaire",
+        "Tous les médicaments peuvent être métabolisés par l'organisme humain",
+        "Les cytochromes P450 sont les enzymes qui métabolisent un grand nombre de médicaments présents sur le marché",
+        "Certains médicaments présentent des métabolites avec une plus grande activité pharmacologique que la molécule administrée"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Réponses officielles A, D, E. Un petit Vd indique une faible diffusion extravasculaire (B faux) et certains médicaments ne sont pas métabolisés (pénicilline G, lithium -> C faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q22",
+      "sheetId": "uec4-pk-avancee-pd",
+      "source": "QCM Moodle",
+      "isAnnale": true,
+      "question": "Concernant la pharmacocinétique et la pharmacodynamie des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Pour qu'un médicament produise des effets pharmacologiques, il est nécessaire qu'il soit présent au site d'action",
+        "Tous les médicaments présents sur le marché ont un mécanisme d'action clairement identifié",
+        "Un médicament administré à l'homme peut présenter une cible exogène à l'organisme humain",
+        "Il n'existe pas de médicaments présents sur le marché qui présentent comme cible pharmacologique un récepteur couplé à une protéine G",
+        "Il existe une relation entre la pharmacocinétique et les effets pharmacologiques"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Réponses officielles A, C, E. Le paracétamol illustre un mécanisme encore partiellement inconnu (B faux), et les RCPG sont au contraire des cibles très fréquentes des médicaments (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q23",
+      "sheetId": "uec4-addictovigilance",
+      "source": "QCM Moodle",
+      "isAnnale": true,
+      "question": "À propos de l'addictovigilance, parmi les propositions suivantes, laquelle ou lesquelles sont exactes ?",
+      "options": [
+        "Un signal d'abus pour un médicament psychoactif peut être identifié par l'existence d'un nomadisme médical et/ou d'ordonnances falsifiées",
+        "L'addictovigilance est centrée uniquement sur l'identification des cas d'abus et de dépendance liés à des substances illicites",
+        "Plus la demi-vie d'une substance psychoactive est courte, moins le risque d'abus est important",
+        "Tous les médicaments agissant sur le système nerveux central présentent un risque d'abus et de pharmacodépendance",
+        "Les médicaments à potentiel d'abus identifiés sont inscrits systématiquement sur la liste des stupéfiants ou réservés à l'usage hospitalier"
+      ],
+      "correctIndices": [0],
+      "explanation": "Réponse officielle A uniquement (également posé à l'Annale 2024-2025 Q10). L'addictovigilance couvre aussi les médicaments et produits détournés (B faux) ; une demi-vie courte augmente au contraire le potentiel d'abus/renforcement (C faux) ; tous les médicaments du SNC n'induisent pas de dépendance (D faux) ; l'inscription sur liste des stupéfiants n'est pas systématique (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q24",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "QCM Moodle",
+      "isAnnale": true,
+      "question": "Si vous suspectez qu'un de vos patients présente un effet indésirable médicamenteux :",
+      "options": [
+        "Il faut déclarer l'effet indésirable médicamenteux à votre Centre Régional de Pharmacovigilance (portail du Ministère, téléphone, mail...)",
+        "Vous pouvez rechercher de l'information fiable et validée sur cet effet indésirable médicamenteux sur les forums internet",
+        "Vous pouvez contacter votre Centre Régional de Pharmacovigilance pour obtenir des informations fiables et validées sur cet effet indésirable",
+        "Vous pouvez consulter la rubrique « effets indésirables » d'un médicament pris par votre patient sur le site internet Thériaque",
+        "Vous pouvez consulter la rubrique « effets indésirables » d'un médicament pris par votre patient sur le site internet de la Base de Données Publique des Médicaments"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles A, C, D, E. Les forums internet ne sont pas une source fiable et validée (B faux). Les sources officielles fiables sont le CRPV, la BDPM et Thériaque.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q25",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Cours 2026-2027 (Pr. Montastruc)",
+      "isAnnale": false,
+      "question": "Concernant la déclaration des vigilances sanitaires, quelle proposition est juste ?",
+      "options": [
+        "Les effets indésirables médicamenteux doivent obligatoirement être déclarés à l'ARS (Agence Régionale de Santé)",
+        "Les abus médicamenteux doivent être déclarés aux CRPV",
+        "Les effets indésirables des dispositifs médicaux doivent être déclarés au Centre Régional de Pharmacovigilance (CRPV)",
+        "Les effets indésirables médicamenteux doivent obligatoirement être déclarés à la firme fabricante",
+        "Les effets indésirables médicamenteux doivent être déclarés au Centre Régional de Pharmacovigilance (CRPV)"
+      ],
+      "correctIndices": [4],
+      "explanation": "QCM issu de la diapositive 45 du cours du Pr. Montastruc : les EI médicamenteux sont déclarés au CRPV (E). Les abus médicamenteux relèvent des CEIP-A (addictovigilance), et les DM de la matériovigilance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q26",
+      "sheetId": "uec4-galenique",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant les voies d'administration entérales et parentérales, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La voie orale à visée systémique subit un effet de premier passage hépatique obligatoire et complet",
+        "La voie sublinguale est une voie entérale subissant un premier passage hépatique",
+        "La voie rectale à visée systémique présente un premier passage hépatique partiel (environ 1/3 de la dose)",
+        "La voie intramusculaire est contre-indiquée chez les patients hémophiles ou sous anticoagulants",
+        "Une voie à visée locale ne peut jamais provoquer d'effets indésirables systémiques"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "A, C et D sont exactes. La voie sublinguale est parentérale et évite le 1er passage hépatique (B faux). Une voie à visée locale peut entraîner des EI systémiques, notamment sur peau lésée, grande surface ou sous occlusion (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q27",
+      "sheetId": "uec4-galenique",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant la voie cutanée, la voie percutanée et les voies respiratoires, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La voie percutanée (patch transdermique) est une voie à visée systémique sans premier passage hépatique",
+        "En voie cutanée, l'occlusion peut multiplier l'absorption du principe actif par 10 à 100",
+        "Dans les voies respiratoires, plus les particules sont petites, plus elles pénètrent loin dans l'arbre respiratoire",
+        "La voie trachéo-bronchique (ex : salbutamol Ventoline®) est utilisée essentiellement à visée systémique",
+        "Les gouttes auriculaires doivent être administrées froides pour éviter les troubles labyrinthiques"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "A, B et C sont exactes. La voie trachéo-bronchique est essentiellement à visée LOCALE (c'est la voie pulmonaire par gaz anesthésiant qui est à visée systémique -> D faux). Les gouttes auriculaires doivent être TIÈDES pour éviter les troubles labyrinthiques (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q28",
+      "sheetId": "uec4-galenique",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant les formes à libération modifiée (LP et gastro-résistantes), quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Une forme à libération prolongée (LP) augmente la durée de la phase d'absorption et permet de réduire le nombre de prises",
+        "Pour une forme LP, la demi-vie apparente d'élimination est supérieure à la demi-vie réelle du principe actif",
+        "Les formes gastro-résistantes protègent les principes actifs détruits en milieu acide gastrique",
+        "Il est recommandé d'écraser les comprimés LP pour faciliter la déglutition chez le sujet âgé",
+        "Le système OROS est une pompe osmotique permettant une libération prolongée à débit constant"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C et E sont exactes. Il ne faut JAMAIS piler ou écraser un comprimé LP ou gastro-résistant sans vérifier le RCP ou la liste OMéDIT (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec4-q29",
+      "sheetId": "uec4-dev-prescription",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant le droit de prescription des pédicures-podologues (actualisé 2026), quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Ils peuvent prescrire des topiques à usage externe (antiseptiques, antifongiques) y compris ceux classés comme substances vénéneuses (liste I)",
+        "Ils peuvent prescrire des orthèses plantaires en première intention depuis la loi Rist 2023",
+        "Ils peuvent réaliser la gradation du risque podologique et prescrire les séances de soins de prévention chez le patient diabétique",
+        "Ils peuvent renouveler des prescriptions médicales d'orthèses plantaires de moins de 3 ans, avec adaptation possible",
+        "Depuis le 9 juillet 2026, ils peuvent traiter toutes les verrues du pied, y compris par cryothérapie après formation"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "B, C, D et E sont exactes (cours actualisé 2026). A est faux : les pédicures-podologues peuvent prescrire des topiques à usage externe SAUF les substances classées comme vénéneuses (médicaments listés, psychotropes, stupéfiants).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q30",
+      "sheetId": "uec4-dev-prescription",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant les règles de prescription et la classification des médicaments (PMO/PMF), quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les médicaments de liste I sont renouvelables automatiquement sauf mention contraire du prescripteur",
+        "Les médicaments de liste II sont renouvelables dans la limite de 12 mois sauf mention contraire « à ne pas renouveler »",
+        "La prescription de stupéfiants nécessite une ordonnance sécurisée rédigée en toutes lettres, limitée à 28 jours maximum",
+        "Dans le cadre d'une prescription de stupéfiants, le patient dispose d'un délai de carence de 3 jours pour présenter l'ordonnance",
+        "La mention « non substituable » doit obligatoirement être justifiée par l'un des trois motifs suivants : MTE, EFG ou CIF"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "B, C, D et E sont exactes. A est faux (piège classique Liste I vs Liste II) : la Liste I est NON renouvelable sauf mention « à renouveler n fois », alors que la Liste II est renouvelable sauf mention « à ne pas renouveler ».",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q31",
+      "sheetId": "uec4-pk-avancee-pd",
+      "source": "Cours 2026-2027 (Pr. Despas)",
+      "isAnnale": false,
+      "question": "Concernant les administrations répétées et la perfusion continue, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il y a cumul de dose lorsque l'intervalle d'administration τ est inférieur à 7 demi-vies",
+        "En perfusion continue, 97% de la concentration moyenne à l'équilibre (Cmoy, eq) est atteinte au bout de 5 demi-vies",
+        "À l'état d'équilibre en perfusion continue, la vitesse de perfusion est égale à la vitesse d'élimination",
+        "La dose de charge est particulièrement indiquée pour les médicaments à demi-vie très courte comme le paracétamol",
+        "Un antagoniste neutre possède une activité intrinsèque égale à 0"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C et E sont exactes. La dose de charge est utilisée pour les médicaments à demi-vie TRÈS LONGUE (ex : amiodarone, t½ = 20-100 jours) pour atteindre rapidement l'état d'équilibre sans attendre 5 t½ (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec4-q32",
+      "sheetId": "uec4-pharmacovigilance",
+      "source": "Cours 2026-2027 (Pr. Montastruc)",
+      "isAnnale": false,
+      "question": "Concernant la typologie des effets indésirables (Type A et Type B) et l'histoire de la pharmacovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Les effets indésirables de type A sont liés à une propriété pharmacologique connue, fréquents et dose-dépendants",
+        "Les effets indésirables de type B sont rares, non dose-dépendants, souvent d'origine immuno-allergique et souvent graves",
+        "Le drame du thalidomide (phocomélie) dans les années 1956-1961 a conduit à la création de la pharmacovigilance",
+        "Environ 80% des effets indésirables médicamenteux sont déclarés par notification spontanée",
+        "Le PRAC est le comité européen d'évaluation des risques en pharmacovigilance au sein de l'EMA"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "A, B, C et E sont exactes. D est faux : la notification spontanée souffre d'une forte sous-notification, seuls 5 à 10% des EI médicamenteux sont déclarés.",
+      "difficulty": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uec4-fc01",
+      "sheetId": "uec4-intro-pk",
+      "front": "Définition du médicament selon le CSP (Art. L.5111-1)",
+      "back": "Toute substance présentée comme possédant des propriétés curatives ou préventives à l'égard des maladies humaines (ou animales), ainsi que tout produit administré en vue d'établir un diagnostic médical ou de restaurer, corriger ou modifier des fonctions organiques.",
+      "tag": "Définition"
+    },
+    {
+      "id": "uec4-fc02",
+      "sheetId": "uec4-intro-pk",
+      "front": "Qu'est-ce qui distingue un Dispositif Médical (DM) d'un médicament ?",
+      "back": "L'action principale voulue d'un DM (CSP Art. L.5211-1) n'est PAS obtenue par des moyens pharmacologiques (ex : orthèses, attelles, lecteur de glycémie, défibrillateur implantable).",
+      "tag": "Définition"
+    },
+    {
+      "id": "uec4-fc03",
+      "sheetId": "uec4-intro-pk",
+      "front": "Composition d'une spécialité pharmaceutique",
+      "back": "Principe(s) actif(s) + Excipient(s) + Forme galénique + AMM (Autorisation de Mise sur le Marché).",
+      "tag": "Définition"
+    },
+    {
+      "id": "uec4-fc04",
+      "sheetId": "uec4-intro-pk",
+      "front": "Formule de la biodisponibilité absolue (F) par voie orale",
+      "back": "F (%) = (SSC voie orale / SSC voie IV) × 100, pour une même dose de PA. En voie IV, F = 100% (absorption immédiate et totale).",
+      "tag": "Formule PK"
+    },
+    {
+      "id": "uec4-fc05",
+      "sheetId": "uec4-intro-pk",
+      "front": "Que représente le Tmax sur une courbe pharmacocinétique orale ?",
+      "back": "Temps nécessaire pour atteindre la concentration maximale (Cmax). C'est le témoin de la vitesse d'absorption et du délai d'action (ex : paracétamol 30-60 min, amlodipine 6-12 h). Il ne mesure PAS l'élimination !",
+      "tag": "PK"
+    },
+    {
+      "id": "uec4-fc06",
+      "sheetId": "uec4-intro-pk",
+      "front": "Définition et interprétation du Volume de distribution (Vd)",
+      "back": "Volume fictif (apparent) dans lequel serait dissoute la dose administrée pour donner la concentration sanguine mesurée (Vd = Dose / C0). Plus Vd est élevé, plus le PA diffuse largement hors du secteur vasculaire (molécules lipophiles). Indépendant de la voie d'administration.",
+      "tag": "Formule PK"
+    },
+    {
+      "id": "uec4-fc07",
+      "sheetId": "uec4-intro-pk",
+      "front": "Métabolisation : différence entre Phase I et Phase II",
+      "back": "Phase I = réactions d'oxydation/fonctionnalisation (Cytochromes P450, MAO, alcool/aldéhyde déshydrogénase). Phase II = réactions de conjugaison (UGT, NAT1/2, TPMT, SULT1A1) — PAS d'oxydation !",
+      "tag": "PK"
+    },
+    {
+      "id": "uec4-fc08",
+      "sheetId": "uec4-intro-pk",
+      "front": "Combien de demi-vies faut-il pour éliminer 97% puis 99% d'une dose absorbée ?",
+      "back": "5 t½ = 97% éliminés ; 7 t½ = 99% éliminés. La durée d'exposition totale = durée du traitement + 7 t½.",
+      "tag": "Formule PK"
+    },
+    {
+      "id": "uec4-fc09",
+      "sheetId": "uec4-intro-pk",
+      "front": "Exemples de médicaments non métabolisés vs pro-médicaments",
+      "back": "Non métabolisés : pénicilline G, lithium. Métabolites actifs : benzodiazépines, codéine. Pro-médicament : clopidogrel. Métabolite toxique (en surdosage) : paracétamol.",
+      "tag": "PK"
+    },
+    {
+      "id": "uec4-fc10",
+      "sheetId": "uec4-pk-avancee-pd",
+      "front": "Perméabilité de la BHE et du placenta aux médicaments",
+      "back": "La BHE n'est pas imperméable : sa perméabilité augmente à la naissance (immature) et en cas de fièvre/inflammation méningée. Le placenta n'est PAS une barrière : sa perméabilité augmente au cours de la grossesse et TOUS les PA (hydrosolubles et liposolubles) le traversent.",
+      "tag": "Piège"
+    },
+    {
+      "id": "uec4-fc11",
+      "sheetId": "uec4-pk-avancee-pd",
+      "front": "Condition de cumul de dose en administrations répétées & formule de Cmoy, eq",
+      "back": "Cumul de dose si τ < 7 t½ (sans cumul si τ > 7 t½). À l'équilibre : Cmoy, eq = (Dose / τ) / Cl totale. 90% de Cmoy, eq atteints en 3,3 t½ et 97% en 5 t½.",
+      "tag": "Formule PK"
+    },
+    {
+      "id": "uec4-fc12",
+      "sheetId": "uec4-pk-avancee-pd",
+      "front": "Quand et pourquoi utilise-t-on une dose de charge ?",
+      "back": "Pour les médicaments à demi-vie très longue (ex : amiodarone, t½ = 20 à 100 jours) afin d'atteindre rapidement Cmoy, eq sans attendre 5 t½. Elle dépend de Vd et de Cmoy, eq.",
+      "tag": "PK"
+    },
+    {
+      "id": "uec4-fc13",
+      "sheetId": "uec4-pk-avancee-pd",
+      "front": "Distinction Pharmacocinétique (PK) vs Pharmacodynamie (PD)",
+      "back": "PK = effets de l'organisme sur le médicament (ADME). PD = effets du médicament sur l'organisme (activité thérapeutique, effets indésirables, cibles et mécanismes d'action).",
+      "tag": "Définition"
+    },
+    {
+      "id": "uec4-fc14",
+      "sheetId": "uec4-pk-avancee-pd",
+      "front": "Activité intrinsèque d'un agoniste plein, partiel, antagoniste neutre et agoniste inverse",
+      "back": "Agoniste plein = +1 ; Agoniste partiel = entre 0 et +1 ; Antagoniste neutre = 0 ; Agoniste inverse = entre 0 et -1.",
+      "tag": "PD"
+    },
+    {
+      "id": "uec4-fc15",
+      "sheetId": "uec4-galenique",
+      "front": "Quelles voies d'administration subissent un effet de 1er passage hépatique ?",
+      "back": "Voie orale (à visée systémique) = 1er passage hépatique OBLIGATOIRE et complet. Voie rectale (à visée systémique) = 1er passage PARTIEL (1/3). Toutes les voies parentérales (IV, IM, SC, sublinguale, percutanée...) = AUCUN 1er passage hépatique.",
+      "tag": "Galénique"
+    },
+    {
+      "id": "uec4-fc16",
+      "sheetId": "uec4-galenique",
+      "front": "Principale contre-indication de la voie intramusculaire (IM)",
+      "back": "Patients hémophiles ou sous traitement anticoagulant (risque d'hématome profond).",
+      "tag": "Clinique"
+    },
+    {
+      "id": "uec4-fc17",
+      "sheetId": "uec4-galenique",
+      "front": "Conséquence de l'occlusion sur l'absorption par voie cutanée",
+      "back": "L'occlusion multiplie l'absorption cutanée par 10 à 100 (risque d'effets indésirables systémiques pour un topique à visée locale).",
+      "tag": "Clinique"
+    },
+    {
+      "id": "uec4-fc18",
+      "sheetId": "uec4-galenique",
+      "front": "Pourquoi ne faut-il pas piler les formes LP ni gastro-résistantes ?",
+      "back": "LP : destruction de la libération prolongée -> libération massive immédiate (risque de surdosage). Gastro-résistant : destruction de l'enrobage protecteur -> dégradation du PA par l'acidité gastrique (inactivation). Toujours vérifier le RCP ou la liste OMéDIT.",
+      "tag": "Galénique"
+    },
+    {
+      "id": "uec4-fc19",
+      "sheetId": "uec4-dev-prescription",
+      "front": "Les 4 phases du développement clinique en un coup d'œil",
+      "back": "Phase I : volontaires sains (sécurité, PK, dose max tolérée). Phase II : malades (activité, relation dose-effet). Phase III : milliers de malades (bénéfice/risque, morbi-mortalité). Phase IV : post-AMM en vie réelle (pharmacovigilance, pharmaco-épidémiologie).",
+      "tag": "Développement"
+    },
+    {
+      "id": "uec4-fc20",
+      "sheetId": "uec4-dev-prescription",
+      "front": "Quels sont les « 5 trop » des essais cliniques pré-AMM ?",
+      "back": "1. Trop petit nombre de sujets, 2. Trop simples (excluent polypathologies/polymédications), 3. Trop standardisés (excluent âges extrêmes), 4. Trop étroits (critères stricts), 5. Trop brefs.",
+      "tag": "Développement"
+    },
+    {
+      "id": "uec4-fc21",
+      "sheetId": "uec4-dev-prescription",
+      "front": "Droit de prescription du pédicure-podologue (actualisé 2026)",
+      "back": "Topiques externes HORS substances vénéneuses (listées/stupéfiants) ; pansements, chaussures thérapeutiques de série, orthèses plantaires 1re intention (loi Rist 2023) ; renouvellement pansements diabétiques et orthèses < 3 ans ; gradation + séances prévention diabétique ; depuis le 09/07/2026 : toutes verrues du pied dont cryothérapie après formation.",
+      "tag": "Prescription"
+    },
+    {
+      "id": "uec4-fc22",
+      "sheetId": "uec4-dev-prescription",
+      "front": "Règles de renouvellement : Liste I vs Liste II vs Stupéfiants",
+      "back": "Liste I : NON renouvelable sauf mention « à renouveler n fois » (max 12 mois). Liste II : renouvelable sauf mention « à ne pas renouveler » (max 12 mois). Stupéfiants : ordonnance sécurisée en toutes lettres, max 28 j (ou 14/7 j), délai de carence 3 jours.",
+      "tag": "Prescription"
+    },
+    {
+      "id": "uec4-fc23",
+      "sheetId": "uec4-dev-prescription",
+      "front": "Les 3 seuls motifs légaux de la mention « Non substituable » (depuis 2020)",
+      "back": "MTE (Médicament à Marge Thérapeutique Étroite), EFG (Enfant < 6 ans sans forme générique adaptée), CIF (Contre-Indication Formelle et démontrée à un excipient à effet notoire).",
+      "tag": "Prescription"
+    },
+    {
+      "id": "uec4-fc24",
+      "sheetId": "uec4-pharmacovigilance",
+      "front": "Les 6 critères réglementaires d'un Effet Indésirable GRAVE",
+      "back": "1. Décès, 2. Mise en jeu du pronostic vital, 3. Invalidité/incapacité significative, 4. Hospitalisation ou prolongation d'hospitalisation, 5. Anomalie/malformation congénitale, 6. Médicalement significatif.",
+      "tag": "Pharmacovigilance"
+    },
+    {
+      "id": "uec4-fc25",
+      "sheetId": "uec4-pharmacovigilance",
+      "front": "Différence entre EI de Type A et EI de Type B",
+      "back": "Type A (« Augmented ») : lié à la pharmacologie connue, fréquent, dose-dépendant. Type B (« Bizarre ») : sans lien pharmacologique connu, souvent immuno-allergique, rare, non dose-dépendant, souvent grave.",
+      "tag": "Pharmacovigilance"
+    },
+    {
+      "id": "uec4-fc26",
+      "sheetId": "uec4-pharmacovigilance",
+      "front": "Rôle complémentaire de la pharmacovigilance et de la pharmaco-épidémiologie",
+      "back": "La pharmacovigilance (notification spontanée aux 30 CRPV, seulement 5-10% déclarés) DÉTECTE les signaux et alertes. La pharmaco-épidémiologie (cohortes, cas-témoins) CONFIRME et QUANTIFIE le risque réel.",
+      "tag": "Piège"
+    },
+    {
+      "id": "uec4-fc27",
+      "sheetId": "uec4-addictovigilance",
+      "front": "Addictovigilance : réseau, périmètre et neurotransmetteur clé",
+      "back": "13 CEIP-A en France -> ANSM. Surveille toutes les substances psychoactives (médicaments, stupéfiants, produits industriels, NPS) SAUF tabac et alcool. Neurotransmetteur clé du circuit de la récompense : DOPAMINE.",
+      "tag": "Addictovigilance"
+    },
+    {
+      "id": "uec4-fc28",
+      "sheetId": "uec4-addictovigilance",
+      "front": "Différence entre Mésusage (ANSM) et Usage détourné",
+      "back": "Mésusage = utilisation non conforme aux recommandations (dose différente de la prescription, ou médicament non prescrit même à visée thérapeutique). Usage détourné = utilisation pour un effet non thérapeutique (« récréatif ») d'un médicament ou d'un produit non destiné à l'usage humain (ex : protoxyde d'azote).",
+      "tag": "Addictovigilance"
+    }
+  ]
+}

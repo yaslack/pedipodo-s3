@@ -1,0 +1,999 @@
+{
+  "id": "uem-1-3",
+  "code": "UEM 1-3",
+  "title": "Examen clinique (Éval école)",
+  "shortTitle": "Examen clinique",
+  "examDate": "2027-01-05",
+  "examLocation": "PREFMS",
+  "examFormat": "Écrit 1h30 (Dr Glintzbeck & Dr Zabraniecki)",
+  "status": "termine",
+  "color": "blue",
+  "coverageNote": "L'évaluation écrite d'1h30 du 5 jan. 2027 porte spécifiquement sur les cours du Dr Agathe Glintzbeck (3 cours) et du Dr Zabraniecki (4 cours).",
+  "sheets": [
+    {
+      "id": "glintzbeck-bassin-sportif",
+      "title": "Le bassin du sportif : Pubalgie, Conflit fémoro-acétabulaire, Tendinopathies & Pygalgies",
+      "teacher": "Dr Agathe Glintzbeck",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Carrefour anatomique pubien, les 3 formes cliniques de pubalgie et leur prise en charge, conflit fémoro-acétabulaire (Cam vs Pince, FADIR/FABER, ArthroTDM), tendinopathies péri-pelviennes et syndrome du piriforme.",
+      "sections": [
+        {
+          "heading": "La pubalgie : biomécanique et les 3 formes cliniques",
+          "bullets": [
+            "Symphyse pubienne = carrefour musculaire (chaîne antérieure : droits et obliques de l'abdomen ; chaîne inférieure : adducteurs ; lien lombo-pelvien : ilio-psoas) + canal inguinal (cordon spermatique chez l'homme, ligament rond chez la femme).",
+            "Fréquence : environ 1 joueur de football sur 3 au cours de sa carrière (décrite chez l'escrimeur dans les années 1930). Douleur progressive du pli de l'aine par cisaillement chronique symphysaire (appui unipodal alterné, déplacements latéraux, frappe au pied).",
+            "Forme 1 — Ostéo-arthropathie pubienne : douleur élective à la pression de la symphyse pubienne, reproduite au testing sacro-iliaque, irradiations vers organes génitaux ou adducteurs.",
+            "Forme 2 — Enthésopathie proximale des adducteurs : touche le plus souvent le grand adducteur ; triade de la tendinopathie (palpation de l'enthèse, étirement en abduction, contraction contrariée).",
+            "Forme 3 — Insuffisance pariétale (pathologie inguinale) : rechercher une hernie inguinale (impulsivité à la toux, manœuvre de Valsalva), palpation des orifices herniaires, atteinte distale des abdominaux.",
+            "Étude posturale indispensable : raideur adducteurs/ischio-jambiers, ILMI, déséquilibre musculaire D/G, antéversion/rétroversion pelvienne, trouble statique podal (valgus statique ± arrière-pied).",
+            "Traitement 1re intention : repos sportif relatif, AINS per os courte durée, correction posturale (valgus, ILMI), rééducation ciblée (pilier : gain mobilité coxo-fémorale/lombo-pelvienne, étirements IJ/adducteurs, renforcement transverses, obliques, adducteurs, moyens fessiers, lombaires). Infiltration symphysaire si échec.",
+            "Chirurgie si échec rééducatif : reconstruction paroi abdominale et/ou peignage/libération tendineuse des adducteurs. Prévention et reprise : Test de Copenhague (force/tolérance adducteurs) et Protocole Pau-Toronto."
+          ]
+        },
+        {
+          "heading": "Conflit fémoro-acétabulaire (CFA) & Ressauts de hanche",
+          "bullets": [
+            "Douleur inguinale mécanique déclenchée par la flexion/rotation (football, danse, arts martiaux, hockey, tennis). Risque majeur : coxarthrose précoce (concept Ganz et al., 2003). Signes associés : blocages, craquements, ressauts.",
+            "Tests provocateurs : FADIR (Flexion + ADduction + Rotation Interne) = le plus sensible, typique effet Cam ; FABER (Flexion + ABduction + Rotation Externe) = explore hanche + sacro-iliaque, aide au diagnostic différentiel.",
+            "Imagerie : radiographies standard du bassin (Face + Profil + incidence de Dunn / frog leg) ; ArthroTDM = examen de référence +++.",
+            "Traitement conservateur : repos relatif, éviter flexion + RI, AINS, infiltration diagnostique/thérapeutique, kinésithérapie (mobilités, contrôle lombo-pelvien, fessiers) — soulagement souvent incomplet.",
+            "Chirurgie arthroscopique (retour au sport en 3 mois) : fémoroplastie (Cam), acétabuloplastie (Pince), suture labrale ± débridement cartilagineux. Si coxarthrose installée : PTH (référence) ou resurfaçage cotylien (jeune actif).",
+            "Ressauts de hanche (latéral ou antérieur) : défaut de glissement d'un tendon/muscle sur un relief osseux → diagnostiquer et rassurer !"
+          ],
+          "table": {
+            "headers": ["Type de CFA", "Anomalie anatomique", "Terrain & Mécanisme lésionnel"],
+            "rows": [
+              ["Effet Cam", "Anomalie fémorale : perte de sphéricité de la tête fémorale (« bump »)", "Sujet jeune sportif ; conflit en flexion + RI ; lésion cartilagineuse antéro-supérieure / antérolatérale ++"],
+              ["Effet Pince (tenaille)", "Anomalie acétabulaire : excès de couverture de l'acétabulum", "Plutôt femme, parfois moins sportive ; conflit plus précoce surtout labral ; mécanisme postéro-inférieur"]
+            ]
+          }
+        },
+        {
+          "heading": "Tendinopathies pelviennes & Syndrome du piriforme (Pygalgies)",
+          "bullets": [
+            "Tendinopathies du bassin : moyen fessier ++, psoas ++, adducteurs, ischio-jambiers. Terminologie : tendinopathie (préférer à tendinite), tendinose (dégénérescence chronique), enthésopathie (enthèse), ténosynovite (gaine synoviale).",
+            "Traitement des tendinopathies : repos relatif (« faire ce qui ne fait pas mal »), correction geste/chaussage, orthèses plantaires, renforcement excentrique (ex. protocole de Stanish 6 semaines quotidiennes). Infiltrations corticoïdes : si bursite/ténosynovite, PAS plus de 2/an sur le même site. PRP si tendinopathie fissuraire chronique. Chirurgie rare (ténotomie, peignage, bursectomie).",
+            "Pygalgies (causes) : syndrome des pelvitrochantériens, conflit ischio-fémoral, coxarthrose postérieure, arthropathie sacro-iliaque, tendinopathie proximale des IJ, lombalgies projetées.",
+            "Syndrome du piriforme : syndrome canalaire du nerf sciatique (entre piriforme et obturateur/oblique interne). Pygalgie mécanique avec irradiation sciatique tronquée, aggravée par la position assise, fréquent chez le coureur à pied. Bilan : IRM du bassin (épaississement piriforme, élimine DD) ± imagerie lombaire ; EMG souvent normal chez le sportif."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "À retenir pour l'éval",
+            "text": "CFA : FADIR = test le plus sensible (effet Cam = bump fémoral ; effet Pince = excès de couverture acétabulaire) ; ArthroTDM = référence. Pubalgie : 3 formes (ostéo-arthropathie, adducteurs, insuffisance pariétale) + Test de Copenhague / Protocole Pau-Toronto."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "3 formes de pubalgie : ostéo-arthropathie pubienne, enthésopathie proximale des adducteurs, insuffisance pariétale (hernie inguinale).",
+        "CFA : Effet Cam (fémoral, bump, jeune sportif) vs Effet Pince (acétabulaire, femme, labrum) ; FADIR le plus sensible ; ArthroTDM de référence.",
+        "Infiltrations corticoïdes dans les tendinopathies : maximum 2 par an sur le même site ; PRP dans les formes fissuraires chroniques.",
+        "Syndrome du piriforme : compression du sciatique, pygalgie aggravée en position assise, coureur à pied."
+      ]
+    },
+    {
+      "id": "glintzbeck-entorse-cheville",
+      "title": "Traumatologie de la cheville et du pied : Entorses, Fractures et Pathologies chroniques",
+      "teacher": "Dr Agathe Glintzbeck",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Entorse latérale de cheville (anatomie, critères d'Ottawa, protocole SOS Cheville Purpan, rééducation), syndesmose, Chopart/Spring ligament, Lisfranc, fractures, Turf toe, luxation fibulaires, LODA (FOG), ostéochondroses, synostoses et os naviculaire accessoire.",
+      "sections": [
+        {
+          "heading": "Entorse de cheville : anatomie, clinique, Ottawa et protocole SOS Cheville",
+          "bullets": [
+            "Urgence traumatologique la plus fréquente : 6 000/jour en France (1/10 000 hab/j), 10 % des urgences, 20 % des traumas sportifs, 1/3 graves.",
+            "3 faisceaux latéraux (stabilisent le varus) : Talo-Fibulaire Antérieur (TAFA : stabilité antérieure → tiroir antérieur si rompu), Calcanéo-Fibulaire (CF : anti-varus → varus tibio-talien si rompu), Talo-Fibulaire Postérieur (TAFP). Plan médial : ligament deltoïdien (superficiel et profond).",
+            "Mécanismes : inversion/varus forcé → entorse latérale ; rotation externe forcée → syndesmose (Squeeze test + Stress test en RE + flexion dorsale) ; éversion forcée → LCM mais surtout fracture malléolaire externe ; varus équin/flexion plantaire → médio-pied/syndesmose.",
+            "Pièges à ne JAMAIS manquer : rupture du tendon d'Achille (marche pointe impossible, hyperdorsiflexion passive, perte équin physiologique, signe de Thompson positif) et luxation des fibulaires (vacuité gouttière rétro-fibulaire, ecchymose rétro-malléolaire et PAS prémalléolaire, manœuvre de Sobel, récidive 50 % → chirurgie ++).",
+            "Critères d'Ottawa (indication de radiographie F+P+3/4) : douleur palpation malléoles, naviculaire ou base de M5 ; incapacité à faire 4 pas ; âge < 18 ans ou > 60 ans. Rx en charge ++ si suspicion de syndesmose.",
+            "PEC initiale commune à tous les grades : Repos, Glace, Immobilisation, Surélévation, Antalgiques — ÉVITER LES AINS LES PREMIERS JOURS !!",
+            "Examen à froid à J4-J5 = meilleur diagnostic. Protocole SOS Cheville (CHU Purpan) : bénigne → Malleo Dynastab BOA 2-4 sem + rééduc précoce ; moyenne → botte de marche ou GPP 2-4 sem puis relais Malleo/sevrage + rééduc à 3-4 sem ; grave → botte de marche ou GPP 6 sem + physio précoce puis rééduc à 6 sem (GPP = pas d'appui → anticoagulation préventive).",
+            "Reprise du sport autorisée selon tests fonctionnels : Side Hop Test, Y-Balance Test (± Single/Triple/Cross Hop Tests)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "AINS et entorse fraîche",
+            "text": "Dr Glintzbeck insiste : ÉVITER les AINS les premiers jours après une entorse de cheville ! Et toujours vérifier le signe de Thompson (Achille) et la gouttière rétro-malléolaire (fibulaires)."
+          }
+        },
+        {
+          "heading": "Fractures malléolaires, Chopart, Lisfranc, Métatarses et Turf Toe",
+          "bullets": [
+            "Fractures malléolaires (3 types) : sous-ligamentaire (adduction, pas d'atteinte syndesmose), inter-ligamentaire (RE, atteinte syndesmose possible), supra-ligamentaire (abduction, atteinte syndesmose → penser fracture de Maisonneuve : membrane IO + nerf SPE).",
+            "Entorse de Chopart (torsion/varus équin) : ligament bifurqué, talo-naviculaire dorsal, Spring ligament (calcanéo-naviculaire plantaire, soutient la tête du talus, lié au tibial postérieur). Immobilisation stricte botte 4-6 sem puis semelle orthopédique (évolution longue 3-9 mois).",
+            "Entorse de Lisfranc : torsion/écrasement, douleur + ecchymose ++, Rx en charge ++ et TDM. Sans déplacement = immobilisation stricte 4-6 sem ; diastasis = CHIRURGIE (risque d'arthrose et métatarsalgies).",
+            "Fractures métatarsiens : base M5 = la plus fréquente (arrachement par le court fibulaire ; non déplacée → décharge, déplacée → ostéosynthèse) ; M1 = la plus grave (séquelles statiques).",
+            "Turf toe : entorse MTP de l'hallux par hyperflexion (foot, rugby, danse). Stade 1 (étirement), Stade 2 (déchirure), Stade 3 (laxité/fractures). Retour au sport (RTP) si flexion dorsale MTP > 50°."
+          ]
+        },
+        {
+          "heading": "Pathologies chroniques : LODA, Ostéochondroses, Synostoses & Os naviculaire accessoire",
+          "bullets": [
+            "LODA (Lésion Ostéochondrale du Dôme Astragalien) : talus sans insertion musculaire, bilatérale dans 10 %. Classification radiologique FOG : F = Fracture (versant latéral), O = Ostéonécrose / œuf dans son nid (versant médial), G = Géode. Imagerie : Rx, arthro-TDM +++, IRM. TTT : conservateur, infiltrations (CTC/AH/PRP), arthroscopie (curetage/microfractures) ou greffe ostéochondrale si > 1,5 cm².",
+            "Ostéochondroses du pied (enfant/ado) : Calcanéus = Sever ; Tête métatarsienne = Freiberg ; Os naviculaire = Köhler-Mouchet ; Base M5 = Iselin. TTT : repos sportif semaines/mois, kiné, podo.",
+            "Synostoses tarsiennes (1 % à 1 ‰, bilatérales 70 %, congénitales) : synfibrose (pont fibreux), synchondrose (cartilagineux), synostose (osseux). Calcanéo-naviculaire ou talo-calcanéenne → pied plat avec fort valgus et ABSENCE de varus d'arrière-pied lors de la mise sur pointes.",
+            "Os naviculaire accessoire : présent dans 10-14 % des pieds (bilatéral 50-90 %), souvent asymptomatique. Syndrome symptomatique (ado et femme 40-50 ans) par microtraumatismes de la synchondrose : douleur médiale, tendinopathie du tibial postérieur, valgus. TTT : 1) AINS, 2) infiltration corticoïdes, 3) exérèse chirurgicale."
+          ],
+          "table": {
+            "headers": ["Ostéochondrose du pied", "Localisation osseuse"],
+            "rows": [
+              ["Maladie de Sever", "Calcanéus (apophyse postérieure)"],
+              ["Maladie de Freiberg", "Tête métatarsienne (2e ++)"],
+              ["Maladie de Köhler-Mouchet", "Os naviculaire (scaphoïde tarsien)"],
+              ["Maladie d'Iselin", "Base du 5e métatarsien"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Critères d'Ottawa : douleur malléoles/naviculaire/base M5, incapacité à faire 4 pas, âge < 18 ou > 60 ans.",
+        "Tiroir antérieur = TAFA ; varus tibio-talien = CF ; Squeeze/Stress test = syndesmose ; Thompson = Achille ; Sobel = luxation fibulaires.",
+        "LODA : classification FOG (Fracture latérale, Ostéonécrose médiale, Géode) ; arthro-TDM +++.",
+        "Synostose tarsienne : pied plat valgus rigide sans varisation d'arrière-pied à la mise sur pointes."
+      ]
+    },
+    {
+      "id": "glintzbeck-douleur-mi",
+      "title": "Douleurs du membre inférieur liées à la pratique sportive",
+      "teacher": "Dr Agathe Glintzbeck",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Syndrome de loge chronique vs artère poplitée piégée, fractures de contrainte vs périostites, syndrome du nerf sural, kyste poplité et tendinopathies du MI (psoas, moyen fessier, ischio-jambiers, adducteurs, patte d'oie).",
+      "sections": [
+        {
+          "heading": "Syndrome de loge chronique vs Syndrome de l'artère poplitée piégée",
+          "bullets": [
+            "4 loges de jambe : antérieure (TA, LEH, LEO), latérale (CF, LF), postérieure superficielle (triceps sural), postérieure profonde (poplité, TP, LFH, LFO).",
+            "Syndrome de loge chronique (1-5 % pop.) : inadéquation volume de loge vs congestion musculaire → ischémie fonctionnelle. Loges antéro-latérales >> postérieures. Sports : course, foot, ski de fond, natation avec palmes (PAS vélo, tennis, padel). Bilatéral, crampes/tension, hernie musculaire, FORCE L'ARRÊT de l'effort. Diagnostic : mesure des pressions des loges au repos et post-effort. Attention : travail excentrique et contention peuvent aggraver ! Gold standard : chirurgie (aponévrotomie/aponévrectomie) ; alternative : toxine botulique (délai 2 mois, durée 2-5 mois).",
+            "Artère poplitée piégée (1 % pop.) : piège artériel anatomique ou fonctionnel → ischémie VRAIE. Loges POSTÉRIEURES uniquement (triceps sural), musculation/rugby/crossfit/course. Crampes/paresthésies ne forçant pas toujours l'arrêt. Diagnostic clinique : course sur tapis → abolition des pouls périphériques + IPS post-effort < 0,9. Paraclinique : écho-Doppler / angio-scanner / angio-IRM DYNAMIQUE (flexion dorsale contrariée). Référence : chirurgie (désinsertion musculaire, artériolyse, pontage) ; alternative : toxine botulique + orthèses."
+          ],
+          "table": {
+            "headers": ["Critère", "Syndrome de loge chronique", "Artère poplitée piégée"],
+            "rows": [
+              ["Loges atteintes", "Antéro-latérales >> postérieures", "Postérieures uniquement (triceps sural)"],
+              ["Mécanisme", "Ischémie fonctionnelle par hyperpression", "Ischémie vraie par compression artérielle"],
+              ["Examen clé", "Mesure des pressions de loges repos/post-effort", "IPS post-effort < 0,9 + écho-Doppler/angio-IRM dynamique (FD contrariée)"],
+              ["Traitement de référence", "Aponévrotomie / aponévrectomie", "Chirurgie vasculaire/musculaire (désinsertion, artériolyse)"]
+            ]
+          }
+        },
+        {
+          "heading": "Fractures de contraintes vs Périostites",
+          "bullets": [
+            "Fractures de contraintes : 80-95 % aux MI (tibia 75 %, métatarsiens, naviculaire, fémur, bassin). Déséquilibre résorption (ostéoclastes) > formation (ostéoblastes). Distinguer fracture de fatigue (contraintes anormales sur os sain) et fracture par insuffisance osseuse (contraintes normales sur os pathologique).",
+            "Clinique fracture de contrainte : douleur continue, réveil nocturne possible, DOULEUR EXQUISE localisée en 1 point hyperalgique (≠ périostite), sauts douloureux, test au diapason positif. FdR : triade de l'athlète féminine, > 23 ans, minceur, carence Vit D, charge excessive.",
+            "Imagerie fracture de contrainte : Rx normales dans 50 % au début (retard 3 semaines) ; écho (rupture corticale, hématome périosté) ; IRM = EXAMEN DE RÉFÉRENCE (Se ≈ 100 %, œdème osseux HypoT1/HyperT2). TTT : repos sportif avec décharge partielle 2 à 6-8 semaines (sans immobilisation stricte), correction carences/entraînement.",
+            "Périostites : 15-20 % des coureurs, bilatérales dans 50 %. Douleur péri-tibiale médiale/postérieure (stades de Blazina), douleur plus diffuse à la palpation rétro-tibiale + triade tendineuse (soléaire, TP, fléchisseurs). FdR : valgus dynamique, hyper-pronation. TTT UNIQUEMENT MÉDICAL : repos 1-4 sem (natation/vélo), AINS, kiné (SAP + moyen fessier + vaste médial), semelles orthopédiques (corriger hyper-pronation)."
+          ]
+        },
+        {
+          "heading": "Nerf sural, Kyste poplité et Tendinopathies du MI (dont Patte d'oie)",
+          "bullets": [
+            "Syndrome du nerf sural : nerf sensitif pur (anastomose tibial + fibulaire), course fractionnée ++. Paresthésies à l'effort sur la face latérale du pied, signe de Tinel rétro-malléolaire externe, EMG. PIÈGE THÉRAPEUTIQUE : STOP ÉTIREMENTS !! Infiltration test, chaussage, surélévation arrière-pied, neurolyse si échec.",
+            "Kyste poplité : distension de la bourse commune gastrocnémien médial / semi-membraneux (phénomène de valve unidirectionnelle, > 50 ans, épanchement chronique). Tuméfaction liquidienne NI battante NI soufflante. Échographie = examen de choix (diagnostic + ponction/infiltration) ; toujours traiter la cause intra-articulaire.",
+            "Tendinopathies du MI (triade : étirement + contraction contre résistance + palpation à la fin) :",
+            "• Ilio-psoas : douleur aine, flexion répétée, étirement en extension + contraction en flexion de hanche.",
+            "• Moyen fessier : fessalgie, douleur la nuit couché sur le côté, boiterie de Trendelenburg (bascule du bassin du côté sain lors de l'appui unipodal du côté atteint), contraction en abduction.",
+            "• Ischio-jambiers : fessalgie, palpation ischion, dénivelé, position assise prolongée, mesure angle poplité, travail excentrique = Nordic Hamstring ++.",
+            "• Adducteurs : étirement abduction, contraction genoux tendus et fléchis (gracile/court/grand adducteur), protocole Pau-Toronto.",
+            "• Patte d'oie (sartorius, gracile, semi-tendineux ; face médiale proximale du tibia) : douleur sous l'interligne médial du genou (escaliers, course), favorisée par pied plat valgus, genu valgum, déficit du moyen fessier. DD : ménisque interne, LLI, fémoro-patellaire."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges thérapeutiques clés du Dr Glintzbeck",
+            "text": "Syndrome du nerf sural : STOP ÉTIREMENTS ! Syndrome de loge chronique : le travail excentrique et la contention peuvent aggraver les douleurs."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Syndrome de loge (antéro-latéral, pression de loges, aponévrotomie) vs Artère poplitée piégée (postérieur, IPS post-effort < 0,9, Doppler dynamique FD contrariée).",
+        "Fracture de contrainte : 1 point exquis hyperalgique, test diapason +, IRM examen de référence (Se ~100 %, Rx normales < 3 sem).",
+        "Périostite : traitement uniquement médical + semelles (corriger hyper-pronation) + renforcement moyen fessier/vaste médial.",
+        "Nerf sural : STOP étirements ! Ischio-jambiers : Nordic Hamstring ++. Moyen fessier : Trendelenburg."
+      ]
+    },
+    {
+      "id": "zabraniecki-sd-canalaires",
+      "title": "Les syndromes canalaires des pieds",
+      "teacher": "Dr Laurent Zabraniecki",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Physiopathologie et clinique des compressions nerveuses du pied : syndrome du canal tarsien et ses branches (Baxter, nœud de Henry), fibulaire superficiel, tunnel tarsien antérieur, nerf sural et pseudo-névrome de Morton.",
+      "sections": [
+        {
+          "heading": "Généralités et diagnostics différentiels",
+          "bullets": [
+            "Définition : compression d'un nerf dans un canal ostéofibreux inextensible (ou pseudo-syndrome canalaire par microtraumatismes/traumatismes directs).",
+            "Clinique : douleur de type NEUROGÈNE (signe d'appel principal), puis troubles sensitifs (paresthésies, brûlures, hypoesthésie). Les déficits moteurs sont TARDIFS et EXCEPTIONNELS. Installation très progressive (semaines/mois).",
+            "Diagnostic essentiellement clinique (connaissance précise des territoires sensitifs), aidé par EMG et imagerie.",
+            "3 principaux diagnostics différentiels : 1) Lomboradiculites L4-L5 ou S1 ; 2) Polynévrites (bilatérales « en chaussette », diabète/exogénose) et multinévrites (asymétriques, territoire non systématisé) ; 3) Syndromes des loges."
+          ]
+        },
+        {
+          "heading": "Les 4 grands syndromes canalaires de la cheville et du pied",
+          "bullets": [
+            "1) Syndrome du canal tarsien (nerf tibial postérieur) : tunnel ostéofibreux en arrière et sous la malléole médiale (étage supérieur : vaisseaux, nerf tibial post., 3 tendons TP/LFO/LFH ; étage inférieur : division). Paresthésies/brûlures plantaires, Tinel + Phalen (ÉVERSION + FLEXION DORSALE). Troubles moteurs rares (perte flexion orteils, signe du papier). 3 grandes étiologies : troubles statiques (valgus), ténosynovites, traumatismes (> 1/4 idiopathique). EMG rarement positif. TTT médical (repos, statique, AINS, infiltration, contention veineuse) ; neurolyse si échec (30-40 %).",
+            "Branches du nerf tibial : nerf calcanéen médial ; nerf plantaire latéral / nerf calcanéen inférieur (entre abducteur de l'hallux et carré plantaire = SYNDROME DE BAXTER des marathoniens) ; nerf plantaire médial (joggers, croisement LFH et FCO = NŒUD DE HENRY, chercher valgus).",
+            "2) Syndrome du nerf fibulaire superficiel (Podalgie paresthésique) : purement sensitif, paresthésies dos du pied et 3-4 premiers orteils. Tinel + Phalen (FLEXION PLANTAIRE + INVERSION). Conflits : 1/3 inf. jambe (traversée fascia), cheville antéro-externe, Lisfranc, M1. Causes : entorse latérale, chaussage tige haute/étroit.",
+            "3) Syndrome du tunnel tarsien antérieur (nerf fibulaire profond) : entre talo-naviculaire et rétinaculum des extenseurs. Troubles sensitifs de la 1re COMMISSURE + déficit du court extenseur des orteils. Causes : chaussure, trauma, arthrose, pied creux, exostose.",
+            "4) Syndrome du nerf sural (saphène externe) : innervation face dorsale/externe des 4e-5e rayons. Tinel face latérale du calcanéum, douleur en FLEXION PLANTAIRE + ÉVERSION. Conflit : tubercule des péroniers (contrefort rigide), cal vicieux, ténosynovite fibulaire."
+          ],
+          "table": {
+            "headers": ["Syndrome canalaire", "Nerf impliqué", "Territoire sensitif", "Manœuvre provocatrice (Phalen / mise en tension)"],
+            "rows": [
+              ["Canal tarsien", "Tibial postérieur (+ Baxter / Henry)", "Plante du pied / talon", "Éversion + Flexion dorsale"],
+              ["Podalgie paresthésique", "Fibulaire superficiel", "Dos du pied et 3-4 premiers orteils", "Flexion plantaire + Inversion"],
+              ["Tunnel tarsien antérieur", "Fibulaire profond", "1re commissure (+ déficit CEO)", "Compression sous rétinaculum extenseurs"],
+              ["Nerf sural", "Sural (saphène externe)", "Bord latéral du pied, 4e-5e rayons", "Flexion plantaire + Éversion"]
+            ]
+          }
+        },
+        {
+          "heading": "Le pseudo-névrome de Morton",
+          "bullets": [
+            "Syndrome canalaire du nerf sensitif interdigital (réaction sclérofibreuse endo/périneurale, démyélinisation). Le plus souvent au 3e espace inter-métatarsien, parfois au 2e (parfois multiples/bilatéraux 22 %).",
+            "Terrain : femme 30-60 ans (~50 ans), talons et chaussures serrées (hyperflexion dorsale des orteils → conflit contre le ligament transverse), anomalies du 1er rayon (report de charge).",
+            "Clinique : paresthésies, décharges électriques cédant au repos et pied nu, parfois irradiation vers la jambe. Signes : signe de Mulder positif (compression latérale), sonnette interdigitale, hypoesthésie en « feuillet de livre », Lasègue de l'orteil.",
+            "Imagerie : échographie en 1re intention (Se 96-100 %, masse ovoïde hypoéchogène en « queue de radis », étude dynamique +++) puis IRM. Limite : faux négatifs si névrome < 5 mm !",
+            "Principal diagnostic différentiel : bursite inter-métatarsienne (plus aplatie, plus dorsale, sans bifurcation antérieure).",
+            "Traitement : orthèse d'ouverture de l'espace + infiltration en 1re intention (50 % d'échec) ; chirurgie (exérèse/enfouissement) si échec."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Syndrome canalaire : douleur neurogène d'abord, déficits moteurs tardifs et exceptionnels.",
+        "Baxter = nerf calcanéen inférieur (abducteur hallux / carré plantaire, marathoniens) ; Nœud de Henry = nerf plantaire médial (croisement LFH / FCO, joggers).",
+        "Tunnel tarsien antérieur = nerf fibulaire profond = 1re commissure + court extenseur des orteils.",
+        "Morton : 3e espace ++, signe de Mulder, hypoesthésie en feuillet de livre, écho en « queue de radis » (faux négatifs si < 5 mm), DD = bursite."
+      ]
+    },
+    {
+      "id": "zabraniecki-sinus-tarse",
+      "title": "Syndrome du sinus du tarse & Maladie de Ledderhose",
+      "teacher": "Dr Laurent Zabraniecki",
+      "durationMin": 10,
+      "priority": "high",
+      "summary": "Clinique, imagerie et prise en charge du syndrome du sinus du tarse (laxité sous-talienne post-traumatique) et de la maladie de Ledderhose (fibromatose nodulaire de l'aponévrose plantaire).",
+      "sections": [
+        {
+          "heading": "Syndrome du sinus du tarse",
+          "bullets": [
+            "Définition : laxité / instabilité de l'articulation sous-talienne d'origine post-traumatique (atteinte du ligament en haie de Farabœuf dans le canal osseux entre col du talus et calcanéus).",
+            "Clinique : douleur localisée en avant et sous la pointe de la malléole latérale, déclenchée sur terrain irrégulier (escaliers, marche sur talons) et lors de la mobilisation talo-calcanéenne.",
+            "Imagerie : radiographies NORMALES ; TDM ou IRM peuvent montrer une lésion du ligament en haie (peu utiles selon Dr Zabraniecki).",
+            "Traitement : infiltration (visée diagnostique ou thérapeutique) et orthèses plantaires (+ décharge/kiné)."
+          ]
+        },
+        {
+          "heading": "Maladie de Ledderhose",
+          "bullets": [
+            "Définition : dystrophie nodulaire (fibromatose) de l'aponévrose plantaire.",
+            "Clinique : surtout chez l'adulte, début insidieux ; nodule plantaire dur, peu douloureux ou sensible à la marche, SANS signes inflammatoires locaux. Unique ou multiple, parfois bilatéral.",
+            "Terrain et associations : peut être favorisée chez les diabétiques ; parfois associée à une atteinte palmaire (maladie de Dupuytren, plus fréquente et plus gênante avec risque de perte d'extension des doigts).",
+            "Imagerie : échographie ou IRM montrent le nodule mais ne sont pas toujours nécessaires.",
+            "Traitement : abstention (« rien »), orthèses plantaires de décharge, rarement chirurgie."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Association classique à rechercher",
+            "text": "Devant un nodule plantaire dur et non inflammatoire (Ledderhose), toujours examiner les paumes des mains à la recherche d'une maladie de Dupuytren associée et vérifier le terrain diabétique."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Sinus du tarse = douleur en avant et sous la malléole latérale, terrain irrégulier, Rx normales, TTT = infiltration + orthèses.",
+        "Ledderhose = nodule dur non inflammatoire de l'aponévrose plantaire, associé au Dupuytren (main) et au diabète ; TTT conservateur (abstention/orthèse)."
+      ]
+    },
+    {
+      "id": "zabraniecki-talalgies-metatarsalgies",
+      "title": "Talalgies et Métatarsalgies : Biomécanique, Étiologies et Échographie",
+      "teacher": "Dr Laurent Zabraniecki",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Architecture hyperstatique du pied, place de l'échographie, talalgies plantaires/postérieures/médiales/latérales, métatarsalgies statiques (surcharge, bursites), syndrome du 2e rayon (3 phases, contre-indication aux infiltrations) et ostéonécroses.",
+      "sections": [
+        {
+          "heading": "Biomécanique du pied et place de l'échographie",
+          "bullets": [
+            "Modèle hyperstatique (pas un simple tripode) : 3 arches (antérieure = fausse, latérale = faible et rigide, médiale = souple et mobile avec talus = clef de voûte) et 2 triangles (antérieur = propulsion, postérieur = stabilisation). Talus : aucune insertion tendineuse.",
+            "Arrière-pied : varus postérieur → surcharge latérale (fibulaires) ; valgus postérieur → surcharge médiale (tibial postérieur) ; pied creux → rechercher neuropathie ; pied plat valgus acquis adulte > 45 ans → insuffisance/rupture du tibial postérieur.",
+            "Échographie : examen de 1re intention en complément des radiographies (simple, peu coûteuse, comparative, dynamique, non irradiante, mais opérateur-dépendante)."
+          ]
+        },
+        {
+          "heading": "Les talalgies : plantaires, postérieures, médiales et latérales",
+          "bullets": [
+            "Talalgies plantaires inflammatoires : spondylarthropathies (SPA, rhumatisme psoriasique, entérocolopathies, arthrites réactionnelles).",
+            "Talalgies plantaires mécaniques : déchirure aiguë de l'aponévrose (sportif, œdème/ecchymose, repos/décharge 1 mois + orthèse) ; myoaponévrosites subaiguës (talonnade) ou chroniques (court fléchisseur chez femme > 50 ans en surpoids ; abducteur de l'hallux chez sportif sur pied creux). Vérifier rétraction achilléenne et canal tarsien. TTT : repos, glace, AINS, orthèse avec soutien de voûte, infiltration sous écho, ondes de choc.",
+            "Talalgies postérieures inflammatoires : enthésite/péritendinite achilléenne (PAS de ténosynovite car pas de gaine synoviale ; SAI, goutte, CCA, infection) ; bursite pré-achilléenne (PR, goutte, SAI).",
+            "Talalgies postérieures mécaniques : enthésopathie, tendinopathie corporéale du 1/3 moyen (fluoroquinolones ++ ; évolution : tendinite crépitante → nodulaire → rupture avec signe de Thompson), bursopathie rétro-achilléenne (maladie de Haglund = exostose calcanéenne), xanthomes (hypercholestérolémie familiale), Tennis Leg (désinsertion myotendineuse du gastrocnémien médial vers 40 ans, ecchymose 1/3 supéro-externe).",
+            "Talalgies médiales : tendinopathie du tibial postérieur (éversion passive, inversion contrariée ; PR/SPA, sportif ou femme > 50 ans en surpoids → pied plat valgus acquis ; orthèse coin postéro-supinateur + voûte) ; long fléchisseur de l'hallux (syndrome du carrefour postérieur : os trigone, longue queue du talus, sports d'impulsion).",
+            "Talalgies latérales : tendinopathies des fibulaires (ténosynovite, luxation en FD + éversion contrariée, syndrome fissuraire du court fibulaire = séquelle d'entorse)."
+          ]
+        },
+        {
+          "heading": "Métatarsalgies, Syndrome du 2e rayon, Bursites et Ostéonécroses",
+          "bullets": [
+            "1er rayon : hallux valgus (pathologie la plus fréquente, féminine) ; hallux rigidus (stade 1 dolorosus, stade 2 limitus avec exostose dorsale et report d'appui sur M5) ; fracture de contrainte des sésamoïdes (incidence de Walter-Muller, TDM 2D +++) ; ostéonécrose aseptique des sésamoïdes = maladie de RENANDER (adolescente 9-17 ans).",
+            "5e rayon : quintus varus congénital, bursite latérale sur pied triangulaire.",
+            "Métatarsalgies statiques : distribution anormale des pressions du triangle antérieur (règle de Maestro ; insuffisance du 1er rayon, équin/Achille court, surcharge globale) → durillon d'appui, bursites sous-capito-métatarsiennes, instabilité MTP et griffes d'orteils.",
+            "SYNDROME DU 2e RAYON (insuffisance du 1er rayon ; R2 n'a ni interosseux plantaire ni lombrical latéral → un seul lombrical médial → déviation médiale précoce) :",
+            "• Phase 1 (initiale) : hyper-appui 2e MTP, hyperkératose, Lachman douloureux SANS laxité, Rx normale, écho +++ → orthèse de décharge.",
+            "• Phase 2 (sub-aiguë / pseudo-inflammatoire) : douleur brutale, œdème dorsal, LACHMAN PODAL POSITIF AVEC LAXITÉ, lésion/rupture de la plaque plantaire à l'écho, Rx 3/4 anormales → décharge + AINS + orthèse. CONTRE-INDICATION FORMELLE À TOUTE INFILTRATION LOCALE (risque de rupture de la plaque plantaire !).",
+            "• Phase 3 (luxation fixée) : avant-pied triangulaire, hallux valgus infra-ductus, griffe irréductible du 2e → chirurgie / chaussures sur mesure.",
+            "Bursite intercapito-métatarsienne : douleur entre têtes M2-M3, peut révéler un rhumatisme débutant (signe de Gaenslen). Écho : déformation à l'appui, plus aplatie et dorsale que Morton.",
+            "Épiphysites / ONA des têtes métatarsiennes (adolescente) : 2e tête = FREIBERG-KÖHLER ; 3e tête = PANNER. Fractures de contrainte métatarsiennes : surtout M2, M3, M4 ; TDM = examen le plus spécifique."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Contre-indication absolue (Dr Zabraniecki & Dr Glintzbeck)",
+            "text": "NE JAMAIS INFILTRER un syndrome du 2e rayon (instabilité MTP / atteinte de la plaque plantaire) : risque majeur d'aggravation et de rupture complète de la plaque plantaire !"
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Le tendon d'Achille n'a pas de gaine synoviale → pas de ténosynovite (mais enthésite, péritendinite, bursite, tendinopathie corporéale, fluoroquinolones).",
+        "Syndrome du 2e rayon : 3 phases (Lachman douloureux → Lachman avec laxité/œdème dorsal → luxation fixée) ; INFILTRATION CONTRE-INDIQUÉE.",
+        "Ostéonécroses avant-pied : sésamoïdes = Renander ; 2e tête = Freiberg-Köhler ; 3e tête = Panner.",
+        "Fracture de contrainte des sésamoïdes : incidence radiographique de Walter-Muller et TDM 2D."
+      ]
+    },
+    {
+      "id": "zabraniecki-tendinites",
+      "title": "Les tendinopathies (« Tendinites ») : Sémiologie et Prise en charge",
+      "teacher": "Dr Laurent Zabraniecki",
+      "durationMin": 12,
+      "priority": "high",
+      "summary": "Terminologie exacte, triade clinique diagnostique, orientation étiologique (mécanique vs inflammatoire), principales localisations anatomiques, risques évolutifs et principes thérapeutiques.",
+      "sections": [
+        {
+          "heading": "Terminologie, diagnostic clinique et bilan étiologique",
+          "bullets": [
+            "« Tendinite » est un mauvais terme (abus de langage) car l'atteinte est le plus souvent MÉCANIQUE (hypersollicitation ou conflit osseux) : on devrait parler de tendinopathie mécanique et réserver tendinite/ténosynovite aux atteintes inflammatoires.",
+            "Diagnostic CLINIQUE par la triade : 1) douleur à la palpation du tendon (corporéale ou à l'insertion osseuse = enthèse), 2) reproduite à la contraction contrariée, 3) reproduite à l'étirement passif.",
+            "Atteintes inflammatoires possibles : infectieuses, microcristallines (goutte, CCA) ou dysimmunitaires (PR, SPA).",
+            "Démarche étiologique en 5 temps : interrogatoire (terrain, facteur déclenchant), rythme de la douleur (réveils nocturnes, raideur matinale), recherche de signes inflammatoires locaux/généraux, biologie sanguine, imagerie (radiographie et surtout ÉCHOGRAPHIE voire IRM)."
+          ]
+        },
+        {
+          "heading": "Localisations, évolution et traitement",
+          "bullets": [
+            "Membres supérieurs : épaule (coiffe des rotateurs ++++), coudes (épicondylites : travail/sports de raquette).",
+            "Membres inférieurs : quadriceps, tendon sous-rotulien, tubérosité tibiale antérieure (Osgood-Schlatter), bandelette ilio-tibiale (+ tendons du pied : cf. talalgies).",
+            "Bassin : moyens fessiers (grands trochanters ++), ischio-jambiers. Rachis : ilio-lombaires.",
+            "Risques évolutifs : chronicisation (tendinite nodulaire) → fissuration → rupture tendineuse.",
+            "Conduite à tenir : diagnostic positif et étiologique → décharge et repos sportif → antalgiques, AINS, infiltrations (cortisone mais risque de rupture ; PRP si fissure ?) → physiothérapie sédative, ondes de choc (sur calcifications) → hydratation → traitement de la technopathie/cause → reprise progressive → chirurgie en cas d'échec (peignage, réparation, levée de conflit)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Triade diagnostique clinique : palpation (corps ou enthèse) + contraction contrariée + étirement passif.",
+        "Imagerie de choix : échographie (en complément des radiographies).",
+        "Évolution défavorable en 3 étapes : tendinopathie nodulaire → fissuration → rupture.",
+        "Ondes de choc particulièrement discutées sur les calcifications ; PRP sur les fissures."
+      ]
+    },
+    {
+      "id": "examens-cliniques-en-charge",
+      "title": "Synthèse : Examens cliniques en charge (Rachis, Hanche, ILMI, Genou, Pied)",
+      "teacher": "Équipe enseignante IFPP Toulouse",
+      "durationMin": 20,
+      "priority": "medium",
+      "summary": "Chaîne cinétique ascendante/descendante et batteries de tests cliniques de référence pour le rachis (Adams, scoliomètre, Schöber), la hanche (goniométrie, Thomas, Trendelenburg, FABER/FADIR, Log Roll, Lasègue), l'ILMI (Galeazzi), le genou (axes, Lachman, McMurray, rotule) et le pied en charge.",
+      "sections": [
+        {
+          "heading": "Rachis, Hanche et ILMI",
+          "bullets": [
+            "Chaîne cinétique : ascendante (hyperpronation → RI → bascule bassin → hyperlordose) et descendante (raideur hanche, ILMI ou scoliose modifient l'appui plantaire).",
+            "Rachis : fil à plomb (occiput/C7 → pli inter-fessier) ; Test d'Adams (gibbosité persistante = scoliose structurale vs réductible = attitude scoliotique) couplé au scoliomètre (ATR ≥ 5° = surveillance ; ATR ≥ 7° = avis médical + radio, corrèle avec Cobb ≥ 10°) ; Test de Schöber (repère EIPS + 10 cm, normal = +4 à +7 cm ; < +4 cm = raideur, ex. SPA) ; Maladie de Scheuermann (critère de Sørensen : cunéiformisation ≥ 5° sur ≥ 3 vertèbres adjacentes, cyphose rigide non réductible à Adams).",
+            "Hanche (amplitudes AAOS) : Flexion 110-120°, Extension 10-15°, Abduction 30-45°, Adduction 20-30°, RI 30-40°, RE 40-60° (angle cervico-diaphysaire ≈ 125°, antéversion ≈ 15°).",
+            "Tests hanche : Thomas modifié (cuisse décollée = rétraction ilio-psoas, bassin neutre) ; Trendelenburg (appui unipodal ≥ 30 s, chute du bassin côté levé = insuffisance moyen fessier côté appui) ; FABER/Patrick (douleur inguinale = coxo-fémorale, postérieure = sacro-iliaque) ; FADIR (conflit/labrum, très sensible, négatif = écarte) ; Log Roll (le + spécifique de l'intra-articulaire, peu sensible) ; Lasègue (L5-S1-S2, positif entre 30° et 60°).",
+            "ILMI en 4 temps : 1) Repérer (crêtes iliaques debout) ; 2) Objectiver (cales) ; 3) Mesurer en décharge : longueur réelle (EIAS → malléole) vs apparente (ombilic → malléole) ; 4) Localiser par Test de Galeazzi (DD, hanches/genoux à 90° : genou plus bas = tibia ; plus reculé = fémur). Longueur réelle différente = ILMI anatomique (compenser) ; égale = ILMI posturale (traiter la cause). Référence : téléradiographie en charge."
+          ]
+        },
+        {
+          "heading": "Genou et Pied en charge",
+          "bullets": [
+            "Genou — Plan frontal : fil à plomb fond du cotyle → pilon tibial passe au milieu du genou (en dedans = genu varum ; en dehors = genu valgum). Faux valgum = RE + recurvatum + écart inter-malléolaire ; faux varum = RI + recurvatum.",
+            "Genou — Plan transversal : torsion tibiale physiologique = 12 à 15° (> 15° = RE, < 12° = RI) ; fémur = position des rotules (divergence = RE fémorale, convergence = RI fémorale).",
+            "Genou — Plan sagittal : fil à plomb grand trochanter → avant malléole externe passe juste en arrière de la rotule (en avant = recurvatum ; en arrière = flexum).",
+            "Tests du genou : LCA (Lachman / tiroir antérieur), LCP (tiroir postérieur), Ménisques (McMurray / Grinding test ; classification de Trillat stade 1 à 3 pour le ménisque interne), Rotule (rabot, glaçon, Zohlen, Smillie = appréhension à la luxation), TFL / essuie-glace (Noble, Ober, signe de Renne), Patte d'oie.",
+            "Pied en charge (podoscope, pieds légèrement écartés et parallèles) : révèle les compensations fonctionnelles (voûte/médio-pied, appuis métatarsiens, orteils) et complète l'examen en décharge pour distinguer déformation structurale vs fonctionnelle."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Scoliomètre (position d'Adams) : ATR ≥ 7° impose avis médical + radiographie ; Schöber normal = +4 à +7 cm.",
+        "Log Roll = test le plus spécifique d'une atteinte intra-articulaire de hanche ; FADIR = le plus sensible du CFA.",
+        "ILMI anatomique (longueur réelle EIAS-malléole différente → compenser) vs posturale (longueur réelle égale → traiter la cause).",
+        "Genou : Lachman (LCA), McMurray/Trillat (ménisques), Smillie (instabilité rotulienne), Noble/Ober/Renne (TFL/essuie-glace)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-1-3-01",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "source": "Dr A. Glintzbeck — Le bassin du sportif",
+      "isAnnale": false,
+      "question": "Quelles sont les 3 formes cliniques classiques de la pubalgie du sportif ?",
+      "options": [
+        "Ostéo-arthropathie pubienne, enthésopathie proximale des adducteurs, insuffisance pariétale (inguinale)",
+        "Conflit fémoro-acétabulaire, syndrome du piriforme, bursite trochantérienne",
+        "Tendinopathie du psoas, fracture de contrainte du sacrum, arthrose sacro-iliaque",
+        "Hernie crurale, rupture du droit fémoral, luxation de hanche"
+      ],
+      "correctIndices": [0],
+      "explanation": "La pubalgie regroupe 3 formes pouvant s'associer : l'ostéo-arthropathie pubienne, l'enthésopathie proximale des adducteurs (souvent le grand adducteur) et l'insuffisance pariétale (pathologie inguinale / hernie).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-02",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "source": "Dr A. Glintzbeck — Le bassin du sportif",
+      "isAnnale": false,
+      "question": "Dans le conflit fémoro-acétabulaire (CFA), qu'est-ce qui caractérise l'effet Cam par rapport à l'effet Pince ?",
+      "options": [
+        "Anomalie acétabulaire par excès de couverture, touchant surtout la femme peu sportive",
+        "Anomalie fémorale par perte de sphéricité de la tête fémorale (« bump »), chez le sujet jeune sportif, avec lésion cartilagineuse antéro-supérieure",
+        "Défaut de glissement tendineux latéral bénin nécessitant uniquement de rassurer le patient",
+        "Compression du nerf sciatique entre le piriforme et l'oblique interne"
+      ],
+      "correctIndices": [1],
+      "explanation": "L'effet Cam est une anomalie fémorale (« bump » = perte de sphéricité) touchant surtout le jeune sportif en flexion + RI (lésion cartilagineuse antéro-supérieure), tandis que l'effet Pince est un excès de couverture acétabulaire touchant plutôt le labrum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-03",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "source": "Dr A. Glintzbeck — Le bassin du sportif",
+      "isAnnale": false,
+      "question": "Quel est le test clinique le plus sensible du conflit fémoro-acétabulaire et quel est l'examen d'imagerie de référence ?",
+      "options": [
+        "Test de Thomas + Échographie",
+        "Test de FADIR (Flexion-Adduction-Rotation interne) + ArthroTDM",
+        "Test de Trendelenburg + Scintigraphie osseuse",
+        "Test de Lasègue + EMG"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le test de FADIR est le test provocateur le plus sensible du CFA (typique effet Cam), et l'ArthroTDM est l'examen d'imagerie de référence +++ (après Rx standard + incidence de Dunn).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-04",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "source": "Dr A. Glintzbeck — Le bassin du sportif",
+      "isAnnale": false,
+      "question": "Quel nombre maximal d'infiltrations de corticoïdes sur un même site tendineux par an est mentionné par le Dr Glintzbeck ?",
+      "options": [
+        "Pas plus de 2 par an sur le même site",
+        "Jusqu'à 6 par an",
+        "1 par mois pendant 6 mois",
+        "Aucune limite si réalisées sous échographie"
+      ],
+      "correctIndices": [0],
+      "explanation": "Dans le cours du Dr Glintzbeck sur les tendinopathies, les infiltrations corticoïdes (bursites, ténosynovites) sont limitées à « pas plus de 2 par an sur le même site » en raison du risque de fragilisation/rupture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-05",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "source": "Dr A. Glintzbeck — Traumatologie cheville et pied",
+      "isAnnale": false,
+      "question": "Quels éléments font partie des critères d'Ottawa indiquant une radiographie après un traumatisme de cheville ?",
+      "options": [
+        "Douleur à la palpation des malléoles, du naviculaire ou de la base du 5e métatarsien",
+        "Incapacité à faire 4 pas",
+        "Âge < 18 ans ou > 60 ans",
+        "Présence d'une ecchymose isolée sans douleur osseuse chez un adulte de 30 ans qui marche"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Les critères d'Ottawa cités dans le cours sont : douleur palpation malléoles/naviculaire/base M5, marche de 4 pas impossible, âge < 18 ans ou > 60 ans.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-06",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "source": "Dr A. Glintzbeck — Traumatologie cheville et pied",
+      "isAnnale": false,
+      "question": "Lors de l'examen d'une entorse de cheville, quelle association entre test clinique et structure lésée est exacte ?",
+      "options": [
+        "Tiroir antérieur positif → rupture du ligament calcanéo-fibulaire",
+        "Squeeze test et Stress test (RE + flexion dorsale) positifs → lésion de la syndesmose",
+        "Signe de Thompson positif → luxation des tendons fibulaires",
+        "Manœuvre de Sobel positive → rupture du ligament talo-fibulaire antérieur"
+      ],
+      "correctIndices": [1],
+      "explanation": "Squeeze test + Stress test (RE + FD) explorent la syndesmose. Tiroir antérieur = TAFA ; varus tibio-talien = CF ; signe de Thompson = rupture tendon d'Achille ; manœuvre de Sobel = luxation des fibulaires.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-07",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "source": "Dr A. Glintzbeck — Traumatologie cheville et pied",
+      "isAnnale": false,
+      "question": "Dans la prise en charge initiale d'une entorse de cheville (quel que soit le grade), quelle consigne médicamenteuse importante donne le Dr Glintzbeck ?",
+      "options": [
+        "Prescrire systématiquement des AINS à forte dose dès H1",
+        "Éviter les AINS les premiers jours !!",
+        "Réaliser une infiltration de corticoïdes à J1",
+        "Prescrire des fluoroquinolones en prévention"
+      ],
+      "correctIndices": [1],
+      "explanation": "La prise en charge initiale comprend : repos, glace, immobilisation, surélévation, antalgiques, et « éviter les AINS les premiers jours !! ».",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-08",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "source": "Dr A. Glintzbeck — Traumatologie cheville et pied",
+      "isAnnale": false,
+      "question": "Que signifie la classification radiologique FOG des LODA (Lésions Ostéochondrales du Dôme Astragalien) ?",
+      "options": [
+        "Fracture (versant latéral), Ostéonécrose (versant médial), Géode (kyste intra-osseux)",
+        "Fissure, Œdème, Glissement",
+        "Fibrose, Ossification, Gonflement",
+        "Flexion, Ouverture, Gravité"
+      ],
+      "correctIndices": [0],
+      "explanation": "FOG : F = Fracture (versant latéral du talus), O = Ostéonécrose/ostéochondrite en œuf dans son nid (versant médial), G = Géode (image kystique intra-osseuse).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-09",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "source": "Dr A. Glintzbeck — Traumatologie cheville et pied",
+      "isAnnale": false,
+      "question": "Quel signe clinique à la mise sur pointes est évocateur d'une synostose tarsienne ?",
+      "options": [
+        "Accentuation brutale du varus d'arrière-pied",
+        "Absence de varus de l'arrière-pied lors de la mise sur pointes (pied plat valgus rigide)",
+        "Apparition d'un signe de Thompson",
+        "Subluxation antérieure des tendons fibulaires"
+      ],
+      "correctIndices": [1],
+      "explanation": "Une synostose tarsienne (calcanéo-naviculaire ou talo-calcanéenne) entraîne un pied plat avec fort valgus rigide et absence de varisation de l'arrière-pied lors de la mise sur la pointe des pieds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-10",
+      "sheetId": "glintzbeck-douleur-mi",
+      "source": "Dr A. Glintzbeck — Douleurs MI du sportif",
+      "isAnnale": false,
+      "question": "Comment différencier cliniquement et paracliniquement un syndrome de loge chronique d'un syndrome de l'artère poplitée piégée ?",
+      "options": [
+        "Syndrome de loge : loges antéro-latérales >> postérieures, diagnostic par mesure des pressions de loges ; Artère poplitée piégée : loge postérieure uniquement, IPS post-effort < 0,9 et imagerie vasculaire dynamique",
+        "Syndrome de loge : touche uniquement le vélo et le tennis ; Artère poplitée : touche la loge antérieure",
+        "Syndrome de loge : IPS toujours < 0,5 ; Artère poplitée : mesure des pressions de loges élevée",
+        "Aucune différence clinique, le traitement est uniquement médical dans les deux cas"
+      ],
+      "correctIndices": [0],
+      "explanation": "Le syndrome de loge chronique prédomine aux loges antéro-latérales (diagnostiqué par mesure des pressions), alors que l'artère poplitée piégée touche uniquement la loge postérieure (IPS post-effort < 0,9 et écho-Doppler/angio-IRM dynamique en FD contrariée).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-11",
+      "sheetId": "glintzbeck-douleur-mi",
+      "source": "Dr A. Glintzbeck — Douleurs MI du sportif",
+      "isAnnale": false,
+      "question": "Devant une suspicion de fracture de contrainte du tibia récente (< 3 semaines), quel est l'examen d'imagerie de référence ?",
+      "options": [
+        "La radiographie standard (sensibilité 100 % dès J1)",
+        "L'IRM (sensibilité ≈ 100 %, montre l'œdème osseux HypoT1/HyperT2)",
+        "L'électromyogramme (EMG)",
+        "La mesure de pression des loges"
+      ],
+      "correctIndices": [1],
+      "explanation": "Les radiographies sont normales dans 50 % des cas au début (retard diagnostique de 3 semaines). L'IRM est l'examen de référence (sensibilité ≈ 100 %).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-12",
+      "sheetId": "glintzbeck-douleur-mi",
+      "source": "Dr A. Glintzbeck — Douleurs MI du sportif",
+      "isAnnale": false,
+      "question": "Quel geste rééducatif est expressément contre-indiqué (« STOP ») dans le traitement du syndrome du nerf sural selon le Dr Glintzbeck ?",
+      "options": [
+        "La surélévation de l'arrière-pied",
+        "Les étirements (STOP étirements !!)",
+        "Le renforcement des stabilisateurs de cheville",
+        "L'adaptation du chaussage"
+      ],
+      "correctIndices": [1],
+      "explanation": "Dans le syndrome du nerf sural (nerf sensitif pur), le cours indique en première ligne de traitement : « STOP étirements !! ».",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-13",
+      "sheetId": "glintzbeck-douleur-mi",
+      "source": "Dr A. Glintzbeck — Douleurs MI du sportif",
+      "isAnnale": false,
+      "question": "Dans la tendinopathie proximale des ischio-jambiers, quel exercice de travail excentrique spécifique est mis en avant dans le cours ?",
+      "options": [
+        "Le protocole de Stanish",
+        "Le Nordic Hamstring",
+        "Le test de Copenhague",
+        "Le Side Hop Test"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le travail excentrique de référence cité pour les ischio-jambiers est le « Nordic Hamstring ++ » (le protocole de Stanish est cité pour l'Achille et le test de Copenhague pour les adducteurs).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-14",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "source": "Dr L. Zabraniecki — Syndromes canalaires",
+      "isAnnale": false,
+      "question": "Qu'est-ce que le syndrome de Baxter et où se situe la compression nerveuse ?",
+      "options": [
+        "Compression du nerf fibulaire profond sous le rétinaculum des extenseurs",
+        "Compression du nerf calcanéen inférieur (branche du nerf plantaire latéral) entre l'abducteur de l'hallux et le carré plantaire (marathoniens)",
+        "Compression du nerf plantaire médial au nœud de Henry",
+        "Compression du nerf sural sur le tubercule des péroniers"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le syndrome de Baxter (classique chez les marathoniens) est la compression du nerf plantaire latéral ou de sa branche le nerf calcanéen inférieur entre le muscle abducteur de l'hallux et le carré plantaire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-15",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "source": "Dr L. Zabraniecki — Syndromes canalaires",
+      "isAnnale": false,
+      "question": "Quelle manœuvre de Phalen met en tension le nerf tibial postérieur dans le syndrome du canal tarsien ?",
+      "options": [
+        "Flexion plantaire et inversion",
+        "Éversion et flexion dorsale",
+        "Flexion plantaire et éversion",
+        "Compression latérale des têtes métatarsiennes"
+      ],
+      "correctIndices": [1],
+      "explanation": "Canal tarsien (tibial postérieur) : Phalen en éversion + flexion dorsale. (Fibulaire superficiel = flexion plantaire + inversion ; sural = flexion plantaire + éversion).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-1-3-16",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "source": "Dr L. Zabraniecki — Syndromes canalaires",
+      "isAnnale": false,
+      "question": "Un patient présente des paresthésies de la 1re commissure interdigitale et un déficit du court extenseur des orteils. Quel syndrome canalaire évoquez-vous ?",
+      "options": [
+        "Syndrome du canal tarsien postérieur",
+        "Podalgie paresthésique (nerf fibulaire superficiel)",
+        "Syndrome du tunnel tarsien antérieur (nerf fibulaire profond)",
+        "Pseudo-névrome de Morton"
+      ],
+      "correctIndices": [2],
+      "explanation": "Le syndrome du tunnel tarsien antérieur correspond à la compression du nerf fibulaire profond (entre talo-naviculaire et rétinaculum des extenseurs) : troubles sensitifs de la 1re commissure et déficit du court extenseur des orteils.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-17",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "source": "Dr L. Zabraniecki — Syndromes canalaires",
+      "isAnnale": false,
+      "question": "Concernant le pseudo-névrome de Morton, quelles propositions sont exactes ?",
+      "options": [
+        "Touche le plus souvent le 3e espace inter-métatarsien (puis le 2e)",
+        "Signes cliniques classiques : signe de Mulder, hypoesthésie en feuillet de livre, Lasègue de l'orteil",
+        "L'échographie et l'IRM ont des faux négatifs pour les névromes < 5 mm",
+        "Le principal diagnostic différentiel est la bursite inter-métatarsienne"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Toutes ces propositions sont exactes et directement issues du cours du Dr Zabraniecki (aspect échographique en « queue de radis », faux négatifs < 5 mm, DD = bursite).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-18",
+      "sheetId": "zabraniecki-sinus-tarse",
+      "source": "Dr L. Zabraniecki — Sinus du tarse & Ledderhose",
+      "isAnnale": false,
+      "question": "Concernant la maladie de Ledderhose, quelle affirmation est exacte ?",
+      "options": [
+        "C'est une ostéonécrose aseptique des sésamoïdes de l'hallux",
+        "C'est une dystrophie nodulaire de l'aponévrose plantaire, sans signes inflammatoires locaux, parfois associée à la maladie de Dupuytren et au diabète",
+        "Elle impose une exérèse chirurgicale systématique en première intention",
+        "Elle correspond à une laxité sous-talienne douloureuse sous la malléole latérale"
+      ],
+      "correctIndices": [1],
+      "explanation": "La maladie de Ledderhose est une fibromatose nodulaire de l'aponévrose plantaire, dure, peu douloureuse, non inflammatoire, associée au diabète et à la maladie de Dupuytren (main). TTT conservateur en 1re intention (abstention ou orthèse).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-19",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "source": "Dr L. Zabraniecki — Talalgies & Métatarsalgies",
+      "isAnnale": false,
+      "question": "Dans le syndrome du 2e rayon en phase sub-aiguë (atteinte de la plaque plantaire), quel traitement est FORMELLEMENT CONTRE-INDIQUÉ ?",
+      "options": [
+        "La mise en décharge",
+        "Les orthèses plantaires",
+        "L'infiltration locale de corticoïdes",
+        "Les AINS par voie orale"
+      ],
+      "correctIndices": [2],
+      "explanation": "Les deux enseignants (Dr Zabraniecki et Dr Glintzbeck) insistent : toute infiltration locale est formellement contre-indiquée dans le syndrome du 2e rayon (risque de rupture/aggravation de la plaque plantaire).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-20",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "source": "Dr L. Zabraniecki — Talalgies & Métatarsalgies",
+      "isAnnale": false,
+      "question": "Pourquoi le 2e orteil présente-t-il une déviation médiale précoce dans le syndrome d'instabilité du 2e rayon ?",
+      "options": [
+        "Parce que le 2e rayon n'a ni interosseux plantaire ni lombrical latéral, mais un seul lombrical médial à effet adducteur sans opposition",
+        "Parce que le long fibulaire s'insère directement sur P1 du 2e orteil",
+        "Parce que le 2e métatarsien est toujours le plus court",
+        "Parce que le ligament en haie tire le 2e orteil en dedans"
+      ],
+      "correctIndices": [0],
+      "explanation": "Spécificité anatomique du 2e rayon (d'après H. Cohen) : absence d'interosseux plantaire et de lombrical latéral, présence d'un seul lombrical médial ayant un effet adducteur sans opposition → déviation médiale précoce.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-1-3-21",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "source": "Dr L. Zabraniecki — Talalgies & Métatarsalgies",
+      "isAnnale": false,
+      "question": "Quelle association entre éponyme et localisation d'ostéonécrose/épiphysite de l'avant-pied est exacte ?",
+      "options": [
+        "Renander = sésamoïdes de l'hallux ; Freiberg-Köhler = 2e tête métatarsienne ; Panner = 3e tête métatarsienne",
+        "Renander = 5e métatarsien ; Freiberg = calcanéus ; Panner = os naviculaire",
+        "Sever = 2e tête métatarsienne ; Iselin = sésamoïdes",
+        "Haglund = 3e tête métatarsienne ; Köhler-Mouchet = calcanéus"
+      ],
+      "correctIndices": [0],
+      "explanation": "Avant-pied : Renander = sésamoïdes (adolescente 9-17 ans) ; Freiberg-Köhler = 2e tête métatarsienne ; Panner = 3e tête métatarsienne. (Arrière/médio-pied : Sever = calcanéus, Köhler-Mouchet = naviculaire, Iselin = base M5).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-22",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "source": "Dr L. Zabraniecki — Talalgies & Métatarsalgies",
+      "isAnnale": false,
+      "question": "Pourquoi ne parle-t-on PAS de ténosynovite du tendon d'Achille ?",
+      "options": [
+        "Parce que le tendon d'Achille ne s'enflamme jamais",
+        "Parce que le tendon d'Achille ne possède pas de gaine synoviale (on parle de péritendinite, d'enthésite ou de bursite)",
+        "Parce que seules les fluoroquinolones peuvent l'atteindre",
+        "Parce qu'il est intra-articulaire"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le Dr Zabraniecki précise bien pour les talalgies postérieures : « enthésite et péritendinite du tendon achilléen (pas de ténosynovite) ».",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-1-3-23",
+      "sheetId": "zabraniecki-tendinites",
+      "source": "Dr L. Zabraniecki — Tendinites",
+      "isAnnale": false,
+      "question": "Quelle est la triade clinique permettant de poser le diagnostic d'une tendinopathie ?",
+      "options": [
+        "Fièvre, rougeur locale et hyperleucocytose",
+        "Douleur à la palpation du tendon (corps ou enthèse), douleur à la contraction contrariée et douleur à l'étirement passif",
+        "Tiroir antérieur, signe de Mulder et signe de Tinel",
+        "Œdème bilatéral, perte du ballottement et signe de Homans"
+      ],
+      "correctIndices": [1],
+      "explanation": "Le diagnostic de tendinopathie est clinique : douleur à la palpation (corporéale ou enthèse), reproduite à la contraction contrariée et à l'étirement passif.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-1-3-24",
+      "sheetId": "examens-cliniques-en-charge",
+      "source": "Examens cliniques en charge — Hanche & Rachis",
+      "isAnnale": false,
+      "question": "Comment distingue-t-on une ILMI anatomique d'une ILMI posturale lors de l'examen clinique ?",
+      "options": [
+        "Longueur réelle (EIAS → malléole) différente = ILMI anatomique (à compenser) ; longueur réelle égale mais bassin basculé = ILMI posturale (traiter la cause)",
+        "Longueur apparente (ombilic → malléole) différente prouve toujours une ILMI anatomique",
+        "Le test de Schöber permet de différencier les deux",
+        "Seul le signe de Smillie permet de conclure"
+      ],
+      "correctIndices": [0],
+      "explanation": "Question-clé du bilan ILMI : si la longueur réelle (EIAS → malléole) est différente → ILMI anatomique (compenser) ; si elle est égale malgré une bascule pelvienne → ILMI posturale (traiter la cause).",
+      "difficulty": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc-1-3-01",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "front": "Quelles sont les 3 formes cliniques de la pubalgie du sportif ?",
+      "back": "1) Ostéo-arthropathie pubienne ; 2) Enthésopathie proximale des adducteurs (grand adducteur ++) ; 3) Insuffisance pariétale (pathologie inguinale / hernie).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-02",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "front": "CFA : opposez Effet Cam et Effet Pince (tenaille).",
+      "back": "Cam = anomalie fémorale (« bump »), jeune sportif, conflit flexion + RI, lésion cartilagineuse antéro-supérieure. Pince = excès de couverture acétabulaire, plutôt femme, conflit précoce surtout labral.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-03",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "front": "CFA : quel est le test le plus sensible et l'examen d'imagerie de référence ?",
+      "back": "Test le plus sensible : FADIR (Flexion + Adduction + Rotation interne). Imagerie de référence : ArthroTDM +++ (après Rx bassin F+P+Dunn).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-04",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "front": "À quoi servent le Test de Copenhague et le Protocole Pau-Toronto ?",
+      "back": "Pubalgie : le Test de Copenhague évalue la force/tolérance des adducteurs (diagnostic et suivi) ; le Protocole Pau-Toronto compare D/G et le contrôle lombo-pelvien pour décider la reprise sportive.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-05",
+      "sheetId": "glintzbeck-bassin-sportif",
+      "front": "Quels sont les signes cliniques du syndrome du piriforme ?",
+      "back": "Syndrome canalaire du nerf sciatique : pygalgie mécanique avec irradiation sciatique tronquée, aggravée par la position assise, fréquent chez le coureur à pied (EMG souvent normal).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-06",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Citez les 3 critères d'Ottawa pour prescrire une radiographie de cheville.",
+      "back": "1) Douleur à la palpation des malléoles, du naviculaire ou de la base de M5 ; 2) Incapacité à faire 4 pas ; 3) Âge < 18 ans ou > 60 ans.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-07",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Quels tests explorent le TAFA, le CF et la syndesmose ?",
+      "back": "TAFA : tiroir antérieur. CF : varus tibio-talien. Syndesmose : Squeeze test (compression haut de jambe) + Stress test (RE + flexion dorsale).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-08",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Quels signes cliniques permettent de ne pas rater une rupture du tendon d'Achille ou une luxation des fibulaires ?",
+      "back": "Achille : marche sur pointes impossible, hyperdorsiflexion passive, perte de l'équin physiologique, signe de Thompson +. Fibulaires : vacuité gouttière rétro-fibulaire, ecchymose rétro-malléolaire (pas prémalléolaire), manœuvre de Sobel.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-09",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Quelle est la signification de la classification FOG des LODA ?",
+      "back": "F = Fracture (versant latéral du talus) ; O = Ostéonécrose / œuf dans son nid (versant médial) ; G = Géode (kyste intra-osseux).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-10",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Associez les 4 ostéochondroses du pied à leur os : Sever, Freiberg, Köhler-Mouchet, Iselin.",
+      "back": "Sever = calcanéus ; Freiberg = tête métatarsienne ; Köhler-Mouchet = os naviculaire ; Iselin = base du 5e métatarsien.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-11",
+      "sheetId": "glintzbeck-entorse-cheville",
+      "front": "Qu'est-ce que le Turf Toe et quel est le critère de retour au sport ?",
+      "back": "Entorse de la MTP de l'hallux par hyperflexion (lésion capsulo-ligamentaire). Retour au sport (RTP) autorisé si flexion dorsale de la MTP > 50°.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-12",
+      "sheetId": "glintzbeck-douleur-mi",
+      "front": "Syndrome de loge chronique : loges touchées, examen diagnostique et traitement gold standard ?",
+      "back": "Loges antéro-latérales >> postérieures. Diagnostic : mesure des pressions des loges au repos et post-effort. Gold standard : chirurgie (aponévrotomie/aponévrectomie) ; alternative : toxine botulique.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-13",
+      "sheetId": "glintzbeck-douleur-mi",
+      "front": "Artère poplitée piégée : quel seuil d'IPS post-effort et quelle manœuvre dynamique en imagerie ?",
+      "back": "Loge postérieure uniquement (triceps sural). IPS post-effort < 0,9 (et abolition des pouls). Écho-Doppler / angio-scanner / angio-IRM dynamique en flexion dorsale contrariée.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-14",
+      "sheetId": "glintzbeck-douleur-mi",
+      "front": "Comment distinguer cliniquement une fracture de contrainte tibiale d'une périostite ?",
+      "back": "Fracture de contrainte : douleur exquise localisée en 1 point hyperalgique, test au diapason positif, réveil nocturne possible (IRM Se ~100 %). Périostite : douleur péri-tibiale médiale plus diffuse + triade tendineuse.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-15",
+      "sheetId": "glintzbeck-douleur-mi",
+      "front": "Qu'est-ce que la boiterie de Trendelenburg ?",
+      "back": "Faiblesse du moyen fessier : bascule (chute) du bassin du côté SAIN (membre levé) lors de l'appui unipodal du côté ATTEINT.",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-16",
+      "sheetId": "glintzbeck-douleur-mi",
+      "front": "Quels sont les 3 muscles de la patte d'oie et son principal facteur podologique ?",
+      "back": "Sartorius, gracile et semi-tendineux (face médiale proximale du tibia). Facteur podologique majeur : pied plat valgus / hyper-pronation (accentue le valgus du genou et la traction sur la patte d'oie).",
+      "tag": "Glintzbeck"
+    },
+    {
+      "id": "fc-1-3-17",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "front": "Quels sont les 3 grands diagnostics différentiels d'un syndrome canalaire du pied ?",
+      "back": "1) Lomboradiculites L4-L5 ou S1 ; 2) Polynévrites (bilatérales en chaussette : diabète, exogénose) et multinévrites (asymétriques) ; 3) Syndromes des loges.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-18",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "front": "Syndrome de Baxter vs Nœud de Henry : quels nerfs et quelles zones anatomiques ?",
+      "back": "Baxter (marathoniens) : nerf calcanéen inférieur (plantaire latéral) entre abducteur de l'hallux et carré plantaire. Nœud de Henry (joggers) : nerf plantaire médial au croisement LFH et FCO.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-19",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "front": "Quelles sont les manœuvres de Phalen du canal tarsien, du fibulaire superficiel et du nerf sural ?",
+      "back": "Canal tarsien (tibial post.) : éversion + flexion dorsale. Fibulaire superficiel (podalgie paresthésique) : flexion plantaire + inversion. Nerf sural : flexion plantaire + éversion.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-20",
+      "sheetId": "zabraniecki-sd-canalaires",
+      "front": "Pseudo-névrome de Morton : espace le plus fréquent, signes cliniques et aspect échographique ?",
+      "back": "3e espace inter-métatarsien ++ (puis 2e). Signes : Mulder, sonnette interdigitale, hypoesthésie en feuillet de livre, Lasègue de l'orteil. Écho : masse ovoïde hypoéchogène en « queue de radis » (faux négatifs si < 5 mm).",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-21",
+      "sheetId": "zabraniecki-sinus-tarse",
+      "front": "Décrivez le syndrome du sinus du tarse (clinique, Rx, traitement).",
+      "back": "Laxité sous-talienne post-traumatique (ligament en haie) : douleur en avant et sous la pointe de la malléole latérale, terrain irrégulier, Rx normales. TTT : infiltration + orthèses plantaires.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-22",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "front": "Quelles sont les 3 phases du syndrome du 2e rayon et la contre-indication thérapeutique absolue ?",
+      "back": "Phase 1 : hyper-appui, Lachman douloureux sans laxité. Phase 2 (sub-aiguë) : œdème dorsal, Lachman avec laxité, lésion plaque plantaire. Phase 3 : luxation fixée (avant-pied triangulaire). CONTRE-INDICATION ABSOLUE : infiltration locale.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-23",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "front": "Qu'est-ce que le Tennis Leg ?",
+      "back": "Désinsertion myotendineuse du chef médial du gastrocnémien de la lame postérieure du soléaire (sportif ~40 ans, tennis/sprint) : douleur aiguë, ecchymose 1/3 supéro-externe.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-24",
+      "sheetId": "zabraniecki-talalgies-metatarsalgies",
+      "front": "Quelle incidence radiographique et quel examen explorent une fracture de contrainte des sésamoïdes ?",
+      "back": "Incidence radiographique de Walter-Muller et TDM avec reconstructions 2D +++.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-25",
+      "sheetId": "zabraniecki-tendinites",
+      "front": "Quels sont les 3 risques évolutifs d'une tendinopathie mal prise en charge ?",
+      "back": "1) Chronicisation (tendinopathie nodulaire) ; 2) Fissuration ; 3) Rupture tendineuse.",
+      "tag": "Zabraniecki"
+    },
+    {
+      "id": "fc-1-3-26",
+      "sheetId": "examens-cliniques-en-charge",
+      "front": "Test d'Adams + scoliomètre : quels seuils d'ATR déclenchent la surveillance et la radiographie ?",
+      "back": "ATR ≥ 5° = surveillance / réévaluation. ATR ≥ 7° = avis médical + radiographie (corrèle avec un angle de Cobb ≥ 10°).",
+      "tag": "Examen clinique"
+    },
+    {
+      "id": "fc-1-3-27",
+      "sheetId": "examens-cliniques-en-charge",
+      "front": "Test de Schöber : repères et valeurs normale vs pathologique ?",
+      "back": "Repère sur la ligne des EIPS + second repère 10 cm plus haut. Gain normal en flexion : +4 à +7 cm. Gain < 4 cm = diminution anormale de la mobilité lombaire (ex. SPA).",
+      "tag": "Examen clinique"
+    },
+    {
+      "id": "fc-1-3-28",
+      "sheetId": "examens-cliniques-en-charge",
+      "front": "Test de Galeazzi : comment localiser une ILMI tibiale vs fémorale ?",
+      "back": "Décubitus dorsal, hanches et genoux fléchis à 90°, talons alignés : genou plus bas = raccourcissement tibial ; genou plus reculé (postérieur) = raccourcissement fémoral.",
+      "tag": "Examen clinique"
+    }
+  ]
+}

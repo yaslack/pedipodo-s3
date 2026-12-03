@@ -1,0 +1,1167 @@
+{
+  "id": "uecp-10",
+  "code": "UECP 10",
+  "title": "Physiologie musculaire",
+  "shortTitle": "Physio musc.",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "termine",
+  "color": "emerald",
+  "coverageNote": "Couvre l'intégralité des 3 cours 2026-2027 (Structure & couplage E-C, Biomécanique & déterminants de la force, Énergétique, fatigue & plasticité), les repères muscle lisse/cardiaque, les Annales 2025-2026 et 2024-2025 ainsi que le QCM d'entraînement corrigé V2.",
+  "sheets": [
+    {
+      "id": "uecp10-structure-sarcomere",
+      "title": "Organisation du muscle squelettique & Sarcomère",
+      "teacher": "Dr Raquel Barbosa",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Classifications anatomo-histologique et fonctionnelle, organisation hiérarchique du muscle squelettique (enveloppes conjonctives vs sarcolemme), structure du sarcomère et modèle de la tête pivotante.",
+      "sections": [
+        {
+          "heading": "Généralités et classifications du système musculaire",
+          "bullets": [
+            "639 muscles au total, dont environ 600 muscles striés squelettiques représentant ≈ 40% de la masse corporelle (Homme > Femme, diminue avec l'âge).",
+            "Classification anatomo-histologique : muscles striés (muscles squelettiques + myocarde) vs muscles lisses (vaisseaux, bronches, viscères).",
+            "Classification fonctionnelle : contrôle moteur volontaire (SNC + SNP somatique -> muscles squelettiques) vs contrôle moteur autonome (SN végétatif -> muscle cardiaque et muscles lisses).",
+            "Records anatomiques : plus volumineux = grand fessier ; plus long = sartorius ; plus petit = muscle stapédien ; parmi les plus puissants = masséter ; inconstant = long palmaire (absent chez 10-20%).",
+            "Rôles du muscle strié squelettique : locomotion, lutte anti-gravifique, préhension, thermorégulation, balance énergétique, santé sociale (vieillissement/déconditionnement) et organes des sens.",
+            "Contrôle du mouvement (3 types d'influx) : cortex moteur via faisceau pyramidal (décussation bulbaire -> motricité volontaire fine), système extrapyramidal (contrôle du mouvement), et moelle épinière (réflexe de retrait, maintien de la posture). Équilibre entre influx excitateurs et inhibiteurs."
+          ]
+        },
+        {
+          "heading": "Hiérarchie structurale et enveloppes conjonctives",
+          "bullets": [
+            "De la plus grande à la plus petite structure : Muscle entier -> Faisceaux de fibres -> Fibre musculaire (cellule géante multinucléée, large sarcoplasme, faible diamètre) -> Myofibrilles (2/3 du contenu de la fibre) -> Filaments épais (myosine) et fins (actine).",
+            "Épimysium (aponévrose d'enveloppe) : membrane de tissu conjonctif recouvrant le muscle entier et se prolongeant pour former les tendons.",
+            "Périmysium : tissu conjonctif qui sépare et délimite les différents faisceaux musculaires.",
+            "Endomysium : tissu conjonctif qui entoure CHAQUE fibre musculaire (contient vaisseaux et nerfs ; crée un environnement chimique adapté et participe à la connexion muscle-os).",
+            "Sarcolemme : membrane plasmatique (bicouche phospholipidique) de la cellule musculaire (contient canaux ioniques et récepteurs ; rôle clé dans la dépolarisation via les tubules T)."
+          ],
+          "table": {
+            "headers": [
+              "Structure",
+              "Nature",
+              "Localisation",
+              "Rôle principal"
+            ],
+            "rows": [
+              [
+                "Épimysium",
+                "Tissu conjonctif",
+                "Autour du muscle entier",
+                "Enveloppe externe, se prolonge en tendons"
+              ],
+              [
+                "Périmysium",
+                "Tissu conjonctif",
+                "Autour de chaque faisceau",
+                "Sépare les faisceaux musculaires"
+              ],
+              [
+                "Endomysium",
+                "Tissu conjonctif",
+                "Autour de chaque fibre",
+                "Vascularisation/innervation, connexion tissulaire"
+              ],
+              [
+                "Sarcolemme",
+                "Membrane plasmatique",
+                "Autour de la fibre (sous l'endomysium)",
+                "Excitabilité, canaux ioniques, invagination en tubules T"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Le Sarcomère et le modèle de la tête pivotante",
+          "bullets": [
+            "Sarcomère = unité contractile fondamentale (unité fonctionnelle de production de force), donnant l'aspect strié (alternance de bandes claires = actine et de bandes sombres = myosine).",
+            "Protéines contractiles (2/3) : Myosine (filament épais, ≈ 500 têtes/filament ; tête avec site de liaison à l'actine ET site actif enzymatique ATPase ; cou amplificateur) et Actine (filament fin).",
+            "Protéines de contrôle (sur les filaments FINS) : Tropomyosine (enroulée en spirale sur la F-actine ; au repos, masque les sites actifs de l'actine) et Troponine (3 sous-unités : TnI = affinité pour l'actine, TnT = pour la tropomyosine, TnC = pour les ions Ca²⁺).",
+            "Protéines de soutien : α-actinine, titine, desmine. En clinique : dystrophie musculaire de Duchenne.",
+            "Cycle de la tête pivotante (cross-bridge cycle) : (1) Hydrolyse de l'ATP -> modification conformationnelle de la tête de myosine ; (2) En présence de Ca²⁺ (démasquage des sites par troponine-tropomyosine), formation du pont actine-myosine ; (3) Libération du Pi puis de l'ADP -> basculement de la tête de myosine (coup de rame) et raccourcissement du sarcomère ; (4) Fixation d'une nouvelle molécule d'ATP sur la myosine -> détachement de l'actine."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège absolu d'examen : raccourcissement",
+            "text": "Lors de la contraction, SEUL le sarcomère se raccourcit par coulissement/chevauchement des filaments fins sur les filaments épais. La longueur de l'actine, de la myosine, des filaments fins et des filaments épais NE CHANGE JAMAIS ! De plus, c'est la MYOSINE (et non l'actine) qui possède l'activité ATPase."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Hiérarchie : Épimysium (muscle) > Périmysium (faisceau) > Endomysium (fibre, TC) > Sarcolemme (membrane plasmique).",
+        "Fibre musculaire squelettique = cellule géante multinucléée riche en myofibrilles (nombreux sarcomères en série).",
+        "Filaments fins = actine + troponine (I, T, C) + tropomyosine ; Filaments épais = myosine (activité ATPase sur la tête).",
+        "Contraction = raccourcissement du sarcomère sans changement de longueur des filaments."
+      ]
+    },
+    {
+      "id": "uecp10-jnm-couplage",
+      "title": "Jonction neuromusculaire, Unité motrice & Couplage excitation-contraction",
+      "teacher": "Dr Raquel Barbosa",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Anatomie et étapes de la transmission neuromusculaire, distinction PPM vs PA musculaire, unité motrice (force vs précision) et cascade complète du couplage excitation-contraction.",
+      "sections": [
+        {
+          "heading": "Jonction neuromusculaire (JNM) et transmission neuromusculaire",
+          "bullets": [
+            "Jonction neuromusculaire : synapse entre l'axone d'un motoneurone et une fibre musculaire. La plaque motrice est la portion de la membrane cellulaire de la fibre musculaire située sous la terminaison axonale.",
+            "Étapes dans l'ordre : (1) Arrivée du PA du motoneurone -> fusion des vésicules synaptiques et libération d'acétylcholine (ACh) dans la fente synaptique ; (2) Fixation de l'ACh sur les récepteurs nicotiniques postsynaptiques (nAChR) associés à des canaux cationiques ligand-dépendants ; (3) Entrée massive de Na⁺ (et sortie moindre de K⁺) -> dépolarisation locale = Potentiel de Plaque Motrice (PPM) ; (4) Si le seuil est atteint, ouverture des canaux Na⁺ voltage-dépendants adjacents ; (5) Génération et propagation du Potentiel d'Action (PA) musculaire.",
+            "Clinique : Myasthénie = maladie auto-immune avec auto-anticorps dirigés contre les récepteurs postsynaptiques de l'acétylcholine (nAChR) à la JNM."
+          ],
+          "table": {
+            "headers": [
+              "Caractéristique",
+              "Potentiel de Plaque Motrice (PPM)",
+              "Potentiel d'Action (PA) musculaire"
+            ],
+            "rows": [
+              [
+                "Origine",
+                "Plaque motrice (JNM)",
+                "Membrane de la fibre musculaire"
+              ],
+              [
+                "Canaux impliqués",
+                "Canaux cationiques ligand-dépendants (ACh / nAChR)",
+                "Canaux Na⁺ (dépolarisation) et K⁺ (repolarisation) voltage-dépendants"
+              ],
+              [
+                "Propagation",
+                "Local, ne se propage pas (amplitude décroît avec la distance)",
+                "Se propage le long du sarcolemme et dans les tubules T"
+              ],
+              [
+                "Chronologie & Rôle",
+                "Apparaît AVANT le PA ; déclencheur du PA si seuil atteint",
+                "Toujours précédé par un PPM ; déclenche la contraction musculaire"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Unité motrice : relation taille / force / précision",
+          "bullets": [
+            "Unité motrice (UM) : ensemble constitué par UN motoneurone et TOUTES les fibres musculaires qu'il innerve.",
+            "Règle d'innervation : 1 motoneurone innerve plusieurs fibres musculaires, MAIS 1 fibre musculaire n'est innervée que par 1 seul motoneurone.",
+            "Force : DIRECTEMENT proportionnelle à la taille de l'UM (ex : grandes UM avec des centaines de fibres -> quadriceps, biceps brachial, jumeaux/gastrocnémiens = mouvements très puissants, peu précis).",
+            "Précision : INVERSEMENT proportionnelle à la taille de l'UM (ex : petites UM avec une douzaine de fibres -> muscles extraoculaires, muscles des doigts = mouvements fins et précis, peu de force)."
+          ]
+        },
+        {
+          "heading": "Couplage excitation-contraction et rôle du Ca²⁺",
+          "bullets": [
+            "Définition : succession d'événements physiologiques reliant l'excitation électrique (PA) de la fibre musculaire à la contraction mécanique de ses myofibrilles.",
+            "Structures clés : Sarcolemme -> Tubules transverses (tubules T, invaginations du sarcolemme en contact intime avec le RS) -> Réticulum Sarcoplasmique (RS, réservoir intracellulaire de Ca²⁺ avec citernes/vésicules terminales et récepteurs à la ryanodine).",
+            "Cascade exacte : (1) Dépolarisation membranaire (PA) -> (2) Propagation dans les tubules T -> (3) Ouverture des canaux Ca²⁺ (récepteurs ryanodine) du RS -> (4) Augmentation du Ca²⁺ cytosolique -> (5) Fixation du Ca²⁺ sur la troponine C -> déplacement de la tropomyosine et démasquage des sites de liaison sur l'actine -> (6) Liaison myosine-actine et contraction du sarcomère.",
+            "Relaxation : le mécanisme déterminant de l'interruption de la contraction est l'ÉLIMINATION du Ca²⁺ sarcoplasmique (repompage actif par transport actif dans le RS, consommant de l'ATP). Le Ca²⁺ est donc fondamental tant pour la contraction que pour la relaxation.",
+            "Relation temporelle : la durée du PA musculaire est beaucoup plus COURTE que la durée de la contraction (le PA se termine avant la fin de la contraction). Le délai entre dépolarisation et début de contraction reflète le temps d'accumulation du Ca²⁺ dans le sarcoplasme."
+          ],
+          "callout": {
+            "type": "mnemonic",
+            "title": "Chronologie incontournable",
+            "text": "PA du motoneurone -> Libération d'ACh -> PPM (Na⁺ ligand-dépendant) -> PA musculaire (Na⁺ voltage-dépendant) -> Tubules T -> Libération Ca²⁺ du RS -> Liaison Ca²⁺-Troponine C -> Ponts actine-myosine -> Contraction."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "PPM = dépolarisation locale par entrée de Na⁺ via nAChR (ligand-dépendant) ; précède TOUJOURS le PA musculaire (voltage-dépendant).",
+        "Petite UM = haute précision (doigts, yeux) ; Grande UM = haute force (quadriceps, biceps, jumeaux).",
+        "Le Ca²⁺ est stocké dans le Réticulum Sarcoplasmique (PAS dans les tubules T ni les mitochondries) et se fixe sur la troponine C (PAS sur l'actine).",
+        "L'arrêt de la contraction repose sur le repompage actif du Ca²⁺ dans le RS."
+      ]
+    },
+    {
+      "id": "uecp10-biomecanique-force",
+      "title": "Biomécanique, Déterminants de la force & Modalités de contraction",
+      "teacher": "Dr Raquel Barbosa",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Déterminants actifs et passifs de la force musculaire : courbes force-longueur, force-vitesse et puissance, sommations spatiale et temporelle, angle de pennation, modèle de Hill et contractions isométrique/concentrique/excentrique.",
+      "sections": [
+        {
+          "heading": "Déterminants actifs : Relations Force-Longueur et Force-Vitesse",
+          "bullets": [
+            "Les déterminants de la force se divisent en facteurs mécaniques (force-longueur, force-vitesse, tissu conjonctif/élasticité), facteurs neuronaux (sommation spatiale et temporelle) et morphologie musculaire (architecture/pennation, diamètre, type de fibres). ATTENTION : le taux de calcium sanguin (calcémie) N'INFLUENCE PAS la force de contraction.",
+            "Relation Force-Longueur (active) : relation NON linéaire (en cloche). Il existe une longueur optimale du sarcomère où le nombre de ponts actine-myosine est maximal -> force active maximale. À longueur > optimale, la force active diminue par ÉCARTEMENT/désengagement des filaments d'actine et de myosine (moins de sites accessibles). À longueur < optimale, diminution par chevauchement/encombrement.",
+            "Relation Force-Vitesse : relation inverse en contraction concentrique. Plus la vitesse de raccourcissement augmente, plus la force développée DIMINUE (moins de temps pour que les ponts actine-myosine s'attachent -> moins de ponts attachés). Force maximale à vitesse nulle (isométrique) ; force nulle à vitesse maximale.",
+            "Facteurs influençant la vitesse de contraction : la charge et l'activité myosine ATPase.",
+            "Puissance musculaire (W) = Force × Vitesse (quantité de travail par unité de temps). Elle est nulle à vitesse nulle (isométrique) et très faible à vitesse maximale (force quasi nulle). La puissance MAXIMALE est atteinte à une VITESSE INTERMÉDIAIRE (association d'une force encore importante et d'une vitesse significative)."
+          ]
+        },
+        {
+          "heading": "Facteurs neuronaux (Sommations) et Architecture musculaire",
+          "bullets": [
+            "Sommation spatiale : recrutement d'un nombre croissant d'unités motrices pour augmenter la force totale (recrutement asynchrone ; d'abord les petites UM / fibres lentes pour la motricité fine, puis les grandes UM / fibres rapides pour la force).",
+            "Sommation temporelle : lorsque la fréquence des PA augmente sur une même unité motrice, une nouvelle stimulation arrive avant le repompage complet du Ca²⁺ -> les contractions s'additionnent et la tension augmente.",
+            "Secousse musculaire (1 stimulus) -> Tétanos incomplet (périodes de relaxation incomplète entre stimuli) -> Tétanos complet (contraction soutenue physiologique sans relaxation, Ca²⁺ maintenu élevé dans le sarcoplasme). À distinguer de la maladie infectieuse du tétanos (toxine de Clostridium tetani).",
+            "Angle de pennation : inclinaison des fibres musculaires par rapport à l'axe du tendon. Architecture longitudinale (fibres parallèles, ex : biceps brachial) vs architecture pennée / multipennée (fibres obliques).",
+            "Intérêt de la pennation : permet de loger DAVANTAGE de fibres (plus courtes) dans un volume donné -> plus grande surface de section transversale physiologique (P-CSA) -> force produite plus élevée (pour un angle physiologique de 0° à 30°, et < 45°)."
+          ]
+        },
+        {
+          "heading": "Composante passive (Modèle de Hill) et Modalités de contraction",
+          "bullets": [
+            "Élasticité : capacité d'un matériau à se déformer sous une force et à reprendre sa forme/taille initiale quand la force cesse (stockage et restitution d'énergie élastique, ex : saut). La force passive augmente avec l'amplitude de l'étirement jusqu'au point de rupture.",
+            "Modèle de Hill (1938) — 3 composantes : Composante Contractile (CC = sarcomères), Composante Élastique en Série (CES = tendons, matrice cellulaire -> étirement direct par le sarcomère, stockage/libération d'énergie élastique), Composante Élastique en Parallèle (CEP = endomysium, périmysium, épimysium -> résistance passive lors de l'étirement).",
+            "Force totale du muscle = Force active (CC) + Force passive (CEP/CES)."
+          ],
+          "table": {
+            "headers": [
+              "Type de contraction",
+              "Rapport Force / Charge",
+              "Longueur du muscle",
+              "Caractéristiques & Exemples"
+            ],
+            "rows": [
+              [
+                "Isométrique",
+                "Force = Charge",
+                "Constante (pas de raccourcissement)",
+                "Vitesse nulle, pas de mobilisation articulaire (ex : planche, pont fessier). Contraction ≠ raccourcissement !"
+              ],
+              [
+                "Isotonique concentrique",
+                "Force > Charge",
+                "Diminue (raccourcissement)",
+                "Force constante, tire l'articulation dans le sens de son action (ex : flexion du coude par le biceps)"
+              ],
+              [
+                "Isotonique excentrique",
+                "Charge > Force",
+                "Augmente (allongement)",
+                "Le muscle développe une tension ACTIVE tout en s'allongeant pour freiner la charge (ex : descente en squat pour le quadriceps)"
+              ]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Force-Longueur : courbe en cloche non linéaire ; au-delà de la longueur optimale, la force active chute par écartement des filaments.",
+        "Force-Vitesse : vitesse ↑ => force ↓ (moins de ponts attachés) ; Puissance (F × V) maximale à vitesse intermédiaire.",
+        "Pennation : plus de fibres (plus courtes) -> P-CSA plus grande -> plus de force (angle physiologique 0°-30°, < 45°).",
+        "Modèle de Hill : CC (sarcomères) + CES (tendons) + CEP (enveloppes conjonctives)."
+      ]
+    },
+    {
+      "id": "uecp10-energetique-fatigue",
+      "title": "Métabolisme énergétique, Types de fibres, Fatigue & Crampes",
+      "teacher": "Dr Camille Cormier",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Rôles et renouvellement de l'ATP (3 filières), tableau comparatif des 3 types de fibres musculaires, fatigue périphérique vs centrale, DOMS, rhabdomyolyse et physiopathologie des crampes.",
+      "sections": [
+        {
+          "heading": "Rôles de l'ATP et les 3 voies de renouvellement énergétique",
+          "bullets": [
+            "L'ATP (adénine + ribose + 3 phosphates) est indispensable à la contraction (armement de la tête de myosine et détachement en fin de cycle) ET à la relaxation (pompage actif du Ca²⁺ dans le RS).",
+            "Pas de stock musculaire significatif d'ATP : seulement 1 à 2 secondes d'effort maximal -> renouvellement indispensable par 3 filières."
+          ],
+          "table": {
+            "headers": [
+              "Filière énergétique",
+              "Mécanisme / Localisation",
+              "Vitesse & Capacité",
+              "Substrats & Produits"
+            ],
+            "rows": [
+              [
+                "Anaérobie alactique (Créatine phosphate)",
+                "ADP + PCr -> ATP + Cr (cytoplasme, sans O₂)",
+                "Immédiate ; épuisement très rapide (5 à 10 s d'effort maximal)",
+                "Phosphocréatine (PCr)"
+              ],
+              [
+                "Anaérobie lactique (Glycolyse anaérobie)",
+                "Glycogénolyse + Glycolyse dans le cytoplasme (sans O₂)",
+                "Rapide ; capacité limitée",
+                "Glycogène/Glucose -> +2 ATP + Acide pyruvique -> Acide lactique"
+              ],
+              [
+                "Aérobie (Respiration mitochondriale)",
+                "1. Acétyl-CoA (glycolyse aérobie, β-oxydation, AA) -> 2. Cycle de Krebs -> 3. Phosphorylation oxydative (mitochondrie + O₂)",
+                "Plus longue à mettre en œuvre ; quasiment inépuisable (endurance fondamentale)",
+                "2 substrats principaux : glycogène/glucose et acides gras (+ AA en ultra-endurance) + O₂ -> H₂O + CO₂ + ATP"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Les 3 types de fibres musculaires squelettiques",
+          "bullets": [
+            "Chaque muscle contient les 3 types de fibres en proportion variable selon sa fonction (plus de fibres lentes I dans les membres inférieurs et dorsaux posturaux ; plus de fibres rapides dans les membres supérieurs) et selon l'hétérogénéité génétique.",
+            "Les deux principales différences : vitesse de contraction (activité myosine ATPase) et voie principale de production d'ATP (oxydative vs glycolytique)."
+          ],
+          "table": {
+            "headers": [
+              "Caractéristique",
+              "Fibres I (oxydatives lentes)",
+              "Fibres IIa (oxydatives rapides)",
+              "Fibres IIb / IIx (glycolytiques rapides)"
+            ],
+            "rows": [
+              [
+                "Vitesse / Myosine ATPase",
+                "Lente",
+                "Intermédiaire / rapide",
+                "Rapide"
+              ],
+              [
+                "Force & Taille de l'UM",
+                "+ (UM ++)",
+                "++ (UM ++)",
+                "+++ (UM +++)"
+              ],
+              [
+                "Fatigabilité",
+                "+ (très résistantes)",
+                "++ (intermédiaire)",
+                "+++ (très fatigables)"
+              ],
+              [
+                "Voie ATP principale",
+                "Aérobie (phosphorylation oxydative forte)",
+                "Mixte",
+                "Anaérobie (glycolyse anaérobie forte)"
+              ],
+              [
+                "Mitochondries, Myoglobine, Capillaires",
+                "+++ (rouges)",
+                "+++",
+                "+ (pauvres)"
+              ],
+              [
+                "Réserves en glycogène",
+                "++ (plus faibles)",
+                "++",
+                "+++ (élevées)"
+              ],
+              [
+                "Orientation fonctionnelle",
+                "Endurance",
+                "Endurance active",
+                "Force explosive"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Fatigue musculaire, DOMS, Rhabdomyolyse et Crampes",
+          "bullets": [
+            "Fatigue musculaire : incapacité des muscles à maintenir le niveau de force/rendement spécifié. Elle ne se résume PAS à un simple épuisement des stocks d'ATP.",
+            "Fatigue périphérique (dans la fibre musculaire) : (1) Accumulation de métabolites (H⁺, Pi, ADP) -> acidification perturbant les ponts actine-myosine et les enzymes, altération de l'excitabilité membranaire et du couplage E-C (libération/recapture du Ca²⁺) ; (2) Déplétion énergétique (stocks de glycogène -> reconstitution par apports alimentaires et néoglucogenèse hépatique à partir d'AA et glycérol). Dette en O₂ : consommation d'O₂ restant élevée plusieurs dizaines de minutes après l'effort (élimination acide lactique, resynthèse...).",
+            "Fatigue centrale (en amont de la JNM) : facteurs perceptifs (effort perçu ↑, motivation ↓ -> diminution de l'excitabilité du cortex moteur et de la transmission corticospinale) + renforcement des inhibitions réflexes (afférences douleur, métabolites, organes tendineux de Golgi).",
+            "DOMS (courbatures, Delayed Onset Muscle Soreness) : apparition 12-24 h après un effort inhabituel surtout EXCENTRIQUE, pic à 24-72 h. Elles ne sont PAS dues à l'acide lactique ! Dues à des microlésions sarcomériques/cytosquelettiques + réponse inflammatoire locale + perturbation transitoire du couplage E-C. Ni nécessaires ni proportionnelles à l'efficacité d'un entraînement.",
+            "Rhabdomyolyse (URGENCE MÉDICALE) : destruction aiguë des fibres musculaires libérant CK/CPK, myoglobine (urines brun-rougeâtre = myoglobinurie) et potassium dans le sang (étiologies : compression, syndrome des loges, jeûne, effort extrême).",
+            "Crampes : hyperactivité anormale du motoneurone α par double composante : (1) Neuromusculaire (surcharge -> excitation du fuseau neuromusculaire / coactivation α-γ et baisse de l'inhibition Ib de Golgi) -> CAT = étirements ; (2) Métabolique (déshydratation/perte d'électrolytes -> hyperexcitabilité des JNM) -> CAT = apports hydro-électrolytiques."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges classiques sur l'énergétique et la fatigue",
+            "text": "1) Stock d'ATP = 1-2 s (et NON 10 s, qui correspond à la créatine phosphate PCr !). 2) Les DOMS (courbatures) NE SONT PAS dues à l'acide lactique. 3) Fatigue centrale = en AMONT de la JNM ; Fatigue périphérique = DANS la fibre musculaire."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "ATP stocké = 1-2 s ; PCr (anaérobie alactique) = 5-10 s ; Glycolyse anaérobie = +2 ATP + acide lactique ; Voie aérobie = glycogène + acides gras dans la mitochondrie.",
+        "Fibres I = lentes, aérobies, riches en mitochondries/myoglobine/capillaires, peu fatigables. Fibres IIb = rapides, glycolytiques, très fatigables.",
+        "Fatigue périphérique = métabolites (H⁺, Pi, ADP) + déplétion glycogène ; Fatigue centrale = en amont de la JNM (↓ cortex moteur, ↑ inhibitions réflexes).",
+        "DOMS = microlésions (effort excentrique), pic 24-72 h, PAS d'acide lactique."
+      ]
+    },
+    {
+      "id": "uecp10-plasticite-autres-muscles",
+      "title": "Plasticité neuromusculaire, Électrostimulation & Repères Lisse / Cardiaque",
+      "teacher": "Dr Camille Cormier",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Cicatrisation vs régénération après lésion, adaptations à l'entraînement, effets de l'immobilisation, électrostimulation neuromusculaire vs musculaire, et points clés d'annales sur les muscles lisse et cardiaque.",
+      "sections": [
+        {
+          "heading": "Plasticité neuromusculaire : lésion, entraînement et immobilisation",
+          "bullets": [
+            "Plasticité : propriété du système neuromusculaire à être remodelable en permanence sous l'action des contraintes (entraînement, immobilisation, lésion, électrostimulation).",
+            "Réparation après lésion musculaire : la CICATRISATION (accompagnée de fibrose) prédomine largement sur la régénération (activation théorique des cellules satellites sous la lame basale -> myotubes). Facteur pronostique majeur = niveau d'atteinte du TISSU CONJONCTIF. Application clinique : mobilisation précoce, contrôlée et indolore.",
+            "Effets de l'entraînement : (1) Modifications structurales : HYPERTROPHIE (↑ diamètre des fibres par ↑ synthèse protéique stimulée par la charge mécanique ; l'hyperplasie reste débattue chez l'homme), ↑ angle de pennation (↑ tension active), ↑ longueur des faisceaux en travail excentrique (↑ vitesse de raccourcissement) ; (2) Plasticité métabolique (endurance) : ↑ densité mitochondriale, ↑ densité capillaire, adaptation des enzymes oxydatives/glycolytiques ; (3) Modification de la visco-élasticité tendineuse.",
+            "Surentraînement : baisse de performance et fatigue pour effort minime, associant fatigue centrale + fatigue périphérique + dysfonctionnements hormonaux + dettes de substrats.",
+            "Immobilisation / Déconditionnement / Vieillissement : ↓ masse musculaire et atrophie des fibres (↓ synthèse, ↑ dégradation notamment des filaments épais), atteinte préférentielle des FIBRES DE TYPE I >> type II, perte de 40% de force dès 1 semaine d'immobilisation ! Altération du TISSU CONJONCTIF (tendons et aponévroses plus épais et rigides). En position raccourcie -> ↓ nombre de sarcomères en série (rétractions -> importance des mobilisations passives et postures)."
+          ]
+        },
+        {
+          "heading": "Électrostimulation neuromusculaire vs musculaire",
+          "bullets": [
+            "Électrostimulation NEUROMUSCULAIRE : courant électrique de faible intensité stimulant le NERF moteur pour provoquer une contraction. Fréquence et intensité ajustables pour cibler fibres I ou II. Applications : hypertrophie sujet sain, réveil quadricipital post-chirurgie LCA, stimulation fonctionnelle post-AVC ou paraplégie, insuffisance cardiaque post-IDM (faible fréquence sur fibres I pour contrer la transition I -> II).",
+            "Électrostimulation MUSCULAIRE : stimulation DIRECTE de la fibre musculaire (programmes continu/exponentiel, impulsion plus longue, supervision médicale/paramédicale car plus d'EI). Intérêt majeur en cas de LÉSION DU SYSTÈME NERVEUX PÉRIPHÉRIQUE (nerf non stimulable, ex : plexus brachial) pour entretenir la trophicité en attendant la repousse nerveuse (≈ 1 mm/jour)."
+          ]
+        },
+        {
+          "heading": "Repères d'annales : Muscle lisse et Muscle cardiaque",
+          "bullets": [
+            "Fibre musculaire lisse : cellule mononucléée (PAS géante multinucléée), pauvre/dépourvue de tubules T, myofilaments en périphérie, myoplasme = partie contractile. Contraction lente, soutenue et involontaire ; tension proportionnelle au Ca²⁺ cytosolique ; le Ca²⁺ se fixe sur la CALMODULINE (et non la troponine) -> activation d'une protéine kinase phosphorylant la myosine (arrêt par déphosphorylation par une phosphatase).",
+            "Muscle lisse unitaire (viscères creux : intestin) : cellules couplées en syncytium par de nombreuses jonctions communicantes, présence de cellules pacemaker (dépolarisation spontanée), tonus myogène marqué, tension dépendante de l'étirement. Pas de plaques motrices (innervation diffuse, un même neuromédiateur peut être excitateur ou relaxant selon le récepteur).",
+            "Cardiomyocyte contractile (≈ 99% du myocarde) : cellule mononucléée, striée, riche en mitochondries, pourvue de myofibrilles, jonctions communicantes sur le sarcolemme (disques intercalaires), régénération impossible (pas de cellules satellites). Dépolarisation via canaux Na⁺ rapides et Ca²⁺ lents ; PAS DE TÉTANOS possible dans le muscle cardiaque !",
+            "Tissu nodal / cardionecteur : nœud sinusal (dans la paroi auriculaire, composé de cellules pacemaker, dépolarisation intrinsèque ≈ 100/min) -> nœud atrio-ventriculaire -> faisceau de His (jonction atrio-ventriculaire, en aval du nœud sinusal). Des cellules pacemaker existent aussi dans le NAV et le faisceau de His (pas uniquement dans le nœud sinusal).",
+            "Débit cardiaque (Q = FC × VES, avec VES = VTD - VTS) : proportionnel au VES ; VTD = précharge ; système orthosympathique = effet chronotrope positif (↑ FC -> ↑ Q)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Indispensable pour les QCM 9 et 10 des annales",
+            "text": "Chaque année, les 2 derniers QCM de l'épreuve portent sur le muscle lisse et le muscle cardiaque : retenez calmoduline/kinase/phosphatase (lisse), myoplasme en périphérie (lisse), pas de tétanos cardiaque, nœud sinusal = 100/min dans l'oreillette, et pacemaker aussi dans le NAV et le faisceau de His."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Lésion musculaire : cicatrisation (fibrose) >> régénération ; pronostic = atteinte du tissu conjonctif.",
+        "Entraînement = hypertrophie (↑ diamètre fibres) ; Immobilisation = -40% force en 1 semaine, fibres I >> II, ↓ sarcomères en série, TC plus rigide.",
+        "Électrostimulation musculaire directe indiquée si nerf non stimulable (lésion SNP, repousse 1 mm/j).",
+        "Muscle lisse : calmoduline, myofilaments périphériques, syncytium + pacemaker (unitaire). Muscle cardiaque : mononucléé, pas de tétanos, nœud sinusal ≈ 100/min."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uecp10-q01",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos des fibres musculaires squelettiques, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Ce sont des cellules musculaires squelettiques",
+        "Chaque fibre musculaire comporte plusieurs myofibrilles",
+        "Le périmysium est la membrane de tissu conjonctif qui entoure chaque fibre musculaire",
+        "Une fibre musculaire comporte un seul sarcomère",
+        "Ce sont des cellules multinucléées"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "Les fibres musculaires sont des cellules géantes multinucléées contenant de nombreuses myofibrilles (A, B, E vrais). C'est l'ENDOMYSIUM qui entoure chaque fibre (le périmysium entoure le faisceau -> C faux), et une fibre comporte de très nombreux sarcomères en série au sein de ses myofibrilles (D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q02",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant le sarcomère, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La troponine et la tropomyosine sont liées à la myosine",
+        "La myosine possède une capacité ATPase",
+        "Les filaments fins sont constitués par la myosine",
+        "La bande claire correspond aux filaments de myosine",
+        "Le taux de calcium influence la position du complexe troponine-tropomyosine"
+      ],
+      "correctIndices": [1, 4],
+      "explanation": "La tête de myosine possède une activité ATPase (B vrai) et le Ca²⁺ en se fixant sur la troponine C déplace le complexe troponine-tropomyosine pour démasquer les sites de liaison sur l'actine (E vrai). Troponine et tropomyosine appartiennent aux filaments fins (actine), et la myosine forme les filaments épais dans les bandes sombres (A, C, D faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q03",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos du rôle du Ca²⁺ dans le processus de couplage excitation-contraction, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "C'est la propagation du potentiel d'action le long des tubules T qui provoque la libération de Ca²⁺",
+        "Le Ca²⁺ se lie à l'actine pour activer les sites de liaison à la myosine",
+        "Les tubules T sont les réservoirs intracellulaires de Ca²⁺",
+        "Le Ca²⁺ est stocké dans le Réticulum Sarcoplasmique",
+        "Le Ca²⁺ est fondamental tant pour la contraction que pour la relaxation musculaire"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "La propagation du PA dans les tubules T déclenche la libération du Ca²⁺ stocké dans le réticulum sarcoplasmique (A et D vrais, C faux). Le Ca²⁺ est essentiel pour la contraction (libération) et la relaxation (repompage actif -> E vrai). Il se lie à la troponine C et non directement à l'actine (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q04",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant les déterminants de la force musculaire produite par le muscle squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La sommation spatiale fait référence au recrutement d'un nombre plus important d'unités motrices pour augmenter la force totale",
+        "À mesure que la longueur du sarcomère augmente, la force générée augmente",
+        "Le niveau de calcium plasmatique influence la force de contraction musculaire",
+        "L'angle de pennation idéal se situe autour de 60°",
+        "La sommation temporelle se produit lorsque les potentiels d'action se succèdent si rapidement que leur intensité se cumule"
+      ],
+      "correctIndices": [0, 4],
+      "explanation": "A et E définissent correctement les sommations spatiale et temporelle. B est faux (la relation force-longueur est en cloche avec une longueur optimale ; au-delà, la force active diminue). C est faux (la calcémie plasmatique n'influence pas la force). D est faux (angle de pennation physiologique entre 0° et 30°, < 45°).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q05",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "Concernant les modalités de contraction musculaire isométrique, excentrique et concentrique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Lors d'une contraction isométrique, la longueur du muscle change mais la tension reste constante",
+        "Lors d'une contraction isométrique, le sarcomère ne génère aucune force",
+        "Lors d'une contraction excentrique, le muscle s'allonge tout en produisant de la force",
+        "Lors d'une contraction concentrique, le muscle se raccourcit tout en produisant de la force",
+        "Pendant la contraction excentrique, les sarcomères sont inactifs et la force est produite par la composante passive"
+      ],
+      "correctIndices": [2, 3],
+      "explanation": "En concentrique le muscle se raccourcit en produisant de la force (D vrai) ; en excentrique il s'allonge tout en développant une tension active des sarcomères (C vrai, E faux). En isométrique, la longueur reste constante et le muscle génère une force égale à la charge (A et B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q06",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos des sources d'énergie utilisées pour la contraction musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Le stock musculaire d'ATP permet 10 secondes d'effort maximal",
+        "Les 2 principaux substrats de la voie aérobie sont le glycogène et les acides gras",
+        "La voie principale de resynthèse d'ATP des fibres de type I est la voie aérobie donc elles sont plus riches en mitochondries",
+        "La voie aérobie est la plus rapide à mettre en œuvre",
+        "La glycolyse aérobie produit de l'acide lactique"
+      ],
+      "correctIndices": [1, 2],
+      "explanation": "B et C sont exactes. Le stock d'ATP ne permet que 1 à 2 s d'effort (5 à 10 s pour la créatine phosphate -> A faux). La voie la plus rapide est la voie anaérobie alactique/PCr, la voie aérobie étant la plus lente à mettre en œuvre (D faux). C'est la glycolyse ANAÉROBIE qui produit l'acide lactique (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q07",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la fatigue musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "L'intégration centrale des signaux de fatigue entraîne une diminution de l'excitabilité du cortex moteur",
+        "La fatigue musculaire centrale est liée à un renforcement des inhibitions réflexes",
+        "La fatigue musculaire centrale traduit les phénomènes qui ont lieu en amont de la jonction neuro-musculaire",
+        "Après un exercice maximal, le débit d'oxygène consommé est supérieur à la situation basale pendant plusieurs dizaines de minutes, notamment pour éliminer l'acide lactique",
+        "Les mécanismes de fatigue centrale et de fatigue périphérique sont impliqués dans le surentraînement"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "Toutes les propositions (A, B, C, D, E) sont exactes et directement issues du cours du Dr Cormier sur la fatigue centrale (en amont de la JNM, ↓ excitabilité cortex moteur, ↑ inhibitions réflexes), la dette en O₂ post-effort et le surentraînement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q08",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la plasticité musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "L'immobilisation entraîne un épaississement et une rigidification de la fibre musculaire",
+        "L'immobilisation entraîne une diminution du nombre de sarcomères en série, et donc un raccourcissement de la fibre musculaire",
+        "Après une lésion musculaire, la réparation est principalement assurée par une régénération des fibres musculaires",
+        "Le niveau d'atteinte du tissu conjonctif est un facteur pronostique de récupération après une lésion musculaire",
+        "Le renforcement musculaire provoque des microlésions des fibres musculaires qui sont à l'origine de l'hypertrophie musculaire après cicatrisation"
+      ],
+      "correctIndices": [1, 3],
+      "explanation": "B et D sont exactes. A est un piège : c'est le TISSU CONJONCTIF (tendons/aponévroses) qui s'épaissit et se rigidifie, tandis que la fibre musculaire s'atrophie. Après lésion, la cicatrisation (fibrose) prédomine sur la régénération (C faux). L'hypertrophie est due à l'↑ de la synthèse protéique stimulée par la charge mécanique et non aux microlésions/DOMS (E faux).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uecp10-q09",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos de la fibre musculaire lisse, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il s'agit d'une cellule géante multinucléée",
+        "Le sarcoplasme est pauvre en mitochondries",
+        "Les myofilaments sont situés en périphérie de la cellule",
+        "Le myoplasme correspond à la partie contractile de la cellule",
+        "Elle est riche en tubules T"
+      ],
+      "correctIndices": [2, 3],
+      "explanation": "Question également présente dans le QCM corrigé V2 (Q30) : réponses officielles C et D. La fibre musculaire lisse est mononucléée (A faux) et dépourvue/pauvre en tubules T (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q10",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "Annale 2025-2026",
+      "isAnnale": true,
+      "question": "À propos des cellules nodales et cardionectrices du muscle cardiaque, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La fréquence de dépolarisation intrinsèque du nœud sinusal est d'environ 100/minute",
+        "Le nœud sinusal est composé de cellules pacemaker",
+        "On retrouve des cellules pacemaker uniquement au niveau du nœud sinusal",
+        "Le faisceau de His est situé en aval du nœud sinusal",
+        "Le nœud sinusal est situé dans la paroi auriculaire"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "A, B, D et E sont exactes. C est faux : on retrouve également des cellules pacemaker au niveau du nœud atrio-ventriculaire et du faisceau de His (confirmé par QCM V2 Q35).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q11",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Concernant la jonction neuromusculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Elle correspond à l'ensemble de l'axone du motoneurone et la fibre musculaire",
+        "L'acétylcholine est libérée dans la fente synaptique",
+        "Les récepteurs d'acétylcholine sont associés à des canaux potassium (K⁺)",
+        "L'acétylcholine est le neurotransmetteur chimique de la jonction neuromusculaire",
+        "La jonction neuromusculaire peut dysfonctionner dans certaines pathologies neurologiques"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "A, B, D et E (ex : myasthénie) sont exactes. Les récepteurs nicotiniques de l'ACh (nAChR) sont des canaux cationiques permettant principalement l'entrée de Na⁺ pour dépolariser la plaque motrice (C faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q12",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos de la séquence chronologique des événements impliqués dans la contraction du muscle squelettique, quelle(s) proposition(s) est (sont) exacte(s) ?",
+      "options": [
+        "Le potentiel de plaque motrice précède le potentiel d'action musculaire qui précède la contraction musculaire",
+        "Le potentiel d'action musculaire précède la contraction musculaire qui précède la libération de calcium du réticulum sarcoplasmique",
+        "La contraction musculaire précède la libération de calcium du réticulum sarcoplasmique qui précède l'hydrolyse de l'ATP",
+        "La liaison du calcium au complexe troponine-tropomyosine précède la liaison actine-myosine qui précède le coup de rame (mouvement de l'actine vers le centre du sarcomère)",
+        "La liaison actine-myosine précède l'hydrolyse de l'ATP (stockage d'énergie) qui précède la captation du calcium par le réticulum sarcoplasmique"
+      ],
+      "correctIndices": [0, 3],
+      "explanation": "A et D respectent la chronologie exacte : PPM -> PA musculaire -> libération Ca²⁺ -> liaison Ca²⁺-troponine -> liaison actine-myosine -> coup de rame -> contraction. La libération de Ca²⁺ et l'hydrolyse d'ATP précèdent la contraction (B, C, E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q13",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "En ce qui concerne les sources d'énergie pour la contraction musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La voie de la créatine phosphate est dépendante de l'oxygène",
+        "La voie de la créatine phosphate permet la production très rapide d'énergie",
+        "La phosphorylation oxydative a lieu dans la mitochondrie en présence d'oxygène",
+        "Pour des exercices prolongés et peu intenses (par exemple du jogging), la voie énergétique privilégiée est celle de la phosphorylation oxydative",
+        "La glycolyse anaérobie utilise les réserves lipidiques de la cellule comme source d'énergie"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "B, C et D sont exactes. La voie de la créatine phosphate est ANAÉROBIE (alactique, sans O₂ -> A faux). La glycolyse anaérobie utilise le glycogène/glucose et non les lipides (E faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q14",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "Concernant la relation force/longueur dans le muscle strié squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La diminution de la force active à des longueurs supérieures à la longueur optimale du sarcomère est causée par un chevauchement des filaments d'actine les uns avec les autres",
+        "La diminution de la force active à des longueurs supérieures à la longueur optimale est causée par l'inhibition neurale",
+        "La longueur optimale du sarcomère correspond à la longueur à laquelle le nombre de liaisons entre l'actine et la myosine est maximal",
+        "La force active augmente exponentiellement avec la longueur du muscle",
+        "La force active et la longueur du muscle sont liées par une relation linéaire"
+      ],
+      "correctIndices": [2],
+      "explanation": "Seule C est exacte : à la longueur optimale du sarcomère, le recouvrement permet un nombre maximal de ponts actine-myosine. Au-delà de la longueur optimale, la baisse de force active est due à l'écartement (désengagement) des filaments (A et B faux), et la courbe est en cloche, non linéaire ni exponentielle (D et E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q15",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos de la plasticité musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "L'immobilisation affecte préférentiellement les fibres de type II",
+        "La réparation du tissu musculaire squelettique après une lésion est principalement réalisée par régénération cellulaire",
+        "L'augmentation de la masse musculaire après entraînement est principalement liée à des phénomènes d'hypertrophie de la fibre",
+        "L'augmentation de la masse musculaire après entraînement est principalement liée à des phénomènes d'hyperplasie",
+        "Après une semaine d'immobilisation, la diminution de la force musculaire est de 40%"
+      ],
+      "correctIndices": [2, 4],
+      "explanation": "C et E sont exactes (cours du Dr Cormier). L'immobilisation affecte préférentiellement les fibres de type I >> type II (A faux), la réparation est dominée par la cicatrisation/fibrose (B faux), et l'hyperplasie est débattue chez l'homme (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q16",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos du muscle lisse unitaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "On retrouve des muscles lisses unitaires dans la paroi des viscères creux comme l'intestin",
+        "Il est composé de cellules musculaires lisses indépendantes électriquement",
+        "Il comporte des cellules pacemaker",
+        "Le tonus myogène est quasiment inexistant contrairement au muscle lisse multi-unitaire",
+        "Les cellules musculaires lisses qui le composent sont riches en jonctions communicantes"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "A, C et E sont exactes (confirmé par QCM V2 Q29). Les cellules du muscle lisse unitaire forment un syncytium couplé électriquement par des jonctions communicantes (B faux) et présentent un tonus myogène marqué (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q17",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos de la structure du sarcomère, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il est constitué seulement de filaments épais",
+        "Il y a une alternance de bandes claires et de bandes sombres",
+        "Les bandes claires sont notamment constituées de myosine",
+        "Les bandes sont notamment constituées de troponine",
+        "Les bandes sont notamment constituées de tropomyosine"
+      ],
+      "correctIndices": [1, 3, 4],
+      "explanation": "Réponses officielles B, D, E (QCM V2 Q2). Le sarcomère est constitué de filaments fins ET épais (A faux), et la myosine constitue les bandes sombres, pas les bandes claires (C faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q18",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Lequel des éléments suivants diminue de longueur au cours de la contraction d'une fibre musculaire squelettique ?",
+      "options": [
+        "Actine",
+        "Myosine",
+        "Filaments épais",
+        "Filaments fins",
+        "Sarcomère"
+      ],
+      "correctIndices": [4],
+      "explanation": "Réponse officielle E uniquement (QCM V2 Q4). Les filaments fins (actine) et épais (myosine) coulissent l'un sur l'autre sans jamais changer de longueur ; seul le sarcomère se raccourcit.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q19",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "En ce qui concerne le modèle de la tête pivotante, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Dans les contractions concentriques, la tête de la myosine tire le filament d'actine vers le centre du sarcomère, provoquant un raccourcissement de l'actine",
+        "Une molécule d'ATP doit être attachée à l'actine pour le début du processus contractile",
+        "Le complexe troponine-tropomyosine doit être déplacé pour permettre la formation de ponts d'union actine-myosine",
+        "La présence de Ca²⁺ dans le sarcoplasme est nécessaire afin que le cycle du pont de liaison puisse avoir lieu",
+        "Le détachement de la connexion actine-myosine est dépendant de l'ADP"
+      ],
+      "correctIndices": [2, 3],
+      "explanation": "Réponses officielles C et D (QCM V2 Q6). A faux (raccourcissement du sarcomère, pas de l'actine) ; B faux (l'ATP se fixe sur la MYOSINE) ; E faux (le détachement dépend de la fixation d'une nouvelle molécule d'ATP, pas de l'ADP).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q20",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À mesure que la vitesse de raccourcissement augmente, la force diminue car :",
+      "options": [
+        "Il y a une diminution progressive du nombre de ponts transversaux attachés",
+        "Les cycles de ponts d'union deviennent plus lents",
+        "Les potentiels d'action musculaires se propagent plus lentement",
+        "Il n'y a pas assez de Ca²⁺ pour maintenir l'augmentation de la vélocité",
+        "Toutes les propositions ci-dessus sont exactes"
+      ],
+      "correctIndices": [0],
+      "explanation": "Réponse officielle A uniquement (QCM V2 Q8). Plus la vitesse de raccourcissement est élevée, moins les têtes de myosine ont le temps de s'attacher à l'actine, ce qui réduit le nombre de ponts transversaux attachés simultanément.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q21",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Concernant la contraction musculaire isotonique et isométrique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il y a un changement de longueur musculaire dans la contraction musculaire concentrique et excentrique",
+        "Dans la contraction isométrique maximale, il est possible d'atteindre la vitesse maximale",
+        "Dans la contraction concentrique il y a un raccourcissement musculaire",
+        "La contraction excentrique est un type de contraction isotonique où le muscle s'allonge",
+        "Lors de la contraction isométrique il n'y a pas de modification de la longueur musculaire"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles A, C, D, E (QCM V2 Q9). En contraction isométrique, la vitesse de raccourcissement est NULLE (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q22",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos des différents types de fibres musculaires, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Plus l'activité myosine ATPase est élevée, plus la vitesse de contraction est rapide",
+        "Les muscles qui ont une capacité glycolytique élevée et de grandes réserves de glycogène sont plus résistants à la fatigue",
+        "Les fibres musculaires oxydatives ont une teneur élevée en myoglobine",
+        "Les fibres oxydatives ont un apport sanguin plus riche que les fibres glycolytiques",
+        "Des fibres de plus grand diamètre peuvent produire une plus grande tension"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles A, C, D, E (QCM V2 Q10). Les fibres glycolytiques rapides (IIb) sont au contraire MOINS résistantes à la fatigue (très fatigables -> B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q23",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos des fibres glycolytiques rapides (type IIb), quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Elles contiennent beaucoup de capillaires sanguins",
+        "Elles sont très fatigables",
+        "Elles contiennent une faible concentration de myoglobine",
+        "Elles sont caractérisées par une densité mitochondriale élevée",
+        "Elles sont associées à une contraction lente et faible"
+      ],
+      "correctIndices": [1, 2],
+      "explanation": "Réponses officielles B et C (QCM V2 Q13). Les fibres IIb sont pauvres en capillaires, en myoglobine et en mitochondries, très fatigables, et assurent des contractions rapides et intenses.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q24",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Lesquels des facteurs suivants influencent la vitesse de contraction du muscle squelettique ?",
+      "options": [
+        "La fréquence de contraction musculaire",
+        "L'hypertrophie",
+        "La charge",
+        "L'activité myosine ATPase",
+        "Le recrutement des unités motrices"
+      ],
+      "correctIndices": [2, 3],
+      "explanation": "Réponses officielles C et D uniquement (QCM V2 Q15). La vitesse de contraction dépend de la charge imposée (relation force-vitesse) et de la vitesse d'hydrolyse de l'ATP par la myosine ATPase (type de fibre).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uecp10-q25",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos de l'élasticité musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "C'est une propriété des structures tendineuses",
+        "L'amplitude de l'étirement détermine la force passive",
+        "L'élasticité désigne la capacité du muscle à se déformer sous l'effet d'une force puis à reprendre sa longueur initiale une fois la contrainte relâchée, permettant de stocker et restituer de l'énergie mécanique",
+        "L'étirement des structures tendineuses provoque une diminution de la force passive",
+        "La tension passive est maximale à la longueur physiologique du muscle"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "Réponses officielles A, B, C (QCM V2 Q18). L'étirement augmente la force passive (D faux), et la tension passive continue d'augmenter avec la longueur jusqu'au point de rupture (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q26",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Concernant la forme d'insertion (angle de pennation) d'un muscle squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "À volume équivalent, si l'angle de pennation est plus élevé, la surface de section transversale physiologique est plus élevée",
+        "Des angles de pennation plus élevés sont associés à des fibres musculaires plus longues",
+        "L'angle de pennation optimal pour générer une force dans le tendon est de plus de 50°",
+        "Les muscles avec architectures pennées peuvent générer des forces plus élevées",
+        "Le muscle biceps a une architecture longitudinale"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Réponses officielles A, D, E (QCM V2 Q20). Les angles de pennation élevés sont associés à des fibres plus COURTES (B faux), et l'angle optimal pour transmettre la force au tendon est inférieur à 45° / entre 0° et 30° (C faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q27",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Concernant le potentiel d'action dans une cellule musculaire striée squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Le potentiel de plaque motrice apparaît après le potentiel d'action musculaire",
+        "Le potentiel de plaque motrice dépend des canaux Na⁺ et K⁺ voltage-dépendants",
+        "Le potentiel de plaque motrice est dû à l'activation des récepteurs nAChR qui permettent l'entrée de K⁺",
+        "L'augmentation intracellulaire de Na⁺ par des canaux activés par l'acétylcholine provoque une augmentation du potentiel électrique à l'intérieur de la fibre générant le potentiel de plaque motrice",
+        "La dépolarisation des fibres musculaires dépend de l'augmentation intracellulaire de K⁺"
+      ],
+      "correctIndices": [3],
+      "explanation": "Réponse officielle D uniquement (QCM V2 Q21). Le PPM précède le PA (A faux), dépend de canaux ligand-dépendants activés par l'ACh (B faux), et repose sur l'entrée intracellulaire de Na⁺ (C et E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q28",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Quels muscles possèdent de grandes unités motrices ?",
+      "options": [
+        "Muscles des doigts",
+        "Muscle biceps brachial",
+        "Muscle quadriceps",
+        "Muscles extraoculaires pour les mouvements oculaires",
+        "Jumeaux de la jambe (gastrocnémiens)"
+      ],
+      "correctIndices": [1, 2, 4],
+      "explanation": "Réponses officielles B, C, E (QCM V2 Q22). Les muscles des doigts et les muscles extraoculaires possèdent au contraire de PETITES unités motrices permettant une très grande précision.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q29",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Quel est le mécanisme principalement déterminant dans l'interruption d'une contraction musculaire (muscle squelettique) ?",
+      "options": [
+        "Fermeture du récepteur de l'acétylcholine postsynaptique",
+        "Élimination de l'acétylcholine de la jonction neuromusculaire",
+        "Augmentation de Ca²⁺ dans le motoneurone présynaptique",
+        "Élimination du Ca²⁺ sarcoplasmique",
+        "Liaison d'une nouvelle molécule d'ADP à la myosine"
+      ],
+      "correctIndices": [3],
+      "explanation": "Réponse officielle D uniquement (QCM V2 Q23). Le repompage actif (élimination) du Ca²⁺ sarcoplasmique dans le réticulum sarcoplasmique permet au complexe troponine-tropomyosine de masquer à nouveau les sites de l'actine et provoque la relaxation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q30",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "Concernant les événements se produisant lors de la transmission neuromusculaire, choisissez ceux qui sont dans le bon ordre :",
+      "options": [
+        "Les vésicules synaptiques fusionnent avec la membrane de l'axone terminal -> L'acétylcholine est libérée dans la fente synaptique",
+        "Le potentiel d'action se propage le long du sarcolemme et dans les tubules T -> Dépolarisation de la plaque motrice",
+        "L'acétylcholine se lie aux sites récepteurs sur la fibre musculaire -> Entrée de Na⁺ dans la cellule musculaire",
+        "Les ions calcium sont libérés des citernes terminales -> Un potentiel d'action est initié sur le sarcolemme",
+        "L'acétylcholine est libérée dans la fente synaptique -> L'acétylcholine se lie aux sites récepteurs sur la fibre musculaire"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Réponses officielles A, C, E (QCM V2 Q25). La dépolarisation de la plaque motrice (PPM) précède la propagation du PA (B inversé), et le PA sur le sarcolemme précède la libération de Ca²⁺ des citernes terminales (D inversé).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp10-q31",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos de la contraction du muscle cardiaque, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "La dépolarisation est sous la dépendance de canaux sodiques rapides et de canaux calciques lents",
+        "Le tétanos musculaire peut provoquer un arrêt cardiaque",
+        "Le faisceau de His chemine à la jonction entre les atria et les ventricules",
+        "Le calcium libéré par le réticulum sarcoplasmique se fixe à une troponine spécifique du muscle cardiaque",
+        "La modification de la conformation de la troponine déplace la tropomyosine hors de sa position de blocage de l'actine"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses officielles A, C, D, E (QCM V2 Q33 corrigé). B est faux : il n'y a PAS de tétanos possible dans le muscle cardiaque (période réfractaire longue liée au plateau calcique).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-q32",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2",
+      "isAnnale": true,
+      "question": "À propos de la contraction musculaire lisse, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Il existe deux voies permettant l'augmentation de la concentration en calcium cytosolique",
+        "La tension musculaire développée est proportionnelle à la concentration cytosolique en calcium",
+        "L'arrêt de la contraction dépend de la déphosphorylation de la myosine par une kinase",
+        "Elle est lente et soutenue",
+        "Elle peut être volontaire ou involontaire"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "Réponses officielles A, B, D (QCM V2 Q37). L'arrêt dépend de la déphosphorylation de la myosine par une PHOSPHATASE (et non une kinase -> C faux), et la contraction du muscle lisse est exclusivement involontaire / autonome (E faux).",
+      "difficulty": "medium"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uecp10-fc01",
+      "sheetId": "uecp10-structure-sarcomere",
+      "front": "Différence entre épimysium, périmysium, endomysium et sarcolemme",
+      "back": "Épimysium = TC autour du muscle entier (se prolonge en tendons). Périmysium = TC autour de chaque faisceau. Endomysium = TC autour de chaque fibre (vaisseaux/nerfs). Sarcolemme = membrane plasmique de la fibre musculaire.",
+      "tag": "Structure"
+    },
+    {
+      "id": "uecp10-fc02",
+      "sheetId": "uecp10-structure-sarcomere",
+      "front": "Quelles sont les 3 sous-unités de la troponine et leurs affinités ?",
+      "back": "Troponine I -> actine ; Troponine T -> tropomyosine ; Troponine C -> ions calcium (Ca²⁺).",
+      "tag": "Sarcomère"
+    },
+    {
+      "id": "uecp10-fc03",
+      "sheetId": "uecp10-structure-sarcomere",
+      "front": "Quelle protéine du sarcomère possède l'activité ATPase ? Quels éléments changent de longueur à la contraction ?",
+      "back": "La tête de MYOSINE possède l'activité ATPase (pas l'actine). Lors de la contraction, SEUL le sarcomère se raccourcit ; la longueur des filaments fins (actine) et épais (myosine) reste inchangée.",
+      "tag": "Piège"
+    },
+    {
+      "id": "uecp10-fc04",
+      "sheetId": "uecp10-structure-sarcomere",
+      "front": "Les 4 étapes du cycle de la tête pivotante (cross-bridge cycle)",
+      "back": "1) Hydrolyse de l'ATP -> changement de conformation de la myosine. 2) En présence de Ca²⁺, formation du pont actine-myosine. 3) Libération de Pi puis ADP -> basculement (coup de rame) et raccourcissement du sarcomère. 4) Fixation d'un nouvel ATP sur la myosine -> détachement de l'actine.",
+      "tag": "Mécanisme"
+    },
+    {
+      "id": "uecp10-fc05",
+      "sheetId": "uecp10-jnm-couplage",
+      "front": "Différence entre Potentiel de Plaque Motrice (PPM) et Potentiel d'Action (PA) musculaire",
+      "back": "PPM : local (ne se propage pas), à la plaque motrice, canaux Na⁺ ligand-dépendants (nAChR activés par ACh), apparaît AVANT le PA. PA musculaire : propagé le long du sarcolemme et des tubules T, canaux Na⁺/K⁺ voltage-dépendants, déclenche la contraction.",
+      "tag": "JNM"
+    },
+    {
+      "id": "uecp10-fc06",
+      "sheetId": "uecp10-jnm-couplage",
+      "front": "Qu'est-ce que la myasthénie ?",
+      "back": "Pathologie auto-immune caractérisée par des auto-anticorps dirigés contre les récepteurs postsynaptiques de l'acétylcholine (nAChR) au niveau de la jonction neuromusculaire.",
+      "tag": "Clinique"
+    },
+    {
+      "id": "uecp10-fc07",
+      "sheetId": "uecp10-jnm-couplage",
+      "front": "Définition d'une unité motrice et relation avec la force et la précision",
+      "back": "Un motoneurone + toutes les fibres musculaires qu'il innerve (1 fibre = 1 seul motoneurone). Force directement proportionnelle à la taille de l'UM (quadriceps, biceps, jumeaux) ; Précision inversement proportionnelle (doigts, muscles extraoculaires).",
+      "tag": "Unité motrice"
+    },
+    {
+      "id": "uecp10-fc08",
+      "sheetId": "uecp10-jnm-couplage",
+      "front": "Rôles respectifs des tubules T et du réticulum sarcoplasmique (RS)",
+      "back": "Tubules T = invaginations du sarcolemme qui propagent le PA en profondeur dans la fibre jusqu'au contact du RS. Réticulum sarcoplasmique = réservoir intracellulaire de Ca²⁺ (libération via récepteurs à la ryanodine, repompage actif pour la relaxation).",
+      "tag": "Couplage E-C"
+    },
+    {
+      "id": "uecp10-fc09",
+      "sheetId": "uecp10-jnm-couplage",
+      "front": "Quel est le mécanisme déterminant l'interruption (relaxation) d'une contraction musculaire ?",
+      "back": "L'élimination du Ca²⁺ sarcoplasmique par repompage actif (dépendant de l'ATP) dans le réticulum sarcoplasmique.",
+      "tag": "Couplage E-C"
+    },
+    {
+      "id": "uecp10-fc10",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Pourquoi la force active diminue-t-elle au-delà de la longueur optimale du sarcomère ?",
+      "back": "Par écartement / désengagement des filaments fins (actine) par rapport aux filaments épais (myosine), réduisant le nombre de sites de liaison accessibles.",
+      "tag": "Biomécanique"
+    },
+    {
+      "id": "uecp10-fc11",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Pourquoi la force diminue-t-elle lorsque la vitesse de raccourcissement augmente ?",
+      "back": "Par diminution progressive du nombre de ponts transversaux actine-myosine attachés simultanément (moins de temps disponible pour l'attachement).",
+      "tag": "Biomécanique"
+    },
+    {
+      "id": "uecp10-fc12",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Formule de la puissance musculaire et condition de puissance maximale",
+      "back": "Puissance (W) = Force × Vitesse. Elle est nulle à vitesse nulle (isométrique) et faible à vitesse maximale. La puissance maximale est atteinte à une VITESSE INTERMÉDIAIRE.",
+      "tag": "Formule"
+    },
+    {
+      "id": "uecp10-fc13",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Différence entre sommation spatiale et sommation temporelle",
+      "back": "Sommation spatiale = recrutement de davantage d'unités motrices pour augmenter la force totale. Sommation temporelle = augmentation de la fréquence des PA sur une même unité motrice (tétanos incomplet puis complet quand le Ca²⁺ reste élevé).",
+      "tag": "Neuronal"
+    },
+    {
+      "id": "uecp10-fc14",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Qu'est-ce que l'angle de pennation et son impact sur la force ?",
+      "back": "Angle entre la direction des fibres musculaires et l'axe du tendon (physiologique : 0° à 30°, < 45°). Une architecture pennée permet de loger plus de fibres (plus courtes) dans un volume donné -> surface de section physiologique (P-CSA) plus grande -> plus de force.",
+      "tag": "Biomécanique"
+    },
+    {
+      "id": "uecp10-fc15",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Les 3 composantes du modèle de Hill (1938)",
+      "back": "CC = Composante Contractile (sarcomères). CES = Composante Élastique Série (tendons, matrice -> stockage/libération d'énergie élastique). CEP = Composante Élastique Parallèle (endomysium, périmysium, épimysium -> résistance passive à l'étirement).",
+      "tag": "Biomécanique"
+    },
+    {
+      "id": "uecp10-fc16",
+      "sheetId": "uecp10-biomecanique-force",
+      "front": "Différence entre contraction isométrique, concentrique et excentrique",
+      "back": "Isométrique : Force = Charge, longueur constante (vitesse nulle). Concentrique : Force > Charge, le muscle se raccourcit. Excentrique : Charge > Force, le muscle s'allonge tout en développant une tension active.",
+      "tag": "Biomécanique"
+    },
+    {
+      "id": "uecp10-fc17",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Durée des stocks d'ATP et de phosphocréatine (PCr) lors d'un effort maximal",
+      "back": "Stock d'ATP musculaire = 1 à 2 secondes seulement. Stock de phosphocréatine (voie anaérobie alactique : ADP + PCr -> ATP + Cr) = 5 à 10 secondes d'effort maximal.",
+      "tag": "Énergétique"
+    },
+    {
+      "id": "uecp10-fc18",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Les 3 étapes et les 2 principaux substrats de la voie aérobie",
+      "back": "Substrats principaux : glycogène/glucose et acides gras (+ acides aminés en ultra-endurance). 3 étapes : 1) Formation d'acétyl-CoA (glycolyse aérobie / β-oxydation), 2) Cycle de Krebs, 3) Phosphorylation oxydative dans la mitochondrie en présence d'O₂.",
+      "tag": "Énergétique"
+    },
+    {
+      "id": "uecp10-fc19",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Comparer les fibres de type I et de type IIb",
+      "back": "Fibres I (oxydatives lentes) : ATPase lente, aérobie, riches en mitochondries/myoglobine/capillaires, peu fatigables (endurance). Fibres IIb (glycolytiques rapides) : ATPase rapide, anaérobie, riches en glycogène, pauvres en mitochondries/myoglobine/capillaires, très fatigables (force explosive).",
+      "tag": "Fibres"
+    },
+    {
+      "id": "uecp10-fc20",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Différence entre fatigue musculaire périphérique et centrale",
+      "back": "Périphérique (dans la fibre) : accumulation de métabolites (H⁺, Pi, ADP -> acidification, altération couplage E-C et ponts) + déplétion glycogénique. Centrale (en amont de la JNM) : ↓ excitabilité du cortex moteur, ↓ transmission corticospinale, ↑ inhibitions réflexes.",
+      "tag": "Fatigue"
+    },
+    {
+      "id": "uecp10-fc21",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Qu'est-ce que les DOMS (courbatures) ? Quelle est leur vraie cause ?",
+      "back": "Delayed Onset Muscle Soreness : douleurs apparaissant 12-24 h après un effort surtout EXCENTRIQUE (pic 24-72 h). Elles NE SONT PAS dues à l'acide lactique, mais à des microlésions sarcomériques/cytosquelettiques et une inflammation locale.",
+      "tag": "Piège"
+    },
+    {
+      "id": "uecp10-fc22",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Définition et signes d'alarme de la rhabdomyolyse",
+      "back": "Urgence médicale : destruction aiguë des fibres musculaires libérant CPK/CK, myoglobine et potassium dans le sang. Signes : faiblesse, myalgies, urines brun-rougeâtre (myoglobinurie), CPK élevées.",
+      "tag": "Clinique"
+    },
+    {
+      "id": "uecp10-fc23",
+      "sheetId": "uecp10-energetique-fatigue",
+      "front": "Double mécanisme des crampes et conduite à tenir",
+      "back": "1) Composante neuromusculaire (surcharge -> excitation fuseau / baisse inhibition Ib Golgi -> hyperactivité motoneurone α) -> étirements. 2) Composante métabolique (déshydratation/perte électrolytes -> hyperexcitabilité JNM) -> apports hydro-électrolytiques.",
+      "tag": "Clinique"
+    },
+    {
+      "id": "uecp10-fc24",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "front": "Après une lésion musculaire, qu'est-ce qui prédomine et quel est le facteur pronostique ?",
+      "back": "La CICATRISATION (avec fibrose) prédomine sur la régénération (cellules satellites). Le facteur pronostique principal est le niveau d'atteinte du TISSU CONJONCTIF.",
+      "tag": "Plasticité"
+    },
+    {
+      "id": "uecp10-fc25",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "front": "Conséquences de l'immobilisation sur le muscle",
+      "back": "Perte de 40% de force dès 1 semaine ; atrophie des fibres touchant préférentiellement le type I >> type II ; tissu conjonctif plus épais et rigide ; en position raccourcie, diminution du nombre de sarcomères en série (rétractions).",
+      "tag": "Plasticité"
+    },
+    {
+      "id": "uecp10-fc26",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "front": "Quand utilise-t-on l'électrostimulation musculaire directe (vs neuromusculaire) ?",
+      "back": "En cas de lésion du système nerveux périphérique (nerf non stimulable, ex : plexus brachial) pour entretenir la trophicité musculaire en attendant la repousse nerveuse (≈ 1 mm/jour).",
+      "tag": "Rééducation"
+    },
+    {
+      "id": "uecp10-fc27",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "front": "Protéine liant le Ca²⁺ dans le muscle lisse et mécanisme d'arrêt de la contraction",
+      "back": "Le Ca²⁺ se fixe sur la CALMODULINE (pas la troponine), ce qui active une protéine kinase phosphorylant la myosine. L'arrêt dépend de la déphosphorylation de la myosine par une PHOSPHATASE.",
+      "tag": "Muscle lisse"
+    },
+    {
+      "id": "uecp10-fc28",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "front": "Spécificités du muscle cardiaque : tétanos, nœud sinusal et cellules pacemaker",
+      "back": "PAS de tétanos possible dans le muscle cardiaque. Le nœud sinusal (dans la paroi auriculaire) se dépolarise spontanément à ≈ 100/min. Des cellules pacemaker existent aussi dans le nœud atrio-ventriculaire et le faisceau de His.",
+      "tag": "Muscle cardiaque"
+    }
+  ]
+}

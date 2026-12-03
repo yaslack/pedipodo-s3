@@ -1,0 +1,962 @@
+{
+  "id": "uec-24",
+  "code": "UEC 24",
+  "title": "Santé mentale et addictologie",
+  "shortTitle": "Santé mentale",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "termine",
+  "color": "violet",
+  "coverageNote": "Cours terminés. L'annale 2025-2026 est un quiz Moodle interactif en ligne ; l'annale 2024-2025 et les QCM d'entraînement sont intégrés ici.",
+  "sheets": [
+    {
+      "id": "uec24-s1",
+      "title": "Dispositifs et organisation de la psychiatrie de l'enfant et de l'adolescent (PEA)",
+      "teacher": "Pr Alexis Revet (2026)",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Spécificités et démographie de la pédopsychiatrie, sectorisation infanto-juvénile, offre graduée de soins (CMP, CATTP, HDJ, HTC, liaison), dispositifs partenaires (MDA, PCO, Mon soutien psy, médico-social, école, protection de l'enfance), équipe pluridisciplinaire et travail en réseau.",
+      "sections": [
+        {
+          "heading": "La pédopsychiatrie et le secteur infanto-juvénile",
+          "bullets": [
+            "Définition : spécialité médicale prenant en charge tous les troubles mentaux de la conception à 18 ans, quelle que soit leur origine (multifactorielle : génétique, périnatale, environnementale, traumatique, relationnelle, développementale). « Un bébé seul, ça n'existe pas » (Winnicott).",
+            "Discipline sous tension (Cour des comptes, mars 2023) : −34 % de pédopsychiatres entre 2010 et 2022 (de 3 113 à 2 039) ; ≈ 1,6 million d'enfants/ados souffriraient d'un trouble psychique pour ~800 000 suivis/an.",
+            "Repères historiques du secteur : 1960 (secteur psychiatrie adulte) → 1972 (circulaire du 16 mars : création des intersecteurs de psychiatrie infanto-juvénile) → 1985 (sectorisation dans la loi) → 2016 (PTSM).",
+            "Un secteur de PEA couvre ~200 000 habitants (40 000 à 50 000 enfants de 0 à 16/18 ans, soit ≈ 3 secteurs adultes). En Haute-Garonne : 3 secteurs (CHU Toulouse 31i01, CH Gérard Marchant 31i02, ARSEAA 31i03).",
+            "3 missions du secteur : Prévention (lien parent-enfant, psychoéducation), Diagnostic (bilans pluridisciplinaires, ADI/ADOS), Traitement (psychothérapies, groupes, rééducations, guidance parentale, médicaments). Gratuit (sans avance de frais), de proximité, pluridisciplinaire."
+          ]
+        },
+        {
+          "heading": "L'offre graduée de soins du secteur et les dispositifs partenaires",
+          "bullets": [
+            "Principe fondamental : l'AMBULATOIRE est toujours privilégié ; l'hospitalisation à temps plein n'est réservée qu'aux situations de crise/gravité.",
+            "CMP (Centre Médico-Psychologique) : porte d'entrée et pivot du secteur ; consultations, bilans pluridisciplinaires, soins ambulatoires, visites à domicile, lien école ; sans avance de frais.",
+            "CATTP / ATTP (Accueil Thérapeutique à Temps Partiel) : « petit hôpital de jour » (~3 h, 1 à 2 fois/semaine en petits groupes, l'enfant reste scolarisé).",
+            "HDJ (Hôpital de Jour) : soins intensifs plusieurs demi-journées jusqu'à 5 j/7 (retour en famille le soir/week-end), SANS notification MDPH, durée moyenne 2-4 ans (psychoses précoces, TND complexes, TCA).",
+            "Hospitalisation à temps plein (HTC) : indications = risque suicidaire ou hétéro-agressif, dangerosité de l'environnement, souffrance intense, épuisement familial, urgence. À Toulouse : crise ambulatoire (Consultado 12-18 ans, CeRCA 14-18 ans) ; lits d'hospitalisation (UHBA CHU 14-18 ans ≤ 5 j, UCHA Marchant 13-18 ans 2-3 sem., Clinique Marigny).",
+            "Pédopsychiatrie de liaison (en pédiatrie et en maternité, ex. unité parents-bébés Care en Mater) et centres de recours/référence (CRPOc psychotrauma, CRA autisme, consultation genre).",
+            "Maison des Adolescents (MDA) : 11-21 ans (parfois 25 ans), gratuit, sans rendez-vous, non stigmatisant, santé physique et psychique (prévention + accès aux soins).",
+            "Libéral & rééducations : « Mon soutien psy » (dès 3 ans, 12 séances/an à 50 €, remboursées 60 %) ; Orthophonie remboursée 60 % sur prescription médicale ; Psychomotricité NON remboursée en libéral ; PCO (Plateforme de Coordination et d'Orientation) pour suspicion de TND de 0 à 12 ans (forfait d'intervention précoce 1 an : psychologue, ergothérapeute, psychomotricien)."
+          ],
+          "table": {
+            "headers": ["Structure", "Champ", "Public / Notification MDPH ?"],
+            "rows": [
+              ["CMP / CATTP / HDJ / HTC", "Sanitaire (secteur public)", "Enfants/ados du secteur — PAS de notification MDPH, sans avance de frais"],
+              ["CAMSP", "Médico-social", "0–6 ans, dépistage et soins précoces — PAS de notification MDPH"],
+              ["CMPP", "Médico-social", "Consultations et rééducations — PAS de notification MDPH, sans avance de frais"],
+              ["IME / ITEP / SESSAD", "Médico-social (handicap)", "IME (déficience cognitive QI ≤ 70), ITEP (troubles du comportement sans DI) — Notification MDPH OBLIGATOIRE"]
+            ]
+          }
+        },
+        {
+          "heading": "École, protection de l'enfance, équipe et réseau",
+          "bullets": [
+            "Dispositifs scolaires : PAI (pathologie chronique), PAP (troubles des apprentissages), PPS (via la MDPH : AESH, ULIS). Loi du 11 février 2005 : droit à la scolarisation dans l'école du quartier.",
+            "Social & Justice : PMI, Maisons des Solidarités, ASE (MECS, familles d'accueil), CRIP (Informations Préoccupantes), Procureur (signalement si danger grave), Juge des enfants (AEMO, placement), PJJ.",
+            "Équipe pluridisciplinaire : pédopsychiatre (seul à prescrire, diagnostic, responsabilité médicale), psychologue (bilans, psychothérapies, NE prescrit PAS), infirmier/IPA, orthophoniste, psychomotricien, ergothérapeute, éducateurs spécialisés/EJE, assistant social, enseignant spécialisé, cadre de santé, secrétaire (souvent le 1er contact des familles), ASH.",
+            "Travail en réseau : réunion de synthèse (élaboration commune, un référent), connaître les partenaires « à froid », bien adresser (courrier précisant motif, histoire, urgence, accord famille ; téléphoner en cas d'urgence), repérer les dysfonctionnements du partenariat (clivage, rivalité, Michel Soulé)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Secteur PEA : créé en 1972, ~200 000 hab., gratuit, pluridisciplinaire ; dispositifs = CMP, CATTP/ATTP, HDJ, HTC, liaison.",
+        "Notification MDPH obligatoire pour IME/ITEP/SESSAD ; NON requise pour CMP, HDJ, CAMSP, CMPP.",
+        "PCO = 0-12 ans (suspicion TND, forfait 1 an psy/ergo/psychomot) ; MDA = gratuit, sans RDV, 11-21 ans.",
+        "Seul le médecin (pédopsychiatre) prescrit ; l'orthophonie est remboursée sur ordonnance, pas la psychomotricité en libéral."
+      ]
+    },
+    {
+      "id": "uec24-s2",
+      "title": "Modalités thérapeutiques en PEA : psychothérapies et psychotropes",
+      "teacher": "Pr Jean-Philippe Raynaud (2025)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Approche multidimensionnelle et intégrative des soins en PEA, les 4 grands courants psychothérapeutiques (soutien, psychanalytique, TCC, systémique), règles strictes de prescription des médicaments psychotropes chez l'enfant et l'adolescent.",
+      "sections": [
+        {
+          "heading": "Approche multidimensionnelle et les 4 courants psychothérapeutiques",
+          "bullets": [
+            "Le développement comporte 8 dimensions intriquées (croissance, maturation biologique, vie affective, communication, langage, cognitions, perceptions, motricité). Les soins reposent sur une approche intégrative/complémentariste (psychothérapies, rééducations, éducatif, social, pédagogie, médicaments) coordonnée par un « fil rouge ».",
+            "Les psychothérapies sont possibles À TOUT ÂGE (y compris avant 4 ou 6 ans, via des thérapies parents-enfant, le jeu ou le dessin) et sous diverses formes (individuelle, groupe, familiale, mère-enfant, médiatisée/art-thérapie, corporelle, institutionnelle, psychodrame, relaxation)."
+          ],
+          "table": {
+            "headers": ["Approche", "Principes et boîte à outils"],
+            "rows": [
+              ["Psychothérapie de soutien", "Reconnaître le jeune, estime de soi, prise en compte de la réalité extérieure, compromis, adhésion aux lois universelles (Hayez)"],
+              ["Inspiration psychanalytique (psychodynamique)", "Inconscient, libre association, rêves, JEU et DESSIN de l'enfant, interprétation, mécanismes de défense, cadre, neutralité bienveillante, transfert / contre-transfert"],
+              ["TCC (Thérapies Cognitives et Comportementales)", "« Ici et maintenant », comportement observable, exercices pratiques : exposition, désensibilisation, restructuration cognitive (pensées rationnelles/irrationnelles, tableau EPSC), économie de jetons (récompenses/renforcements), résolution de problèmes, Groupes d'Entraînement aux Habiletés Sociales (GHES)"],
+              ["Thérapies systémiques (familiales)", "L'enfant n'est pas seul pris en compte ; travail sur les systèmes (familial, social) et la communication entre TOUS les membres, décodage, métacommunication (communiquer sur sa façon de communiquer)"]
+            ]
+          },
+          "callout": {
+            "type": "trap",
+            "title": "Pièges classiques QCM (Annale)",
+            "text": "1) Les GHES (habiletés sociales) et la résolution de problèmes relèvent des TCC, PAS des thérapies systémiques ! 2) Les psychothérapies sont possibles avant 4-6 ans. 3) En thérapie familiale systémique, tous les membres du système s'expriment (pas seulement l'enfant)."
+          }
+        },
+        {
+          "heading": "Prescription des médicaments psychotropes chez l'enfant et l'adolescent",
+          "bullets": [
+            "Règles d'or : ÉVITER la prescription en 1re intention ; ne JAMAIS prescrire un médicament SEUL (toujours intégré à un projet global, utilisé comme « levier » thérapeutique).",
+            "Consentement : AUCUNE prescription médicale sans l'ACCORD DES RESPONSABLES LÉGAUX (les deux parents), en s'appuyant sur une double alliance thérapeutique (enfant + parents).",
+            "AMM et posologie : une AMM adulte n'est PAS automatiquement valable chez l'enfant ! « Start low, go slow » (débuter bas, augmenter lentement), tout en prescrivant à dose utile et efficace ; surveillance rapprochée de la tolérance et de l'efficacité ; possibilité de fenêtres thérapeutiques (« wash out »).",
+            "Variabilité individuelle : fortes variations de métabolisme et de sensibilité entre enfants, avec réactions parfois PARADOXALES.",
+            "Principales classes utilisées en PEA : Antidépresseurs (ISRS, tricycliques), Antipsychotiques (neuroleptiques), Anxiolytiques (benzodiazépines), Hypnotiques, Thymorégulateurs (lithium, antiépileptiques), Psychostimulants (MÉTHYLPHÉNIDATE dans le TDAH), Mélatonine (sommeil)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Psychothérapies possibles à tout âge ; dessin/jeu = psychanalytique ; économie de jetons, GHES, résolution de problèmes = TCC ; métacommunication familiale = systémique.",
+        "Psychotropes en PEA : éviter en 1re intention, jamais seuls, accord des deux parents obligatoire, AMM spécifiques, « start low, go slow », réactions individuelles variables.",
+        "Méthylphénidate = psychostimulant indiqué dans le TDAH chez l'enfant."
+      ]
+    },
+    {
+      "id": "uec24-s3",
+      "title": "Panorama de la psychiatrie adulte : histoire, législation, secteur et classifications",
+      "teacher": "Pr Christophe Arbus (2025-2026)",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Spécificités de la psychiatrie (maladies fonctionnelles, diagnostic clinique), grandes étapes historiques, sectorisation adulte, soins sans consentement (lois 1990/2011/2013), offre de soins et épidémiologie en France, classifications CIM-11 et DSM-5-TR.",
+      "sections": [
+        {
+          "heading": "Spécificités de la psychiatrie et histoire de la discipline",
+          "bullets": [
+            "La psychiatrie est une spécialité médicale dédiée au diagnostic, à la prévention et au traitement des troubles mentaux. Elle se distingue de la neurologie (pathologies lésionnelles du SNC), de la psychologie (individu normal et son système relationnel) et de la sociologie, tout en adoptant une approche BIO-PSYCHO-SOCIALE.",
+            "Spécificités : maladies FONCTIONNELLES (≠ lésionnelles : rien au bilan biologique, scanner, IRM ou EEG), frontière complexe entre le normal et le pathologique, diagnostic UNIQUEMENT CLINIQUE avec part d'incertitude.",
+            "Histoire : Moyen Âge (démonologie, enfermement) → XVIIe-XVIIIe s. (Bicêtre/Salpêtrière, lettres de cachet) → 1793 : Philippe Pinel (et Jean-Baptiste Pussin) libère les aliénés de leurs chaînes à Bicêtre (« traitement moral ») → Loi du 30 juin 1838 (loi Esquirol : 1 asile par département, placements volontaires et d'office ; population asilaire ×5-6).",
+            "Ère thérapeutique : début XXe s. (psychanalyse, premiers services libres années 1920, asiles → hôpitaux psychiatriques 1937) ; thérapies de choc (cure de Sakel, packing, 1re ECT par Cerletti et Bini en 1938).",
+            "Révolution psychopharmacologique : 1952 (chlorpromazine : Laborit, Delay & Deniker à Ste-Anne) → 1954 (1er anxiolytique, lithium) → 1957 (1re benzodiazépine, 1er antidépresseur imipramine) → permet les cures ambulatoires et entraîne une CHUTE DRASTIQUE du nombre de lits (555 000 en 1955 → 370 000 en 1969 → 80 000 en 1994 → ~55 000 en 2018)."
+          ]
+        },
+        {
+          "heading": "Sectorisation, offre de soins et cadre légal des soins sans consentement",
+          "bullets": [
+            "Sectorisation psychiatrique adulte (circulaire du 15 mars 1960) : découpage géo-démographique d'environ 70 000 habitants, centré sur le CMP (structure pivot) + structures extra-hospitalières (HDJ, CATTP, ateliers) et hospitalières.",
+            "Principes et objectifs du secteur : (1) soins accessibles à tous sur un territoire, (2) au plus proche du lieu de résidence, (3) traitement le plus précoce possible / prévention, (4) post-cure pour éviter rechutes et réhospitalisations, (5) équipe multidisciplinaire assurant continuité et prise en charge globale.",
+            "Offre de soins (DREES 2018) : 617 établissements spécialisés en santé mentale (dont PLUS DE LA MOITIÉ sont publics ; le reste partagé entre cliniques privées et privé non lucratif). L'AMBULATOIRE est très largement majoritaire : 76 % des patients sont vus en ambulatoire.",
+            "Législation : Loi du 27 juin 1990 réformée en juillet 2011 et septembre 2013. Le principe reste le SOIN LIBRE. Les soins sans consentement (hospitalisation complète OU programme de soins) comportent 2 modes (à la demande d'un tiers / du préfet si dangerosité pour autrui), exigent 2 conditions (nécessité de soins urgents + incapacité à consentir) et un contrôle obligatoire par le Juge des Libertés et de la Détention (JLD) au 12e jour."
+          ]
+        },
+        {
+          "heading": "Épidémiologie et classifications (CIM-11 et DSM-5-TR)",
+          "bullets": [
+            "Enquête ESEMeD (2005) : > 1/3 des Français souffrent d'au moins un trouble mental au cours de leur vie (1/5 dans l'année) ; 1er rang = troubles anxieux (12-13 %), 2e = troubles de l'humeur (8-11 %). 1re cause de pension d'invalidité, 2e cause d'arrêt de travail, coût 3-4 % du PIB européen.",
+            "Classifications descriptives et athéoriques (consensus diagnostique) : CIM-11 (OMS, 2022, chap. V F00-F99) et DSM-5-TR (APA, 2022, trad. fr. 2023).",
+            "3 critères indispensables pour définir un trouble mental : (1) Critères SÉMIOLOGIQUES (avec sévérité), (2) Critères d'ÉVOLUTION TEMPORELLE, (3) Critères FONCTIONNELS (impact psychologique et social). Absence de critères biologiques, EEG ou de localisation anatomique cérébrale !",
+            "Exemple : Épisode Dépressif Caractérisé (EDC) = humeur dépressive et/ou anhédonie + ≥ 4 autres symptômes (poids, sommeil, psychomoteur, fatigue, culpabilité, cognition, idées noires) pendant ≥ 2 semaines, avec souffrance/dysfonctionnement et changement par rapport à l'état antérieur."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Psychiatrie = maladies fonctionnelles (pas lésionnelles), diagnostic uniquement clinique, approche bio-psycho-sociale.",
+        "3 critères d'un trouble mental : sémiologiques, temporels, fonctionnels (psychologique et social) — PAS de critère biologique ni anatomique.",
+        "1952 : chlorpromazine → chute massive des lits (555 000 à 55 000). 1960 : sectorisation adulte (70 000 hab.).",
+        "617 établissements (>50 % publics), 76 % des soins en ambulatoire. Soins sans consentement : contrôle du JLD au 12e jour."
+      ]
+    },
+    {
+      "id": "uec24-s4",
+      "title": "Épidémiologie, déterminants, stigmatisation et prévention en santé mentale",
+      "teacher": "Dr Tudi Gozé (2025)",
+      "durationMin": 20,
+      "priority": "medium",
+      "summary": "Continuum de la santé mentale (positive, détresse, troubles), données épidémiologiques et économiques, déterminants sociaux, stigmatisation/autostigmatisation/intersectionnalité, prévention (1re/2e/3e), handicap psychique et Premiers Secours en Santé Mentale (PSSM).",
+      "sections": [
+        {
+          "heading": "Les 3 dimensions, épidémiologie et déterminants",
+          "bullets": [
+            "Santé mentale (OMS) : état de bien-être permettant de réaliser son potentiel, faire face aux difficultés normales, travailler productivement et contribuer à la communauté. « Il n'y a pas de santé sans santé mentale. »",
+            "Continuum en 3 dimensions : (1) Santé mentale positive (bien-être, ressources, rôles sociaux) → (2) Détresse psychologique (réaction transitoire au stress/deuil, pouvant évoluer vers un trouble si mal repérée) → (3) Troubles psychiatriques diagnostiqués (nécessitant une prise en charge médicale).",
+            "Épidémiologie & impact : 1 personne sur 4 souffrira d'un trouble mental au cours de sa vie ; troubles sévères (schizophrénie, bipolaire, autisme) = 2-3 %. 23 % des Français estiment ne pas prendre soin de leur santé mentale (38 % des 18-24 ans) ; 1 salarié sur 4 en mauvaise santé mentale ; 70 % cautionnent au moins un stéréotype.",
+            "Coût économique et social : 163 milliards €/an (+50 % en 10 ans), 14 % des dépenses totales de l'Assurance Maladie (1er poste de dépense), 1re cause d'années vécues avec une invalidité.",
+            "Déterminants multifactoriels : individuels, sociaux, économiques (précarité, chômage), culturels/politiques, environnementaux (conditions de travail). Populations vulnérables : personnes âgées isolées, aidants, familles monoparentales, précaires, minorités, jeunes surexposés aux écrans."
+          ]
+        },
+        {
+          "heading": "Stigmatisation, prévention, handicap psychique et PSSM",
+          "bullets": [
+            "Stigmatisation = Stéréotypes (croyances : « dangereux ») + Préjugés (« responsable ») + Discrimination (exclusion, retard aux soins). Autostigmatisation = internalisation par le patient (« je suis paresseux/nuisible »), frein majeur au rétablissement.",
+            "Intersectionnalité (Kimberlé Crenshaw, 1989) : cumul et renforcement mutuel du stigmate psychique avec d'autres discriminations (genre, origine, classe, handicap). Lutte contre le stigmate : formation, contact positif avec des pair-aidants, changement de vocabulaire (« personne avec un trouble psychique »), visibilisation du rétablissement.",
+            "3 niveaux de prévention : Primaire (éviter l'apparition : lutte harcèlement, bien-être, réduction addictions), Secondaire (repérage précoce et orientation rapide : retrait, anxiété, conduites suicidaires), Tertiaire (réduire les complications et favoriser le rétablissement : réhabilitation psychosociale, psychoéducation, aides médico-sociales).",
+            "Handicap psychique (reconnu par la loi de 2005) : champ médico-social (non médical), limitations d'activité/participation dues à un trouble durable → MDPH, SAMSAH, SAVS, GEM, associations, pair-aidants.",
+            "Premiers Secours en Santé Mentale (PSSM) : formation citoyenne de 1er relais (non thérapeutique, ne pose pas de diagnostic). 5 étapes : (1) Observer les signes (parler du suicide N'AGGRAVE PAS le risque !), (2) Approcher avec bienveillance, (3) Écouter activement sans juger ni minimiser, (4) Encourager à demander de l'aide (MG, CMP, urgences), (5) Ne jamais rester seul face au risque suicidaire → appeler le 3114 ou les urgences."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Numéro national de prévention du suicide",
+            "text": "Le 3114 (gratuit, 24h/24, 7j/7). Rappel PSSM : poser la question du suicide à une personne en détresse N'AUGMENTE PAS le risque de passage à l'acte."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "1 personne sur 4 touchée sur la vie ; coût = 163 Md€/an (1er poste Assurance Maladie, 14 %).",
+        "Stigmatisation = stéréotypes + préjugés + discrimination ; autostigmatisation = internalisation par le sujet.",
+        "Prévention primaire (éviter) / secondaire (repérage précoce) / tertiaire (réhabilitation, psychoéducation).",
+        "Handicap psychique = loi 2005, médico-social (MDPH, SAMSAH, SAVS, GEM). PSSM = 1er relais citoyen, appel au 3114 si risque suicidaire."
+      ]
+    },
+    {
+      "id": "uec24-s5",
+      "title": "Réseaux, filières et parcours de soins en addictologie",
+      "teacher": "Pr Nicolas Franchitto (2025)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Pilotage ARS/PRS, dispositifs médico-sociaux (CSAPA, CAARUD, CJC, microstructures, SCMR), principes du parcours de soins (« pas de mauvaise porte »), filières hospitalières spécialisées (HDJ, ELSA) et Addictopôle Occitanie.",
+      "sections": [
+        {
+          "heading": "Pilotage ARS et structures médico-sociales d'addictologie",
+          "bullets": [
+            "ARS (Agence Régionale de Santé) : pilote la politique de santé publique, régule l'offre via le Projet Régional de Santé (PRS) avec des programmes dédiés (jeunes, femmes enceintes, précarité, personnes sous main de justice).",
+            "Secteur médico-social : offre ambulatoire et résidentielle de 1re intention (pluridisciplinaire : médical, psychosocial, éducatif)."
+          ],
+          "table": {
+            "headers": ["Dispositif", "Rôle et public cible"],
+            "rows": [
+              ["CSAPA", "Centres de Soins, d'Accompagnement et de Prévention en Addictologie (créés en 2002, remplacent CSST et CCAA). Missions prioritaires : accueil (tous publics + entourage), information, évaluation médico-psycho-sociale, PEC, RDR, orientation. Facultatives : prévention, addictions sans substance, détenus."],
+              ["CJC", "Consultations Jeunes Consommateurs : GRATUITES et ANONYMES pour jeunes (y compris mineurs) et familles, rattachées aux CSAPA. Repérage précoce (cannabis, alcool, polyconsommation)."],
+              ["CAARUD", "Centres d'Accueil et d'Accompagnement à la Réduction des Risques pour Usagers de Drogues : mise à disposition de matériel, accès aux soins et droits, médiation sociale, interventions hors les murs."],
+              ["Microstructures", "Équipe de proximité (médecin généraliste + psychologue + travailleur social) réunie au sein du cabinet du MG pour les patients pharmacodépendants."],
+              ["SCMR", "Salles de Consommation à Moindre Risque : structures médico-sociales supervisées implantées sur les « scènes ouvertes » pour usagers précaires hors soins (injection, sniff, fumée)."]
+            ]
+          }
+        },
+        {
+          "heading": "Parcours de soins, filières hospitalières et Addictopôle",
+          "bullets": [
+            "Principe cardinal : « Il n'y a pas de mauvaise porte pour entrer dans le parcours de soins. » Entrée non linéaire selon âge, gravité et offre locale ; respect des choix du patient ; évaluation spécialisée et multidimensionnelle ; réponse multimodale, graduée et coordonnée en réseau.",
+            "Rôle central de la ville : médecins généralistes (repérage, intervention brève, bilan, orientation, suivi) et TOUS les professionnels de santé (pharmaciens, kinés, dentistes, paramédicaux, travailleurs sociaux).",
+            "Filières hospitalières (ex. CHU Toulouse) : admission après séjour hospitalier, sur proposition d'une ELSA (Équipe de Liaison et de Soins en Addictologie) ou après consultation. HDJ addictologique réactif avec filières dédiées : Cœur-coke (cardiologie, troubles du rythme, douleur thoracique du jeune, bilan pré-méthylphénidate), Fibroscan (fibrose hépatique, plus sensible que ASAT/ALAT + écho), Œil-drogue, ORL/maxillo-facial, neurologie.",
+            "Problématique spécifique Douleur ↔ Addiction (opioïdes) : collaboration étroite entre spécialistes de la douleur et addictologues.",
+            "1er Addictopôle de France (28 mai 2021, Occitanie) : initiative conjointe des 3 CHU (Toulouse, Montpellier, Nîmes) soutenue par l'ARS Occitanie et la MILDECA pour améliorer prise en charge, formation et collaboration."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "CSAPA (2002) = soins/accompagnement tous publics ; CJC = jeunes/familles gratuit & anonyme (rattachées CSAPA) ; CAARUD = réduction des risques & matériel.",
+        "Microstructure = MG + psychologue + travailleur social au cabinet du MG ; SCMR = usagers précaires sur scènes ouvertes.",
+        "« Pas de mauvaise porte » ; évaluation multidimensionnelle ; prise en charge ambulatoire en 1re intention.",
+        "1er Addictopôle de France créé en Occitanie (CHU Toulouse, Montpellier, Nîmes) en 2021."
+      ]
+    },
+    {
+      "id": "uec24-s6",
+      "title": "Principes communs aux addictions : clinique, neurobiologie et entretien",
+      "teacher": "Pr Nicolas Franchitto",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Définition et les 5 C de l'addiction, facteurs (Produit + Individu + Environnement), tolérance, sevrage, craving, repérage (DETA), cannabis/THC/CBD, circuit de la récompense, addictions comportementales et conduite de l'entretien addictologique.",
+      "sections": [
+        {
+          "heading": "Définition, les 5 C et concepts fondamentaux",
+          "bullets": [
+            "Définition : impossibilité de contrôler un comportement visant à rechercher un plaisir ou éviter un malaise, poursuivi MALGRÉ la connaissance des effets néfastes. Concerne les substances (licites ou illicites) ET les comportements sans substance (jeux, écrans...).",
+            "Les 5 C : Perte de Contrôle | Craving | Compulsion | Continuer l'usage | Conséquences néfastes.",
+            "Triptyque étiologique : Addiction = Produit + Individu + Environnement (facteurs de vulnérabilité vs de protection). L'expérimentation ≠ addiction (on ne devient pas addict à la 1re prise, mais elle comporte des risques chez le sujet naïf non tolérant).",
+            "Tolérance : adaptation cérébrale (protège partiellement de l'overdose) définie par le besoin d'augmenter les doses pour obtenir le même effet ET/OU la diminution de l'effet pour la même dose continue.",
+            "Sevrage : ensemble des symptômes à l'arrêt du produit OU du comportement (existe aussi dans les addictions comportementales !).",
+            "Craving : désir impérieux/compulsif de consommer alors qu'on ne le veut pas. Il est CONSCIENT (le patient le perçoit et sait le critiquer), persiste très longtemps (≠ sevrage), déclenche les rechutes et signe la CHRONICITÉ de la maladie addictive."
+          ]
+        },
+        {
+          "heading": "Neurobiologie, produits (cannabis, écrans) et repérage",
+          "bullets": [
+            "Circuit cérébral de l'addiction : Aire Tegmentale Ventrale (VTA : motivation, désir) → Noyau Accumbens (NAc : récompense, plaisir/déplaisir) + Amygdale/Hippocampe (mémorisation émotionnelle, apprentissage) + Cortex Pré-Frontal (PFC : contrôle, inhibition de l'action).",
+            "Pharmacologie & potentiel addictif : plus le pic sanguin est rapide, plus le potentiel addictif est élevé (ex. cigarette > gomme > patch nicotinique).",
+            "Cannabis : herbe (5-12 % THC), skunk (>20 % THC), résine (variable), huile (60-80 % THC). CBD : pas d'action agoniste CB1/CB2, pas de dépendance/abus, profil de sécurité satisfaisant. Cannabinoïdes de synthèse (K2, Spice) : très forte affinité CB1/CB2, NON détectés par les bandelettes urinaires usuelles.",
+            "Addictions sans produit / écrans : cyberaddiction, hyperconnectivité, FOMO, nomophobie, « smombies » (distinguer addiction aux écrans vs par les écrans).",
+            "Repérage (auto-questionnaires de screening, rapides, mais NE FONT PAS le diagnostic d'addiction) : ex. questionnaire DETA pour l'alcool (Diminuer, Entourage, Trop, Alcool dès le matin)."
+          ]
+        },
+        {
+          "heading": "Conduite de l'entretien d'évaluation et d'orientation",
+          "bullets": [
+            "Posture : empathie, bienveillance, non-jugement, ouverture, éviter l'interrogatoire policier, accepter l'AMBIVALENCE (normale) et « rouler avec les résistances », respecter le stade motivationnel.",
+            "Objectif du suivi : arrêt total OU diminution/réduction de la consommation (selon le projet du patient).",
+            "4 étapes de l'évaluation : (1) Parcours des consommations (quoi, combien, comment, depuis quand, co-consommations), (2) Critères DSM-5, (3) Comorbidités (psychiatriques et somatiques), (4) Retentissement (social, professionnel, judiciaire). Secret médical absolu : on ne signale JAMAIS un patient consommateur à la justice ou à son employeur !"
+          ],
+          "callout": {
+            "type": "mnemonic",
+            "title": "Les 5 C + DETA",
+            "text": "5 C = Contrôle (perte), Craving, Compulsion, Continuer, Conséquences. DETA (alcool) = Diminuer, Entourage, Trop, Alcool le matin."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "5 C : perte de Contrôle, Craving, Compulsion, Continuer l'usage, Conséquences néfastes.",
+        "Craving = conscient, persiste longtemps, déclencheur de rechute, signe la chronicité.",
+        "L'addiction existe aussi sans substance (comportementale), avec symptômes de sevrage.",
+        "Évaluation obligatoire des complications somatiques, psychiatriques et sociales, dans le respect strict du secret médical."
+      ]
+    },
+    {
+      "id": "uec24-s7",
+      "title": "Pharmacologie des substances psychoactives, pharmacodépendance et RDRD",
+      "teacher": "Dr Romain Hacquet (2025)",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Définitions ANSM (substance psychoactive, stupéfiant), mortalité tabac/alcool, critères DSM-5 du TUS, modèle de Prochaska & Di Clemente, mécanismes pharmacologiques par classe, cannabis médical, cocaïne, toxicité du protoxyde d'azote (vitamine B12) et RDRD.",
+      "sections": [
+        {
+          "heading": "Définitions, épidémiologie, DSM-5 et modèle du changement",
+          "bullets": [
+            "Substance psychoactive (ANSM) : modifie fonctions cognitives, comportementales et affect ; licite ou illicite, médicamenteuse ou non. Stupéfiant : définition juridique (liste ANSM/OMS/ONU) encadrant strictement certains médicaments (morphine, oxycodone, méthadone, méthylphénidate) et interdisant les substances sans usage médical (LSD, MDMA, héroïne, cocaïne).",
+            "Mortalité en France (substances licites en tête !) : TABAC = 75 320 décès/an ; ALCOOL = 41 000 décès/an et 246 000 hospitalisations/an.",
+            "Trouble de l'Usage de Substance (TUS, DSM-5) : 11 critères évalués sur 12 mois continus → 2-3 critères = TUS léger ; 4-5 = TUS modéré ; ≥ 6 = TUS sévère.",
+            "Cercle de Prochaska et Di Clemente (6 stades du changement) : (1) Pré-contemplation → (2) Contemplation (ambivalence) → (3) Préparation/détermination → (4) Action → (5) Maintien → (6) Rechute (fait partie du processus normal, n'est pas une contre-indication au sevrage)."
+          ]
+        },
+        {
+          "heading": "Pharmacologie des grandes classes et pharmacocinétique",
+          "bullets": [
+            "Voie commune à toutes les substances addictives : libération de DOPAMINE dans le circuit de la récompense (renforcement positif et motivation).",
+            "Activité intrinsèque (exemple des opioïdes) : Agoniste plein (morphine, héroïne : potentiel addictif élevé) | Agoniste partiel (buprénorphine : TSO) | Antagoniste (NALOXONE : antidote des surdoses aux opioïdes).",
+            "Pharmacocinétique : plus le Tmax (pic) est court, plus le potentiel addictif est élevé (ex. cocaïne inhalée/crack : début 6-8 s, pic 1-3 min > injection IV : 12-16 s > intranasale : 3-5 min)."
+          ],
+          "table": {
+            "headers": ["Classe / Substance", "Cible pharmacologique principale", "Exemples / Applications"],
+            "rows": [
+              ["Opium et dérivés", "Agonistes récepteurs µ (mu)", "Analgésiques, antitussifs, héroïne, méthadone"],
+              ["Stimulants (Cocaïne, Amphétamines, Nicotine)", "↑ Dopamine (cocaïne = blocage recapture DA/NA ; amphét. = recapture + libération ; nicotine = ↑ libération)", "TDAH (méthylphénidate), TSN ; cocaïne + alcool → COCAÉTHYLÈNE (hépatotoxicité et cardiotoxicité ↑↑)"],
+              ["Sédatifs (Benzodiazépines)", "Modulation positive du récepteur GABA", "Anxiolytiques, hypnotiques, anticonvulsivants"],
+              ["Psychédéliques", "LSD : agoniste 5-HT2 (sérotonine) ; Kétamine : blocage NMDA", "Anesthésie/antalgie (kétamine), champignons, atropiniques"],
+              ["Cannabinoïdes (Δ9-THC)", "Agoniste partiel récepteurs CB1 (SNC) et CB2 (périphérique/macrophages)", "Ligands endogènes : anandamide (AEA) et 2-AG ; risque CV (IDM, AVC, artériopathies, arythmies)"]
+            ]
+          }
+        },
+        {
+          "heading": "Cannabis médical, Protoxyde d'azote (N2O) et RDRD",
+          "bullets": [
+            "Cannabis médical : Marinol® (dronabinol = THC synthèse, accès compassionnel), Sativex® (THC+CBD, AMM 2014 non commercialisé), Epidyolex® (CBD purifié, AMM européenne 2019 : épilepsies sévères Lennox-Gastaut/Dravet). Le CBD (boutiques <0,3 % THC, allégations thérapeutiques interdites) est inhibiteur des CYP 2C19, 3A4, 2B6 (interactions médicamenteuses !).",
+            "Protoxyde d'azote (N2O) — toxicité majeure chez le sujet jeune : oxydation irréversible du cobalt de la VITAMINE B12 → DÉFICIT FONCTIONNEL en B12 (dosage sérique de B12 souvent normal ! Doser l'HOMOCYSTÉINE). Conséquences : (1) Neurologiques (sclérose combinée de la moelle, neuropathies périphériques, troubles de la marche/paresthésies), (2) Thromboemboliques (80 % veineuses : EP, TVP, thrombophlébite cérébrale ; mais aussi AVC/SCA) par hyperhomocystéinémie prothrombotique. Traitement : arrêt N2O + supplémentation en vitamine B12.",
+            "Repérage opioïdes : échelle POMI (score ≥ 2 = usage problématique). Stratégies : prévention, abstinence/sevrage (ambulatoire ou hospitalier), et Réduction des Risques et des Dommages (RDRD, inscrite dans la loi du 26 janvier 2016 : analyse de produits, matériel stérile/roule ta paille/pipes, TSO, mise à disposition de naloxone)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Alerte clinique : Protoxyde d'azote (N2O)",
+            "text": "Devant un sujet jeune avec paresthésies/ataxie/troubles de la marche (neuropathie périphérique + sclérose combinée de la moelle) ou thrombose inexpliquée : penser au N2O ! Le dosage quantitatif de B12 peut être normal (déficit fonctionnel) → doser l'homocystéine."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Tabac (75 320 décès/an) et alcool (41 000 décès/an) dominent largement la mortalité addictive en France.",
+        "TUS (DSM-5 sur 12 mois) : léger (2-3), modéré (4-5), sévère (≥ 6 critères). Prochaska & Di Clemente : 6 stades incluant la rechute.",
+        "Opioïdes : morphine/héroïne (agoniste plein µ), buprénorphine (agoniste partiel), naloxone (antagoniste/antidote).",
+        "Cocaïne + alcool = cocaéthylène (cardio/hépatotoxique). N2O = déficit fonctionnel en vitamine B12 → sclérose médullaire, neuropathies et thromboses."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uec24-q1",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2024-2025 (QCM 1)",
+      "isAnnale": true,
+      "question": "À propos du cannabis :",
+      "options": [
+        "Il a les mêmes effets aigus chez tous les individus",
+        "Sa principale substance psychoactive est le tétrahydrocannabinol (THC)",
+        "Les symptômes de sevrage du cannabis apparaissent moins de 10 heures après l'arrêt de la consommation",
+        "Lors d'un sevrage, l'irritabilité et l'anorexie sont fréquentes",
+        "La réduction de la consommation peut être un objectif du suivi"
+      ],
+      "correctIndices": [1, 3, 4],
+      "explanation": "Le Δ9-THC est la principale substance psychoactive du cannabis. Les effets aigus varient selon l'individu, le produit et le contexte. Du fait de la longue demi-vie du THC, le sevrage apparaît au-delà de 24-72 h (pas < 10 h) et comporte irritabilité, anxiété, troubles du sommeil et anorexie. La réduction de la consommation est un objectif thérapeutique validé.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q2",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2024-2025 (QCM 2)",
+      "isAnnale": true,
+      "question": "Dans une addiction :",
+      "options": [
+        "Il y a obligatoirement une prise d'une substance",
+        "Une maladie mentale est toujours associée",
+        "Il faut rechercher un craving",
+        "La prise en charge nécessite le plus souvent une hospitalisation",
+        "La gravité de l'addiction est plus importante quand la substance est illicite"
+      ],
+      "correctIndices": [2],
+      "explanation": "Seule C est vraie : le craving est un signe cardinal à rechercher systématiquement. Il existe des addictions sans substance (comportementales), une maladie mentale n'est pas toujours associée, la prise en charge est prioritairement ambulatoire, et des substances licites (alcool, tabac) entraînent des addictions très graves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q3",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2024-2025 (QCM 3)",
+      "isAnnale": true,
+      "question": "Concernant la définition d'addiction :",
+      "options": [
+        "Le craving consiste en un désir compulsif de consommer ou de pratiquer un comportement",
+        "Une perte de contrôle ponctuelle suffit à caractériser l'addiction",
+        "L'addiction est plus sévère chez l'adulte âgé de 40 ans comparée à l'addiction de l'adolescent",
+        "La tolérance peut se définir comme le besoin d'augmenter les doses d'une substance pour avoir le même effet",
+        "La tolérance peut se définir comme la diminution de l'effet pour une utilisation continue de la même dose d'une substance"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Le craving est un désir compulsif conscient. Les propositions D et E correspondent aux deux volets exacts de la définition de la tolérance. Une perte de contrôle ponctuelle ne suffit pas (critères sur 12 mois) et la précocité à l'adolescence est un facteur de gravité.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q4",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2024-2025 (QCM 4)",
+      "isAnnale": true,
+      "question": "Lors de l'évaluation d'une addiction :",
+      "options": [
+        "Il faut rechercher des complications psychiatriques",
+        "Il faut rechercher des complications somatiques",
+        "Il faut rechercher des complications sociales",
+        "Il faut signaler à la justice les patients qui consomment des produits illicites",
+        "Les patients alcooliques doivent être signalés à leur employeur"
+      ],
+      "correctIndices": [0, 1, 2],
+      "explanation": "L'évaluation multidimensionnelle recherche systématiquement les complications psychiatriques, somatiques et sociales. Le secret médical interdit formellement tout signalement à la justice ou à l'employeur.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q5",
+      "sheetId": "uec24-s1",
+      "source": "Annale 2024-2025 (QCM 5)",
+      "isAnnale": true,
+      "question": "Parmi les dispositifs suivants, lesquels font partie des dispositifs de secteur de psychiatrie de l'enfant et de l'adolescent ?",
+      "options": [
+        "Hôpital de jour",
+        "Centre médico-psychologique (CMP)",
+        "Cabinet libéral de pédopsychiatrie",
+        "Institut médico-éducatif (IME)",
+        "Accueil thérapeutique à temps partiel (ATTP)"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "Les dispositifs du secteur public de PEA sont le CMP, l'ATTP (ou CATTP), l'hôpital de jour (HDJ) et l'hospitalisation à temps complet. Le cabinet libéral relève de la ville et l'IME du secteur médico-social (handicap, notification MDPH).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q6",
+      "sheetId": "uec24-s2",
+      "source": "Annale 2024-2025 (QCM 6)",
+      "isAnnale": true,
+      "question": "À propos des psychothérapies chez l'enfant :",
+      "options": [
+        "Les enfants de moins de 6 ans ne sont pas assez matures pour bénéficier de psychothérapies",
+        "Les psychothérapies d'inspiration psychanalytique peuvent s'appuyer sur le dessin de l'enfant",
+        "Les thérapies cognitives et comportementales utilisent parfois des récompenses ou renforcements",
+        "Les groupes d'entraînement aux habiletés sociales (GHES) font partie des thérapies systémiques",
+        "Dans les thérapies familiales systémiques, seul l'enfant ou l'adolescent s'exprime"
+      ],
+      "correctIndices": [1, 2],
+      "explanation": "Les psychothérapies sont possibles à tout âge. Le dessin et le jeu sont des outils psychanalytiques ; les récompenses/renforcements (économie de jetons) et les GHES appartiennent aux TCC (pas aux thérapies systémiques). En thérapie familiale systémique, tous les membres du système communiquent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q7",
+      "sheetId": "uec24-s2",
+      "source": "Annale 2024-2025 (QCM 7)",
+      "isAnnale": true,
+      "question": "À propos de la prescription des médicaments psychotropes chez l'enfant et l'adolescent :",
+      "options": [
+        "Le médecin doit essayer d'éviter la prescription en première intention",
+        "Il faut l'accord des deux parents pour prescrire un médicament psychotrope à un enfant",
+        "Si un médicament a une autorisation de mise sur le marché (AMM) pour les adultes, elle est aussi valable pour les enfants",
+        "Le méthylphénidate est un psychostimulant utilisé chez l'enfant",
+        "Tous les enfants réagissent de la même manière aux médicaments psychotropes"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "En PEA, on évite les psychotropes en 1re intention, l'accord des responsables légaux est indispensable, et le méthylphénidate est un psychostimulant utilisé dans le TDAH. Les AMM adultes ne valent pas automatiquement pour l'enfant et les réactions varient beaucoup d'un enfant à l'autre (parfois paradoxales).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q8",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2024-2025 (QCM 8)",
+      "isAnnale": true,
+      "question": "Concernant l'offre de soins en Psychiatrie en France :",
+      "options": [
+        "Le territoire français dispose de plus de 600 établissements spécialisés en santé mentale",
+        "À partir de la découverte des molécules psychotropes, dans les années 50, le nombre des lits de psychiatrie a drastiquement chuté",
+        "Plus de la moitié des établissements spécialisés en santé mentale sont publics",
+        "L'hospitalisation est la modalité la plus fréquente de prise en soins des patients souffrant de troubles psychiatriques",
+        "Les soins dans le service public sont organisés autour de la notion de sectorisation"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "La France compte 617 établissements spécialisés (> 50 % publics), les lits ont chuté de 555 000 (1955) à ~55 000 (2018) après l'arrivée des psychotropes, et le service public repose sur la sectorisation. En revanche, l'ambulatoire est la modalité la plus fréquente (76 % des patients).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q9",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2024-2025 (QCM 9)",
+      "isAnnale": true,
+      "question": "Pour définir un trouble mental, quels sont les critères nécessaires ?",
+      "options": [
+        "Critères sémiologiques avec évaluation de la sévérité des symptômes",
+        "Critères d'évolution des symptômes dans le temps",
+        "Critères biologiques",
+        "Absence de critères de localisation anatomique cérébrale",
+        "Critères évaluant l'impact fonctionnel psychologique et social"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "Un trouble mental (maladie fonctionnelle, sans critère biologique ni localisation anatomique cérébrale) se définit par 3 types de critères : sémiologiques, d'évolution temporelle et d'impact fonctionnel psychologique et social.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec24-q10",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2024-2025 (QCM 10)",
+      "isAnnale": true,
+      "question": "Quels sont les principes et objectifs du secteur en Psychiatrie ?",
+      "options": [
+        "Rendre les soins accessibles à tous les malades d'un territoire géographique",
+        "Proposer un lieu de soins le plus proche possible du lieu de résidence",
+        "Permettre un traitement le plus précoce possible",
+        "Assurer une postcure pour éviter rechutes et réhospitalisations",
+        "Intervenir en équipe multidisciplinaire pour une continuité des soins"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "Les 5 propositions correspondent exactement aux principes fondateurs et objectifs de la sectorisation psychiatrique (circulaire du 15 mars 1960).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q11",
+      "sheetId": "uec24-s3",
+      "source": "QCM Entraînement Moodle (UEC 24)",
+      "isAnnale": false,
+      "question": "En ce qui concerne les spécificités de la psychiatrie :",
+      "options": [
+        "C'est une spécialité médicale pour des maladies aux diagnostics complexes",
+        "Elle concerne des maladies lésionnelles au niveau de l'organe du cerveau",
+        "La frontière entre le normal et le pathologique est facile à déterminer",
+        "Parce que l'approche bio-psycho-sociale est préconisée, la psychiatrie se confond avec la psychologie",
+        "Le psychiatre pose un diagnostic basé uniquement sur la clinique"
+      ],
+      "correctIndices": [0, 4],
+      "explanation": "La psychiatrie est une spécialité médicale de maladies fonctionnelles (et non lésionnelles), au diagnostic purement clinique, où la frontière normal/pathologique est difficile à tracer. Elle ne se confond pas avec la psychologie (qui étudie l'individu normal et son système relationnel).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q12",
+      "sheetId": "uec24-s1",
+      "source": "Cours Pr Revet 2026 (QCM 1)",
+      "isAnnale": false,
+      "question": "Concernant le secteur de psychiatrie infanto-juvénile :",
+      "options": [
+        "Un secteur couvre environ 200 000 habitants",
+        "Les soins au CMP nécessitent une avance de frais",
+        "Les intersecteurs infanto-juvéniles datent de la circulaire de 1972",
+        "Ses missions comprennent prévention, diagnostic et traitement",
+        "L'admission en hôpital de jour nécessite une notification MDPH"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Un secteur de PEA (circulaire du 16 mars 1972) couvre ~200 000 habitants (40-50 000 enfants) avec 3 missions (prévention, diagnostic, traitement). Les soins au CMP sont sans avance de frais et l'admission en HDJ ne nécessite PAS de notification MDPH.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q13",
+      "sheetId": "uec24-s1",
+      "source": "Cours Pr Revet 2026 (QCM 2)",
+      "isAnnale": false,
+      "question": "Parmi les propositions suivantes concernant les dispositifs de PEA, lesquelles sont exactes ?",
+      "options": [
+        "Le CAMSP accueille des enfants de 0 à 6 ans",
+        "L'hospitalisation à temps plein est la modalité de soins privilégiée",
+        "Le CMPP nécessite une notification MDPH",
+        "La PCO concerne les enfants de 0 à 12 ans avec suspicion de TND",
+        "La Maison des adolescents accueille sans rendez-vous et gratuitement"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "L'ambulatoire est toujours privilégié (pas l'HTC). Le CMPP ne nécessite PAS de notification MDPH (contrairement aux IME/ITEP/SESSAD). Le CAMSP (0-6 ans), la PCO (0-12 ans suspicion TND) et la MDA (gratuit, sans RDV) sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q14",
+      "sheetId": "uec24-s1",
+      "source": "Cours Pr Revet 2026 (QCM 3)",
+      "isAnnale": false,
+      "question": "Concernant les professionnels et les dispositifs en PEA :",
+      "options": [
+        "Le psychologue peut prescrire un traitement médicamenteux",
+        "L'orthophonie est remboursée, sur prescription médicale",
+        "Le CATTP propose des soins en petits groupes, à temps partiel",
+        "La secrétaire est souvent le premier contact des familles",
+        "Un IME peut accueillir un enfant sans notification MDPH"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Seul un médecin peut prescrire (jamais le psychologue). L'orthophonie est remboursée à 60 % sur prescription médicale. Le CATTP accueille en petits groupes à temps partiel et la secrétaire est le premier contact des familles. Un IME exige une notification MDPH.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q15",
+      "sheetId": "uec24-s2",
+      "source": "Cours Pr Raynaud 2025 (QCM 1)",
+      "isAnnale": false,
+      "question": "Parmi les propositions suivantes concernant les soins en psychiatrie de l'enfant et de l'adolescent (PEA), lesquelles sont justes ?",
+      "options": [
+        "La PEA est pratiquée exclusivement par des médecins psychiatres",
+        "Les psychothérapies sont la seule modalité de soins en PEA",
+        "En PEA, les médicaments psychotropes sont le traitement de 1re intention de la plupart des troubles",
+        "Les interventions des orthophonistes, psychomotriciens et ergothérapeutes font souvent partie du projet individuel de soin",
+        "En PEA, la résolution de problèmes est une modalité fréquente d'intervention en thérapie systémique"
+      ],
+      "correctIndices": [3],
+      "explanation": "Seule D est juste : le travail en PEA est pluridisciplinaire et multidimensionnel (psychothérapies, rééducations, éducatif, social...). Les psychotropes ne sont quasiment jamais prescrits en 1re intention, et la résolution de problèmes relève des TCC.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q16",
+      "sheetId": "uec24-s2",
+      "source": "Cours Pr Raynaud 2025 (QCM 2)",
+      "isAnnale": false,
+      "question": "Parmi les propositions suivantes concernant les soins en PEA, lesquelles sont justes ?",
+      "options": [
+        "Les psychologues peuvent prescrire un médicament",
+        "Les psychothérapies sont impossibles chez les enfants en dessous de 4 ans",
+        "Les équipes de PEA travaillent en lien avec l'Aide sociale à l'enfance (ASE) quand celle-ci intervient auprès de l'enfant",
+        "En France, la psychomotricité en libéral est remboursée par la Sécurité sociale",
+        "Pour une consultation en CMP, les parents avancent le paiement et se font rembourser"
+      ],
+      "correctIndices": [2],
+      "explanation": "Seule C est juste : les équipes de PEA coopèrent avec l'ASE dans le respect du secret médical. Le psychologue ne prescrit pas, les psychothérapies sont possibles à tout âge, la psychomotricité libérale n'est pas remboursée par la Sécurité sociale (financement possible via PCO/MDPH) et le CMP est sans avance de frais.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q17",
+      "sheetId": "uec24-s2",
+      "source": "Cours Pr Raynaud 2025 (QCM 3)",
+      "isAnnale": false,
+      "question": "Parmi les propositions suivantes, lesquelles sont des psychothérapies applicables aux enfants et adolescents ?",
+      "options": [
+        "Psychothérapies de soutien",
+        "Psychothérapies inspirées de la psychanalyse",
+        "Thérapies cognitivo-comportementales",
+        "Thérapies familiales",
+        "Art-thérapie"
+      ],
+      "correctIndices": [0, 1, 2, 3, 4],
+      "explanation": "Toutes ces approches et formes de psychothérapies sont applicables en psychiatrie de l'enfant et de l'adolescent selon le projet individuel de soins.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q18",
+      "sheetId": "uec24-s3",
+      "source": "Cours Pr Arbus (Psychiatrie adulte)",
+      "isAnnale": false,
+      "question": "Concernant l'histoire et la législation de la psychiatrie en France :",
+      "options": [
+        "La loi du 30 juin 1838 (loi Esquirol) impose à chaque département un établissement dédié aux aliénés",
+        "La chlorpromazine, premier neuroleptique, a été publiée en psychiatrie en 1952 par Delay et Deniker",
+        "Un secteur de psychiatrie adulte correspond en théorie à un découpage de 70 000 habitants",
+        "Dans les soins sans consentement, le contrôle du juge des libertés et de la détention (JLD) intervient au 12e jour",
+        "Les soins sans consentement s'effectuent obligatoirement en hospitalisation complète"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Depuis les réformes de 2011 et 2013, les soins sans consentement peuvent prendre la forme d'une hospitalisation complète OU d'un programme de soins ambulatoires. Les autres affirmations (Esquirol 1838, chlorpromazine 1952, secteur adulte 70 000 hab., JLD au 12e jour) sont exactes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q19",
+      "sheetId": "uec24-s4",
+      "source": "Cours Dr Gozé (Épidémiologie & Prévention)",
+      "isAnnale": false,
+      "question": "Concernant l'épidémiologie et la stigmatisation en santé mentale :",
+      "options": [
+        "Environ 1 personne sur 4 souffrira d'un trouble mental au cours de sa vie",
+        "Les troubles mentaux représentent le 1er poste de dépense de l'Assurance Maladie (14 %)",
+        "L'autostigmatisation correspond à l'internalisation des stéréotypes par la personne concernée elle-même",
+        "La stigmatisation se compose de stéréotypes, de préjugés et de discrimination",
+        "Les troubles psychiatriques sévères (schizophrénie, trouble bipolaire, autisme) concernent 20 % de la population"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Les troubles sévères (schizophrénie, trouble bipolaire, autisme) concernent 2 à 3 % de la population (pas 20 %). 1 personne sur 4 souffrira d'un trouble mental sur la vie, les coûts atteignent 163 Md€/an (14 % Assurance Maladie) et les définitions de stigmatisation/autostigmatisation sont exactes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q20",
+      "sheetId": "uec24-s4",
+      "source": "Cours Dr Gozé (Prévention & PSSM)",
+      "isAnnale": false,
+      "question": "Concernant la prévention en santé mentale et les Premiers Secours en Santé Mentale (PSSM) :",
+      "options": [
+        "La prévention secondaire vise le repérage précoce et l'intervention rapide",
+        "La réhabilitation psychosociale et la psychoéducation relèvent de la prévention tertiaire",
+        "Le handicap psychique est reconnu par la loi de 2005 et relève du champ médico-social",
+        "En PSSM, aborder frontalement les idées suicidaires aggrave le risque de passage à l'acte",
+        "Le 3114 est le numéro national à appeler face à un risque suicidaire"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Parler du suicide à une personne en détresse N'AGGRAVE PAS les idées suicidaires (au contraire, cela ouvre un espace de parole et d'aide). Les niveaux de prévention, le handicap psychique (loi 2005) et le 3114 sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q21",
+      "sheetId": "uec24-s5",
+      "source": "Cours Pr Franchitto (Réseaux Addictologie)",
+      "isAnnale": false,
+      "question": "Concernant les dispositifs et réseaux d'addictologie en France :",
+      "options": [
+        "Les Consultations Jeunes Consommateurs (CJC) sont gratuites, anonymes et rattachées à des CSAPA",
+        "Les CAARUD ont pour mission principale la réduction des risques et la mise à disposition de matériel pour les usagers de drogues",
+        "Une microstructure réunit au cabinet du médecin généraliste un médecin, un psychologue et un travailleur social",
+        "Le premier Addictopôle de France a été créé en Occitanie (CHU Toulouse, Montpellier, Nîmes)",
+        "L'entrée dans le parcours de soins addictologique impose obligatoirement de passer d'abord par l'hôpital"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Principe fondamental : « il n'y a pas de mauvaise porte » pour entrer dans le parcours de soins, et la médecine de ville / le médico-social sont des portes d'entrée majeures de 1re intention. CJC, CAARUD, microstructures et Addictopôle Occitanie sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q22",
+      "sheetId": "uec24-s6",
+      "source": "Cours Pr Franchitto (Principes communs)",
+      "isAnnale": false,
+      "question": "Concernant la clinique et la neurobiologie des addictions :",
+      "options": [
+        "Les 5 C regroupent : perte de Contrôle, Craving, Compulsion, Continuer l'usage et Conséquences néfastes",
+        "Le craving est un phénomène inconscient que le patient ne peut pas critiquer",
+        "Le noyau accumbens joue un rôle central dans la récompense et la composante affective (plaisir/déplaisir)",
+        "Les auto-questionnaires de repérage (comme le DETA) suffisent à poser le diagnostic d'addiction",
+        "Des symptômes de sevrage peuvent exister dans les addictions comportementales sans substance"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Le craving est CONSCIENT (le patient le perçoit et sait le critiquer). Les auto-questionnaires de screening (DETA) permettent le repérage mais NE FONT PAS le diagnostic d'addiction. Les 5 C, le rôle du noyau accumbens et le sevrage comportemental sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q23",
+      "sheetId": "uec24-s7",
+      "source": "Cours Dr Hacquet (Pharmacologie SPA)",
+      "isAnnale": false,
+      "question": "Concernant les critères DSM-5 du Trouble de l'Usage de Substance (TUS) et le modèle de Prochaska et Di Clemente :",
+      "options": [
+        "Le DSM-5 évalue 11 critères sur une période continue de 12 mois",
+        "La présence de 4 à 5 critères définit un trouble de l'usage modéré",
+        "La présence de 6 critères ou plus définit un trouble de l'usage sévère",
+        "Dans le modèle de Prochaska et Di Clemente, la rechute constitue une contre-indication définitive à tout nouveau sevrage",
+        "Le tabac et l'alcool sont responsables de plus de 110 000 décès par an en France (75 320 pour le tabac et 41 000 pour l'alcool)"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "La rechute fait partie intégrante du processus normal de changement et n'est JAMAIS une contre-indication au sevrage. Les seuils DSM-5 (2-3 léger, 4-5 modéré, ≥6 sévère sur 12 mois) et la mortalité tabac/alcool sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec24-q24",
+      "sheetId": "uec24-s7",
+      "source": "Cours Dr Hacquet (Pharmacologie SPA)",
+      "isAnnale": false,
+      "question": "Concernant la pharmacologie des substances psychoactives :",
+      "options": [
+        "La buprénorphine est un agoniste partiel des récepteurs opioïdes µ utilisée en substitution",
+        "La naloxone est un antagoniste opioïde utilisée comme antidote lors des surdoses aux opioïdes",
+        "Les benzodiazépines agissent par modulation positive du récepteur au GABA",
+        "L'association cocaïne + alcool produit du cocaéthylène, qui augmente l'hépatotoxicité et la cardiotoxicité",
+        "Le cannabidiol (CBD) est dépourvu de toute interaction médicamenteuse"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Le CBD est un inhibiteur des cytochromes CYP 2C19, 3A4 et 2B6, donc source d'interactions médicamenteuses ! Buprénorphine (agoniste partiel µ), naloxone (antagoniste/antidote), BZD (GABA) et cocaéthylène sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec24-q25",
+      "sheetId": "uec24-s7",
+      "source": "Cours Dr Hacquet (Protoxyde d'azote & RDRD)",
+      "isAnnale": false,
+      "question": "Concernant la consommation chronique de protoxyde d'azote (N2O) :",
+      "options": [
+        "Elle provoque un déficit fonctionnel en vitamine B12 par oxydation irréversible de l'ion cobalt",
+        "Elle peut entraîner une sclérose combinée de la moelle et des neuropathies périphériques",
+        "Elle favorise des complications thromboemboliques (notamment veineuses) par hyperhomocystéinémie",
+        "Un dosage quantitatif normal de la vitamine B12 élimine formellement une intoxication au N2O",
+        "La prise en charge repose sur l'arrêt du N2O et une supplémentation en vitamine B12"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Le déficit induit par le N2O étant FONCTIONNEL, le dosage quantitatif sérique de la vitamine B12 peut paraître normal ! Il faut donc doser l'homocystéine. Les atteintes neurologiques, thromboemboliques et le traitement (arrêt + vitamine B12) sont exacts.",
+      "difficulty": "hard"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uec24-f1",
+      "sheetId": "uec24-s1",
+      "front": "Quels sont les 4 dispositifs de l'offre graduée du secteur public de PEA ?",
+      "back": "Du moins au plus intensif (ambulatoire privilégié) : CMP (porte d'entrée, consultations) → CATTP/ATTP (temps partiel en petits groupes) → Hôpital de jour (HDJ, jusqu'à 5 j/7, sans notification MDPH) → Hospitalisation à temps plein (HTC).",
+      "tag": "PEA — Secteur"
+    },
+    {
+      "id": "uec24-f2",
+      "sheetId": "uec24-s1",
+      "front": "Quelle est la date de création des intersecteurs de PEA et leur taille démographique ?",
+      "back": "Circulaire du 16 mars 1972. Un secteur de PEA couvre ~200 000 habitants (40 000 à 50 000 enfants), soit l'équivalent d'environ 3 secteurs de psychiatrie adulte.",
+      "tag": "PEA — Secteur"
+    },
+    {
+      "id": "uec24-f3",
+      "sheetId": "uec24-s1",
+      "front": "Quelles structures nécessitent une notification MDPH et lesquelles n'en nécessitent PAS ?",
+      "back": "Notification MDPH OBLIGATOIRE : IME (QI ≤ 70), ITEP (troubles du comportement sans DI), SESSAD. PAS de notification MDPH : CMP, CATTP, HDJ, CAMSP (0-6 ans), CMPP.",
+      "tag": "PEA — Dispositifs"
+    },
+    {
+      "id": "uec24-f4",
+      "sheetId": "uec24-s1",
+      "front": "À qui s'adresse la PCO (Plateforme de Coordination et d'Orientation) ?",
+      "back": "Aux enfants de 0 à 12 ans avec suspicion de trouble du neurodéveloppement (TND) : forfait d'intervention précoce d'1 an permettant de financer psychologue, ergothérapeute et psychomotricien.",
+      "tag": "PEA — Dispositifs"
+    },
+    {
+      "id": "uec24-f5",
+      "sheetId": "uec24-s1",
+      "front": "Différence entre PAI, PAP et PPS à l'école ?",
+      "back": "PAI : pathologie chronique (médecin scolaire). PAP : troubles des apprentissages. PPS : situation de handicap, via la MDPH (AESH, ULIS).",
+      "tag": "PEA — École"
+    },
+    {
+      "id": "uec24-f6",
+      "sheetId": "uec24-s1",
+      "front": "Quelles sont les caractéristiques de la Maison des Adolescents (MDA) ?",
+      "back": "Accueil des 11-21 ans (parfois jusqu'à 25 ans), gratuit, sans rendez-vous, non stigmatisant, santé physique et psychique (prévention + accès aux soins).",
+      "tag": "PEA — Dispositifs"
+    },
+    {
+      "id": "uec24-f7",
+      "sheetId": "uec24-s2",
+      "front": "À quel courant psychothérapeutique appartiennent le dessin/jeu, les GHES/économie de jetons et la métacommunication ?",
+      "back": "Dessin et jeu : psychothérapies d'inspiration psychanalytique. GHES (habiletés sociales), résolution de problèmes et économie de jetons : TCC. Métacommunication familiale : thérapies systémiques.",
+      "tag": "PEA — Thérapies"
+    },
+    {
+      "id": "uec24-f8",
+      "sheetId": "uec24-s2",
+      "front": "Quelles sont les règles d'or de prescription des psychotropes chez l'enfant/adolescent ?",
+      "back": "Éviter en 1re intention ; jamais seul ; accord obligatoire des responsables légaux (les 2 parents) ; vérifier l'AMM pédiatrique ; « Start low, go slow » ; surveillance rapprochée (réactions individuelles/paradoxales). Ex : méthylphénidate dans le TDAH.",
+      "tag": "PEA — Médicaments"
+    },
+    {
+      "id": "uec24-f9",
+      "sheetId": "uec24-s3",
+      "front": "Quels sont les 3 critères indispensables pour définir un trouble mental (DSM-5 / CIM-11) ?",
+      "back": "1) Critères sémiologiques (avec sévérité) ; 2) Critères d'évolution temporelle ; 3) Critères fonctionnels (impact psychologique et social). Aucun critère biologique ni anatomique cérébral (maladies fonctionnelles).",
+      "tag": "Psychiatrie adulte"
+    },
+    {
+      "id": "uec24-f10",
+      "sheetId": "uec24-s3",
+      "front": "Quelles sont les grandes dates historiques de la psychiatrie française ?",
+      "back": "1793 : Pinel libère les aliénés (Bicêtre) | 1838 : loi Esquirol (1 asile/département) | 1938 : 1re ECT (Cerletti & Bini) | 1952 : chlorpromazine (Delay & Deniker) | 1960 : sectorisation adulte (70 000 hab.) | 1990 / 2011 / 2013 : lois sur les soins sans consentement.",
+      "tag": "Psychiatrie adulte"
+    },
+    {
+      "id": "uec24-f11",
+      "sheetId": "uec24-s3",
+      "front": "Quels sont les principes légaux des soins sans consentement en psychiatrie (lois 1990/2011/2013) ?",
+      "back": "Le soin libre reste le principe. 2 modes (tiers ou préfet), 2 conditions (soins urgents + incapacité à consentir), possible en hospitalisation complète ou programme de soins, avec contrôle obligatoire du JLD au 12e jour.",
+      "tag": "Législation"
+    },
+    {
+      "id": "uec24-f12",
+      "sheetId": "uec24-s3",
+      "front": "Chiffres clés de l'offre de soins en psychiatrie en France (DREES 2018) ?",
+      "back": "617 établissements spécialisés (> 50 % publics), ~55 000 lits (contre 555 000 en 1955), et 76 % des patients pris en charge en ambulatoire.",
+      "tag": "Psychiatrie adulte"
+    },
+    {
+      "id": "uec24-f13",
+      "sheetId": "uec24-s3",
+      "front": "Quels sont les critères diagnostiques d'un Épisode Dépressif Caractérisé (EDC) ?",
+      "back": "Humeur dépressive et/ou anhédonie + ≥ 4 autres symptômes (poids, sommeil, psychomoteur, fatigue, culpabilité, cognition, idées noires) pendant ≥ 2 semaines, avec souffrance/dysfonctionnement et changement par rapport à l'état antérieur.",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uec24-f14",
+      "sheetId": "uec24-s4",
+      "front": "Quelles sont les 3 composantes de la stigmatisation et qu'est-ce que l'autostigmatisation ?",
+      "back": "Stigmatisation = Stéréotypes + Préjugés + Discrimination (exclusion, retard aux soins). Autostigmatisation = internalisation de ces stéréotypes par la personne concernée elle-même.",
+      "tag": "Santé mentale"
+    },
+    {
+      "id": "uec24-f15",
+      "sheetId": "uec24-s4",
+      "front": "Quelles sont les 5 étapes des Premiers Secours en Santé Mentale (PSSM) ?",
+      "back": "1) Observer les signes ; 2) Approcher avec bienveillance ; 3) Écouter activement sans juger ; 4) Encourager à demander de l'aide (MG, CMP) ; 5) Ne jamais rester seul face au risque suicidaire (appeler le 3114 ou les urgences).",
+      "tag": "Prévention"
+    },
+    {
+      "id": "uec24-f16",
+      "sheetId": "uec24-s4",
+      "front": "Quelle différence entre prévention primaire, secondaire et tertiaire en santé mentale ?",
+      "back": "Primaire : éviter l'apparition (harcèlement, addictions). Secondaire : repérage précoce et orientation rapide. Tertiaire : limiter les complications et favoriser le rétablissement (réhabilitation psychosociale, psychoéducation).",
+      "tag": "Prévention"
+    },
+    {
+      "id": "uec24-f17",
+      "sheetId": "uec24-s5",
+      "front": "Différence entre CSAPA, CJC, CAARUD et Microstructure en addictologie ?",
+      "back": "CSAPA (2002) : soins/accompagnement tous publics. CJC : jeunes/familles, gratuit et anonyme (rattachées CSAPA). CAARUD : réduction des risques et matériel. Microstructure : MG + psychologue + travailleur social au cabinet du MG.",
+      "tag": "Addictologie — Réseau"
+    },
+    {
+      "id": "uec24-f18",
+      "sheetId": "uec24-s6",
+      "front": "Que signifient les « 5 C » de l'addiction ?",
+      "back": "Perte de Contrôle | Craving | Compulsion | Continuer l'usage | Conséquences néfastes.",
+      "tag": "Addictologie — Clinique"
+    },
+    {
+      "id": "uec24-f19",
+      "sheetId": "uec24-s6",
+      "front": "Quelles sont les caractéristiques clés du craving ?",
+      "back": "Désir compulsif de consommer alors qu'on ne le veut pas. Il est CONSCIENT (perceptible et critiquable), persiste très longtemps (≠ sevrage), déclenche les rechutes et signe la chronicité de la maladie.",
+      "tag": "Addictologie — Clinique"
+    },
+    {
+      "id": "uec24-f20",
+      "sheetId": "uec24-s6",
+      "front": "Quels sont les 2 volets de la définition de la tolérance ?",
+      "back": "1) Besoin d'augmenter les doses d'une substance pour obtenir le même effet ; 2) Diminution de l'effet pour une utilisation continue de la même dose.",
+      "tag": "Addictologie — Clinique"
+    },
+    {
+      "id": "uec24-f21",
+      "sheetId": "uec24-s6",
+      "front": "Que signifie l'acronyme DETA et quelle est sa limite ?",
+      "back": "Auto-questionnaire de repérage alcool : Diminuer, Entourage, Trop, Alcool dès le matin. Limite : c'est un outil de screening qui NE FAIT PAS le diagnostic d'addiction.",
+      "tag": "Addictologie — Repérage"
+    },
+    {
+      "id": "uec24-f22",
+      "sheetId": "uec24-s7",
+      "front": "Quels sont les seuils de sévérité du Trouble de l'Usage de Substance (DSM-5, 11 critères sur 12 mois) ?",
+      "back": "2 à 3 critères = TUS léger ; 4 à 5 critères = TUS modéré ; 6 critères ou plus = TUS sévère.",
+      "tag": "Addictologie — DSM-5"
+    },
+    {
+      "id": "uec24-f23",
+      "sheetId": "uec24-s7",
+      "front": "Quelles sont les 6 étapes du cercle de Prochaska et Di Clemente ?",
+      "back": "1) Pré-contemplation → 2) Contemplation → 3) Préparation/détermination → 4) Action → 5) Maintien → 6) Rechute (normale dans le parcours, pas une contre-indication au sevrage).",
+      "tag": "Addictologie — Suivi"
+    },
+    {
+      "id": "uec24-f24",
+      "sheetId": "uec24-s7",
+      "front": "Exemples d'agoniste plein, agoniste partiel et antagoniste des récepteurs opioïdes µ ?",
+      "back": "Agoniste plein : morphine / héroïne (potentiel addictif élevé). Agoniste partiel : buprénorphine (TSO). Antagoniste : naloxone (antidote des surdoses aux opioïdes).",
+      "tag": "Pharmacologie"
+    },
+    {
+      "id": "uec24-f25",
+      "sheetId": "uec24-s7",
+      "front": "Quel métabolite toxique est produit par l'association cocaïne + alcool ?",
+      "back": "Le COCAÉTHYLÈNE, qui augmente fortement la cardiotoxicité et l'hépatotoxicité.",
+      "tag": "Pharmacologie"
+    },
+    {
+      "id": "uec24-f26",
+      "sheetId": "uec24-s7",
+      "front": "Quel est le mécanisme et les 2 grandes complications de l'abus chronique de protoxyde d'azote (N2O) ?",
+      "back": "Oxydation irréversible du cobalt de la vitamine B12 → déficit FONCTIONNEL en B12 (doser l'homocystéine car B12 sérique souvent normale). Complications : 1) Neurologiques (sclérose combinée de la moelle, neuropathies périphériques) ; 2) Thromboemboliques (80 % veineuses) par hyperhomocystéinémie.",
+      "tag": "Pharmacologie"
+    }
+  ]
+}

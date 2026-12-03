@@ -1,0 +1,826 @@
+{
+  "id": "uecp-27",
+  "code": "UECP 27",
+  "title": "Pathologies dermatologiques",
+  "shortTitle": "Dermatologie",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "reste-2h",
+  "color": "rose",
+  "coverageNote": "ATTENTION : Seul le cours du Dr Delpuech est actuellement en ligne sur Moodle (ARCHIVES masquées ; il manque ongles, syndrome main-pied/toxicités anticancéreuses, érysipèle, eczéma de contact/gale, cours Pr Mazereeuw + 2 h après sem. 50). Les annales 2024-2025 et 2025-2026 complètes sont intégrées ci-dessous !",
+  "sheets": [
+    {
+      "id": "dermato-semiologie",
+      "title": "Examen clinique et lésions élémentaires",
+      "teacher": "Dr Antoine Delpuech",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Méthodologie rigoureuse de l'interrogatoire et de l'examen dermatologique, analyse topographique (photodermatoses, Koebner), classification des lésions élémentaires et grands syndromes érythémateux.",
+      "sections": [
+        {
+          "heading": "Interrogatoire et examen cutané",
+          "bullets": [
+            "Interrogatoire : ancienneté de l'éruption, antécédents dermatologiques et généraux, prise médicamenteuse éventuelle, traitements topiques utilisés, contexte infectieux contemporain de l'éruption.",
+            "Inspection : patient déshabillé, endroit correctement éclairé (de préférence en lumière du jour).",
+            "Examen complet : ensemble du revêtement cutané sans omettre les plis, les régions palmo-plantaires, les cheveux, les ongles et les muqueuses externes (buccale, conjonctivale, nasale, ano-génitales).",
+            "Palpation : à main nue, ou protégée par un gant d'examen (lésion ouverte, ulcérée, infectieuse ou surinfectée). Permet d'évaluer le relief superficiel (papule) ou l'infiltration (nodule)."
+          ]
+        },
+        {
+          "heading": "Topographie, distribution et étendue",
+          "bullets": [
+            "Siège d'apparition sur zones découvertes : oriente vers un déclenchement par le soleil au cours des photodermatoses.",
+            "Phénomène de Koebner : certaines dermatoses (ex. psoriasis) apparaissent sur des zones de peau traumatisée, le long d'une strie de grattage ou d'une cicatrice chirurgicale.",
+            "L'étendue (localisée ou généralisée), le caractère symétrique et la topographie préférentielle orientent vers des groupes diagnostiques spécifiques."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Phénomène de Koebner",
+            "text": "Reproduction de la dermatose sur une zone de traumatisme cutané (strie de grattage, cicatrice chirurgicale, frottement)."
+          }
+        },
+        {
+          "heading": "Classification des lésions élémentaires",
+          "bullets": [
+            "Lésion visible NON palpable (plane) : macule (modification de couleur sans relief ni infiltration).",
+            "Lésions visibles ET palpables (en relief) — Liquidiennes : vésicule (1 à 2 mm, liquide clair), bulle (> 5 mm), pustule (contenu purulent/trouble).",
+            "Lésions visibles ET palpables — Tissulaires : papule (< 1 cm ; plaque si grande taille par confluence), nodule (> 1 cm, infiltré), végétation, tumeur."
+          ],
+          "table": {
+            "headers": ["Catégorie", "Lésion élémentaire", "Caractéristiques clés"],
+            "rows": [
+              ["Plane (non palpable)", "Macule", "Visible uniquement, aucun relief"],
+              ["En relief liquidienne", "Vésicule", "1 à 2 mm, liquide clair"],
+              ["En relief liquidienne", "Bulle", "> 5 mm, contenu liquidien"],
+              ["En relief liquidienne", "Pustule", "Contenu purulent (non clair)"],
+              ["En relief tissulaire", "Papule / Plaque", "Papule < 1 cm (plaque si grande taille)"],
+              ["En relief tissulaire", "Nodule", "> 1 cm, infiltration profonde"],
+              ["En relief tissulaire", "Végétation / Tumeur", "Prolifération tissulaire en relief"]
+            ]
+          },
+          "callout": {
+            "type": "trap",
+            "title": "Piège d'annales : vésicule vs pustule",
+            "text": "Seules les vésicules (et bulles) contiennent un liquide clair. La pustule est une lésion liquidienne à contenu trouble/purulent !"
+          }
+        },
+        {
+          "heading": "Définitions des grands syndromes érythémateux",
+          "bullets": [
+            "Érythème : vasodilatation des vaisseaux cutanés superficiels.",
+            "Exanthème : érythème d'apparition brutale et transitoire.",
+            "Énanthème : atteinte muqueuse associée à l'exanthème.",
+            "Érythrodermie : érythème confluant + desquamation touchant ≥ 90 % de la surface cutanée avec une évolution prolongée (> 6 semaines)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Macule = visible non palpable (plane) ; Papule < 1 cm vs Nodule > 1 cm.",
+        "Vésicule = 1–2 mm, Bulle > 5 mm, Pustule = contenu purulent.",
+        "Érythrodermie = érythème confluant + desquamation ≥ 90 % de la surface cutanée pendant > 6 semaines.",
+        "Examen dermatologique toujours complet : peau, plis, paumes/plantes, phanères, muqueuses externes."
+      ]
+    },
+    {
+      "id": "dermato-psoriasis-da",
+      "title": "Psoriasis et Dermatite atopique (Eczéma)",
+      "teacher": "Dr Antoine Delpuech",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Deux dermatoses inflammatoires chroniques majeures : sémiologie clinique, zones bastions, atteinte unguéale du psoriasis et topographies de la dermatite atopique selon l'âge.",
+      "sections": [
+        {
+          "heading": "Psoriasis : physiopathologie et sémiologie",
+          "bullets": [
+            "Dermatose inflammatoire érythémato-squameuse d'évolution chronique.",
+            "Mécanisme : renouvellement épidermique accéléré avec troubles de la différenciation.",
+            "Diagnostic clinique : papule ou plaque érythémato-squameuse, bien limitée, arrondie, ovalaire ou polycyclique.",
+            "Zones bastions (exposées aux traumatismes et frottements) : coudes, genoux, cuir chevelu, ombilic, région lombo-sacrée, ongles.",
+            "Formes topographiques particulières : psoriasis des plis (psoriasis inversé) et psoriasis génital."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Atteinte unguéale du psoriasis (à connaître en podologie !)",
+            "text": "4 signes classiques : ongle en dé à coudre (dépressions ponctuées), onycholyse, hémorragies en flammèche, taches saumonées."
+          }
+        },
+        {
+          "heading": "Dermatite atopique (Eczéma atopique)",
+          "bullets": [
+            "Survient sur un terrain atopique : asthme, rhino-conjonctivites allergiques, dermatite atopique.",
+            "Débute habituellement dans la 1ère année de vie, évolue par poussées avec aggravation l'hiver.",
+            "Diagnostic clinique si au moins 3 critères sur 4 : (1) Prurit, (2) Éruption chronique et/ou récidivante, (3) Topographie typique des lésions, (4) Antécédents personnels ou familiaux d'atopie.",
+            "Présentations : phase aiguë (érythémato-vésiculeuse, suintante) et phase chronique (lichénification, xérose)."
+          ]
+        },
+        {
+          "heading": "Topographie lésionnelle de la dermatite atopique selon l'âge",
+          "bullets": [
+            "Nourrisson : zones convexes du visage, zones convexes des membres, plis du cou.",
+            "Enfant > 2 ans : plis des coudes et des genoux (creux poplités).",
+            "Adulte (3 à 5 % des enfants évoluent vers une DA de l'adulte) : zones bastions (plis des coudes, creux poplités, mains, pieds, cou, visage), formes faciales pures, formes érythrodermiques (rare : érythrodermie atopique), formes à type de prurigo, eczéma chronique des mains."
+          ],
+          "table": {
+            "headers": ["Âge", "Topographies préférentielles de la DA"],
+            "rows": [
+              ["Nourrisson", "Zones convexes du visage et des membres, plis du cou"],
+              ["Enfant > 2 ans", "Plis des coudes + genoux (creux poplités)"],
+              ["Adulte (3–5 %)", "Plis coudes/genoux, mains, pieds, cou, visage ; formes faciales, prurigo, érythrodermie"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Psoriasis = plaques érythémato-squameuses BIEN LIMITÉES sur zones bastions (coudes, genoux, cuir chevelu, ombilic, lombo-sacré, ongles).",
+        "Ongle psoriasique : dé à coudre, onycholyse, hémorragie en flammèche, taches saumonées.",
+        "DA : 3/4 critères cliniques (prurit, chronique/récidivante, topographie typique, ATCD atopie) ; aggravation hivernale.",
+        "Topographie DA : nourrisson = zones convexes ; enfant > 2 ans = plis (coudes, genoux)."
+      ]
+    },
+    {
+      "id": "dermato-dermatophytes",
+      "title": "Infections cutanées : Dermatophytes",
+      "teacher": "Dr Antoine Delpuech",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Champignons filamenteux kératinophiles toujours pathogènes : intertrigos, dermatophytoses de la peau glabre, teignes, onychomycoses et règles strictes du prélèvement mycologique.",
+      "sections": [
+        {
+          "heading": "Caractéristiques générales des dermatophytes",
+          "bullets": [
+            "Champignons filamenteux, NON saprophytes de la peau, des muqueuses et des phanères.",
+            "TOUJOURS pathogènes : leur présence signe l'infection.",
+            "Affinité exclusive pour la kératine (peau, ongles, cheveux/poils) → n'atteignent JAMAIS les muqueuses (≠ Candida)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège tombé aux annales 2025-2026",
+            "text": "Les dermatophytes sont TOUJOURS pathogènes et NE peuvent PAS se localiser sur les muqueuses (car il n'y a pas de kératine)."
+          }
+        },
+        {
+          "heading": "Dermatophytoses des plis et de la peau glabre",
+          "bullets": [
+            "3 dermatophytes à transmission interhumaine : Trichophyton rubrum, Trichophyton interdigitale, Epidermophyton floccosum.",
+            "Petits plis (intertrigo inter-orteils) : touche préférentiellement les 3ème et 4ème espaces inter-orteils.",
+            "Grands plis : atteinte typiquement UNILATÉRALE (≠ Candida qui est bilatéral et symétrique).",
+            "Peau glabre : plaques arrondies ou polycycliques (coalescentes), bordure très évocatrice érythémateuse vésiculeuse et/ou squameuse, évolution CENTRIFUGE avec guérison centrale. Atteinte unique ou multiple (régions découvertes), prurit parfois intense.",
+            "Syndrome « One hand – two feet » : aspect squameux et farineux palmo-plantaire touchant 2 pieds et 1 main."
+          ]
+        },
+        {
+          "heading": "Teignes et dermatophytoses unguéales (onychomycoses)",
+          "bullets": [
+            "Teigne (parasitisme pilaire) : plaques alopéciques squameuses de grande taille, uniques ou peu nombreuses, arrondies, d'extension centrifuge, avec cheveux cassés à quelques millimètres de la peau.",
+            "Onychomycose dermatophytique : débute dans la partie DISTALE et/ou LATÉRALE de la tablette unguéale → leuconychie, puis hyperkératose sous-unguéale, puis onycholyse par décollement distal de la tablette.",
+            "Prise en charge thérapeutique : atteinte distale → détersion + traitement local ; atteinte matricielle → détersion + traitement local + traitement systémique."
+          ]
+        },
+        {
+          "heading": "Diagnostic mycologique des dermatophytes",
+          "bullets": [
+            "Examen mycologique INDISPENSABLE avant toute prescription d'antifongiques (SAUF pour les intertrigos inter-orteils).",
+            "Prélèvement de squames, de cheveux ou d'ongles → PAS d'écouvillonnage.",
+            "Comprend : examen direct (mise en évidence de filaments septés) + culture (précise le genre/espèce)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Règle d'or du prélèvement",
+            "text": "Dermatophyte = prélèvement de squames/cheveux/ongles AVANT antifongique, JAMAIS d'écouvillon ! Exception clinique : intertrigo inter-orteils typique."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Dermatophytes = toujours pathogènes, kératinophiles, jamais sur les muqueuses.",
+        "Intertrigo inter-orteils = 3e et 4e espaces (T. rubrum, T. interdigitale, E. floccosum) ; grands plis = unilatéral.",
+        "Peau glabre = bordure vésiculo-squameuse active, extension centrifuge avec guérison centrale.",
+        "Onychomycose dermatophytique = début distal/latéral ; atteinte matricielle = détersion + local + systémique.",
+        "Prélèvement mycologique indispensable avant traitement (sauf intertrigo inter-orteils), jamais par écouvillon."
+      ]
+    },
+    {
+      "id": "dermato-candida",
+      "title": "Infections cutanées : Candidoses (et comparaison Dermatophytes)",
+      "teacher": "Dr Antoine Delpuech",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Physiopathologie opportuniste de Candida albicans, facteurs favorisants, localisations muqueuses, cutanées et unguéales, diagnostic mycologique et tableau comparatif avec les dermatophytes.",
+      "sections": [
+        {
+          "heading": "Candida albicans et facteurs favorisants",
+          "bullets": [
+            "Endosaprophyte muqueux : tube digestif + muqueuses génitales féminines. JAMAIS présent sur la peau saine.",
+            "Pathogène d'opportunité : prolifération secondaire à un déséquilibre de la flore microbienne muqueuse sous l'influence de facteurs favorisants.",
+            "Facteurs favorisants LOCAUX : humidité, macération, pH acide, irritations chroniques, xérostomie.",
+            "Facteurs favorisants GÉNÉRAUX : immunodépression, diabète, grossesse, âges extrêmes de la vie, antibiotiques généraux, œstroprogestatifs, corticoïdes."
+          ]
+        },
+        {
+          "heading": "Localisations cliniques des candidoses",
+          "bullets": [
+            "Buccales et digestives (prédominent aux extrémités : cavité buccale et anus) : perlèche, glossite, muguet (érythème recouvert d'un enduit blanchâtre se détachant facilement au raclage), candidose œsophagienne, gastro-intestinale, anorectale.",
+            "Génitales : vulvo-vaginite, balanite.",
+            "Intertrigos candidosiques : diagnostic clinique ; grands plis > petits plis ; enduit crémeux malodorant, fissure fréquente du fond du pli, bordure pustuleuse ou collerette desquamative ; atteinte BILATÉRALE et SYMÉTRIQUE.",
+            "Candidose unguéale (phanères) : adultes ayant fréquemment les mains dans l'eau ou le sucre. Débute par un PÉRIONYXIS (paronychie : bourrelet/tuméfaction douloureuse de la zone matricielle et du repli sus-unguéal, issue de pus à la pression), puis envahissement secondaire de la tablette (onyxis proximal/latéral de teinte marron verdâtre ou jaune + onycholyse)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Différence majeure à l'ongle",
+            "text": "Dermatophyte = début DISTAL/latéral (pas de périonyxis). Candida = début PROXIMAL par un PÉRIONYXIS douloureux avec issue de pus."
+          }
+        },
+        {
+          "heading": "Diagnostic mycologique et tableau comparatif",
+          "bullets": [
+            "Pas toujours pratiqué en routine si la présentation clinique est évidente.",
+            "Indications de prélèvement : atypie clinique ou doute diagnostique (avant tout traitement), lésions chroniques ou récidivantes, résistance à un traitement adapté et bien observé.",
+            "Modalités : lésions cutanéo-muqueuses → écouvillon ; atteinte unguéale → découpage d'un fragment de tablette."
+          ],
+          "table": {
+            "headers": ["Critère", "Dermatophytes", "Candida albicans"],
+            "rows": [
+              ["Statut", "Toujours pathogène (non saprophyte)", "Endosaprophyte muqueux (opportuniste)"],
+              ["Muqueuses", "JAMAIS atteintes", "Fréquemment atteintes (muguet, génital)"],
+              ["Grands plis", "Unilatéral", "Bilatéral et symétrique, bordure pustuleuse, fissure"],
+              ["Ongles (début)", "Distal et/ou latéral (hyperkératose, onycholyse)", "Proximal : périonyxis douloureux ± pus puis onyxis"],
+              ["Prélèvement peau/muqueuse", "Squames/cheveux/ongles (PAS d'écouvillon)", "Écouvillon (cutanéo-muqueux) ou fragment d'ongle"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Candida albicans = endosaprophyte muqueux (tube digestif, muqueuses génitales), jamais sur peau saine.",
+        "Intertrigo candidosique = grands plis, bilatéral et symétrique, enduit crémeux, fissure du fond du pli, bordure pustuleuse.",
+        "Ongle candidosique = début par un périonyxis douloureux (bourrelet inflammatoire, pus) puis onyxis proximal.",
+        "Facteurs favorisants locaux : humidité, macération, pH acide, irritations, xérostomie."
+      ]
+    },
+    {
+      "id": "dermato-annales-hors-moodle",
+      "title": "Ce qui tombe aux annales 2024-2026 (thèmes en attente de dépôt Moodle)",
+      "teacher": "Synthèse Annales 2024-2025 & 2025-2026 (Pr Sibaud / équipe)",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Synthèse indispensable de toutes les notions testées et validées par les corrigés officiels des annales 2024-2025 et 2025-2026 dont les supports de cours ne sont pas encore déposés sur Moodle.",
+      "sections": [
+        {
+          "heading": "Physiologie cutanée, flore, cicatrisation et soleil (Annales 2025-2026)",
+          "bullets": [
+            "Absorption transcutanée : plus importante chez le jeune enfant que chez l'adulte ; augmentée sous occlusion ; dépend du site d'application et de la fréquence d'application.",
+            "Thermorégulation : en cas d'exposition au froid survient une vasoconstriction cutanée artériolaire pouvant conduire à une ischémie.",
+            "Barrière cutanée : assurée par la couche cornée (kératinocytes/cornéocytes + lipides intercellulaires), et NON par le complexe mélanocytes-kératinocytes.",
+            "Flore cutanée : Staphylococcus epidermidis appartient à la flore commensale (non pathogène) ; Staphylococcus aureus appartient à la flore pathogène. La flore pathogène (normalement transitoire) peut se loger durablement dans certains sites comme les plis. Chaleur et humidité modifient la flore normale.",
+            "Cicatrisation : la phase de remodelage dure bien plus que 6 mois (classiquement 12 à 24 mois).",
+            "Effets biologiques du soleil : les UVA SONT carcinogènes (piège classique !) ; le vieillissement cutané est lié à l'exposition cumulée ; les UVB favorisent la synthèse de vitamine D ; le soleil a une action antidépressive par stimulation du globe oculaire ; le risque de mélanome est surtout favorisé par les expositions aiguës intermittentes / coups de soleil dans l'enfance (et non les expositions chroniques à l'âge adulte)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges d'annales 2025-2026",
+            "text": "1) Hyperpigmentation = MÉLANINE (et non mélatonine !). 2) Squames = anomalie de la couche cornée (accélération du renouvellement, pas ralentissement). 3) Sclérose cutanée = excès de fibres collagène par les fibroblastes. 4) Cocarde = 3 cercles concentriques ; lésion annulaire = extension centrifuge (pas centripète)."
+          }
+        },
+        {
+          "heading": "Pathologie unguéale et onychomycoses (Annales 2024-2026)",
+          "bullets": [
+            "Croissance unguéale : plus rapide aux mains qu'aux pieds (non comparable : ~3 mm/mois aux mains vs ~1 mm/mois aux pieds).",
+            "Leuconychie : la 1ère cause est microtraumatique (et NON la carence calcique !).",
+            "Hippocratisme digital : déformation avec hypercourbure transversale et longitudinale.",
+            "Onycholyse : peut être d'origine traumatique. Une striation longitudinale du lit de l'ongle peut s'observer en cas de manipulation répétée de la cuticule.",
+            "Mélanonychie : n'est PAS toujours maligne ; peut être longitudinale ou transversale ; peut être induite par certains médicaments ; sa survenue ISOLÉE nécessite un avis spécialisé (éliminer un mélanome), alors que sa survenue concomitante sur PLUSIEURS ongles est plutôt rassurante.",
+            "Sémiologie visuelle tombée aux annales : brachyonychie (ongle court/large), chloronychie (coloration verte à Pseudomonas), lignes de Beau (sillons transversaux), hématomes sous-unguéaux, gouttière longitudinale médiane secondaire à l'arthrose IPD par pseudo-kyste mucoïde comprimant la matrice.",
+            "Onychomycoses en pratique : une désaxation unguéale peut être confondue avec une onychomycose ; prélèvement à la jonction ongle sain-ongle pathologique ; débridement absolument nécessaire en cas de dermatophytome ; vernis antifongiques seuls ont une efficacité < 50 % ; terbinafine systémique efficace en cas d'atteinte de plusieurs ongles.",
+            "Intertrigo fongique inter-orteils (traitement) : crème = meilleure galénique ; traiter TOUS les espaces inter-orteils ; poudre antifongique dans les chaussures ; examiner tous les membres de la famille ; pas d'écouvillon recommandé."
+          ]
+        },
+        {
+          "heading": "Syndrome main-pied, érysipèle et eczéma de contact (Annales 2024-2025)",
+          "bullets": [
+            "Syndrome main-pied : s'observe avec CERTAINS traitements anticancéreux (pas toutes les chimiothérapies, et pas très fréquent avec l'immunothérapie). Classiquement BILATÉRAL ; avec les thérapies ciblées, il est localisé et souvent hyperkératosique.",
+            "Érysipèle (jambe rouge, chaude, douloureuse) : dermo-hypodermite bactérienne aiguë UNILATÉRALE (≠ bilatérale/symétrique). Rechercher des signes généraux associés comme la fièvre. Prise en charge : antibiothérapie PER OS (systémique), jamais d'antibiotiques locaux seuls.",
+            "Eczéma de contact aux chaussures : prurit féroce bilatéral épousant le contact de la chaussure sur le dos des pieds. Conduite à tenir : évoquer un eczéma de contact, organiser des tests allergologiques (patch-tests), conseiller d'arrêter de porter les chaussures incriminées."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Mélanonychie isolée = avis spécialisé ; mélanonychie sur plusieurs ongles = plutôt rassurante.",
+        "Syndrome main-pied = bilatéral, certains anticancéreux, localisé et hyperkératosique sous thérapies ciblées.",
+        "Érysipèle = jambe rouge, chaude, douloureuse, unilatérale + fièvre → antibiotiques per os.",
+        "Gouttière longitudinale médiane de l'ongle = pseudo-kyste mucoïde secondaire à l'arthrose.",
+        "Piège orthographique : hyperpigmentation due à la MÉLANINE (pas mélatonine) ; UVA = carcinogènes."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uecp27-ann26-q1",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 1)",
+      "isAnnale": true,
+      "question": "Concernant la physiologie cutanée :",
+      "options": [
+        "L'absorption transcutanée est plus importante chez le jeune enfant que chez l'adulte",
+        "L'absorption transcutanée est augmentée si l'on réalise une occlusion",
+        "L'absorption transcutanée dépend du site d'application du produit et de la fréquence d'application",
+        "En cas d'exposition au froid survient une vasoconstriction cutanée artériolaire qui peut conduire à une ischémie",
+        "La barrière cutanée est formée par le complexe mélanocytes-kératinocytes"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Réponses exactes : A, B, C, D. L'absorption transcutanée est majorée chez le jeune enfant (rapport surface/poids élevé, couche cornée fine), sous pansement occlusif, et varie selon la zone anatomique et la fréquence d'application. Le froid provoque une vasoconstriction artériolaire pouvant mener à l'ischémie (engelures, gelures). E est fausse : la barrière cutanée est assurée par le stratum corneum (cornéocytes + ciment lipidique intercellulaire), pas par le complexe mélanocytes-kératinocytes (qui assure la photoprotection pigmentaire).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q2",
+      "sheetId": "dermato-semiologie",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 2)",
+      "isAnnale": true,
+      "question": "Concernant les lésions élémentaires :",
+      "options": [
+        "Une macule est une lésion plane",
+        "Le caractère hyperpigmenté d'une lésion est habituellement lié à la production de mélatonine",
+        "Les lésions liquidiennes sont classées selon leur contenu et leur taille",
+        "Un excès de squames peut être dû à un ralentissement de la production de kératinocytes par la membrane basale",
+        "Un excès de production de fibres collagène par les fibroblastes est responsable d'une sclérose cutanée"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Réponses exactes : A, C, E. Une macule est visible et non palpable (plane). Les lésions liquidiennes (vésicule, bulle, pustule) sont classées selon leur taille et leur contenu (clair vs purulent). La sclérose cutanée résulte d'un excès de fibres collagène dermiques. Piège en B : c'est la MÉLANINE (et non la mélatonine, hormone du sommeil !). D est fausse : l'excès de squames (ex. psoriasis) est lié à une accélération du renouvellement épidermique ou un défaut de desquamation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q3",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 3)",
+      "isAnnale": true,
+      "question": "Concernant la physiologie cutanée :",
+      "options": [
+        "Le staphylocoque épidermidis appartient à la flore cutanée pathogène",
+        "Le staphylocoque auréus appartient à la flore cutanée pathogène",
+        "La flore pathogène, normalement transitoire, peut se loger durablement dans certains sites anatomiques comme les plis",
+        "La chaleur et l'humidité peuvent modifier la flore cutanée normale",
+        "La phase de remodelage de la cicatrisation dure en général 6 mois"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Réponses exactes : B, C, D. Staphylococcus aureus appartient à la flore pathogène (transitoire, pouvant coloniser durablement les plis/gîtes), alors que S. epidermidis appartient à la flore commensale résidente (A fausse). Chaleur et humidité modifient la flore normale. E est fausse : la phase de remodelage de la cicatrisation dure généralement 1 à 2 ans (12 à 24 mois).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q4",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 4)",
+      "isAnnale": true,
+      "question": "Concernant les effets biologiques du soleil :",
+      "options": [
+        "Les ultra-violets A ne sont pas carcinogènes",
+        "Le vieillissement cutané est en rapport avec une exposition cumulée",
+        "Les UVB favorisent la synthèse de la vitamine D",
+        "Le soleil a une action antidépressive par stimulation du globe oculaire",
+        "Le risque de mélanome est surtout favorisé par des expositions chroniques à l'âge adulte"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Réponses exactes : B, C, D. A est fausse : les UVA SONT carcinogènes (comme les UVB) et responsables du photovieillissement. E est fausse : le mélanome est surtout favorisé par les expositions aiguës intermittentes (coups de soleil), notamment dans l'enfance ; les expositions cumulées chroniques favorisent plutôt les carcinomes épidermoïdes et le vieillissement cutané.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q5",
+      "sheetId": "dermato-dermatophytes",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 5)",
+      "isAnnale": true,
+      "question": "Concernant le traitement des infections fongiques inter-orteils :",
+      "options": [
+        "La meilleure galénique à utiliser est la crème",
+        "Tous les espaces inter-orteils doivent être traités",
+        "Un prélèvement mycologique par écouvillon est recommandé",
+        "Un traitement des chaussures par poudre antifongique est nécessaire",
+        "Il est conseillé d'examiner tous les membres de la famille à la recherche de foyers d'infections"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "Réponses exactes : A, B, D, E. C est fausse : pour un intertrigo inter-orteils (dermatophyte), le prélèvement mycologique n'est pas indispensable en 1ère intention, et pour les dermatophytes on ne fait JAMAIS d'écouvillonnage (on gratte des squames).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q6",
+      "sheetId": "dermato-dermatophytes",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 6)",
+      "isAnnale": true,
+      "question": "Concernant les onychomycoses :",
+      "options": [
+        "Une désaxation unguéale peut être confondue avec une onychomycose",
+        "Le prélèvement mycologique se fait à la jonction ongle sain-ongle pathologique",
+        "Un débridement est absolument nécessaire en cas de dermatophytome",
+        "Les vernis antifongiques permettent la guérison dans 50 % des cas",
+        "Un traitement systémique par terbinafine est efficace en cas d'atteinte de plusieurs ongles"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Réponses exactes : A, B, C, E. Le prélèvement doit cibler la jonction zone saine / zone malade où le champignon est actif. Le dermatophytome (amas fongique dense) impose un débridement mécanique. La terbinafine orale est le traitement de référence en cas d'atteinte matricielle ou de plusieurs ongles. D est fausse : les vernis antifongiques seuls ont un taux de guérison bien inférieur à 50 %.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uecp27-ann26-q7",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 7)",
+      "isAnnale": true,
+      "question": "Concernant les 5 images d'anomalies unguéales de l'examen : (1) ongle très court et large en raquette ; (2) stries longitudinales fissuraires multiples ; (3) coloration vert-noirâtre de la tablette ; (4) surface unguéale rugueuse et grésée ; (5) bande/fissure longitudinale rougeâtre. Quelles associations image/légende sont exactes ?",
+      "options": [
+        "L'image 1 (ongle court et large) correspond à une brachyonychie",
+        "L'image 2 (stries longitudinales) correspond à une onychoptose",
+        "L'image 3 (ongle verdâtre) correspond à une chloronychie",
+        "L'image 4 (ongles rugueux grésés) correspond à une onychoschizie",
+        "L'image 5 (bande longitudinale rougeâtre) correspond à une mélanonychie"
+      ],
+      "correctIndices": [0, 2],
+      "explanation": "Réponses exactes : A et C. Image 1 = brachyonychie (ongle court et large). Image 3 = chloronychie (coloration verte typique d'une colonisation à Pseudomonas aeruginosa). Image 2 = onychorrhexie (pas onychoptose = chute de l'ongle). Image 4 = trachyonychie / ongles grésés (pas onychoschizie = dédoublement lamellaire distal). Image 5 = érythronychie longitudinale (pas mélanonychie qui est brune/noire).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uecp27-ann26-q8",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 8)",
+      "isAnnale": true,
+      "question": "Mme M, 50 ans, consulte pour une lésion asymptomatique évoluant depuis plusieurs mois : dépression longitudinale large en gouttière sur toute la longueur de la tablette unguéale avec petite voussure translúcide du repli sus-unguéal en regard. Quelles propositions sont exactes ?",
+      "options": [
+        "On voit un sillon longitudinal",
+        "On voit une gouttière longitudinale",
+        "Cette pathologie est secondaire à l'arthrose",
+        "Il s'agit vraisemblablement d'un pseudo-kyste mucoïde",
+        "Il s'agit vraisemblablement d'un papillome"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Réponses exactes : B, C, D. Le pseudo-kyste mucoïde du repli proximal, secondaire à une arthrose de l'articulation interphalangienne distale (IPD), comprime la matrice unguéale et entraîne une gouttière longitudinale (dépression large, distincte d'un simple sillon fin).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann26-q9",
+      "sheetId": "dermato-psoriasis-da",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 9)",
+      "isAnnale": true,
+      "question": "Un patient présente sur les faces d'extension des genoux et des coudes des plaques rouges recouvertes de squames blanchâtres épaisses, aux contours très nets. Quelles sont vos hypothèses ?",
+      "options": [
+        "Plaques érythémato-squameuses",
+        "Placards vésiculo-bulleux",
+        "Lésions bien limitées",
+        "Eczéma",
+        "Psoriasis"
+      ],
+      "correctIndices": [0, 2, 4],
+      "explanation": "Réponses exactes : A, C, E. Tableau typique de psoriasis vulgaire sur zones bastions (coudes et genoux) : plaques érythémato-squameuses BIEN LIMITÉES (à la différence de l'eczéma, dont les contours sont émiettés/mal limités et qui comporte des vésicules en phase aiguë).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp27-ann26-q10",
+      "sheetId": "dermato-candida",
+      "source": "Annale UECP 27 Session 1 2025-2026 (QRM 10)",
+      "isAnnale": true,
+      "question": "À propos des infections mycosiques :",
+      "options": [
+        "Les dermatophytes sont toujours pathogènes",
+        "Les dermatophytes peuvent se localiser sur les muqueuses",
+        "Le Candida est saprophyte des muqueuses",
+        "Au niveau unguéal, l'infection à Candida débute par un périonyxis",
+        "L'humidité et la macération sont des facteurs favorisant les infections à Candida"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Réponses exactes : A, C, D, E. B est fausse : les dermatophytes ont une affinité exclusive pour la kératine et n'atteignent JAMAIS les muqueuses (contrairement à Candida albicans, endosaprophyte des muqueuses digestives et génitales).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp27-ann25-q1",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 1)",
+      "isAnnale": true,
+      "question": "Concernant la mélanonychie :",
+      "options": [
+        "Elle est toujours maligne, signe de mélanome unguéal",
+        "Elle peut être longitudinale ou transversale",
+        "Sa survenue de façon isolée doit nécessiter un avis spécialisé",
+        "Elle peut être induite par certains traitements médicamenteux",
+        "Sa survenue concomitante sur plusieurs ongles est plutôt rassurante"
+      ],
+      "correctIndices": [1, 2, 3, 4],
+      "explanation": "Réponses exactes : B, C, D, E. A est fausse : une mélanonychie a de nombreuses causes bénignes (ethnique, médicamenteuse, traumatique, nævus). En revanche, une mélanonychie isolée (monodactylique) doit faire demander un avis dermatologique pour éliminer un mélanome unguéal, tandis qu'une atteinte polydactylique concomitante est rassurante.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann25-q2",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 2)",
+      "isAnnale": true,
+      "question": "Concernant le syndrome main-pied :",
+      "options": [
+        "S'observe au cours de certains traitements anticancéreux",
+        "Il est très fréquent avec l'immunothérapie",
+        "Il s'observe avec toutes les chimiothérapies",
+        "Il est localisé et souvent hyperkératosique avec les thérapies ciblées",
+        "Il est classiquement bilatéral"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Réponses exactes : A, D, E. Le syndrome main-pied est une toxicité cutanée bilatérale de certains anticancéreux (notamment 5-FU, capécitabine, doxorubicine liposomale, inhibiteurs multikinases). Il ne survient pas avec toutes les chimiothérapies (C fausse) et n'est pas caractéristique de l'immunothérapie (B fausse). Sous thérapies ciblées, il prend un aspect localisé aux zones de pression et volontiers hyperkératosique.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann25-q3",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 3)",
+      "isAnnale": true,
+      "question": "Sur une photographie des doigts d'un patient sous chimiothérapie, on observe un décollement jaunâtre distal de plusieurs tablettes, des dépressions transversales parallèles à la lunule et des taches brun-rougeâtres sous-unguéales disto-latérales. Que retenez-vous ?",
+      "options": [
+        "Présence d'une onychomadèse",
+        "Présence d'onycholyse",
+        "Présence de lignes de Beau",
+        "Présence d'hématomes sous-unguéaux",
+        "Présence d'une ou plusieurs mélanonychies"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Réponses exactes : B, C, D. L'image montre une onycholyse distale (décollement jaunâtre), des lignes de Beau (sillons transversaux traduisant un arrêt temporaire de l'activité matricielle) et des hématomes sous-unguéaux. Il n'y a ni onychomadèse (décollement proximal complet de la tablette) ni mélanonychie.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann25-q4",
+      "sheetId": "dermato-semiologie",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 4)",
+      "isAnnale": true,
+      "question": "Sur une photographie, on observe une tache cutanée complètement blanche (achromique), sans aucun relief, de forme ovalaire et aux contours nets. Comment la décririez-vous ?",
+      "options": [
+        "C'est une macule",
+        "C'est une papule",
+        "C'est une lésion hypopigmentée",
+        "La lésion est assez bien limitée",
+        "La forme est ovalaire"
+      ],
+      "correctIndices": [0, 3, 4],
+      "explanation": "Réponses exactes : A, D, E. C'est une macule (plane, non palpable, donc pas une papule), assez bien limitée et ovalaire. Piège en C : la lésion est totalement blanche = ACHROMIQUE (dépigmentée, type vitiligo), et non simplement hypopigmentée.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uecp27-ann25-q5",
+      "sheetId": "dermato-semiologie",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 5)",
+      "isAnnale": true,
+      "question": "Sur une photographie d'une kératodermie palmaire (paume épaissie, rugueuse, discrètement jaunâtre), que retenir ?",
+      "options": [
+        "Il existe une atrophie cutanée",
+        "La couleur de la peau est un peu jaunâtre",
+        "La peau paraît épaissie et rugueuse",
+        "Il existe probablement un excès de fibres collagène dans le derme",
+        "L'anomalie se fait probablement aux dépens du stratum corneum"
+      ],
+      "correctIndices": [1, 2, 4],
+      "explanation": "Réponses exactes : B, C, E. Une hyperkératose / kératodermie palmaire se traduit par une peau épaissie, rugueuse, d'aspect jaunâtre liée à un épaississement de la couche cornée (stratum corneum). Il ne s'agit ni d'atrophie cutanée (A fausse) ni de sclérose dermique par excès de collagène (D fausse).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann25-q6",
+      "sheetId": "dermato-semiologie",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 6)",
+      "isAnnale": true,
+      "question": "Au sujet des lésions élémentaires :",
+      "options": [
+        "Les vésicules et les pustules sont des lésions liquidiennes à liquide clair",
+        "Les squames correspondent à une anomalie de la couche cornée",
+        "Une lésion en cocarde est une lésion formée de 3 cercles concentriques",
+        "Une lésion annulaire s'étend de manière centripète",
+        "Les lésions cutanées ont le plus souvent une forme irrégulière"
+      ],
+      "correctIndices": [1, 2],
+      "explanation": "Réponses exactes : B, C. A est fausse : la pustule contient du pus (liquide trouble), pas un liquide clair. D est fausse : une lésion annulaire s'étend de manière CENTRIFUGE (du centre vers la périphérie). E est fausse : la majorité des lésions cutanées ont des formes géométriques simples (arrondies, ovalaires, annulaires).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp27-ann25-q7",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 7)",
+      "isAnnale": true,
+      "question": "Au sujet des ongles :",
+      "options": [
+        "La vitesse de croissance des ongles des mains et des pieds est assez comparable",
+        "La 1ère cause de leuconychie est la carence calcique",
+        "Un hippocratisme digital se définit par une déformation avec hypercourbure transversale et longitudinale",
+        "L'onycholyse peut être d'origine traumatique",
+        "Une striation longitudinale du lit de l'ongle peut s'observer en cas de manipulation répétée de la cuticule"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "Réponses exactes : C, D, E. A est fausse : les ongles des mains poussent ~3 fois plus vite que ceux des pieds (~3 mm/mois vs ~1 mm/mois). B est fausse : la 1ère cause de leuconychie ponctuée est microtraumatique (mythe de la carence calcique).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp27-ann25-q8",
+      "sheetId": "dermato-dermatophytes",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 8)",
+      "isAnnale": true,
+      "question": "Mme C., 40 ans, présente une macération blanchâtre, fissuraire et desquamative dans les 4èmes espaces inter-orteils, de façon bilatérale. Qu'en pensez-vous ?",
+      "options": [
+        "Il s'agit d'un intertrigo",
+        "La cause la plus probable est un psoriasis",
+        "La cause la plus probable est une dermatophytie",
+        "Vous mettez en place un traitement local antimycosique",
+        "Vous mettez d'emblée en place un traitement systémique par terbinafine"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Réponses exactes : A, C, D. L'atteinte des 3ème et 4ème espaces inter-orteils est la localisation préférentielle de l'intertrigo dermatophytique (« pied d'athlète »). Le traitement de 1ère intention est un antimycosique local (crème), sans recours d'emblée à la terbinafine systémique.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp27-ann25-q9",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 9)",
+      "isAnnale": true,
+      "question": "Mr R., 73 ans, consulte pour une jambe rouge, chaude, œdématiée et douloureuse (placard érythémateux étendu unilatéral de la jambe) :",
+      "options": [
+        "Il s'agit probablement d'un eczéma",
+        "Vous cherchez des symptômes associés comme de la fièvre",
+        "La prise en charge repose sur l'application d'antibiotiques localement",
+        "La prise en charge repose sur des antibiotiques per os",
+        "Le plus souvent ce type d'atteinte est bilatéral et symétrique"
+      ],
+      "correctIndices": [1, 3],
+      "explanation": "Réponses exactes : B, D. Tableau typique d'érysipèle (dermo-hypodermite bactérienne aiguë non nécrosante) : grosse jambe rouge aiguë fébrile, classiquement UNILATÉRALE (E fausse). La prise en charge repose sur une antibiothérapie systémique (per os, type amoxicilline), jamais sur des antibiotiques topiques (C fausse).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp27-ann25-q10",
+      "sheetId": "dermato-annales-hors-moodle",
+      "source": "Annale UECP 27 Session 1 2024-2025 (QRM 10)",
+      "isAnnale": true,
+      "question": "Mme A., 24 ans, se plaint d'un prurit féroce au niveau des 2 pieds, avec un érythème bien délimité sur le dos des avant-pieds reproduisant exactement l'empeigne de ses chaussures en cuir :",
+      "options": [
+        "Il s'agit sûrement d'une gale au vu des démangeaisons",
+        "Le diagnostic le plus probable est celui de dermatophytie profuse",
+        "Il faut évoquer un eczéma de contact",
+        "Il faut organiser des tests allergologiques",
+        "Il faut dire à la patiente de ne plus porter ces chaussures"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "Réponses exactes : C, D, E. La topographie bilatérale reproduisant exactement la zone de contact avec la chaussure est pathognomonique d'un eczéma de contact allergique (cuir, chrome, colles). Il faut évincer l'allergène (ne plus porter ces chaussures) et réaliser un bilan allergologique (patch-tests).",
+      "difficulty": "easy"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uecp27-fc-1",
+      "sheetId": "dermato-semiologie",
+      "front": "Quelle est la différence fondamentale entre macule, papule et nodule ?",
+      "back": "Macule = visible NON palpable (plane). Papule = en relief tissulaire < 1 cm (plaque si grande taille). Nodule = en relief tissulaire > 1 cm, infiltré.",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uecp27-fc-2",
+      "sheetId": "dermato-semiologie",
+      "front": "Citez les 3 lésions élémentaires liquidiennes et leurs caractéristiques.",
+      "back": "Vésicule (1 à 2 mm, liquide clair), Bulle (> 5 mm, liquide clair), Pustule (contenu purulent/trouble, NON clair).",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uecp27-fc-3",
+      "sheetId": "dermato-semiologie",
+      "front": "Qu'est-ce que le phénomène de Koebner ?",
+      "back": "Apparition de lésions d'une dermatose (ex. psoriasis) sur des zones de peau traumatisée, le long d'une strie de grattage ou d'une cicatrice chirurgicale.",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uecp27-fc-4",
+      "sheetId": "dermato-semiologie",
+      "front": "Quelle est la définition précise d'une érythrodermie ?",
+      "back": "Érythème confluant + desquamation touchant ≥ 90 % de la surface cutanée, d'évolution prolongée (> 6 semaines).",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uecp27-fc-5",
+      "sheetId": "dermato-semiologie",
+      "front": "Définissez érythème, exanthème et énanthème.",
+      "back": "Érythème : vasodilatation des vaisseaux cutanés superficiels. Exanthème : érythème d'apparition brutale et transitoire. Énanthème : atteinte muqueuse associée à l'exanthème.",
+      "tag": "Sémiologie"
+    },
+    {
+      "id": "uecp27-fc-6",
+      "sheetId": "dermato-psoriasis-da",
+      "front": "Quelles sont les zones bastions du psoriasis ?",
+      "back": "Coudes, genoux (zones exposées aux traumatismes et frottements), cuir chevelu, ombilic, région lombo-sacrée, ongles.",
+      "tag": "Psoriasis"
+    },
+    {
+      "id": "uecp27-fc-7",
+      "sheetId": "dermato-psoriasis-da",
+      "front": "Quels sont les 4 signes de l'atteinte unguéale du psoriasis ?",
+      "back": "Ongle en dé à coudre, onycholyse, hémorragies en flammèche, taches saumonées.",
+      "tag": "Psoriasis"
+    },
+    {
+      "id": "uecp27-fc-8",
+      "sheetId": "dermato-psoriasis-da",
+      "front": "Quels sont les 4 critères cliniques diagnostiques (3/4 requis) de la dermatite atopique ?",
+      "back": "1) Prurit, 2) Éruption chronique et/ou récidivante, 3) Topographie typique des lésions, 4) Antécédents personnels ou familiaux d'atopie.",
+      "tag": "Dermatite atopique"
+    },
+    {
+      "id": "uecp27-fc-9",
+      "sheetId": "dermato-psoriasis-da",
+      "front": "Comparez la topographie de la dermatite atopique chez le nourrisson vs l'enfant > 2 ans.",
+      "back": "Nourrisson : zones convexes du visage et des membres + plis du cou. Enfant > 2 ans : plis des coudes et des genoux (creux poplités).",
+      "tag": "Dermatite atopique"
+    },
+    {
+      "id": "uecp27-fc-10",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Les dermatophytes peuvent-ils être saprophytes ou atteindre les muqueuses ?",
+      "back": "NON ! Les dermatophytes sont TOUJOURS pathogènes, ont une affinité exclusive pour la kératine et n'atteignent JAMAIS les muqueuses.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-11",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Quels sont les 3 dermatophytes à transmission interhumaine et les espaces inter-orteils préférentiels ?",
+      "back": "Trichophyton rubrum, Trichophyton interdigitale, Epidermophyton floccosum. Espaces préférentiels : 3ème et 4ème espaces inter-orteils.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-12",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Quel est l'aspect typique d'une dermatophytose de la peau glabre ?",
+      "back": "Plaques arrondies ou polycycliques à bordure érythémateuse vésiculeuse et/ou squameuse, d'évolution centrifuge avec guérison centrale.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-13",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Comment distingue-t-on l'onychomycose dermatophytique de l'onychomycose candidosique ?",
+      "back": "Dermatophyte : début DISTAL/latéral (leuconychie, hyperkératose sous-unguéale, onycholyse). Candida : début PROXIMAL par un périonyxis douloureux (± pus) puis onyxis proximal/latéral marron verdâtre.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-14",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Quelle est la conduite thérapeutique face à une dermatophytose unguéale distale vs matricielle ?",
+      "back": "Atteinte distale : détersion + traitement local. Atteinte matricielle : détersion + traitement local + traitement systémique (ex. terbinafine).",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-15",
+      "sheetId": "dermato-dermatophytes",
+      "front": "Quelles sont les règles du prélèvement mycologique pour un dermatophyte ?",
+      "back": "Indispensable AVANT tout antifongique (sauf intertrigo inter-orteils). Prélèvement de squames, cheveux ou ongles (à la jonction sain/pathologique). PAS d'écouvillonnage ! Examen direct (filaments septés) + culture.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-16",
+      "sheetId": "dermato-candida",
+      "front": "Quelles sont les différences entre un intertrigo des grands plis dermatophytique et candidosique ?",
+      "back": "Dermatophyte : atteinte UNILATÉRALE. Candida : atteinte BILATÉRALE et SYMÉTRIQUE, enduit crémeux malodorant, fissure du fond du pli, bordure pustuleuse ou collerette desquamative.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-17",
+      "sheetId": "dermato-candida",
+      "front": "Citez les facteurs favorisants locaux et généraux des infections à Candida.",
+      "back": "Locaux : humidité, macération, pH acide, irritations chroniques, xérostomie. Généraux : immunodépression, diabète, grossesse, âges extrêmes, ATB généraux, œstroprogestatifs, corticoïdes.",
+      "tag": "Mycologie"
+    },
+    {
+      "id": "uecp27-fc-18",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Quelle conduite adopter devant une mélanonychie isolée vs multiple ?",
+      "back": "Isolée (un seul ongle) : avis spécialisé indispensable pour éliminer un mélanome unguéal. Concomitante sur plusieurs ongles : plutôt rassurante (cause ethnique ou médicamenteuse).",
+      "tag": "Ongles (Annales)"
+    },
+    {
+      "id": "uecp27-fc-19",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Qu'évoque une gouttière longitudinale médiane de l'ongle chez un patient de 50 ans ?",
+      "back": "Un pseudo-kyste mucoïde du repli sus-unguéal comprimant la matrice, secondaire à l'arthrose de l'articulation interphalangienne distale (IPD).",
+      "tag": "Ongles (Annales)"
+    },
+    {
+      "id": "uecp27-fc-20",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Quelles sont les caractéristiques du syndrome main-pied ?",
+      "back": "Toxicité cutanée BILATÉRALE de certains anticancéreux (pas toutes les chimios, rare sous immunothérapie). Sous thérapies ciblées : aspect localisé aux zones d'appui et souvent hyperkératosique.",
+      "tag": "Oncologie (Annales)"
+    },
+    {
+      "id": "uecp27-fc-21",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Quelle est la prise en charge d'une grosse jambe rouge, chaude et douloureuse unilatérale (érysipèle) ?",
+      "back": "Rechercher une fièvre / signes généraux et instaurer une antibiothérapie PER OS (systémique). Jamais d'antibiotiques locaux seuls.",
+      "tag": "Infectiologie (Annales)"
+    },
+    {
+      "id": "uecp27-fc-22",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Quels sont les effets biologiques des UV (UVA vs UVB) tombés aux annales ?",
+      "back": "UVA = carcinogènes + photovieillissement (exposition cumulée). UVB = carcinogènes + synthèse de vitamine D. Mélanome = surtout lié aux expositions aiguës intermittentes (coups de soleil dans l'enfance).",
+      "tag": "Physiologie (Annales)"
+    },
+    {
+      "id": "uecp27-fc-23",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Quelle différence entre S. epidermidis et S. aureus dans la flore cutanée ?",
+      "back": "S. epidermidis = flore commensale (résidente, non pathogène). S. aureus = flore pathogène (normalement transitoire, pouvant coloniser durablement les plis).",
+      "tag": "Physiologie (Annales)"
+    },
+    {
+      "id": "uecp27-fc-24",
+      "sheetId": "dermato-annales-hors-moodle",
+      "front": "Définissez brachyonychie, chloronychie et hippocratisme digital.",
+      "back": "Brachyonychie : ongle court et large. Chloronychie : coloration verte de l'ongle (Pseudomonas). Hippocratisme digital : hypercourbure transversale et longitudinale de la tablette.",
+      "tag": "Ongles (Annales)"
+    }
+  ]
+}

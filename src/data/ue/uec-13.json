@@ -1,0 +1,1057 @@
+{
+  "id": "uec-13",
+  "code": "UEC 13",
+  "title": "Sociologie et anthropologie",
+  "shortTitle": "Socio & Anthropo",
+  "examDate": "2027-01-07",
+  "examLocation": "Rangueil",
+  "examFormat": "QCM",
+  "status": "reste-2h",
+  "color": "pink",
+  "coverageNote": "Il restera 2 h de cours après la sem. 50 (8/10 h). Annale 2025-2026 en quiz Moodle interactif (les 3 QCM d'entraînement et la grille des concepts sont intégrés ici).",
+  "sheets": [
+    {
+      "id": "cm1-2-intro-sociologie-sante",
+      "title": "CM1 & 2 : Introduction à la sociologie de la santé et grands auteurs",
+      "teacher": "Yves Morales",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Enjeux de la sociologie de la santé, définitions évolutives de la santé (Leriche, Canguilhem, OMS, Nordenfelt), grands paradigmes et auteurs fondateurs : Auguste Comte, Émile Durkheim (fait social, suicide, socialisation), Talcott Parsons (rôle de malade), Eliot Freidson & Michel Foucault (dominance médicale, biopouvoir) et Pierre Bourdieu (habitus, hexis, champs, 4 capitaux, violence symbolique).",
+      "sections": [
+        {
+          "heading": "Utilité de la sociologie de la santé et définitions de la santé",
+          "bullets": [
+            "Nouveaux impératifs en santé : hausse des coûts et rationalisation des pratiques (Castel & Dalgalarrondo, 2005 ; Pierru, 2007), Evidence-Based Medicine, passage du curatif au préventif (Charte d'Ottawa 1986, ETP), montée de la figure du patient-acteur et démarches participatives (Loi HPST 2009, HAS 2020).",
+            "Sociologie (Auguste Comte, 1830-1842, positivisme) : « étude scientifique de l'organisation des sociétés humaines » (« physique sociale » au sommet de la hiérarchie des sciences). Là où la médecine voit le corps biologique « naturel », la sociologie étudie l'individu social façonné par les institutions, la culture et les normes.",
+            "Définitions évolutives de la santé : René Leriche (1936, biologique) = « la vie dans le silence des organes » ; Georges Canguilhem (1963, dynamique/adaptative) = « la capacité de surmonter les crises » ; OMS (1946, multidimensionnelle) = « état de complet bien-être physique, mental et social, et ne consiste pas seulement en une absence de maladie ou d'infirmité » ; OMS (1984, empowerment) = ressources sociales/personnelles/physiques ; Lennart Nordenfelt (1987, capacitaire) = « capacité à atteindre ses objectifs par soi-même »."
+          ]
+        },
+        {
+          "heading": "Émile Durkheim : faits sociaux, suicide et socialisation",
+          "bullets": [
+            "Émile Durkheim (1858-1917), père fondateur de la sociologie contemporaine, approche holistique : la sociologie est « la science des institutions, de leur genèse et de leur fonctionnement ».",
+            "Fait social (Les Règles de la méthode sociologique, 1895) : « manières d'agir, de penser et de sentir qui sont extérieures à l'individu et dotées d'un pouvoir de coercition en vertu duquel elles s'imposent à lui » (critères : extériorité, coercition, généralité, historicité).",
+            "Le Suicide (1897) : fait social sui generis déterminé par 2 axes — Intégration sociale (suicide égoïste = trop faible intégration ; suicide altruiste = trop forte intégration) et Régulation morale (suicide anomique = faible régulation lors de crises ; suicide fataliste = régulation excessive/oppressive).",
+            "Socialisation chez Durkheim : processus par lequel un être biologique est transformé en un être social via l'intégration sociale et la régulation sociale."
+          ]
+        },
+        {
+          "heading": "Parsons, Freidson et Foucault : rôle de malade et critique de la médecine",
+          "bullets": [
+            "Talcott Parsons (The Social System, 1951 — fonctionnalisme) : la maladie est une déviance sociale (dont l'individu n'est pas tenu responsable) qui empêche de remplir ses rôles sociaux. Il théorise le « rôle de malade » (droits : exempté d'obligations, non responsable ; devoirs : vouloir guérir, consulter et obéir au médecin) → modèle asymétrique et consensuel.",
+            "Eliot Freidson (1970, Profession of Medicine / Professional Dominance) : passage de la sociologie médicale à la sociologie de la santé ; le malade et la maladie sont des produits sociaux ; critique de la position de dominance de la profession médicale et modèle du conflit / négociation.",
+            "Michel Foucault (Surveiller et punir, 1975 ; Histoire de la sexualité) : le corps est un lieu de pouvoir ; concepts de savoir-pouvoir et de biopouvoir. Critique de la médicalisation de problèmes sociaux (vieillissement, obésité, anxiété, sexualité, éducation)."
+          ]
+        },
+        {
+          "heading": "Pierre Bourdieu : sociologie critique et concepts clés",
+          "bullets": [
+            "Démarche holistique et critique (La Distinction, 1979) : parle d'« agents » (et non d'acteurs) soumis au déterminisme social des socialisations de classe.",
+            "Habitus : système de dispositions durables et transférables, acquises et incorporées par socialisation (primaire dans la famille, secondaire à l'école/travail), fonctionnant comme principe inconscient d'action et de perception.",
+            "Ethos : ensemble des dispositions morales faisant partie de l'habitus. Hexis corporelle : dispositions durables du corps (manières de se tenir, marcher, parler) qui expriment socialement l'habitus.",
+            "Champ : espace social défini par des enjeux et lois spécifiques où les agents occupent des positions dominantes ou dominées (ex. champ médical, hospitalier, scolaire).",
+            "Les 4 capitaux : Économique (argent, biens), Culturel (diplômes, savoirs), Social (réseau de relations), Symbolique (prestige, reconnaissance).",
+            "Violence symbolique : imposition d'une domination perçue comme naturelle et non arbitraire, donc acceptée et non discutée par les dominés."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Émile Durkheim est l'auteur du concept de « fait social » et des 4 types de suicides (égoïste, altruiste, anomique, fataliste).",
+        "Santé : Leriche = silence des organes ; Canguilhem = surmonter les crises ; OMS 1946 = complet bien-être physique, mental et social.",
+        "Parsons = fonctionnalisme et « rôle de malade » ; Freidson = dominance professionnelle ; Foucault = biopouvoir.",
+        "Bourdieu = habitus, ethos, hexis corporelle, champ, 4 capitaux (économique, culturel, social, symbolique) et violence symbolique."
+      ]
+    },
+    {
+      "id": "cm3-action-publique-sante",
+      "title": "CM3 : Sociologie de l'action publique en santé et prévention",
+      "teacher": "Yves Morales",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Socio-histoire de la santé publique (Hôtel-Dieu, hygiénisme, Sécurité sociale 1945, Framingham, Charte d'Ottawa 1986, lois Kouchner 2002 et HPST 2009), les 4 types de prévention (+ communautaire), sanitarisation, biolégitimité, passage des politiques publiques (top-down) à l'action publique (bottom-up) et construction/mise à l'agenda des problèmes publics.",
+      "sections": [
+        {
+          "heading": "Socio-histoire de la santé publique et des politiques de prévention",
+          "bullets": [
+            "Moyen-Âge : Hôtel-Dieu (charité pour les indigents). XVIIIe siècle : 1res mesures coercitives contre les épidémies (peste, choléra, variole). XIXe siècle : courant hygiéniste (liens maladies/conditions sociales, égouts, tuberculose, mais aussi discours eugéniste et responsabilité individuelle).",
+            "1945-1946 : Ordonnances des 4 et 19 octobre 1945 créant la Sécurité sociale + CNESDS (devenu CFES en 1972, INPES en 2009). Préambule de la Constitution de 1946 : la protection de la santé de tous devient un devoir de l'État.",
+            "Années 1950-1960 : définition OMS 1952 de la santé publique ; premières grandes enquêtes épidémiologiques (étude de Framingham dès 1948) alertant sur les maladies chroniques/cardiovasculaires et la sédentarité.",
+            "Années 1970-1980 : passage de la médecine curative à la médecine préventive ; responsabilisation de l'« homo sanitas » (l'individu devient auteur de sa maladie par ses comportements) ; Charte d'Ottawa (OMS, 1986) promouvant la santé dans toutes les politiques publiques.",
+            "XXIe siècle : Loi Kouchner (4 mars 2002 : droits des malades, usager acteur), Loi de santé publique (9 août 2004 : HCSP), Loi HPST (2009 : agencification, création des ARS, New Public Management — Pierru), puis lois Touraine (2016), Buzyn (2019), Rist (2023)."
+          ]
+        },
+        {
+          "heading": "Les 4 types de prévention (+ prévention communautaire)",
+          "bullets": [
+            "Sanitarisation de la société (sanitarism / healthism ; Fassin, 1998 ; Drulhe & Sicot, 2011) : idéologie et politiques valorisant la quête d'une santé idéale au plan populationnel. Biolégitimité (Fassin & Memmi, 2004) : reconnaissance de la vie biologique comme bien suprême.",
+            "Prévention communautaire (essor années 1990 avec les patients experts du SIDA) : participation accrue des populations à la définition des actions de prévention qui les concernent."
+          ],
+          "table": {
+            "headers": ["Type de prévention", "Objectif", "Exemples du cours"],
+            "rows": [
+              ["Prévention primaire", "Éviter l'apparition d'un problème de santé", "Vaccination, activité physique"],
+              ["Prévention secondaire", "Détecter/traiter à un stade précoce pour réduire durée/progression", "Dépistage d'un cancer"],
+              ["Prévention tertiaire", "Réduire les effets et minimiser le handicap d'une maladie chronique", "Prévention des complications du diabète"],
+              ["Prévention quaternaire", "Identifier le risque de surmédicalisation ou de iatrogénie, éviter les actes invasifs inutiles", "Lutte contre les surdiagnostics et la iatrogénie médicamenteuse"]
+            ]
+          }
+        },
+        {
+          "heading": "De la politique publique à l'action publique et mise à l'agenda",
+          "bullets": [
+            "Sociologie des organisations (Crozier & Friedberg, 1977) : analyse financement, régulation, jeux d'acteurs dans le système de santé.",
+            "Politiques publiques (démarche top-down : décidée d'en haut par l'État) vs Action publique (démarche bottom-up, Thoenig 1998 : co-construction du traitement d'un problème public par acteurs gouvernementaux ET non gouvernementaux, suivre l'action « en train de se faire »).",
+            "Sociologie des problèmes publics et approches pragmatistes (Gusfield, Beck, H. Becker, Gilbert & Henry, Chateauraynaud) : un problème de santé est un construit social ayant une « carrière », porté par des « entrepreneurs de causes » et des « lanceurs d'alerte ».",
+            "Mise à l'agenda (Hassenteufel, 2010) : transformation d'un problème privé ou latent en problème public nécessitant une intervention étatique (législative, administrative ou financière).",
+            "Injonctions contemporaines : coordination des parcours, « gouvernement par la participation » (Carrel, 2017), ETP, télémédecine/numérique, lutte contre la sédentarité (stratégie nationale sport-santé)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "4 types de prévention : primaire (éviter apparition), secondaire (dépistage précoce), tertiaire (réduire complications/handicap), quaternaire (éviter surmédicalisation/iatrogénie).",
+        "Loi Kouchner (2002) = droits des malades ; Loi HPST (2009) = agencification et création des ARS.",
+        "Politique publique = top-down ; Action publique = bottom-up (co-construction État + acteurs non gouvernementaux).",
+        "Mise à l'agenda = passage d'un problème privé/latent à un problème public pris en charge par l'État."
+      ]
+    },
+    {
+      "id": "cm4-5-socialisations-corps-parcours",
+      "title": "CM4 & 5 : Socialisations, genre, usages sociaux du corps et parcours de soins",
+      "teacher": "Yves Morales",
+      "durationMin": 35,
+      "priority": "high",
+      "summary": "Théories de la socialisation (Dubar, Darmon, G.H. Mead : primaire/secondaire), genre et naturalisation (Beauvoir, Delphy, Scott, Connell, effet Montesquieu), techniques du corps (Mauss), usages sociaux du corps et cultures somatiques (Boltanski), organisation des parcours de soins, trajectoire de maladie (Strauss) et rupture biographique (Bury).",
+      "sections": [
+        {
+          "heading": "Processus de socialisation et identités",
+          "bullets": [
+            "Socialisation (Darmon, 2006) : ensemble des processus par lesquels l'individu est façonné par la société et intériorise normes, valeurs, rôles et dispositions (façons d'être, de faire et de voir le monde).",
+            "Claude Dubar (2022) : distingue l'identité pour soi (manière dont l'individu se perçoit) et l'identité pour autrui (identité attribuée par les autres et les institutions).",
+            "Socialisation primaire (enfance — George Herbert Mead, 1963, interactionnisme symbolique) en 3 étapes : (1) reproduction des comportements des « autruis significatifs » et jeux libres ; (2) identification aux « autruis généralisés » et jeux réglés (construction du Moi) ; (3) intériorisation des règles/valeurs de la communauté et du rôle social (construction du Soi).",
+            "Socialisation secondaire (école, université, travail, hôpital, associations) : se poursuit toute la vie et peut compléter, modifier ou contredire la socialisation primaire."
+          ]
+        },
+        {
+          "heading": "Genre, domination masculine et naturalisation médicale",
+          "bullets": [
+            "Sexe biologique vs sexe social (genre) : Simone de Beauvoir (Le Deuxième Sexe, 1949 : « On ne naît pas femme : on le devient »), Margaret Mead (1948), Christine Delphy (1991 : outil de dénaturalisation), Joan Scott (1988 : catégorie sociale imposée sur un corps sexué maintenant une hiérarchie).",
+            "Pierre Bourdieu (La Domination masculine, 1998) : construction sociale naturalisée. Raewyn Connell (2000) : « masculinité hégémonique ».",
+            "Rôle historique des sciences médicales dans la biologisation/naturalisation des inégalités de genre : pesée des cerveaux par Broca (1861), mythe du « sexe faible » et rôle maternel (Dr Jeudon, 1930), maladies dites « féminines » (hystérie, Chaperon 2008), archéologie des hormones (Oudshoorn, 1998). Rhétorique de la scientificité = « effet Montesquieu » (Bourdieu, 1980)."
+          ]
+        },
+        {
+          "heading": "Techniques du corps (Mauss) et usages sociaux du corps (Boltanski)",
+          "bullets": [
+            "Marcel Mauss (Les Techniques du corps, 1934/1950) : « le corps est le premier et le plus naturel instrument de l'homme » ; les façons de marcher, danser, dormir, se servir d'un outil sont des constructions sociales transmises par l'éducation.",
+            "Luc Boltanski (Les Usages sociaux du corps, 1971) : correspondance entre l'utilisation du corps et l'appartenance sociale (cultures somatiques).",
+            "Classes populaires / travail manuel : rapport instrumentalisé au corps valorisant la FORCE physique, ethos ascétique (dureté au mal, refus de se plaindre chez les agriculteurs), distanciation vis-à-vis de l'écoute des symptômes, logique curative (maladie = entrave au travail).",
+            "Classes favorisées / travail intellectuel : valorisation de la FORME physique (logique hédoniste et préventive), rapport plus attentif aux sensations corporelles, vocabulaire médical plus précis en consultation (asymétrie de savoir)."
+          ]
+        },
+        {
+          "heading": "Parcours de soins, trajectoire de maladie et rupture biographique",
+          "bullets": [
+            "Niveaux de soins : Soins primaires (1er recours, proximité : médecin traitant), Soins secondaires (hôpitaux), Soins tertiaires (spécialisés : psychiatrie, CLCC). Soins ambulatoires (quelques heures, hôpital de jour ≠ hospitalisation complète ≥ 1 nuitée). Soins domiciliaires (SSIAD, HAD).",
+            "Coordination (Loi du 13 août 2004 : médecin traitant coordinateur, DMP, protocole ALD ; puis CPTS, MSP, centres de santé). Parcours de soins = fait social (différencié selon capitaux et degrés de coordination).",
+            "Trajectoire de maladie (Anselm Strauss et al., 1985 — interactionnisme) : notion sociologique (≠ anamnèse médicale) désignant l'ensemble des processus et activités organisés depuis le diagnostic pour gérer les effets de la maladie sur la vie quotidienne, exigeant coopération et négociation entre soignants, malade et entourage.",
+            "Rupture biographique (Michael Bury, 1982) : la maladie chronique bouleverse les comportements allant de soi, l'identité et impose un travail d'ajustement (coping) selon les ressources psychiques, sociales et matérielles."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "G.H. Mead décrit la socialisation primaire en 3 étapes : autruis significatifs → autruis généralisés (Moi) → intériorisation des règles (Soi).",
+        "Marcel Mauss = « techniques du corps » ; Luc Boltanski = « usages sociaux du corps » (force physique/curatif en milieu populaire vs forme physique/préventif en milieu favorisé).",
+        "Anselm Strauss = « trajectoire de maladie » (dimension sociale, négociation) ; Michael Bury = « rupture biographique »."
+      ]
+    },
+    {
+      "id": "cm6-inegalites-sociales-sante",
+      "title": "CM6 : Inégalités sociales de santé (ISS), gradient social et équité",
+      "teacher": "Yves Morales",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Constat statistique des ISS (espérance de vie, morbidity gap, hygiène bucco-dentaire), déterminants sociaux de santé (OMS 2008), gradient social (Black Report, Marmot), accès vs recours aux soins, précarité, intersectionnalité, littératie en santé et injustices épistémiques, discriminations (genre, socio-ethniques, âgisme) et équité en santé.",
+      "sections": [
+        {
+          "heading": "Constat des ISS, déterminants sociaux et gradient social",
+          "bullets": [
+            "Écarts d'espérance de vie en France (2010-2020) : 6 ans d'espérance de vie en moins pour un ouvrier non qualifié par rapport à un cadre supérieur ; risque de décès entre 35 et 60 ans 2,5 fois plus élevé chez l'ouvrier.",
+            "Morbidity gap (Lancet Public Health, GBD 2023) : les années vécues en mauvaise santé ont augmenté (de 8,8 à 10,7 ans entre 1990 et 2023) ; les femmes vivent plus longtemps mais passent ces années supplémentaires en moins bonne santé.",
+            "Marqueur précoce — hygiène bucco-dentaire (DREES) : en maternelle, 23 % des enfants d'ouvriers ont ≥ 1 carie non soignée contre 4 % chez les enfants de cadres ; en 3e, 41 % vs 24 % (moindre recours au programme gratuit M'T dents chez les bénéficiaires CMU).",
+            "Déterminants sociaux de santé (OMS, 2008) : circonstances dans lesquelles les individus naissent, grandissent, vivent, travaillent et vieillissent ainsi que les systèmes mis en place pour faire face à la maladie (facteurs physiques/biologiques, environnementaux, conditions de travail/logement, niveau d'instruction/littératie, socialisations, genre).",
+            "Gradient social de santé (Black Report 1982 ; Michael Marmot 2004, Status Syndrome) : correspondance linéaire entre la position dans la hiérarchie sociale et l'état de santé (ce n'est PAS un déterminant en soi, mais le RÉSULTAT statistique des déterminants sociaux ; le modèle Lifecourse Epidemiology en est le modèle explicatif sur le cours de la vie)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Distinction fondamentale QCM d'entraînement n°1",
+            "text": "Les déterminants sociaux sont les facteurs/indicateurs ; le gradient social de santé est l'illustration statistique (le résultat) des ISS ; le modèle Lifecourse Epidemiology est un modèle explicatif du cumul d'avantages/désavantages au cours de la vie."
+          }
+        },
+        {
+          "heading": "Accès aux soins vs Recours aux soins et facteurs explicatifs",
+          "bullets": [
+            "Accès aux soins (accessibilité) : dépend de l'offre territoriale (déserts médicaux, zones blanches de prévention), des facteurs financiers (coût, mutuelle), des compétences sociales pour trouver l'information et des logiques sélectives des établissements/soignants.",
+            "Recours aux soins : fait d'utiliser effectivement un soin auquel on a accès ; dépend de l'adhésion aux soins, du sentiment d'être concerné, de la crainte d'être jugé/stigmatisé et des conditions de vie (manque de temps). Exemple précarité : 80 % des personnes précaires ayant droit à une couverture maladie n'y recourent pas.",
+            "Intersectionnalité (Kimberlé Crenshaw, 2005) : interaction simultanée de plusieurs axes d'inégalité (genre, classe, origine, âge, handicap) dans la production des inégalités.",
+            "Injustices épistémiques et littératie en santé (OMS, 2013) : capacités à obtenir, comprendre, évaluer et utiliser l'information pour décider pour sa santé. La démocratisation de l'info profite surtout aux plus diplômés, creusant l'asymétrie avec le médecin."
+          ]
+        },
+        {
+          "heading": "Discriminations dans le soin et équité en santé",
+          "bullets": [
+            "Dangers de la moralisation sanitaire (Loretti, 2020) et du « victim blaming » : appliquer un message normatif homogène à une population hétérogène renforce les inégalités.",
+            "Discriminations socio-ethniques (Carde, 2014) : accès plus difficile pour les immigrés ; exemple du « syndrome méditerranéen » (stéréotype médical raciste selon lequel certaines personnes exagéreraient leur douleur).",
+            "Âgisme dans les soins : infantilisation, sous-traitement de la douleur par croyance qu'elle est inévitable avec l'âge, auto-âgisme.",
+            "Équité en santé (Braveman & Gruskin, 2003) : absence de différences évitables ou modifiables en santé considérées comme injustes entre groupes sociaux. On parle aujourd'hui d'« inéquités de santé »."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Ouvrier non qualifié vs cadre supérieur = -6 ans d'espérance de vie et risque de décès x2,5 entre 35 et 60 ans.",
+        "Différencier Accès aux soins (offre territoriale, coûts, info, sélection) et Recours aux soins (adhésion, crainte de stigmatisation, report).",
+        "Gradient social = résultat statistique ; Lifecourse Epidemiology = modèle explicatif ; Littératie en santé = capacité à obtenir, comprendre et utiliser l'info de santé.",
+        "Ne pas prendre en compte les ISS dans les parcours de soins conduit inéluctablement à les renforcer."
+      ]
+    },
+    {
+      "id": "anthropo-1-introduction",
+      "title": "Anthropologie 1 : Introduction à l'anthropologie et ethnocentrisme",
+      "teacher": "Jocelyn Leyva Santoyo",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Objet de l'anthropologie (tension unité humaine / diversité culturelle), décentrer l'évident, contexte historique colonial, articulation ethnographie / ethnologie / anthropologie (Claude Lévi-Strauss), définition de la culture (Tylor), altérité, déconstruction du racisme biologique et dépassement de l'ethnocentrisme.",
+      "sections": [
+        {
+          "heading": "Objet de l'anthropologie : décentrer l'évident",
+          "bullets": [
+            "Citation fondatrice (Pierre Clastres, 1974) : « Il n'existe pas d'humanité abstraite (…) La nature humaine ne se réalise qu'en s'inscrivant dans des cultures particulières. »",
+            "Tension centrale : comprendre l'unité propre à l'être humain ET la diversité culturelle et sociale des sociétés humaines, sans considérer qu'une manière de vivre est plus « naturelle » ou « normale » qu'une autre.",
+            "Histoire : constituée comme discipline scientifique dès le XVIIIe siècle dans le contexte de la colonisation (dimension problématique : connaître les sociétés pour mieux les contrôler). Aujourd'hui, l'anthropologie se définit par une manière de construire un objet (travail ethnographique de terrain prolongé), quel que soit le lieu (y compris un CHU ou un quartier urbain)."
+          ]
+        },
+        {
+          "heading": "Les 3 niveaux selon Claude Lévi-Strauss",
+          "bullets": [
+            "Frontière floue avec la sociologie, mais ancrage historique dans l'observation participante et le terrain ethnographique prolongé."
+          ],
+          "table": {
+            "headers": ["Niveau", "Définition"],
+            "rows": [
+              ["Ethnographie", "Premiers stades de la recherche : observer, décrire et analyser des phénomènes culturels particuliers sur le terrain."],
+              ["Ethnologie", "Premier effort de synthèse et de comparaison à partir des données ethnographiques (généralisations régionales, historiques ou thématiques)."],
+              ["Anthropologie", "Connaissance globale de l'humain proposant des principes d'intelligibilité de sa diversité."]
+            ]
+          }
+        },
+        {
+          "heading": "Culture, altérité et ethnocentrisme",
+          "bullets": [
+            "Culture (Edward B. Tylor, 1871) : « cet ensemble complexe incluant les savoirs, les croyances, l'art, les mœurs, le droit, les coutumes, ainsi que toute disposition ou usage acquis par l'homme en société ».",
+            "Altérité : renvoie à la différence (l'autre, l'ailleurs), opposée à l'identité. Risque : transformer la différence en hiérarchie.",
+            "La diversité culturelle n'est PAS une diversité biologique : l'anthropologie a déconstruit les théories racistes du XIXe siècle qui naturalisaient les différences ; celles-ci s'expliquent par des circonstances géographiques, historiques et sociales.",
+            "Ethnocentrisme : attitude consistant à rejeter les normes et valeurs d'une société lorsqu'elles diffèrent des nôtres. Claude Lévi-Strauss : « Le barbare, c'est d'abord l'homme qui croit à la barbarie. »",
+            "Dépasser l'ethnocentrisme = précaution méthodologique : ne signifie PAS tout accepter sans jugement, mais d'abord comprendre comment un système fonctionne pour ceux qui le vivent avant de l'évaluer avec nos catégories."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "3 étapes de Lévi-Strauss : Ethnographie (observation/description terrain) → Ethnologie (comparaison/synthèse) → Anthropologie (connaissance globale de l'humain).",
+        "Définition classique de la culture = Edward B. Tylor (1871).",
+        "Dépasser l'ethnocentrisme ≠ tout approuver : c'est suspendre son jugement pour comprendre la logique interne de l'autre."
+      ]
+    },
+    {
+      "id": "anthropo-2-sante-maladie-soins",
+      "title": "Anthropologie 2 : Santé, maladie (disease/illness/sickness) et soins (cure/care)",
+      "teacher": "Jocelyn Leyva Santoyo",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Branches de l'anthropologie médicale (appliquée, critique, de la maladie selon Marc Augé, de la santé publique selon Didier Fassin), les 3 dimensions de la maladie (disease, illness, sickness), la définition anthropologique des soins (Saillant & Gagnon) et la distinction cure vs care.",
+      "sections": [
+        {
+          "heading": "Les approches en anthropologie de la santé",
+          "bullets": [
+            "Anthropologie médicale appliquée : mobiliser la connaissance des faits culturels pour éclairer la pratique médicale.",
+            "Anthropologie médicale critique (Gamlin et al., 2020) : santé et maladie sont prises dans des rapports sociaux, économiques et politiques (pas seulement culturels ou individuels).",
+            "Anthropologie de la maladie (Marc Augé, 1986) : la maladie est à la fois la plus intime des réalités et un fait social reliant perception individuelle et symbolique social.",
+            "Anthropologie de la santé publique (Didier Fassin) : enquêter sur ce que signifie « faire de la santé publique » et sur les transformations du gouvernement des corps.",
+            "Sylvie Fainzang : l'anthropologie médicale n'est pas une simple auxiliaire de la médecine ; la maladie et les soins permettent de penser l'altérité."
+          ]
+        },
+        {
+          "heading": "Les 3 dimensions de la maladie : Disease, Illness, Sickness",
+          "bullets": [
+            "François Laplantine (1984) : deux conceptions de la maladie/guérison : (1) maladie comme entité exogène → guérison par jugulation allopathique ; (2) maladie comme expression du malade → guérison par activité régulatrice.",
+            "Modèle ternaire fondamental en anthropologie médicale (Eisenberg & Kleinman 1977 ; complété par Allan Young) :"
+          ],
+          "table": {
+            "headers": ["Dimension", "Auteur(s)", "Perspective et signification"],
+            "rows": [
+              ["Disease", "Eisenberg & Kleinman (1977)", "Perspective professionnelle, objective et biologique : l'état pathologique identifié par le soignant."],
+              ["Illness", "Eisenberg & Kleinman (1977)", "Perspective subjective : l'affection, l'expérience vécue et le sens de la maladie pour le patient."],
+              ["Sickness", "Allan Young", "Perspective sociale et intersubjective : ce qu'une personne malade est censée faire ou ne pas faire dans son contexte culturel."]
+            ]
+          }
+        },
+        {
+          "heading": "Les soins : Cure vs Care",
+          "bullets": [
+            "Définition des soins (Francine Saillant & Éric Gagnon, 1999) : « ensemble de gestes et de paroles, répondant à des valeurs et visant le soutien, l'aide, l'accompagnement de personnes fragilisées dans leur corps et leur esprit ».",
+            "Distinction Cure vs Care (liée à la division sociale et sexuelle du travail) : le CURE renvoie au traitement, aux techniques appliquées au corps et historiquement à la biomédecine ; le CARE renvoie à la relation, au soutien, à l'attention portée à l'autre et à la dimension humaine du soin.",
+            "Dépasser l'opposition caricaturale biomédecine vs médecines traditionnelles : il existe plusieurs manières de soigner agençant différemment technique et humain."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Disease = biologique/objectif (soignant) ; Illness = vécu/subjectif (patient) ; Sickness = social/culturel (Allan Young).",
+        "Cure = technique/traitement biomédical ; Care = relation, accompagnement, attention à l'autre.",
+        "Marc Augé : la maladie relie l'expérience la plus intime et le symbolique social."
+      ]
+    },
+    {
+      "id": "anthropo-3-pluralisme-interculturalite",
+      "title": "Anthropologie 3 : Pluralisme médical, interculturalité et modèles étiologiques",
+      "teacher": "Jocelyn Leyva Santoyo & Pascale Manuello",
+      "durationMin": 30,
+      "priority": "high",
+      "summary": "Pluralisme médical (Charles Leslie, 1980), biomédecine vs médecine traditionnelle, interculturalité, acculturation, syncrétisme, biais culturaliste, les 5 identités construites par la migration, idiomes de détresse, les 8 modèles étiologiques de Laplantine, modèles punitifs/persécutifs (Sarradon-Eck) et laïcité à l'hôpital.",
+      "sections": [
+        {
+          "heading": "Pluralisme médical et interculturalité en santé",
+          "bullets": [
+            "Charles Leslie (1980, Medical pluralism in world perspective) : aucun système médical n'accomplit l'idéal d'un système unique standardisé ; TOUS les systèmes médicaux sont des structures plurielles. Les personnes circulent entre plusieurs recours selon une logique pratique plutôt qu'idéologique.",
+            "Biomédecine (imposée après la Seconde Guerre mondiale) : explique le pathologique par les sciences biologiques et l'expérimentation scientifique, prétendant à l'universalité.",
+            "Médecine traditionnelle : système dynamique de savoirs et pratiques transmis de manière générationnelle, familiale ou communautaire.",
+            "Interculturalité : processus issu du contact entre cultures visant un dialogue respectueux et horizontal (≠ Acculturation = processus qui se produit quand deux cultures en contact réagissent l'une à l'autre ; Syncrétisme = hybridation/bricolage culturel). L'interculturalité consiste moins à « apprendre les cultures des autres » qu'à interroger ses propres évidences.",
+            "Piège majeur — Biais culturaliste ou essentialiste : réduire un individu à son ethno-culture en oubliant ses déterminants sociaux, son âge, son genre, son diplôme et sa trajectoire."
+          ]
+        },
+        {
+          "heading": "Migration, idiomes de détresse et modèles étiologiques",
+          "bullets": [
+            "Les 5 identités construites par la migration : Assimilation (abandon culture d'origine), Intégration (garde sa culture et participe à la société d'accueil), Séparation (préserve sa culture sans lien avec la société d'accueil), Marginalisation/Ségrégation (exclusion par le groupe dominant), Déculturation (perte de repères d'origine sans pouvoir s'acculturer → identités fracturées).",
+            "Idiome de détresse : manière culturellement codifiée d'exprimer sa plainte ou sa souffrance (ex. expression corporelle de la douleur ou du cœur pour une souffrance psychique).",
+            "Représentations étiologiques (causes de la maladie) vs prophylactiques (remèdes/prévention).",
+            "Modèles populaires (A. Sarradon-Eck) : Modèles punitifs (maladie = marque d'une inconduite : religieux, psychosomatique, conduites sanitaires) vs Modèles persécutifs (maladie = marque de l'Autre : sort/possession, complot, écologique, héréditaire).",
+            "Laïcité à l'hôpital (circulaire 2005, loi 4 mars 2002) : liberté de culte et non-discrimination du patient, neutralité de l'agent public ; refus de soins possible sauf si vie immédiatement en péril, sans alternative, après tentative de conviction (pour l'enfant en danger, le médecin soigne quoi qu'en dise la famille)."
+          ],
+          "table": {
+            "headers": ["Axe (F. Laplantine, 1992 — 8 modèles étiologiques)", "Pôle 1", "Pôle 2"],
+            "rows": [
+              ["Nature de la maladie", "Ontologique (être en soi indépendant)", "Relationnel (déséquilibre avec soi/entourage/esprits)"],
+              ["Origine spatiale", "Exogène (agent extérieur : virus, mauvais esprit)", "Endogène (cause intérieure : hérédité, terrain)"],
+              ["Quantité", "Additif (excès : surcharge, possession)", "Soustractif (perte/manque : anémie, perte d'âme)"],
+              ["Valeur", "Maléfique (nuisible, nocive)", "Bénéfique (purification, épreuve spirituelle)"]
+            ]
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Charles Leslie (1980) : tous les systèmes médicaux sont pluriels (logique pratique des patients).",
+        "Les 5 identités de la migration : Assimilation, Intégration, Séparation, Marginalisation, Déculturation (attention : acculturation et culturalisme n'en font PAS partie !).",
+        "Idiome de détresse = manière culturelle d'exprimer sa plainte.",
+        "Les 4 couples (8 modèles) de Laplantine : ontologique/relationnel, exogène/endogène, additif/soustractif, maléfique/bénéfique."
+      ]
+    },
+    {
+      "id": "grille-concepts-cles-uec13",
+      "title": "Grille récapitulative des concepts clés et auteurs UEC 13",
+      "teacher": "Synthèse officielle UEC 13",
+      "durationMin": 25,
+      "priority": "high",
+      "summary": "Synthèse transversale de tous les concepts figurant sur la Grille officielle UEC 13 (mobilité/reproduction sociale, déviance, idéal-type, modèles de la relation soignant-soigné, compliance vs observance, nouveau rôle du patient, représentations sociales, locus de contrôle, causes proximales/fondamentales) pour sécuriser les QCM d'examen.",
+      "sections": [
+        {
+          "heading": "Concepts de sociologie générale (Grille UEC 13)",
+          "bullets": [
+            "Déviance : conduite, comportement ou attitude qui s'écarte des normes sociales en vigueur et peut engendrer des sanctions sociales. Elle est relative (varie selon les époques et les lieux) et n'est pas une norme.",
+            "Anomie (Durkheim) : perte ou affaiblissement des règles et repères sociaux (source de suicide anomique).",
+            "Idéal-type (Max Weber) : construction théorique stylisée accentuant certains traits d'un phénomène social pour servir d'outil de comparaison (ex. l'idéal-type du patient autonome).",
+            "Mobilité sociale vs Reproduction sociale : la mobilité sociale (intergénérationnelle) désigne les écarts de capitaux entre parents et enfants (ascendante si supérieurs, descendante si inférieurs) ; elle s'oppose à la reproduction sociale (égalité de capitaux / même statut que ses parents).",
+            "3 échelles d'analyse : macrosociale (société, institutions, politiques), mésosociale (groupes sociaux, organisations), microsociale (interactions, vécus individuels). Principales méthodes : statistiques (quantitatif), entretiens et observation (qualitatif)."
+          ]
+        },
+        {
+          "heading": "Sociologie de la maladie et relation soignant-soigné",
+          "bullets": [
+            "Représentation sociale : connaissance socialement élaborée et partagée par les membres d'un groupe envers un objet, un autre groupe ou une maladie ; interagit avec la communication soignant-soigné (≠ simple croyance ou identité sociale).",
+            "Nouveau rôle social du patient : manière dont les politiques publiques construisent un idéal-type de patient informé, autonome, responsable et acteur de prévention (distinct du « patient-expert » au sens strict et du parcours coordonné).",
+            "Compliance vs Observance : la compliance désigne la soumission passive aux prescriptions médicales (modèle paternaliste), tandis que l'observance implique l'adhésion active et la compréhension du patient.",
+            "ETP (Éducation Thérapeutique du Patient) : mobilise 2 principaux types de compétences chez le malade : compétences d'auto-soins et compétences d'adaptation (psychosociales).",
+            "Identité étendue et stigmate (Erving Goffman) : attribut discréditant altérant l'identité sociale du malade."
+          ],
+          "table": {
+            "headers": ["Modèle de relation soignant-soigné", "Auteur / Type", "Principe"],
+            "rows": [
+              ["Modèle asymétrique et consensuel", "Talcott Parsons", "Paternalisme bienveillant : médecin détient le savoir, patient coopère pour guérir"],
+              ["Modèle du conflit / asymétrique", "Eliot Freidson", "Dominance médicale, divergences de perspectives entre profanes et professionnels"],
+              ["Modèle de la négociation", "Anselm Strauss", "Coopération négociée au fil de la trajectoire de maladie chronique"],
+              ["Modèles informatif, interprétatif, délibératif", "Emanuel & Emanuel", "Informatif (médecin fournit faits techniques), interprétatif (aide à clarifier valeurs), délibératif (décision partagée)"]
+            ]
+          }
+        },
+        {
+          "heading": "Concepts ISS : causes proximales/fondamentales et locus de contrôle",
+          "bullets": [
+            "Causes proximales des ISS : facteurs immédiats exposant à la maladie (tabac, alimentation, exposition toxique). Causes fondamentales : ressources sociales, économiques, pouvoir et prestige qui déterminent l'accès à la protection contre les risques.",
+            "Facteurs relationnels explicatifs des ISS : niveau de sociabilité, sentiment de maîtrise de son activité, reconnaissance et estime de soi.",
+            "Locus de contrôle : sentiment qu'a un individu que sa santé dépend de ses propres actions (locus interne) ou de facteurs extérieurs/du destin (locus externe)."
+          ],
+          "callout": {
+            "type": "mnemonic",
+            "title": "Auteurs incontournables annoncés pour l'examen (QCM n°1)",
+            "text": "Émile Durkheim (fait social, anomie) • Max Weber (idéal-type) • Pierre Bourdieu (habitus, 4 capitaux, champs, hexis) • George H. Mead (socialisation primaire) • Talcott Parsons (rôle de malade, modèle asymétrique consensuel) • Eliot Freidson (dominance médicale) • Anselm Strauss (trajectoire de maladie, négociation) • Claude Lévi-Strauss (ethnographie/ethnologie/anthropologie) • François Laplantine (8 modèles étiologiques)."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Règle d'examen UEC 13 : chaque QCM comporte toujours au moins une réponse vraie ET au moins une réponse fausse.",
+        "Mobilité sociale (ascendante/descendante, intergénérationnelle) ≠ Reproduction sociale (même statut que les parents).",
+        "Modèles de relation soignant-soigné : Parsons (asymétrique consensuel), Freidson (conflit), Strauss (négociation), + informatif, interprétatif, délibératif.",
+        "Compliance = obéissance passive ; Observance = adhésion active."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "uec13-ent1-q1",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 1",
+      "isAnnale": true,
+      "question": "La mobilité sociale peut être :",
+      "options": [
+        "Ascendante",
+        "Une reproduction sociale",
+        "Intergénérationnelle",
+        "Descendante",
+        "Le fait d'occuper le même statut que ses parents"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "La mobilité sociale mesure les différences de capitaux entre enfants et parents : elle est intergénérationnelle (C) et peut être ascendante (A) ou descendante (D). Elle s'oppose à la reproduction sociale (B, E faux) qui correspond à un statut similaire à celui des parents.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-ent1-q2",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 2",
+      "isAnnale": true,
+      "question": "Ce sont des déterminants sociaux de santé :",
+      "options": [
+        "Facteurs environnementaux physiques et sociaux",
+        "Facteurs transversaux de socialisation",
+        "Le gradient social de santé",
+        "Le modèle Lifecourse Epidemiology",
+        "Le genre"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "A, B et E sont des déterminants sociaux de santé. Le gradient social de santé n'est pas un déterminant en soi mais le résultat statistique des déterminants (C faux), et le modèle Lifecourse Epidemiology est un modèle explicatif des ISS (D faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent1-q3",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 3",
+      "isAnnale": true,
+      "question": "L'accessibilité aux soins dépend :",
+      "options": [
+        "De l'offre territoriale de soins",
+        "Du recours aux soins",
+        "De compétences sociales à accéder à la bonne information",
+        "De facteurs financiers à travers le coût de certains soins",
+        "De logiques sélectives auprès des patients"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Il faut différencier accès aux soins (offre territoriale, coûts, compétences d'accès à l'info, logiques sélectives : A, C, D, E vrais) et recours aux soins (fait d'y recourir effectivement, lié à l'adhésion ou la crainte de stigmatisation : B faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent1-q4",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 4",
+      "isAnnale": true,
+      "question": "Le sociologue à l'origine du concept de fait social est :",
+      "options": [
+        "Pierre Bourdieu",
+        "Max Weber",
+        "Anselm Strauss",
+        "Émile Durkheim",
+        "George Mead"
+      ],
+      "correctIndices": [3],
+      "explanation": "Émile Durkheim (Les Règles de la méthode sociologique, 1895) est l'auteur du concept de « fait social ».",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-ent2-q1",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 1",
+      "isAnnale": true,
+      "question": "Les propositions ci-dessous correspondent à des modèles de la relation soignant-soigné :",
+      "options": [
+        "Le modèle du parcours de santé",
+        "Le modèle asymétrique et consensuel",
+        "Le modèle de la négociation",
+        "Le modèle informatif",
+        "Le modèle ambulatoire"
+      ],
+      "correctIndices": [1, 2, 3],
+      "explanation": "Les modèles de la relation soignant-soigné incluent le modèle asymétrique et consensuel (Parsons, B), le modèle de la négociation (Strauss, C) et le modèle informatif (D), ainsi que les modèles interprétatif et délibératif. A et E sont des modalités d'organisation des soins, pas des modèles relationnels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent2-q2",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 2",
+      "isAnnale": true,
+      "question": "En sociologie, on parle du nouveau rôle social du patient pour évoquer :",
+      "options": [
+        "La manière avec laquelle les politiques publiques de santé construisent un idéal-type de patient",
+        "Un patient informé, autonome, responsable et acteur de prévention",
+        "Un parcours de soins coordonné",
+        "Un patient-expert",
+        "Un patient construit sur l'idéal-type d'autonomie"
+      ],
+      "correctIndices": [0, 1, 4],
+      "explanation": "Corrigé officiel : A, B et E vrais. Le nouveau rôle social du patient renvoie à l'idéal-type d'autonomie construit par les politiques publiques (patient informé, responsable, acteur de prévention), distinct du parcours coordonné (C faux) et du statut spécifique de patient-expert (D faux).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec13-ent2-q3",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 3",
+      "isAnnale": true,
+      "question": "La trajectoire de maladie :",
+      "options": [
+        "Se focalise sur la dimension sociale de la maladie",
+        "Est la même chose que l'anamnèse",
+        "Dépend en partie de l'accessibilité aux soins",
+        "Dépend en partie des connaissances et interprétations par le malade et ses proches",
+        "Est une notion médicale"
+      ],
+      "correctIndices": [0, 2, 3],
+      "explanation": "Corrigé officiel : A, C, D vrais. La trajectoire de maladie (Anselm Strauss) est une notion sociologique (E faux) et ne se confond pas avec l'anamnèse médicale (B faux).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-ent3-q1",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 1",
+      "isAnnale": true,
+      "question": "En sociologie, le concept de déviance :",
+      "options": [
+        "Désigne une conduite, un comportement ou une attitude qui s'écarte des normes sociales en vigueur",
+        "Est une norme",
+        "Peut engendrer des sanctions sociales",
+        "S'oppose aux règles",
+        "Est fixe selon les époques et les lieux, la déviance ne varie pas"
+      ],
+      "correctIndices": [0, 2],
+      "explanation": "Corrigé officiel : 1 et 3 vrais (A, C). La déviance s'écarte des normes (ce n'est pas une norme) et peut entraîner des sanctions sociales ; elle varie fortement selon les époques et les sociétés (E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent3-q2",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 2",
+      "isAnnale": true,
+      "question": "Les représentations sociales :",
+      "options": [
+        "Sont des identités sociales",
+        "Sont des croyances",
+        "Sont une connaissance socialement élaborée et partagée par les membres d'un même ensemble social ou culturel envers les membres d'un autre groupe social ou culturel",
+        "Peuvent interagir avec la communication des informations entre soignants et soignés",
+        "Peuvent être attribuées à un certain nombre de maladies"
+      ],
+      "correctIndices": [2, 3, 4],
+      "explanation": "Corrigé officiel : 3, 4 et 5 vrais (C, D, E). Les représentations sociales ne se réduisent ni à des identités sociales ni à de simples croyances (A, B faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent3-q3",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 3",
+      "isAnnale": true,
+      "question": "Quelles sont les différentes identités produites par la migration ?",
+      "options": [
+        "L'intégration",
+        "La séparation",
+        "L'acculturation",
+        "La déculturation",
+        "Le culturalisme"
+      ],
+      "correctIndices": [0, 1, 3],
+      "explanation": "Corrigé officiel : 1, 2 et 4 vrais (A, B, D). Les 5 identités construites par la migration sont : assimilation, intégration, séparation, marginalisation et déculturation. L'acculturation est un processus de contact culturel et le culturalisme est un biais (C, E faux).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-ent3-q4",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 4",
+      "isAnnale": true,
+      "question": "En anthropologie, à quoi renvoie précisément un « idiome de détresse » ?",
+      "options": [
+        "À un diagnostic psychiatrique",
+        "À un genre",
+        "À une manière culturelle d'exprimer sa plainte",
+        "À une étiologie",
+        "À une représentation sociale"
+      ],
+      "correctIndices": [2],
+      "explanation": "Corrigé officiel : 3 vrai (C). Un idiome de détresse est une manière culturellement codifiée d'exprimer sa plainte ou sa souffrance.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q1",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "Cours CM1-2 — Définitions de la santé (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les définitions de la santé en sociologie et médecine :",
+      "options": [
+        "Pour le Dr René Leriche (1936), la santé est « la vie dans le silence des organes »",
+        "Pour Georges Canguilhem, la santé est « la capacité de surmonter les crises »",
+        "La définition de l'OMS de 1946 réduit la santé à la seule absence de maladie ou d'infirmité",
+        "Pour Lennart Nordenfelt (1987), la santé est « la capacité à atteindre ses objectifs par soi-même »",
+        "En sociologie, la maladie et la bonne santé sont considérées comme des construits sociaux"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "L'OMS (1946) définit au contraire la santé comme un état de complet bien-être physique, mental et social qui NE consiste PAS seulement en une absence de maladie ou d'infirmité (C faux). A, B, D et E sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q2",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "Cours CM1-2 — Pierre Bourdieu (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les concepts de Pierre Bourdieu :",
+      "options": [
+        "L'habitus est un système de dispositions durables et transférables acquises par socialisation",
+        "L'hexis corporelle désigne les dispositions durables du corps (posture, démarche, voix) exprimant socialement l'habitus",
+        "Les quatre capitaux principaux sont les capitaux économique, culturel, social et symbolique",
+        "La violence symbolique est toujours perçue comme arbitraire et ouvertement contestée par les dominés",
+        "L'ethos désigne l'ensemble des dispositions morales faisant partie de l'habitus"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "La violence symbolique s'exerce précisément lorsque la domination est perçue comme naturelle et non arbitraire, donc non discutée (D faux). A, B, C et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q3",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "Cours CM1-2 — Durkheim & Suicide (Y. Morales)",
+      "isAnnale": false,
+      "question": "Dans la typologie des suicides établie par Émile Durkheim (1897) :",
+      "options": [
+        "Le suicide égoïste survient lorsque l'individu est faiblement intégré à la société ou à ses groupes",
+        "Le suicide altruiste est lié à une intégration excessive de l'individu au groupe",
+        "Le suicide anomique survient lors d'une faible régulation sociale (ex. crises économiques)",
+        "Le suicide fataliste est lié à une régulation sociale excessive et oppressive",
+        "Durkheim considère le suicide comme un phénomène exclusivement psychologique et individuel"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Durkheim démontre précisément que le suicide n'est pas qu'un phénomène psychologique individuel mais un fait social sui generis analysable par les statistiques (E faux). A, B, C et D sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q4",
+      "sheetId": "cm3-action-publique-sante",
+      "source": "Cours CM3 — Types de prévention (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les quatre types de prévention en santé publique :",
+      "options": [
+        "La vaccination et l'activité physique relèvent de la prévention primaire",
+        "Le dépistage précoce d'un cancer relève de la prévention secondaire",
+        "La prévention des complications du diabète relève de la prévention tertiaire",
+        "La prévention quaternaire vise à protéger les patients de la surmédicalisation et de la iatrogénie",
+        "La prévention tertiaire vise à empêcher l'apparition initiale d'une maladie chez un sujet sain"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Empêcher l'apparition initiale d'une maladie relève de la prévention primaire (E faux). A, B, C et D correspondent exactement aux 4 niveaux de prévention.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q5",
+      "sheetId": "cm3-action-publique-sante",
+      "source": "Cours CM3 — Action publique et lois de santé (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant l'action publique en santé et son histoire en France :",
+      "options": [
+        "Les ordonnances d'octobre 1945 instaurent le régime général de la Sécurité sociale",
+        "La loi Kouchner du 4 mars 2002 consacre les droits des malades et l'usager comme acteur de sa santé",
+        "La loi HPST de 2009 marque l'agencification de la santé avec la création des ARS",
+        "La sociologie de l'action publique privilégie une démarche « bottom-up » centrée sur la co-construction entre acteurs étatiques et non étatiques",
+        "La mise à l'agenda consiste à transformer un problème public en problème strictement privé"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "La mise à l'agenda consiste à l'inverse à transformer un problème privé ou latent en problème public nécessitant une intervention de l'État (E faux). A, B, C et D sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q6",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "Cours CM4-5 — Socialisation primaire et genre (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les processus de socialisation et le genre :",
+      "options": [
+        "George H. Mead décrit la socialisation primaire en 3 étapes passant des « autruis significatifs » aux « autruis généralisés » puis à la construction du Soi",
+        "La socialisation secondaire peut compléter, modifier ou contredire la socialisation primaire",
+        "Claude Dubar distingue l'identité pour soi et l'identité pour autrui",
+        "En sciences sociales, le genre sert d'outil de dénaturalisation des différences entre sexes",
+        "L'« effet Montesquieu » (Bourdieu) désigne la critique féministe des stéréotypes de genre"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "L'effet Montesquieu (Bourdieu, 1980) désigne la rhétorique de la scientificité par laquelle des discours pseudo-scientifiques ou biologistes tendent à confirmer et naturaliser des stéréotypes sociaux (E faux). A, B, C et D sont exacts.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec13-cours-q7",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "Cours CM4-5 — Techniques et usages sociaux du corps (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les techniques du corps (Mauss) et les usages sociaux du corps (Boltanski) :",
+      "options": [
+        "Marcel Mauss montre que les manières de marcher, bouger ou utiliser son corps sont des constructions sociales",
+        "Luc Boltanski établit une correspondance entre l'utilisation du corps et l'appartenance sociale",
+        "Dans les milieux populaires à travail physique intense, on observe plutôt un rapport instrumentalisé au corps valorisant la force physique",
+        "Dans les catégories sociales plus élevées, on observe davantage une logique hédoniste et préventive valorisant la forme physique",
+        "Selon Boltanski, toutes les classes sociales partagent exactement la même compétence médicale et le même rapport aux symptômes"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "Boltanski met justement en évidence des différences marquées de cultures somatiques et de compétence médicale selon les classes sociales (E faux). A, B, C et D sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q8",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "Cours CM4-5 — Parcours de soins et maladie chronique (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les parcours de soins et la maladie chronique :",
+      "options": [
+        "Les soins primaires (premier recours) incluent les médecins traitants et médecins généralistes",
+        "Les soins ambulatoires impliquent obligatoirement au moins une nuitée d'hospitalisation",
+        "La loi du 13 août 2004 confie la coordination du parcours de soins au médecin traitant",
+        "Michael Bury (1982) analyse la maladie chronique comme une « rupture biographique » imposant un travail de coping",
+        "L'HAD et les SSIAD relèvent des soins domiciliaires"
+      ],
+      "correctIndices": [0, 2, 3, 4],
+      "explanation": "Les soins ambulatoires durent quelques heures (ex. hôpital de jour) SANS nuitée, contrairement à l'hospitalisation complète qui signifie au moins une nuitée (B faux). A, C, D et E sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q9",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "Cours CM6 — Inégalités sociales de santé (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les inégalités sociales de santé (ISS) et la littératie en santé :",
+      "options": [
+        "Entre 2010 et 2020 en France, un ouvrier non qualifié a environ 6 ans d'espérance de vie en moins qu'un cadre supérieur",
+        "Les femmes vivent plus longtemps mais passent ces années supplémentaires en moins bonne santé",
+        "La littératie en santé désigne les capacités à obtenir, comprendre, évaluer et utiliser l'information pour prendre des décisions de santé",
+        "La démocratisation de l'information médicale profite prioritairement aux populations les moins diplômées",
+        "L'approche intersectionnelle (Kimberlé Crenshaw) analyse l'interaction simultanée de plusieurs axes d'inégalité (genre, classe, origine, âge)"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "La démocratisation de l'information médicale atteint en priorité les plus éduqués et les plus informés, ce qui peut creuser les inégalités épistémiques (D faux). A, B, C et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q10",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "Cours CM6 — Discriminations et équité (Y. Morales)",
+      "isAnnale": false,
+      "question": "Concernant les discriminations et l'équité dans la relation de soin :",
+      "options": [
+        "Un cadre de préconisation homogène appliqué à une population hétérogène peut être facteur d'inégalité",
+        "Le « syndrome méditerranéen » est un stéréotype médical raciste pouvant entraîner une prise en charge inadaptée de la douleur",
+        "La moralisation sanitaire (« victim blaming ») permet de réduire efficacement les inégalités sociales de santé",
+        "L'équité en santé se définit comme l'absence de différences évitables ou modifiables en matière de santé considérées comme injustes",
+        "Ne pas prendre en compte les ISS dans les parcours de soins conduit inéluctablement à les renforcer"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "La moralisation sanitaire et le « victim blaming » stigmatisent les populations défavorisées et aggravent les inégalités (C faux). A, B, D et E sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q11",
+      "sheetId": "anthropo-1-introduction",
+      "source": "Cours Anthropologie 1 — Introduction (J. Leyva Santoyo)",
+      "isAnnale": false,
+      "question": "Concernant les niveaux d'analyse de Claude Lévi-Strauss et l'ethnocentrisme :",
+      "options": [
+        "L'ethnographie correspond aux premiers stades de la recherche : observer, décrire et analyser des phénomènes culturels particuliers",
+        "L'ethnologie correspond à un premier effort de synthèse et de comparaison à partir de données ethnographiques",
+        "L'anthropologie cherche à produire une connaissance globale de l'humain et des principes d'intelligibilité de sa diversité",
+        "Dépasser l'ethnocentrisme signifie considérer que toutes les pratiques culturelles sont bonnes et abandonner toute possibilité de jugement",
+        "Edward B. Tylor (1871) définit la culture comme un ensemble complexe acquis par l'homme en société"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Dépasser l'ethnocentrisme est une précaution méthodologique qui consiste à comprendre la logique d'un système avant de l'évaluer, et NON à juger que toutes les pratiques sont acceptables (D faux). A, B, C et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q12",
+      "sheetId": "anthropo-2-sante-maladie-soins",
+      "source": "Cours Anthropologie 2 — Disease, Illness, Sickness (J. Leyva Santoyo)",
+      "isAnnale": false,
+      "question": "Concernant les trois dimensions de la maladie (disease, illness, sickness) et la distinction cure/care :",
+      "options": [
+        "« Disease » renvoie à la perspective professionnelle, objective et biologique de la maladie",
+        "« Illness » renvoie à l'expérience vécue et subjective de la maladie par le patient",
+        "« Sickness » (proposée par Allan Young) renvoie à la dimension sociale et culturelle de la maladie",
+        "Le « cure » renvoie à la dimension relationnelle, au soutien et à l'attention portée à l'autre",
+        "Le « care » renvoie à la relation, au soutien, à l'attention et à la dimension humaine du soin"
+      ],
+      "correctIndices": [0, 1, 2, 4],
+      "explanation": "Le « cure » renvoie au traitement technique appliqué au corps (biomédecine), tandis que le « care » renvoie à la relation, au soutien et à l'attention à l'autre (D faux, E vrai). A, B et C sont exacts.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec13-cours-q13",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "Cours Anthropologie 3 — Pluralisme médical & interculturalité (J. Leyva Santoyo)",
+      "isAnnale": false,
+      "question": "Concernant le pluralisme médical (Charles Leslie, 1980) et l'interculturalité en santé :",
+      "options": [
+        "Selon Charles Leslie, tous les systèmes médicaux dans le monde sont des structures plurielles",
+        "Les patients circulent entre différentes ressources thérapeutiques selon une logique avant tout pratique plutôt qu'idéologique",
+        "L'interculturalité consiste surtout à apprendre par cœur un catalogue figé des cultures des autres",
+        "L'interculturalité vise un dialogue respectueux et horizontal et invite le soignant à interroger ses propres évidences",
+        "Le biais culturaliste consiste à réduire un individu à sa seule ethno-culture en négligeant ses autres déterminants sociaux"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "L'interculturalité consiste moins à apprendre « les cultures des autres » qu'à développer la capacité d'interroger ses propres évidences dans la rencontre avec l'autre (C faux). A, B, D et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q14",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "Cours Anthropologie — Modèles étiologiques (F. Laplantine)",
+      "isAnnale": false,
+      "question": "Concernant les modèles étiologiques de la maladie selon François Laplantine (1992) :",
+      "options": [
+        "Dans le modèle ontologique, la maladie est conçue comme un être en soi indépendant de la personne malade",
+        "Dans le modèle relationnel, la maladie résulte d'un déséquilibre de la personne avec elle-même, son entourage ou son environnement",
+        "Dans le modèle exogène, la maladie est due à une cause intérieure comme l'hérédité",
+        "Dans le modèle soustractif, la maladie est due à une insuffisance ou une perte (ex. anémie, perte de l'âme)",
+        "Dans le modèle additif, la maladie est due à un excès (ex. surcharge pondérale, possession)"
+      ],
+      "correctIndices": [0, 1, 3, 4],
+      "explanation": "Dans le modèle exogène, la maladie est due à un élément EXTÉRIEUR (virus, mauvais esprit) ; une cause intérieure comme l'hérédité relève du modèle ENDOGÈNE (C faux). A, B, D et E sont exacts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec13-cours-q15",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "Grille des concepts UEC 13 — Compliance, ETP et auteurs",
+      "isAnnale": false,
+      "question": "Concernant les concepts clés de la grille UEC 13 :",
+      "options": [
+        "La compliance désigne une soumission passive à la prescription, à différencier de l'observance qui implique une adhésion active",
+        "L'éducation thérapeutique du patient (ETP) vise à développer des compétences d'auto-soins et des compétences d'adaptation",
+        "Max Weber est à l'origine du concept d'idéal-type",
+        "Le syncrétisme désigne le résultat d'un processus d'adaptation et d'hybridation culturelle au contact de deux cultures",
+        "Talcott Parsons est l'auteur du concept de « trajectoire de maladie »"
+      ],
+      "correctIndices": [0, 1, 2, 3],
+      "explanation": "C'est Anselm Strauss (1985) qui est l'auteur du concept de « trajectoire de maladie », tandis que Talcott Parsons est l'auteur du « rôle de malade » (E faux). A, B, C et D sont exacts.",
+      "difficulty": "medium"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "uec13-fc1",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Qui est l'auteur du concept de « fait social » et comment le définit-il ?",
+      "back": "Émile Durkheim (1895) : manières d'agir, de penser et de sentir extérieures à l'individu et dotées d'un pouvoir de coercition en vertu duquel elles s'imposent à lui.",
+      "tag": "Auteurs / Socio"
+    },
+    {
+      "id": "uec13-fc2",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Comparer les définitions de la santé de Leriche (1936), Canguilhem (1963) et l'OMS (1946).",
+      "back": "Leriche : « la vie dans le silence des organes » (biologique). Canguilhem : « capacité de surmonter les crises » (dynamique). OMS 1946 : « état de complet bien-être physique, mental et social, pas seulement absence de maladie ou d'infirmité ».",
+      "tag": "Définitions santé"
+    },
+    {
+      "id": "uec13-fc3",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Quels sont les 4 types de suicides selon Émile Durkheim (1897) ?",
+      "back": "Intégration : Égoïste (trop faible), Altruiste (excessive). Régulation : Anomique (trop faible, crises), Fataliste (excessive/oppressive).",
+      "tag": "Durkheim"
+    },
+    {
+      "id": "uec13-fc4",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Quel auteur associer au « rôle de malade » et au modèle asymétrique consensuel ?",
+      "back": "Talcott Parsons (1951, fonctionnalisme) : la maladie est une déviance sociale involontaire encadrée par des droits et devoirs dans la relation médecin-patient.",
+      "tag": "Auteurs / Socio"
+    },
+    {
+      "id": "uec13-fc5",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Quels sont les 4 capitaux de Pierre Bourdieu ?",
+      "back": "1. Capital économique (argent, biens) ; 2. Capital culturel (diplômes, savoirs) ; 3. Capital social (relations, réseau) ; 4. Capital symbolique (prestige, reconnaissance).",
+      "tag": "Bourdieu"
+    },
+    {
+      "id": "uec13-fc6",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Définir Habitus, Ethos et Hexis corporelle (Pierre Bourdieu).",
+      "back": "Habitus : système de dispositions durables et transférables acquises par socialisation. Ethos : dispositions morales de l'habitus. Hexis corporelle : dispositions durables du corps (posture, démarche, voix) exprimant socialement l'habitus.",
+      "tag": "Bourdieu"
+    },
+    {
+      "id": "uec13-fc7",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "front": "Qu'est-ce que la violence symbolique (Bourdieu) ?",
+      "back": "Rapport de force dans lequel une domination est imposée et perçue comme naturelle et non arbitraire, donc acceptée et non discutée.",
+      "tag": "Bourdieu"
+    },
+    {
+      "id": "uec13-fc8",
+      "sheetId": "cm3-action-publique-sante",
+      "front": "Définir les 4 types de prévention (primaire, secondaire, tertiaire, quaternaire).",
+      "back": "Primaire : éviter l'apparition (vaccin, AP). Secondaire : détecter précocement (dépistage cancer). Tertiaire : limiter complications/handicap chronique (diabète). Quaternaire : protéger de la surmédicalisation et de la iatrogénie.",
+      "tag": "Prévention"
+    },
+    {
+      "id": "uec13-fc9",
+      "sheetId": "cm3-action-publique-sante",
+      "front": "Quelle différence entre sociologie des politiques publiques et sociologie de l'action publique ?",
+      "back": "Politiques publiques : démarche « top-down » (décision étatique descendante). Action publique (Thoenig) : démarche « bottom-up » centrée sur la co-construction entre acteurs gouvernementaux et non gouvernementaux.",
+      "tag": "Action publique"
+    },
+    {
+      "id": "uec13-fc10",
+      "sheetId": "cm3-action-publique-sante",
+      "front": "Qu'est-ce que la « mise à l'agenda » en sociologie de l'action publique ?",
+      "back": "Processus consistant à transformer un problème privé ou latent en un problème public nécessitant une intervention de l'État (législative, administrative ou financière).",
+      "tag": "Action publique"
+    },
+    {
+      "id": "uec13-fc11",
+      "sheetId": "cm3-action-publique-sante",
+      "front": "Que retenir des lois Kouchner (2002), Assurance maladie (2004) et HPST (2009) ?",
+      "back": "2002 (Kouchner) : droits des malades, usager acteur. 2004 : parcours de soins coordonné par le médecin traitant + loi santé publique (HCSP). 2009 (HPST) : agencification et création des ARS.",
+      "tag": "Lois de santé"
+    },
+    {
+      "id": "uec13-fc12",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "front": "Quelles sont les 3 étapes de la socialisation primaire selon George H. Mead (1963) ?",
+      "back": "1. Reproduction des « autruis significatifs » (jeux libres) ; 2. Identification aux « autruis généralisés » (jeux réglés, construction du Moi) ; 3. Intériorisation des règles/valeurs de la communauté et du rôle social (construction du Soi).",
+      "tag": "Socialisation"
+    },
+    {
+      "id": "uec13-fc13",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "front": "Qu'apporte Marcel Mauss avec les « techniques du corps » (1934) ?",
+      "back": "Le corps est le premier et le plus naturel instrument de l'homme ; les façons de marcher, danser, dormir ou se mouvoir sont des constructions sociales propres à chaque société.",
+      "tag": "Corps"
+    },
+    {
+      "id": "uec13-fc14",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "front": "Comment Luc Boltanski (1971) oppose-t-il les usages sociaux du corps selon les classes sociales ?",
+      "back": "Classes populaires : rapport instrumentalisé au corps valorisant la FORCE physique, logique curative (maladie = entrave). Classes favorisées : écoute des sensations, logique hédoniste/préventive valorisant la FORME physique.",
+      "tag": "Corps"
+    },
+    {
+      "id": "uec13-fc15",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "front": "Définir la « trajectoire de maladie » (Anselm Strauss) et la « rupture biographique » (Michael Bury).",
+      "back": "Trajectoire (Strauss, 1985) : notion sociologique désignant l'ensemble des processus et négociations organisés pour gérer la maladie au quotidien (≠ anamnèse). Rupture biographique (Bury, 1982) : bouleversement identitaire et quotidien imposant un travail de coping.",
+      "tag": "Maladie chronique"
+    },
+    {
+      "id": "uec13-fc16",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "front": "Distinguer Déterminants sociaux, Gradient social de santé et Modèle Lifecourse Epidemiology.",
+      "back": "Déterminants sociaux : facteurs/circonstances qui influent sur la santé. Gradient social : résultat/illustration statistique linéaire selon la hiérarchie sociale. Lifecourse Epidemiology : modèle explicatif par cumul d'avantages/désavantages au cours de la vie.",
+      "tag": "ISS"
+    },
+    {
+      "id": "uec13-fc17",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "front": "Quelle est la différence entre Accès aux soins et Recours aux soins ?",
+      "back": "Accès (accessibilité) : offre territoriale, coût financier, accès à l'information, absence de sélection. Recours : fait d'utiliser effectivement un soin accessible (dépend de l'adhésion, du sentiment d'être concerné, de la crainte de stigmatisation).",
+      "tag": "ISS"
+    },
+    {
+      "id": "uec13-fc18",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "front": "Qu'est-ce que la littératie en santé (OMS, 2013) ?",
+      "back": "Capacités des individus à obtenir, comprendre, évaluer et utiliser des informations nécessaires à la prise de décisions pertinentes pour leur santé, la prévention et les soins.",
+      "tag": "ISS"
+    },
+    {
+      "id": "uec13-fc19",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "front": "Qu'est-ce que l'intersectionnalité (Kimberlé Crenshaw) ?",
+      "back": "Approche transdisciplinaire analysant comment plusieurs axes de différenciation sociale (genre, classe, origine, âge, handicap) interagissent simultanément dans la production des inégalités.",
+      "tag": "ISS"
+    },
+    {
+      "id": "uec13-fc20",
+      "sheetId": "anthropo-1-introduction",
+      "front": "Distinguer Ethnographie, Ethnologie et Anthropologie selon Claude Lévi-Strauss.",
+      "back": "Ethnographie : observation/description de terrain. Ethnologie : premier effort de synthèse et de comparaison. Anthropologie : connaissance globale de l'humain et principes d'intelligibilité de sa diversité.",
+      "tag": "Anthropologie"
+    },
+    {
+      "id": "uec13-fc21",
+      "sheetId": "anthropo-1-introduction",
+      "front": "Comment définir l'ethnocentrisme et son dépassement méthodologique ?",
+      "back": "Ethnocentrisme : rejeter les normes/valeurs d'une autre culture lorsqu'elles diffèrent des nôtres. Le dépasser ne signifie pas tout approuver, mais comprendre comment un système fonctionne de l'intérieur avant de l'évaluer.",
+      "tag": "Anthropologie"
+    },
+    {
+      "id": "uec13-fc22",
+      "sheetId": "anthropo-2-sante-maladie-soins",
+      "front": "Définir Disease, Illness et Sickness et nommer leurs auteurs.",
+      "back": "Disease (Eisenberg & Kleinman) : maladie objective/biologique identifiée par le soignant. Illness (Eisenberg & Kleinman) : expérience vécue/subjective du patient. Sickness (Allan Young) : dimension sociale et rôle culturel du malade.",
+      "tag": "Anthropo médicale"
+    },
+    {
+      "id": "uec13-fc23",
+      "sheetId": "anthropo-2-sante-maladie-soins",
+      "front": "Quelle est la différence entre Cure et Care ?",
+      "back": "Cure : traitement, techniques appliquées au corps, historiquement lié à la biomédecine. Care : relation, soutien, attention portée à l'autre, dimension humaine du soin.",
+      "tag": "Soins"
+    },
+    {
+      "id": "uec13-fc24",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "front": "Quelles sont les 5 identités construites par la migration ?",
+      "back": "1. Assimilation ; 2. Intégration ; 3. Séparation ; 4. Marginalisation (ségrégation) ; 5. Déculturation. (Attention : acculturation et culturalisme n'en font PAS partie).",
+      "tag": "Migration"
+    },
+    {
+      "id": "uec13-fc25",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "front": "Qu'est-ce qu'un « idiome de détresse » et qu'est-ce que le « biais culturaliste » ?",
+      "back": "Idiome de détresse : manière culturellement codifiée d'exprimer sa plainte/souffrance. Biais culturaliste (essentialiste) : réduire un individu à sa seule ethno-culture en oubliant ses autres déterminants sociaux.",
+      "tag": "Anthropo médicale"
+    },
+    {
+      "id": "uec13-fc26",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "front": "Citer les 4 couples (8 modèles étiologiques) de François Laplantine (1992).",
+      "back": "1. Ontologique / Relationnel ; 2. Exogène / Endogène ; 3. Additif / Soustractif ; 4. Maléfique / Bénéfique.",
+      "tag": "Laplantine"
+    },
+    {
+      "id": "uec13-fc27",
+      "sheetId": "grille-concepts-cles-uec13",
+      "front": "Différencier Mobilité sociale et Reproduction sociale.",
+      "back": "Mobilité sociale (intergénérationnelle) : écart de capitaux entre parents et enfants (ascendante ou descendante). Reproduction sociale : égalité de capitaux / maintien du même statut que les parents.",
+      "tag": "Grille concepts"
+    },
+    {
+      "id": "uec13-fc28",
+      "sheetId": "grille-concepts-cles-uec13",
+      "front": "Citer les modèles de la relation soignant-soigné (Grille UEC 13).",
+      "back": "Parsons (asymétrique consensuel), Freidson (conflit / dominance), Strauss (négociation), ainsi que les modèles informatif, interprétatif et délibératif.",
+      "tag": "Relation de soin"
+    }
+  ]
+}
