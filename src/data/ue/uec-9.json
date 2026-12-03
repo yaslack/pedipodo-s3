@@ -192,7 +192,7 @@
       "keyTakeaways": [
         "Nouveau-né = 0 à 28 jours. Moyennes à terme : PN 3500 g, TN 50 cm, PCN 35 cm.",
         "Apgar (1, 5, 10 min) : Couleur, Respiration, FC, Réactivité, Tonus (normal >7 à 1 min, >8 à 5 min).",
-        "Prématurité = < 37 SA (7-8 % des naissances en France) ; RCIU = diagnostic anténatal dynamique.",
+        "Prématurité = < 37 SA (7-8 % des naissances en France ; le QCM d'entraînement corrigé du Pr Chaix compte « 10 % des naissances » VRAI) ; RCIU = diagnostic anténatal dynamique.",
         "Hypotonie axiale + hypertonie périphérique en flexion + réflexes archaïques présents (disparition 2-4 mois).",
         "Fontanelle antérieure ouverte à la naissance, fermeture moyenne à 15 mois (7-19 mois)."
       ]
@@ -212,7 +212,7 @@
             "Facteurs nutritionnels et énergétiques : apports alimentaires, absence de pathologies digestives, rénales ou chroniques.",
             "Facteurs constitutionnels : génétique (taille des parents), facteurs osseux.",
             "Facteurs psycho-affectifs : un climat de carence affective ou de maltraitance peut entraîner un nanisme psycho-social (réversible après placement).",
-            "Autres facteurs : saisonnalité, croissance pondérale, âge de survenue de la puberté."
+            "Autres facteurs : croissance pondérale, âge de survenue de la puberté (la saisonnalité est citée en cours, mais le QCM d'entraînement corrigé compte « dépend de la saison » FAUX)."
           ]
         },
         {
@@ -955,10 +955,9 @@
       "correctIndices": [
         1,
         2,
-        3,
-        4
+        3
       ],
-      "explanation": "Le suivi des enfants ne nécessite pas obligatoirement un pédiatre : il peut être assuré par un médecin généraliste ou un médecin de PMI (0-6 ans), et comporte 20 examens obligatoires jusqu'à 18 ans.",
+      "explanation": "Corrigé officiel (Pr Chaix) : B, C, D. Le suivi ne nécessite pas obligatoirement un pédiatre (A faux) : médecin généraliste ou médecin de PMI possibles, avec plusieurs examens obligatoires. E est compté FAUX par le corrigé officiel.",
       "difficulty": "easy"
     },
     {
@@ -996,9 +995,10 @@
       ],
       "correctIndices": [
         0,
+        1,
         3
       ],
-      "explanation": "Prématurité = < 37 SA (7-8 % des naissances en France). La maternité de niveau 3 est requise pour < 33 SA (niveau 2 dès 33-34 SA). Elle augmente la mortalité infantile et constitue un facteur de risque majeur de TND.",
+      "explanation": "Corrigé officiel (Pr Chaix) : A, B, D. Prématurité = naissance avant 37 SA, fréquente (« 10 % des naissances » est compté VRAI dans le corrigé, même si les chiffres français récents tournent autour de 7-8 %). Pas de maternité de niveau 3 systématique (C faux : niveau 3 surtout pour les grands prématurés). Elle augmente la mortalité infantile (D) et c'est un facteur de risque de TND (E faux).",
       "difficulty": "medium"
     },
     {
@@ -1101,11 +1101,10 @@
       "correctIndices": [
         0,
         1,
-        2,
         3,
         4
       ],
-      "explanation": "La croissance staturale dépend de tous ces facteurs : hormones thyroïdiennes, potentiel génétique parental (taille cible), saisonnalité, état nutritionnel/pondéral et facteurs psycho-affectifs.",
+      "explanation": "Corrigé officiel (Pr Chaix) : A, B, D, E. La croissance staturale dépend des hormones thyroïdiennes, du potentiel génétique (taille des parents), de l'état pondéral et nutritionnel, et des facteurs psycho-affectifs. « Dépend de la saison » est compté FAUX par le corrigé.",
       "difficulty": "easy"
     },
     {

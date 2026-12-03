@@ -595,9 +595,10 @@
       ],
       "correctIndices": [
         1,
-        3
+        3,
+        4
       ],
-      "explanation": "B et D sont exactes. A est un piège : c'est le TISSU CONJONCTIF (tendons/aponévroses) qui s'épaissit et se rigidifie, tandis que la fibre musculaire s'atrophie. Après lésion, la cicatrisation (fibrose) prédomine sur la régénération (C faux). L'hypertrophie est due à l'↑ de la synthèse protéique stimulée par la charge mécanique et non aux microlésions/DOMS (E faux).",
+      "explanation": "Corrigé officiel 2025-2026 : B, D, E. A est un piège : c'est le TISSU CONJONCTIF qui s'épaissit et se rigidifie, la fibre s'atrophie. Après lésion, la cicatrisation (fibrose) prédomine sur la régénération (C faux). E est compté VRAI par la grille : le renforcement crée des microlésions dont la réparation participe à l'hypertrophie (le cours insiste aussi sur la hausse de la synthèse protéique stimulée par la charge mécanique).",
       "difficulty": "hard",
       "annaleYear": "2025-2026",
       "annaleNum": 8
