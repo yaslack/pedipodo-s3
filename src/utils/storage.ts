@@ -1,3 +1,4 @@
+import { pediStore } from './pediStore';
 import { FlashcardProgress, UserProgress } from '../types/revision';
 
 const STORAGE_KEY = 'pedipodo_s3_progress_v1';
@@ -142,7 +143,9 @@ export function previewIntervalLabel(
 }
 
 export function exportProgressJSON(progress: UserProgress): void {
-  const blob = new Blob([JSON.stringify(progress, null, 2)], { type: 'application/json' });
+  // + la progression des 25 fiches de pédi et de l'anat palpatoire (stockée à part)
+  const data = { ...progress, pedi: pediStore.get() };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;

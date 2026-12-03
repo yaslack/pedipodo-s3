@@ -131,6 +131,13 @@ export const pediStore = {
     return unknown.slice(0, k);
   },
 
+  /** Restaure une sauvegarde (champ « pedi » du fichier JSON). */
+  replace(data: Partial<PediState> | null | undefined) {
+    if (!data || typeof data !== 'object') return false;
+    commit({ fiches: data.fiches ?? {}, anat: data.anat ?? {}, log: data.log ?? {} });
+    return true;
+  },
+
   reset() {
     commit({ fiches: {}, anat: {}, log: {} });
   },

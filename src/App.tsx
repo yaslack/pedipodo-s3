@@ -25,7 +25,7 @@ import { StudySheetsView } from './components/StudySheetsView';
 import { QuizView } from './components/QuizView';
 import { FlashcardsView } from './components/FlashcardsView';
 import type { PediEntry } from './components/PediView';
-import { usePedi } from './utils/pediStore';
+import { pediStore, usePedi } from './utils/pediStore';
 import { applyUpdate, justUpdated, updateAvailable } from './utils/update';
 import { PlanningView } from './components/PlanningView';
 import { SettingsModal } from './components/SettingsModal';
@@ -608,7 +608,10 @@ export default function App() {
         onClose={() => setSettingsOpen(false)}
         progress={progress}
         onImportProgress={(data) => setProgress(data)}
-        onResetProgress={() => setProgress(getInitialProgress())}
+        onResetProgress={() => {
+          setProgress(getInitialProgress());
+          pediStore.reset();
+        }}
       />
     </div>
   );

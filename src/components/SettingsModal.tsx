@@ -3,6 +3,7 @@ import { Download, RefreshCw, Smartphone, Trash2, Upload, X } from 'lucide-react
 import { APP_VERSION, applyUpdate, latestVersion, versionLabel } from '../utils/update';
 import { UserProgress } from '../types/revision';
 import { exportProgressJSON } from '../utils/storage';
+import { pediStore } from '../utils/pediStore';
 
 interface SettingsModalProps {
   open: boolean;
@@ -44,8 +45,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
       try {
         const parsed = JSON.parse(String(reader.result));
         if (parsed && typeof parsed === 'object' && 'completedSheets' in parsed) {
-          onImportProgress(parsed as UserProgress);
-          setStatusMsg('Progression importée avec succès !');
+          const { pedi, ...main } = parsed;
+          onImportProgress(main as UserProgress);
+          const withPedi = pediStore.replace(pedi);
+          setStatusMsg(withPedi ? 'Progression importée (fac + pédi + anat) !' : 'Progression importée ! (ancienne sauvegarde, sans la pédi)');
         } else {
           setStatusMsg('Fichier de sauvegarde invalide.');
         }
