@@ -205,6 +205,54 @@ export const TESTS: ClinTest[] = [
     img: 'galeazzi',
     src: 'Bilan rachis & hanche · EC en décharge hanche',
   },
+  {
+    id: 'antetorsion',
+    name: 'Antétorsion fémorale',
+    alias: 'Méthode de Netter',
+    region: 'hanche',
+    group: 'Torsions',
+    goal: "Mesurer l'antétorsion (antéversion) du fémur : marche pieds en dedans",
+    patient: 'Décubitus VENTRAL, genou fléchi à 90°.',
+    how: [
+      "Une main palpe le grand trochanter.",
+      "L'autre tient la jambe et fait tourner la hanche (la jambe part vers le dehors = rotation interne de hanche).",
+      'On cherche la position où le relief du grand trochanter est le plus saillant (proéminence maximale, en dehors).',
+      "Dans cette position, on mesure l'angle entre la jambe et la verticale = angle d'antétorsion fémorale (AF).",
+    ],
+    positive: "Angle d'antétorsion excessif par rapport à la normale pour l'âge, comparé au côté opposé.",
+    interp: [
+      "Normale adulte ≈ 15°. Elle diminue avec la croissance : ≈ 40° à la naissance → ≈ 15° vers 15 ans.",
+      "L'antéversion fémorale est une torsion INTERNE du fémur : genoux et pieds tournés en dedans (« marche pieds en dedans »).",
+    ],
+    angle: 'Genou 90° · ventral',
+    pitfalls: [
+      'Marche en dedans : 3 causes à différencier par l’examen clinique.',
+      'Antéversion fémorale excessive → les GENOUX aussi sont en dedans (rotules qui louchent).',
+      'Torsion tibiale interne excessive → genoux de face, seul le pied est en dedans.',
+      'Déformation du pied (ex. métatarsus adductus) → anomalie du pied lui-même.',
+    ],
+    img: 'antetorsion',
+    src: 'EC en décharge hanche (Hôpitaux de Toulouse) · EC en décharge hanche complet',
+  },
+  {
+    id: 'torsion-tibiale',
+    name: 'Torsion tibiale',
+    alias: 'Angle cuisse-pied (thigh-foot angle)',
+    region: 'hanche',
+    group: 'Torsions',
+    goal: 'Évaluer la torsion du tibia (différencier une marche en dedans tibiale)',
+    patient: 'Décubitus VENTRAL, genou fléchi à 90°, cheville à angle droit.',
+    how: ["On regarde d'en haut l'angle entre l'axe de la cuisse et l'axe du pied (ou l'axe bimalléolaire)."],
+    positive: "Pied tourné en dedans par rapport à la cuisse → torsion tibiale interne.",
+    interp: [
+      'Normalement le pied est légèrement en dehors : ≈ 10° de rotation externe en moyenne.',
+      "La torsion tibiale externe augmente avec la croissance (≈ 0° à la naissance → 35-40° vers 15 ans), l'antétorsion fémorale diminue.",
+      "Au genou (sur l'empreinte) : axe transmalléolaire / axe du pied ≈ 12-15° ; > 15° = rotation externe de jambe, < 12° = rotation interne.",
+    ],
+    angle: 'Genou 90° · ventral',
+    img: 'torsion-tibiale',
+    src: 'EC en décharge hanche · Examen clinique du genou (IFPP)',
+  },
   /* ------------------------------------------------------------ GENOU */
   {
     id: 'valgus-varus',
@@ -496,7 +544,7 @@ export const ANGLES: [string, string][] = [
   ['30-60° de hanche', 'Lasègue positif'],
   ['Hanche 45° / genou 90°', 'Tiroirs antérieur et postérieur'],
   ['90° / 90°', 'Godfrey · Galeazzi · FADIR (hanche 90°)'],
-  ['Genou 90° seul', 'Muller · Apley (ventral) · palpation de l’interligne'],
+  ['Genou 90° seul', 'Muller · Apley (ventral) · palpation de l’interligne · antétorsion fémorale et torsion tibiale (ventral)'],
   ['≥ 30 s', 'Trendelenburg (appui unipodal)'],
 ];
 
