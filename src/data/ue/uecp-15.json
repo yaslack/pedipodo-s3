@@ -1450,6 +1450,541 @@
       ],
       "explanation": "Correction officielle : C, E. Fatigue chronique (C) et troubles de l'équilibre / syndrome cérébelleux (E) sont très fréquents. A faux : les troubles vésico-sphinctériens sont FRÉQUENTS. B faux : l'épilepsie est rare dans la SEP (atteinte de la substance blanche). D faux : l'aphasie est rare (atteinte corticale). (Sur le sujet original, l'option E était imprimée « A. » par erreur.)",
       "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q3",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q3)",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions vraies ?",
+      "options": [
+        "L’aphasie se voit dans l’AVC sylvien gauche chez le droitier",
+        "L’anosognosie fait partie du syndrome de l’hémisphère majeur",
+        "L’héminégligence fait partie du syndrome de l’hémisphère mineur",
+        "L’hémianopsie latérale homonyme ne se voit que dans l’AVC sylvien",
+        "Dans l’hémiasomatognosie, le patient ne reconnait plus une moitié de son propre corps"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé officiel (modifié par D. Gasq) : A, B, C, E. Aphasie = AVC sylvien gauche chez le droitier (A). L'anosognosie est classée ici dans l'hémisphère majeur selon le corrigé (B). Héminégligence = hémisphère mineur (C). D faux : l'HLH peut aussi se voir dans les AVC de l'artère cérébrale postérieure (et toute atteinte rétro-chiasmatique). E vrai : hémiasomatognosie = non-reconnaissance d'un hémicorps.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q4",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q4)",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions vraies ?",
+      "options": [
+        "L’athérome carotidien est une cause d’AVC cardio-embolique",
+        "La fibrillation auriculaire est une cause d’AVC",
+        "L’athérome carotidien peut aboutir à l’occlusion d’une carotide",
+        "La dissection carotidienne ne s’accompagne jamais d’un AVC",
+        "La dissection carotidienne est une des principales causes d’AVC chez les jeunes"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé officiel (modifié par D. Gasq) : B, C, E. A faux : l'athérome carotidien donne un AVC par athérosclérose des grosses artères, pas cardio-embolique. B vrai : la FA est la 1re cause cardio-embolique. C vrai : l'athérome peut occlure la carotide. D faux : la dissection est une cause classique d'AVC. E vrai : 1re cause d'AVC chez le sujet jeune.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q5",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q5)",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions vraies ?",
+      "options": [
+        "Les hématomes représentent 80% des AVC",
+        "La principale cause d’hématome est l’hypertension artérielle",
+        "Les hématomes se développent toujours dans les régions profondes du cerveau",
+        "Il est impossible de différencier un hématome d’un AVC ischémique sans une imagerie cérébrale",
+        "Les hématomes sont systématisés dans le territoire de l’artère cérébrale moyenne, antérieure ou postérieure"
+      ],
+      "correctIndices": [
+        1,
+        3
+      ],
+      "explanation": "Corrigé officiel : B, D. A faux : les hématomes représentent ~15-20 % des AVC (80 % sont ischémiques). B vrai : l'HTA est la 1re cause d'hématome. C faux : ils peuvent être profonds OU lobaires. D vrai : seule l'imagerie distingue ischémie et hémorragie. E faux : un hématome n'est pas systématisé à un territoire artériel (c'est l'infarctus qui l'est).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q6",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q6)",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions vraies au sujet de l’hémorragie méningée ?",
+      "options": [
+        "Elle est liée à la rupture d’un anévrysme intracrânien dans la majorité des cas",
+        "Elle s’accompagne d’une mortalité de 30%",
+        "Elle se manifeste par une céphalée progressive",
+        "Elle s’accompagne d’un syndrome méningé",
+        "Son principal facteur de risque est le tabac"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, B, C, E. ⚠️ Le corrigé compte C (céphalée « progressive ») comme vrai, alors que le cours décrit classiquement une céphalée BRUTALE en coup de tonnerre (cf. QCM 13 du fichier paires crâniennes et annale) : à l'examen, retiens « brutale, intense ». Rupture d'anévrysme dans la majorité des cas (A), mortalité ~30 % (B), syndrome méningé (D compté faux par le corrigé), tabac = principal facteur de risque modifiable (E).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q7",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q7)",
+      "isAnnale": false,
+      "question": "Quelles sont les propositions vraies au sujet de la prise en charge de l’AVC ?",
+      "options": [
+        "La prise en charge est une urgence vitale",
+        "Il faut débuter un traitement sans perdre de temps pour réaliser une imagerie",
+        "Il est nécessaire d’obtenir en urgence une imagerie cérébrale",
+        "Il est nécessaire d’obtenir en urgence une imagerie des vaisseaux cérébraux",
+        "Seule l’IRM permet de prendre en charge l’AVC et de décider du traitement"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Corrigé officiel : A, C, D. L'AVC est une urgence vitale (A) ; imagerie cérébrale (C) ET des vaisseaux (D) en urgence. B faux : AUCUN traitement avant l'imagerie (il faut éliminer une hémorragie). E faux : le scanner suffit si l'IRM n'est pas disponible.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-avc-q9",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement AVC officiel (Q9)",
+      "isAnnale": false,
+      "question": "A propos du traitement des AVC",
+      "options": [
+        "La thrombectomie ne peut pas être réalisée avec une thrombolyse",
+        "La thrombectomie est indiquée dans les six premières heures",
+        "La thrombectomie peut être réalisée jusqu’à 24h après le début de l’AVC selon l’IRM",
+        "La thrombolyse peut être réalisée jusqu’à la sixième heure après le début de l’AVC",
+        "La thrombolyse ne comporte pas de risque hémorragique"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ],
+      "explanation": "Corrigé officiel : B, C. A faux : thrombectomie et thrombolyse peuvent être associées. B vrai : thrombectomie dans les 6 premières heures… C vrai : …et jusqu'à 24 h selon l'imagerie (mismatch en IRM). D faux : la thrombolyse se fait jusqu'à 4h30. E faux : la thrombolyse comporte un risque hémorragique.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-cloet-q1",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement officiel Dr Cloet 2024-2025 (Q1)",
+      "isAnnale": false,
+      "question": "Concernant la prise en charge de l’Accident Vasculaire Cérébral (AVC) à la phase aigüe :",
+      "options": [
+        "Il faut obligatoirement réaliser une imagerie cérébrale afin de poser le diagnostic d'AVC",
+        "Une thrombolyse intraveineuse peut être réalisée dans un délai de 6h après le début des symptômes",
+        "La thrombolyse intraveineuse est le traitement des AVC ischémiques",
+        "Une thrombectomie mécanique peut dans certains cas être réalisé dans un délai au-delà de 6 heures après l'apparition des symptômes",
+        "La thrombectomie mécanique est indiquée dans les AVC ischémiques par occlusion proximale d’un vaisseau intracrânien"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel (Dr Cloet) : A, C, D, E. L'imagerie cérébrale est obligatoire (A). B faux : thrombolyse IV jusqu'à 4h30, pas 6 h. C vrai : thrombolyse = AVC ischémique. D vrai : thrombectomie possible au-delà de 6 h chez certains patients. E vrai : thrombectomie = occlusion PROXIMALE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-cloet-q2",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement officiel Dr Cloet 2024-2025 (Q2)",
+      "isAnnale": false,
+      "question": "Concernant les Accidents Vasculaires Cérébraux (AVC) :",
+      "options": [
+        "Les AVC ischémiques sont moins fréquents que les AVC hémorragiques",
+        "Il existe 5 grandes causes d’AVC ischémiques",
+        "Quelle que soit la cause d'AVC, le traitement est le même",
+        "Les AVC hémorragiques sont plus fréquents et de meilleur pronostic que les AVC hémorragiques",
+        "L’AVC est la première cause de handicap acquis de l’adulte et une cause de mortalité fréquente"
+      ],
+      "correctIndices": [
+        1,
+        4
+      ],
+      "explanation": "Corrigé officiel (Dr Cloet) : B, E. A faux : ischémiques ≈ 80 %. B vrai : 5 grandes causes (athérome, cardio-embolie, lacunes/petites artères, autres causes dont dissection, cause indéterminée). C faux : le traitement dépend de la cause. D faux (et la phrase est absurde). E vrai : 1re cause de handicap acquis de l'adulte.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-cloet-q3",
+      "sheetId": "neuro-avc",
+      "source": "QCM d'entraînement officiel Dr Cloet 2024-2025 (Q3)",
+      "isAnnale": false,
+      "question": "Concernant la sémiologie des Accidents Vasculaires Cérébraux (AVC) :",
+      "options": [
+        "Un AVC touchant l’hémisphère gauche occasionne une hémiplégie gauche",
+        "Un AVC touchant l’hémisphère mineur peut occasionner une aphasie",
+        "Un AVC du tronc cérébral est souvent grave",
+        "Un AVC sylvien gauche chez un droitier occasionne une aphasie",
+        "Un AVC sylvien droit occasionne des troubles sensitifs hémi-corporels gauches"
+      ],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel (Dr Cloet) : C, D, E. A faux : un AVC gauche donne une hémiplégie DROITE (controlatérale). B faux : l'aphasie relève de l'hémisphère MAJEUR. C vrai : AVC du tronc souvent grave. D vrai. E vrai : AVC sylvien droit → troubles sensitifs à gauche.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-cloet-q4",
+      "sheetId": "neuro-neuropathies-myasthenie",
+      "source": "QCM d'entraînement officiel Dr Cloet 2024-2025 (Q4)",
+      "isAnnale": false,
+      "question": "A propos du système nerveux périphérique et des neuropathies :",
+      "options": [
+        "Le syndrome de Guillain-Barré peut engager le pronostic vital",
+        "La sclérose latérale amyotrophique associe une atteinte du motoneurone central et du motoneurone périphérique",
+        "Le diabète est une cause rare de neuropathie",
+        "Il existe deux grands types de neuropathie : axonale et démyélinisante",
+        "L’électromyographie est l’examen-clé afin de diagnostiquer une atteinte du système nerveux périphérique"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel (Dr Cloet) : A, B, D, E. Guillain-Barré : pronostic vital possible (A). SLA : motoneurone central + périphérique (B). C faux : le diabète est une cause FRÉQUENTE. D vrai : axonale vs démyélinisante. E vrai : l'EMG est l'examen clé du système nerveux PÉRIPHÉRIQUE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-cloet-q5",
+      "sheetId": "neuro-neuropathies-myasthenie",
+      "source": "QCM d'entraînement officiel Dr Cloet 2024-2025 (Q5)",
+      "isAnnale": false,
+      "question": "A propos de la myasthénie et de la jonction neuro-musculaire :",
+      "options": [
+        "La jonction neuro-musculaire correspond à la zone de connexion entre le nerf moteur périphérique et le nerf moteur central",
+        "La myasthénie est une maladie génétique",
+        "Les signes principaux de myasthénie sont les troubles sensitifs",
+        "Les anticorps de la myasthénie ciblent la noradrénaline",
+        "L’électromyographie permet d’identifier un décrément dans la myasthénie"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Corrigé officiel (Dr Cloet) : E. A faux : la JNM relie le nerf moteur périphérique et la fibre MUSCULAIRE. B faux : maladie AUTO-IMMUNE. C faux : la myasthénie est purement motrice (fatigabilité, ptosis, diplopie), sans trouble sensitif. D faux : les anticorps ciblent le récepteur à l'acétylcholine. E vrai : décrément à l'EMG.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q1",
+      "sheetId": "neuro-nerfs-craniens",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q1) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des paires crâniennes :",
+      "options": [
+        "Les nerfs oculomoteurs sont les III, IV et V",
+        "Les nerfs oculomoteurs sont les III, IV et VI",
+        "Le nerfs VI est le nerf abducens",
+        "Le nerfs III permet les mouvements d’élévation, d’abaissement, et d’adduction de l’œil",
+        "Le nerfs III permet l’abduction de l’œil"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, C, D. Oculomoteurs = III, IV, VI (le V est le trijumeau). VI = abducens (abduction). Le III assure élévation, abaissement et adduction (E faux : l'abduction, c'est le VI).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q2",
+      "sheetId": "neuro-nerfs-craniens",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q2) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des paires crâniennes :",
+      "options": [
+        "L’atteinte du nerfs optique provoque une hémianopsie latérale homonyme",
+        "L’ hémianopsie latérale homonyme se voit en cas d’atteinte rétro-chiasmatique",
+        "Le nerfs facial est le nerfs de la sensibilité de la face",
+        "Le nerfs facial est composé de trois branches : ophtalmique, maxillaire et mandibulaire",
+        "Le nerfs trijumeau est le nerfs de la sensibilité de la face"
+      ],
+      "correctIndices": [
+        1,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, E. A faux : une atteinte du nerf optique donne une baisse d'acuité / cécité MONOCULAIRE ; l'HLH traduit une atteinte rétro-chiasmatique (B). C et D faux : la sensibilité de la face et les 3 branches (ophtalmique, maxillaire, mandibulaire) appartiennent au TRIJUMEAU (V) (E vrai) ; le facial (VII) est moteur de la face.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q3",
+      "sheetId": "neuro-nerfs-craniens",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q3) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des paires crâniennes :",
+      "options": [
+        "La paralysie faciale centrale provoque seulement une atteinte de la partie inférieure du visage",
+        "La paralysie faciale périphérique provoque seulement une atteinte de la partie inférieure du visage",
+        "La paralysie du XII provoque une déviation de la langue du côté controlatéral",
+        "Le nerfs VIII est le nerfs cochléovestibulaire",
+        "Le nerfs VII est le nerfs cochléovestibulaire"
+      ],
+      "correctIndices": [
+        0,
+        3
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A, D. Paralysie faciale CENTRALE = atteinte de la partie inférieure du visage seulement (front respecté) (A vrai, B faux). C faux : dans la paralysie du XII, la langue dévie du côté PARALYSÉ. D vrai : VIII = cochléo-vestibulaire (E faux : VII = facial).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q4",
+      "sheetId": "neuro-nerfs-craniens",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q4) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des paires crâniennes :",
+      "options": [
+        "La paralysie faciale périphérique provoque un ptosis",
+        "La paralysie faciale centrale provoque un défaut d’occlusion palpébral",
+        "La paralysie faciale centrale et périphérique provoquent une déviation de la bouche du côté sain",
+        "La paralysie faciale centrale et périphérique provoquent une déviation de la bouche du côté paralysé",
+        "La paralysie faciale périphérique provoque un défaut d’occlusion palpébral"
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). C, E. A faux : le ptosis relève du III. B faux / E vrai : le défaut d'occlusion palpébrale (signe de Charles Bell) est propre à la paralysie PÉRIPHÉRIQUE. C vrai / D faux : la bouche est attirée du côté SAIN dans les deux types.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q5",
+      "sheetId": "neuro-nerfs-craniens",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q5) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des paires crâniennes :",
+      "options": [
+        "Le nerfs XI permet l’élévation de l’épaule",
+        "Une paralysie du nerfs III provoque un myosis",
+        "Une paralysie du nerfs III provoque une mydriase",
+        "La vision dédoublée s’appelle diplopie",
+        "La paralysie d’un nerfs oculomoteur provoque une diplopie monoculaire"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A, C, D. XI (spinal) : élévation de l'épaule (trapèze). Paralysie du III → MYDRIASE (B faux, C vrai) + ptosis. Diplopie = vision dédoublée (D) ; d'origine oculomotrice elle est BINOCULAIRE (disparaît à l'occlusion d'un œil) : E faux.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q6",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q6) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos du syndrome méningé :",
+      "options": [
+        "Le syndrome méningé comporte une raideur de nuque sur les mouvements de rotation du chef",
+        "Le syndrome méningé comporte une raideur de nuque sur les mouvements de flexion du chef",
+        "Le syndrome méningé comporte une photophobie et une phonophobie",
+        "Le syndrome méningé comporte des signes de focalisation",
+        "Le syndrome méningé comporte des vomissements en jet"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, C, E. Syndrome méningé : céphalées, photophobie/phonophobie, vomissements en jet, raideur de nuque à la FLEXION (la rotation est classiquement possible, A faux). D faux : pas de signe de focalisation (sinon → méningo-encéphalite).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q7",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q7) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des méningites :",
+      "options": [
+        "Les méningites ne provoquent pas de fièvre",
+        "Les méningites comporte une syndrome méningé avec fièvre, sans signe de focalisation",
+        "Le syndrome méningé ne se rencontre que dans les méningites",
+        "Le diagnostic s’effectue en faisant une IRM",
+        "Le diagnostic de méningite se confirme en faisant une ponction lombaire"
+      ],
+      "correctIndices": [
+        1,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, E. A faux : la méningite est fébrile. B vrai : syndrome méningé fébrile sans focalisation. C faux : on le retrouve aussi dans l'hémorragie méningée. D faux / E vrai : c'est la ponction lombaire qui fait le diagnostic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q8",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q8) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des méningites :",
+      "options": [
+        "Les méningites bactériennes sont toujours bénignes",
+        "Les méningites virales s’accompagnent d’une mortalité de l’ordre de 30%",
+        "L’agent infectieux de méningite le plus fréquent est le méningocoque",
+        "Le virus de l’herpès simplex 1 (HSV1) est à l’origine du purpura fulminans",
+        "Les méningites virales sont le plus souvent dues à l’entérovirus"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). E. A faux : les méningites bactériennes sont graves (urgence). B faux : les virales sont bénignes. C faux : globalement, les plus fréquentes sont VIRALES (entérovirus). D faux : le purpura fulminans est dû au MÉNINGOCOQUE. E vrai.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q9",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q9) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des méningites :",
+      "options": [
+        "Une confusion fait évoquer une méningoencéphalite",
+        "Le principal agent infectieux des méningoencéphalite est le virus de l’herpes de type 1",
+        "Une méningite ne se complique jamais d’abcès",
+        "Des règles d’hygiène alimentaire sont appliquées chez la femme enceinte à cause de la listeria",
+        "Une méningite à méningocoque peut nécessiter une antibioprophylaxie des cas contacts"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A, B, D, E. Confusion → méningo-encéphalite (A) ; HSV1 = principal agent des méningo-encéphalites (B). C faux : complication possible en abcès. D vrai : listériose → règles alimentaires chez la femme enceinte. E vrai : antibioprophylaxie des contacts d'une méningite à méningocoque.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q10",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q10) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos des méningites :",
+      "options": [
+        "La primo-infection à VIH est une cause de méningite virale",
+        "La méningite bactérienne n’est presque jamais mortelle",
+        "Il existe une vaccination contre le méningocoque pour certain sérogroupes",
+        "L’entérovirus ne donne jamais de méningite",
+        "Les méningoencéphalite herpétique peuvent laisser des troubles de la mémoire séquellaire"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A, C, E. Primo-infection VIH = cause de méningite virale (A). B faux : la méningite bactérienne peut être mortelle. C vrai : vaccins contre certains sérogroupes (C, B, ACWY). D faux : l'entérovirus en est la 1re cause. E vrai : séquelles mnésiques possibles après encéphalite herpétique.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q11",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q11) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "Une patiente rapporte, pour la première fois, une céphale d’intensité maximale à 8/10 s’installant progressivement depuis une semaine. Vous évoquez :",
+      "options": [
+        "Une céphalée primaire",
+        "Une céphalée secondaire",
+        "Une potentielle urgence vitale",
+        "Une crise de migraine",
+        "Une céphalée de tension"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, C. Une céphalée RÉCENTE, inhabituelle, d'aggravation progressive est un drapeau rouge de céphalée SECONDAIRE (tumeur, thrombophlébite…) → potentielle urgence. A, D, E faux : ce ne sont pas les caractéristiques d'une céphalée primaire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q12",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q12) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos de la migraine :",
+      "options": [
+        "Elle est plus fréquente chez les femmes que chez les hommes",
+        "Elle s’accompagne de photophobie mais jamais de phonophobie",
+        "Elle peut provoquer des nausées voire des vomissements",
+        "La céphalée est typique unilatérale et pulsatile",
+        "La céphalée migraineuse s’améliore avec l’activité physique"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A, C, D. Migraine : prédominance féminine (A), nausées/vomissements (C), céphalée unilatérale pulsatile (D). B faux : photo- ET phonophobie. E faux : aggravée par l'activité physique.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q13",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q13) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos de la rupture d’anévrysme :",
+      "options": [
+        "La céphalée est typiquement progressive et modérée",
+        "La céphalée est typiquement brutale et intense",
+        "Elle provoque une hémorragie méningé et un syndrome méningé",
+        "Il s’agit d’une céphalée primaire",
+        "L’examen révèle une raideur de nuque"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B, C, E. Rupture d'anévrysme : céphalée BRUTALE et intense « en coup de tonnerre » (B, A faux), hémorragie méningée avec syndrome méningé (C) et raideur de nuque (E). D faux : céphalée SECONDAIRE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q14",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q14) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos de la migraine :",
+      "options": [
+        "Le diagnostic repose sur des critères internationaux",
+        "Le diagnostic repose sur une IRM",
+        "La céphalée est de début brutal",
+        "S’accompagne d’une raideur méningée",
+        "Ne s’accompagne jamais de nausées/vomissements"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). A. Le diagnostic de migraine est CLINIQUE, sur critères internationaux (IHS) (A), sans IRM (B faux). C faux : début progressif. D faux : pas de raideur méningée. E faux : nausées/vomissements fréquents.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-pc-q15",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "QCM d'entraînement Paires crâniennes / Méningites / Céphalées (Q15) — corrigé non officiel",
+      "isAnnale": false,
+      "question": "A propos de la céphalée de tension :",
+      "options": [
+        "Est une douleur typiquement pulsatile",
+        "S’améliore avec l’activité physique",
+        "S’accompagne de nausées et de vomissements",
+        "Est douleur toujours strictement unilatéral péri-orbitaire",
+        "Est une douleur accompagnées de signes végétatifs (larmoiement, injection conjonctivale, congestion nasale…)"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Corrigé rédigé d'après le cours (le fichier du prof n'a pas de corrigé officiel). B. La céphalée de tension est une pression/étau bilatérale, NON pulsatile (A faux), non aggravée voire améliorée par l'activité (B), sans nausées (C faux). D et E décrivent l'algie vasculaire de la face (unilatérale péri-orbitaire avec signes végétatifs).",
+      "difficulty": "medium"
     }
   ],
   "flashcards": [

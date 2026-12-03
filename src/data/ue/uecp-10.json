@@ -1163,6 +1163,399 @@
       ],
       "explanation": "Correction officielle : C, D, E. A faux : le cardiomyocyte est mono- (ou bi-) nucléé, pas multinucléé comme la fibre squelettique. B faux : il est TRÈS riche en mitochondries (métabolisme aérobie permanent). C vrai : pas de cellules satellites → pas de régénération (cicatrice fibreuse après infarctus). D vrai : muscle strié. E vrai : les cardiomyocytes contractiles représentent ~99 % des cellules musculaires cardiaques (les cellules nodales sont minoritaires).",
       "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q1",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "QCM Corrigé V2 (officiel) — Q1",
+      "isAnnale": false,
+      "question": "Sur la figure ci-dessous, à quelles structures correspondent les lettres a,b,c ?",
+      "options": [
+        "a -pérymisium: b-endomysium; c-sarcolemme",
+        "a -épymisium; b-pérymisium; c-sarcolemme",
+        "a -épymisium; b-endomysium; c-sarcolemme",
+        "a -épymisium; b-pérymisium; c-endomysium",
+        "a -endomysium; b-pérymisium; c-sarcolemme"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Corrigé officiel : D. Enveloppes conjonctives de dehors en dedans : ÉPImysium (tout le muscle, a) → PÉRImysium (faisceau, b) → ENDOmysium (chaque fibre, c). Le sarcolemme est la membrane plasmique de la fibre, pas une enveloppe conjonctive.",
+      "difficulty": "medium",
+      "image": "annales/uecp10-v2-q1.png"
+    },
+    {
+      "id": "uecp10-v2-q3",
+      "sheetId": "uecp10-structure-sarcomere",
+      "source": "QCM Corrigé V2 (officiel) — Q3",
+      "isAnnale": false,
+      "question": "Concernant le sarcomère :",
+      "options": [
+        "La troponine et la tropomyosine sont liés à l’actine dans les filaments fins",
+        "La myosine possède une capacité ATPase",
+        "C'est l'unité contractile du muscle",
+        "Le complexe troponine-myosine permet l'interaction de la myosine et de l’actine en l’absence de calcium",
+        "La tête de la molécule d'actine a des sites de liaison pour la myosine"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Corrigé officiel : A, B, C, D. Troponine et tropomyosine sont portées par les filaments fins d'actine (A) ; la tête de myosine a l'activité ATPase (B) ; le sarcomère est l'unité contractile (C). D est compté vrai par le corrigé (le complexe régulateur contrôle l'interaction actine-myosine). E faux : c'est la tête de MYOSINE qui porte les sites de liaison pour l'ACTINE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q5",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2 (officiel) — Q5",
+      "isAnnale": false,
+      "question": "La figure ci-dessous illustre la relation longueur-tension isométrique dans un muscle squelettique intact représentatif. A propos de cette figure :",
+      "options": [
+        "La lettre B représente la force dite « active » ou dépendante de la contraction",
+        "La lettre F représente la longueur musculaire à laquelle la tension active est maximale",
+        "La lettre C représente la contribution des éléments musculaires non contractiles à force totale",
+        "La lettre A représente la courbe de la tension totale",
+        "La courbe A est calculée à partir des courbes C et de B"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, C, D, E. A = tension TOTALE, C = tension PASSIVE (éléments élastiques non contractiles), B = différence A − C = tension ACTIVE. B faux : la tension active est maximale vers E (longueur optimale), pas en F où domine la tension passive.",
+      "difficulty": "medium",
+      "image": "annales/uecp10-v2-q5.png"
+    },
+    {
+      "id": "uecp10-v2-q7",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2 (officiel) — Q7",
+      "isAnnale": false,
+      "question": "La diminution de la force active qui se produit à des longueurs supérieures à la longueur optimale est causée par :",
+      "options": [
+        "Le chevauchement des filaments d'actine les uns avec les autres",
+        "L'inhibition neurale",
+        "Une libération insuffisante de Ca2+",
+        "L'écartement entre les filaments d'actine et de myosine",
+        "Un apport insuffisant d'ATP"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Corrigé officiel : D. Au-delà de la longueur optimale, les filaments d'actine et de myosine s'ÉCARTENT : moins de zone de chevauchement → moins de ponts actine-myosine → moins de force active. Le chevauchement actine-actine (A) explique au contraire la baisse de force aux longueurs COURTES.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q11",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "QCM Corrigé V2 (officiel) — Q11",
+      "isAnnale": false,
+      "question": "Concernant les différents types de fibres musculaires :",
+      "options": [
+        "Chaque muscle est composé d'un seul type de fibre musculaire",
+        "Les fibres musculaires de type Ia (fibres oxydatives) sont adaptées aux contractions rapides et intenses",
+        "La modification structurelle des fibres musculaires (p. ex., augmentation du nombre de mitochondries) n'est pas possible après l'âge adulte",
+        "Il y a une prépondérance des fibres glycolytiques rapides dans les muscles du membre supérieur",
+        "L’haltérophilie permet d’augmenter le volume musculaire principalement en augmentant le nombre de fibres musculaires glycolytiques rapides : c’est l’hyperplasie"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Corrigé officiel : D. A faux : les muscles sont MIXTES. B faux : les fibres oxydatives (type I) sont lentes et endurantes. C faux : la plasticité persiste à l'âge adulte (entraînement → mitochondries). E faux : la musculation augmente le volume par HYPERTROPHIE, pas par hyperplasie.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q12",
+      "sheetId": "uecp10-energetique-fatigue",
+      "source": "QCM Corrigé V2 (officiel) — Q12",
+      "isAnnale": false,
+      "question": "A propos des fibres oxydatives (Ia) :",
+      "options": [
+        "Elles contiennent beaucoup de capillaires sanguins",
+        "Les réserves de glycogène sont faibles",
+        "Elles contiennent une forte concentration de myoglobine",
+        "Leur source d'énergie dépend principalement de l'oxydation anaérobie",
+        "Elles ont une activité myostine ATPase lente"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, B, C, E. Fibres oxydatives (lentes) : très capillarisées (A), riches en myoglobine (C, couleur rouge), peu de glycogène (B), ATPase myosine LENTE (E). D faux : elles dépendent de l'oxydation AÉROBIE (mitochondries).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q14",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2 (officiel) — Q14",
+      "isAnnale": false,
+      "question": "Les éléments suivants sont des déterminants de la force développée par le muscle strié squelettique :",
+      "options": [
+        "La fréquence de stimulation",
+        "La longueur de la fibre avant le début de la contraction",
+        "Le diamètre de la fibre",
+        "Le nombre de fibres qui contractent",
+        "Le taux de calcium dans le sang"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Corrigé officiel : A, B, C, D. La force dépend de la fréquence de stimulation (sommation/tétanos), de la longueur initiale (relation tension-longueur), du diamètre de la fibre et du nombre d'unités motrices recrutées. E faux : la calcémie sanguine n'est pas un déterminant direct (c'est le Ca2+ INTRAcellulaire du réticulum qui compte).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q16",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2 (officiel) — Q16",
+      "isAnnale": false,
+      "question": "Quel terme s'applique à la combinaison d'un motoneurone et toutes les fibres musculaires squelettiques contactées par ce motoneurone ?",
+      "options": [
+        "Organe tendineux de Golgi",
+        "Unité motrice",
+        "Jonction neuromusculaire",
+        "Neurones propriospinaux",
+        "Fuseau neuromusculaire"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Corrigé officiel : B. Unité motrice = 1 motoneurone alpha + toutes les fibres qu'il innerve. Golgi (A) et fuseau (E) sont des récepteurs sensitifs ; la JNM (C) est la synapse nerf-muscle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q17",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2 (officiel) — Q17",
+      "isAnnale": false,
+      "question": "Concernant le réflexe d'étirement :",
+      "options": [
+        "Le réflexe achilléen est un exemple de réflexe d'étirement",
+        "Les fibres sensorielles afférentes sont situées sur l'organe de Golgi",
+        "Il y a une innervation efférente des fibres par les motoneurones alpha et gamma",
+        "En présence d'un dysfonctionnement du système nerveux central, on observe une diminution du réflexe d'étirement",
+        "Les réflexes d'étirement ne peuvent pas être recherchés sur les membres supérieurs"
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "explanation": "Corrigé officiel : A, C. Le réflexe achilléen est un réflexe d'étirement (myotatique) (A). L'innervation efférente se fait par motoneurones alpha (fibres extrafusales) et gamma (fibres intrafusales du fuseau) (C). B faux : le récepteur est le FUSEAU neuromusculaire, pas l'organe de Golgi. D faux : une atteinte centrale donne une HYPERréflexie. E faux : on les recherche aussi aux membres supérieurs (bicipital, tricipital…).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q19",
+      "sheetId": "uecp10-biomecanique-force",
+      "source": "QCM Corrigé V2 (officiel) — Q19",
+      "isAnnale": false,
+      "question": "Quel terme définit la structure d'un muscle dont les fibres musculaires sont parallèles au grand axe du muscle :",
+      "options": [
+        "architecture longitudinale",
+        "architecture parallèle",
+        "architecture droit",
+        "architecture pennée",
+        "architecture multipennée"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Corrigé officiel : A. Le cours parle d'architecture « longitudinale » lorsque les fibres sont parallèles au grand axe du muscle ; l'architecture pennée (D, E) correspond à des fibres obliques par rapport à l'axe.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q24",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2 (officiel) — Q24",
+      "isAnnale": false,
+      "question": "La figure ci-dessous illustre les caractéristiques de contraction isométrique unique d'un muscle squelettique en réponse à un stimulus dépolarisant. :",
+      "options": [
+        "Le délai entre la fin de la dépolarisation de la membrane musculaire et l'apparition de contraction musculaire reflète le temps nécessaire pour libérer l'ADP de la tête de myosine",
+        "Le temps nécessaire pour synthétiser l´ATP est responsable du délai entre la fin de la dépolarisation de la membrane musculaire et l'apparition de contraction musculaire",
+        "Le délai entre la fin de la dépolarisation de la membrane musculaire et l'apparition de contraction musculaire reflète le temps nécessaire pour accumuler le Ca2+ dans le sarcoplasme",
+        "La durée du potentiel d'action est plus courte que la durée de la contraction",
+        "Le potentiel d'action finit avant la fin de la contraction musculaire"
+      ],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel : C, D, E. La période de latence entre le potentiel d'action et le début de la secousse correspond au temps de libération et d'accumulation du Ca2+ dans le sarcoplasme (C). Le PA (quelques ms) est beaucoup plus court que la contraction (D) et se termine avant elle (E). A et B faux : ni la libération d'ADP ni la synthèse d'ATP n'expliquent ce délai.",
+      "difficulty": "medium",
+      "image": "annales/uecp10-v2-q24.png"
+    },
+    {
+      "id": "uecp10-v2-q26",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2 (officiel) — Q26",
+      "isAnnale": false,
+      "question": "Quelle hypothèse décrit le mieux l'ordre temporel correct des événements pour le muscle squelettique ?",
+      "options": [
+        "Potentiel d'action musculaire -> Contraction Musculaire -> Potentiel d'action du motoneurone",
+        "Potentiel d'action musculaire -> potentiel d'action du motoneurone -> contraction musculaire",
+        "Potentiel d'action du motoneurone -> contraction musculaire -> potentiel d'action musculaire",
+        "Potentiel d'action du motoneurone -> potentiel d'action musculaire -> contraction musculaire",
+        "Contraction musculaire -> potentiel d'action musculaire -> potentiel d'action du motoneurone"
+      ],
+      "correctIndices": [
+        3
+      ],
+      "explanation": "Corrigé officiel : D. Ordre : PA du motoneurone → libération d'ACh → PA musculaire (propagé dans les tubules T) → libération de Ca2+ → contraction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q27",
+      "sheetId": "uecp10-jnm-couplage",
+      "source": "QCM Corrigé V2 (officiel) — Q27",
+      "isAnnale": false,
+      "question": "A propos du rôle du Ca2+ dans le processus de couplage excitation-contraction :",
+      "options": [
+        "C'est la propagation du potentiel d'action dans la profondeur de la fibre le long des tubules T qui provoque la libération de Ca2+",
+        "Le déplacement du complexe tropomyosine-troponine est dû au Ca2+",
+        "Le Ca2+ intramusculaire est stocké dans les mitochondries",
+        "Les tubules transverses (tubules T) sont les réservoirs intracellulaires de Ca2+",
+        "Le Ca2+ est fondamental tant pour la contraction que pour la relaxation musculaire"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, B, E. Le PA se propage le long des tubules T et déclenche la libération de Ca2+ (A) ; le Ca2+ se fixe sur la troponine et déplace le complexe troponine-tropomyosine (B) ; il est indispensable à la contraction ET à la relaxation (sa recapture active par la pompe SERCA permet la relaxation) (E). C et D faux : le Ca2+ est stocké dans le RÉTICULUM SARCOPLASMIQUE (citernes latérales), pas dans les mitochondries ni dans les tubules T.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q28",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q28",
+      "isAnnale": false,
+      "question": "A propos de la contraction de la fibre musculaire lisse :",
+      "options": [
+        "Le cycle des ponts transversaux est plus lent que dans la fibre musculaire striée squelettique",
+        "La tension développée dépend de la concentration cytosolique en calcium",
+        "Le calcium sarcoplasmique est fixé par la calmoduline",
+        "La fixation de la myosine à l'actine nécessite que la myosine soit activée par une protéine kinase",
+        "La fixation de la myosine à l'actine nécessite que l'actine soit activée par une protéine kinase"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Corrigé officiel : A, B, C, D. Dans le muscle lisse, le cycle des ponts est lent (A), la tension dépend du Ca2+ cytosolique (B), le Ca2+ se fixe sur la CALMODULINE (pas de troponine) (C), le complexe Ca-calmoduline active la MLCK qui phosphoryle la MYOSINE (D). E faux : c'est la myosine, pas l'actine, qui est phosphorylée.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q31",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q31",
+      "isAnnale": false,
+      "question": "A propos des facteurs influençant l’activité contractile du muscle lisse :",
+      "options": [
+        "Les muscles lisses unitaires comportent des cellules ayant la capacité à se dépolariser spontanément",
+        "Un neurone peut former des plaques motrices avec plusieurs fibres musculaires lisses",
+        "Une fibre musculaire lisse peut être influencée par les neuromédiateurs de plusieurs neurones",
+        "Un même neuromédiateur peut avoir une action excitatrice ou myorelaxante selon le type de fibre musculaire lisse",
+        "La tension développée par les fibres musculaires lisses des muscles lisses unitaires est dépendante de l’étirement"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, C, D, E. Muscle lisse unitaire : cellules pacemaker à dépolarisation spontanée (A), tension dépendante de l'étirement (E). Une fibre peut recevoir plusieurs neuromédiateurs (C) et un même médiateur peut contracter ou relâcher selon les récepteurs (D). B faux : il n'y a pas de plaque motrice dans le muscle lisse, mais des varicosités.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q32",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q32",
+      "isAnnale": false,
+      "question": "A propos du cardiomyocyte contractile :",
+      "options": [
+        "C’est une cellule mononucléée",
+        "Il est riche en mitochondries",
+        "Les tubules T s’insèrent au niveau des disques intercalaires",
+        "Le sarcoplasme contient de nombreuses jonctions communicantes",
+        "Il a un aspect strié en microscopie électronique"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, B, C, E. Cardiomyocyte contractile : mononucléé (A), très riche en mitochondries (B), aspect strié (E) ; le corrigé retient C. D faux : les jonctions communicantes (gap) sont dans les DISQUES INTERCALAIRES, entre les cellules, pas dans le sarcoplasme.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q34",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q34",
+      "isAnnale": false,
+      "question": "A propos du débit cardiaque et de sa régulation :",
+      "options": [
+        "Le débit cardiaque est proportionnel au volume d’éjection systolique",
+        "Les substances chronotropes positives augmentent le volume d’éjection systolique",
+        "Le volume d’éjection systolique augmente avec le volume télésystolique",
+        "Le système orthosympathique a un effet chronotrope positif",
+        "Le volume télédiastolique correspond à la précharge"
+      ],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Corrigé officiel : A, D, E. Débit cardiaque = VES × FC → proportionnel au VES (A). L'orthosympathique est chronotrope + (D). Le volume télédiastolique = précharge (E). B faux : chronotrope = action sur la FRÉQUENCE (c'est l'inotrope qui agit sur le VES). C faux : le VES = VTD − VTS, il diminue quand le VTS augmente.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q35",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q35",
+      "isAnnale": false,
+      "question": "A propos des cellules nodales et cardionectrices :",
+      "options": [
+        "Le nœud atrio-ventriculaire se dépolarise spontanément à une fréquence de 100 dépolarisations/minute",
+        "Le nœud sinusal est composé de cellules pacemaker",
+        "On retrouve des cellules pacemaker uniquement au niveau du nœud sinusal",
+        "Le nœud atrio-ventriculaire transmet l’influx nerveux au faisceau de His",
+        "Le nœud atrio-ventriculaire transmet directement l’influx nerveux aux cellules atriales"
+      ],
+      "correctIndices": [
+        1,
+        3
+      ],
+      "explanation": "Corrigé officiel : B, D. Le nœud sinusal est constitué de cellules pacemaker (B) ; le nœud AV transmet l'influx au faisceau de His (D). A faux : le nœud AV bat à ~40-60/min (le sinusal à 60-100). C faux : il existe des cellules automatiques dans tout le tissu nodal (AV, His, Purkinje). E faux : le nœud AV reçoit l'influx des oreillettes et le transmet aux ventricules.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp10-v2-q36",
+      "sheetId": "uecp10-plasticite-autres-muscles",
+      "source": "QCM Corrigé V2 (officiel) — Q36",
+      "isAnnale": false,
+      "question": "A propos des cardiomyocytes :",
+      "options": [
+        "Il existe 4 types de cardiomyocytes : les cellules cardionectrices, les cellules atriales, les cardiomyocytes contractiles lisses et les cardiomyocytes contractiles striés",
+        "Les cellules cardionectrices se trouvent au niveau du nœud sinusal",
+        "Les cellules nodales ont une fonction endocrine",
+        "Les cardiomyocytes contractiles constituent 75% du muscle cardiaque",
+        "Les cardiomyocytes contractiles sont pourvus de myofibrilles"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Corrigé officiel : E. Les cardiomyocytes contractiles contiennent des myofibrilles (E). A faux : on distingue cellules nodales (cardionectrices), atriales et ventriculaires — il n'y a pas de cardiomyocytes « lisses ». B faux : les cellules cardionectrices sont dans tout le tissu nodal, pas seulement au nœud sinusal. C faux : ce sont les cellules ATRIALES (myoendocrines, ANP) qui ont une fonction endocrine. D faux : les contractiles représentent ~99 % du myocarde.",
+      "difficulty": "medium"
     }
   ],
   "flashcards": [
