@@ -515,7 +515,11 @@
         "Toute substance inhalée par voie respiratoire",
         "Toute substance vendue en pharmacie"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Selon l'Art. L.5111-1 du CSP, un médicament possède des propriétés curatives ou préventives (C), ou permet d'établir un diagnostic médical (B) ou de restaurer, corriger ou modifier des fonctions organiques (A). Toute substance vendue en pharmacie (cosmétiques, DM...) ou inhalée n'est pas un médicament (D et E faux).",
       "difficulty": "easy"
     },
@@ -532,7 +536,11 @@
         "Un médicament très lipophile tend à présenter un volume de distribution élevé",
         "Le volume de distribution (Vd) est influencé par la voie d'administration"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Le Vd est un volume fictif/apparent (A faux) qui estime le pouvoir de diffusion extravasculaire : plus il est élevé, plus le PA diffuse dans les tissus, notamment s'il est très lipophile (B et D vrais). Il dépend des propriétés physico-chimiques du PA (C vrai) et est indépendant de la voie d'administration (E faux).",
       "difficulty": "medium"
     },
@@ -549,7 +557,11 @@
         "Les cytochromes peuvent présenter une variabilité inter-individuelle",
         "La phase II correspond à des réactions d'oxydation"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Les CYP450 sont des enzymes clés de phase I (oxydation) présentant une variabilité inter-individuelle (A et D vrais). Certains médicaments ne sont pas métabolisés (pénicilline G, lithium -> B faux), d'autres donnent des métabolites plus actifs ou sont des pro-médicaments (codéine, clopidogrel -> C vrai). La phase II correspond à des réactions de conjugaison, pas d'oxydation (E faux).",
       "difficulty": "medium"
     },
@@ -566,7 +578,10 @@
         "La perméabilité placentaire augmente au fil de la grossesse",
         "Les principes actifs hydrophiles ne traversent jamais le placenta"
       ],
-      "correctIndices": [1, 3],
+      "correctIndices": [
+        1,
+        3
+      ],
       "explanation": "Ni la BHE ni le placenta ne sont imperméables aux médicaments (A et C faux). La perméabilité de la BHE augmente en cas de fièvre ou d'inflammation méningée (B vrai). La surface d'échange et la perméabilité placentaire augmentent au fil de la grossesse (D vrai), et TOUS les PA (hydrosolubles comme liposolubles) traversent le placenta (E faux).",
       "difficulty": "easy"
     },
@@ -583,7 +598,11 @@
         "Les récepteurs couplés à une protéine G sont des cibles fréquentes",
         "La pharmacodynamie étudie le devenir du principe actif dans l'organisme"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Les cibles spécifiques incluent les récepteurs membranaires, notamment les RCPG très fréquents (A et D vrais), ainsi que des cibles exogènes comme les bactéries/champignons (C vrai). Certains médicaments ont une cible partiellement inconnue comme le paracétamol (B faux). C'est la pharmacocinétique (et non la PD) qui étudie le devenir du PA dans l'organisme (E faux).",
       "difficulty": "easy"
     },
@@ -600,7 +619,11 @@
         "Les phases II et III sont réalisées chez le volontaire sain",
         "La phase I peut être réalisée avec un placebo"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "La phase I évalue la sécurité/tolérance et la PK chez le volontaire sain, souvent contre placebo (A faux, E vrai). Les phases II et III sont réalisées chez des sujets malades (D faux) : la phase II étudie l'activité et la relation dose-effet (B vrai), et la phase III établit la 1ère estimation du rapport bénéfice/risque (C vrai).",
       "difficulty": "medium"
     },
@@ -617,7 +640,12 @@
         "En France, les effets indésirables des médicaments sont recueillis par les centres régionaux de pharmacovigilance (CRPV)",
         "En France, les effets indésirables des médicaments sont responsables de 5 fois plus de décès que les accidents de la route"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "Toutes les propositions sont vraies sauf C : la pharmacovigilance concerne TOUS les médicaments à usage humain, qu'ils soient prescrits par un médecin ou pris en automédication (PMF).",
       "difficulty": "easy"
     },
@@ -634,7 +662,11 @@
         "En France, la déclaration des effets indésirables des médicaments se fait seulement par téléphone",
         "La pharmacovigilance permet de quantifier le risque d'effet indésirable détecté avec la pharmaco-épidémiologie"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "A, B et C sont exactes. D est faux : la déclaration peut se faire via le portail officiel internet, par mail, courrier, téléphone, etc. E est inversé et donc faux : c'est la pharmacovigilance qui détecte le signal et la pharmaco-épidémiologie qui permet de confirmer/quantifier le risque.",
       "difficulty": "medium"
     },
@@ -651,7 +683,9 @@
         "C'est un effet indésirable attendu",
         "C'est un effet indésirable « non grave »"
       ],
-      "correctIndices": [3],
+      "correctIndices": [
+        3
+      ],
       "explanation": "Mentionné dans le RCP = effet indésirable ATTENDU (D vrai). Il y a hospitalisation = effet indésirable GRAVE (E faux). On déclare au CRPV, pas à la HAS (A faux). La chronologie, la sémiologie et le mécanisme d'action interviennent dans l'imputabilité (B et C faux).",
       "difficulty": "medium"
     },
@@ -668,7 +702,9 @@
         "La falsification d'une ordonnance pour obtenir un médicament constitue un signal de mésusage",
         "Seuls les professionnels de santé médecins peuvent déclarer des cas de mésusage, d'abus et de dépendance en addictovigilance"
       ],
-      "correctIndices": [3],
+      "correctIndices": [
+        3
+      ],
       "explanation": "La falsification d'ordonnance (comme le nomadisme médical) est un signal d'alerte de mésusage/abus (D vrai). Les stupéfiants font bien l'objet de signalements (A faux), une dépendance primaire peut survenir après un usage thérapeutique (C faux), tous les professionnels de santé et les patients peuvent déclarer (E faux), et selon la correction officielle B est faux.",
       "difficulty": "hard"
     },
@@ -685,7 +721,9 @@
         "Les médicaments sont composés uniquement de substances actives",
         "L'étude des effets indésirables des médicaments se fait principalement avant l'autorisation de mise sur le marché (AMM)"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "La DCI est le nom générique/scientifique reconnu mondialement (B vrai, A faux). Une spécialité pharmaceutique industrielle nécessite une AMM (C faux) et contient des principes actifs + des excipients (D faux). L'étude des EI se poursuit et se fait massivement après l'AMM en vie réelle via la pharmacovigilance (E faux).",
       "difficulty": "easy"
     },
@@ -702,7 +740,11 @@
         "Un défibrillateur automatique implantable",
         "Un vaccin"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "Sont des médicaments selon le CSP : l'ibuprofène (curatif), le produit de contraste (diagnostique) et le vaccin (préventif, médicament immunologique). Le beurre enrichi est un aliment et le défibrillateur implantable est un Dispositif Médical de classe III.",
       "difficulty": "easy"
     },
@@ -719,7 +761,10 @@
         "Certains médicaments présentent des métabolites avec une plus grande activité pharmacologique que la molécule administrée",
         "Les cytochromes P450 sont des hémoprotéines présentes dans le sang"
       ],
-      "correctIndices": [0, 3],
+      "correctIndices": [
+        0,
+        3
+      ],
       "explanation": "L'absorption est la quantité de PA atteignant la circulation systémique (A vrai). Plus le Vd est GRAND, plus le médicament diffuse hors du secteur vasculaire (B faux). Certains médicaments ne sont pas métabolisés comme la pénicilline G ou le lithium (C faux). Certains ont des métabolites plus actifs comme la codéine ou le clopidogrel (D vrai). Les CYP450 sont principalement hépatiques, pas sanguins (E faux).",
       "difficulty": "medium"
     },
@@ -736,7 +781,10 @@
         "Le Tmax d'un médicament administré par voie orale permet d'estimer la durée d'élimination du médicament",
         "Peu de médicaments franchissent le filtre placentaire"
       ],
-      "correctIndices": [0, 1],
+      "correctIndices": [
+        0,
+        1
+      ],
       "explanation": "La demi-vie (t½) quantifie l'élimination et 7 t½ éliminent 99% de la dose absorbée (A et B vrais). La biodisponibilité orale varie de 0 à 100% (ex : morphine ≈ 30% -> C faux). Le Tmax estime la vitesse d'absorption et le délai d'action, pas l'élimination (D faux). Tous les PA traversent le placenta (E faux).",
       "difficulty": "easy"
     },
@@ -753,8 +801,12 @@
         "Il existe des médicaments présents sur le marché qui présentent comme cible pharmacologique un récepteur couplé à une protéine G",
         "Il existe une relation entre la pharmacocinétique et les effets pharmacologiques"
       ],
-      "correctIndices": [2, 3, 4],
-      "explanation": "Un médicament peut agir sur une cible exogène (antibiotiques, antifongiques), sur un RCPG, et il existe une relation PK/PD (C, D, E vrais). Le paracétamol a un mécanisme encore partiellement inconnu (A faux) et de nombreux médicaments agissent sans métabolisation hépatique préalable (B faux).",
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Réponse retenue : C, D, E. ⚠️ Attention : la grille officielle 2024-2025 indique B, D, E, mais elle est contredite par le corrigé officiel 2025-2026 du même module (« Tous les médicaments nécessitent une métabolisation pour être actifs » = FAUX ; « un médicament peut agir sur une cible exogène » = VRAI). C'est très probablement une erreur de saisie de la grille 2024. Retiens : pas de métabolisation obligatoire (B faux), cible exogène possible (antibiotiques, antiparasitaires : C vrai), RCPG = cibles fréquentes (D vrai), relation PK/PD (E vrai). A faux : tous les mécanismes ne sont pas connus.",
       "difficulty": "easy"
     },
     {
@@ -770,7 +822,9 @@
         "Les essais cliniques permettent de détecter les effets indésirables médicamenteux très rares",
         "Les essais cliniques permettent d'apprécier l'utilisation du médicament à l'échelle de la population"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "La phase II détermine la relation dose-effet et la posologie (B vrai). La phase I est réalisée chez des volontaires sains (A faux), la phase III inclut plusieurs milliers de sujets (C faux). En raison des « 5 trop » (trop petit nombre, trop étroits...), les essais cliniques ne détectent pas les EI très rares et n'évaluent pas l'usage en population réelle (rôle de la phase IV / pharmacovigilance -> D et E faux).",
       "difficulty": "medium"
     },
@@ -787,7 +841,10 @@
         "En France, les effets indésirables des médicaments sont responsables de plus de décès que les accidents de la route",
         "Lorsqu'un médicament obtient une autorisation de mise sur le marché, il n'est plus nécessaire de déclarer les effets indésirables médicamenteux"
       ],
-      "correctIndices": [0, 3],
+      "correctIndices": [
+        0,
+        3
+      ],
       "explanation": "A et D sont exactes (5 fois plus de décès que les accidents de la route). Les médicaments non prescrits relèvent bien de la pharmacovigilance (B faux), les déclarations sont recueillies par les CRPV (C faux), et la pharmacovigilance s'exerce justement APRÈS l'AMM (E faux).",
       "difficulty": "easy"
     },
@@ -804,7 +861,11 @@
         "Les déclarations des effets indésirables d'un médicament A permettent de mieux connaître le profil de risque de ce médicament A",
         "La pharmaco-épidémiologie permet de confirmer le risque d'effet indésirable détecté avec la pharmacovigilance"
       ],
-      "correctIndices": [2, 3, 4],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
       "explanation": "C, D et E sont exactes (notez le sens correct de E : la pharmaco-épidémiologie confirme/quantifie le risque détecté par la pharmacovigilance). La suspension provisoire ou le retrait d'AMM sont possibles (A faux) et la déclaration se fait par portail web, mail, téléphone, etc. (B faux).",
       "difficulty": "medium"
     },
@@ -821,7 +882,11 @@
         "La chronologie de l'effet indésirable (délai, évolution) intervient dans l'analyse de l'imputabilité en pharmacovigilance",
         "La sémiologie de l'effet indésirable (signes cliniques) n'intervient pas dans l'analyse de l'imputabilité en pharmacovigilance"
       ],
-      "correctIndices": [0, 1, 3],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
       "explanation": "Déjà mentionné dans le RCP -> attendu (A vrai). Entraîne une hospitalisation (et met en jeu le pronostic vital) -> grave (B vrai). La chronologie ET la sémiologie interviennent dans l'imputabilité (D vrai, E faux). La déclaration se fait au CRPV, pas à l'ARS (C faux).",
       "difficulty": "easy"
     },
@@ -838,7 +903,10 @@
         "L'effet d'un médicament dépend uniquement de ses propriétés intrinsèques",
         "Pour qu'un médicament soit commercialisé, il lui faut obtenir une autorisation de mise sur le marché (AMM)"
       ],
-      "correctIndices": [0, 4],
+      "correctIndices": [
+        0,
+        4
+      ],
       "explanation": "A et E sont exactes. Les médicaments contiennent aussi des excipients (B faux), certains sont en Prescription Médicale Facultative / PMF (C faux), et l'effet dépend aussi de la PK, de la galénique, du terrain du patient et des interactions (D faux).",
       "difficulty": "easy"
     },
@@ -855,7 +923,11 @@
         "Les cytochromes P450 sont les enzymes qui métabolisent un grand nombre de médicaments présents sur le marché",
         "Certains médicaments présentent des métabolites avec une plus grande activité pharmacologique que la molécule administrée"
       ],
-      "correctIndices": [0, 3, 4],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
       "explanation": "Réponses officielles A, D, E. Un petit Vd indique une faible diffusion extravasculaire (B faux) et certains médicaments ne sont pas métabolisés (pénicilline G, lithium -> C faux).",
       "difficulty": "medium"
     },
@@ -872,7 +944,11 @@
         "Il n'existe pas de médicaments présents sur le marché qui présentent comme cible pharmacologique un récepteur couplé à une protéine G",
         "Il existe une relation entre la pharmacocinétique et les effets pharmacologiques"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "Réponses officielles A, C, E. Le paracétamol illustre un mécanisme encore partiellement inconnu (B faux), et les RCPG sont au contraire des cibles très fréquentes des médicaments (D faux).",
       "difficulty": "easy"
     },
@@ -889,7 +965,9 @@
         "Tous les médicaments agissant sur le système nerveux central présentent un risque d'abus et de pharmacodépendance",
         "Les médicaments à potentiel d'abus identifiés sont inscrits systématiquement sur la liste des stupéfiants ou réservés à l'usage hospitalier"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Réponse officielle A uniquement (également posé à l'Annale 2024-2025 Q10). L'addictovigilance couvre aussi les médicaments et produits détournés (B faux) ; une demi-vie courte augmente au contraire le potentiel d'abus/renforcement (C faux) ; tous les médicaments du SNC n'induisent pas de dépendance (D faux) ; l'inscription sur liste des stupéfiants n'est pas systématique (E faux).",
       "difficulty": "medium"
     },
@@ -906,7 +984,12 @@
         "Vous pouvez consulter la rubrique « effets indésirables » d'un médicament pris par votre patient sur le site internet Thériaque",
         "Vous pouvez consulter la rubrique « effets indésirables » d'un médicament pris par votre patient sur le site internet de la Base de Données Publique des Médicaments"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses officielles A, C, D, E. Les forums internet ne sont pas une source fiable et validée (B faux). Les sources officielles fiables sont le CRPV, la BDPM et Thériaque.",
       "difficulty": "easy"
     },
@@ -923,7 +1006,9 @@
         "Les effets indésirables médicamenteux doivent obligatoirement être déclarés à la firme fabricante",
         "Les effets indésirables médicamenteux doivent être déclarés au Centre Régional de Pharmacovigilance (CRPV)"
       ],
-      "correctIndices": [4],
+      "correctIndices": [
+        4
+      ],
       "explanation": "QCM issu de la diapositive 45 du cours du Pr. Montastruc : les EI médicamenteux sont déclarés au CRPV (E). Les abus médicamenteux relèvent des CEIP-A (addictovigilance), et les DM de la matériovigilance.",
       "difficulty": "easy"
     },
@@ -940,7 +1025,11 @@
         "La voie intramusculaire est contre-indiquée chez les patients hémophiles ou sous anticoagulants",
         "Une voie à visée locale ne peut jamais provoquer d'effets indésirables systémiques"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "A, C et D sont exactes. La voie sublinguale est parentérale et évite le 1er passage hépatique (B faux). Une voie à visée locale peut entraîner des EI systémiques, notamment sur peau lésée, grande surface ou sous occlusion (E faux).",
       "difficulty": "medium"
     },
@@ -957,7 +1046,11 @@
         "La voie trachéo-bronchique (ex : salbutamol Ventoline®) est utilisée essentiellement à visée systémique",
         "Les gouttes auriculaires doivent être administrées froides pour éviter les troubles labyrinthiques"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "A, B et C sont exactes. La voie trachéo-bronchique est essentiellement à visée LOCALE (c'est la voie pulmonaire par gaz anesthésiant qui est à visée systémique -> D faux). Les gouttes auriculaires doivent être TIÈDES pour éviter les troubles labyrinthiques (E faux).",
       "difficulty": "medium"
     },
@@ -974,7 +1067,12 @@
         "Il est recommandé d'écraser les comprimés LP pour faciliter la déglutition chez le sujet âgé",
         "Le système OROS est une pompe osmotique permettant une libération prolongée à débit constant"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "A, B, C et E sont exactes. Il ne faut JAMAIS piler ou écraser un comprimé LP ou gastro-résistant sans vérifier le RCP ou la liste OMéDIT (D faux).",
       "difficulty": "easy"
     },
@@ -991,7 +1089,12 @@
         "Ils peuvent renouveler des prescriptions médicales d'orthèses plantaires de moins de 3 ans, avec adaptation possible",
         "Depuis le 9 juillet 2026, ils peuvent traiter toutes les verrues du pied, y compris par cryothérapie après formation"
       ],
-      "correctIndices": [1, 2, 3, 4],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "B, C, D et E sont exactes (cours actualisé 2026). A est faux : les pédicures-podologues peuvent prescrire des topiques à usage externe SAUF les substances classées comme vénéneuses (médicaments listés, psychotropes, stupéfiants).",
       "difficulty": "medium"
     },
@@ -1008,7 +1111,12 @@
         "Dans le cadre d'une prescription de stupéfiants, le patient dispose d'un délai de carence de 3 jours pour présenter l'ordonnance",
         "La mention « non substituable » doit obligatoirement être justifiée par l'un des trois motifs suivants : MTE, EFG ou CIF"
       ],
-      "correctIndices": [1, 2, 3, 4],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "B, C, D et E sont exactes. A est faux (piège classique Liste I vs Liste II) : la Liste I est NON renouvelable sauf mention « à renouveler n fois », alors que la Liste II est renouvelable sauf mention « à ne pas renouveler ».",
       "difficulty": "medium"
     },
@@ -1025,7 +1133,12 @@
         "La dose de charge est particulièrement indiquée pour les médicaments à demi-vie très courte comme le paracétamol",
         "Un antagoniste neutre possède une activité intrinsèque égale à 0"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "A, B, C et E sont exactes. La dose de charge est utilisée pour les médicaments à demi-vie TRÈS LONGUE (ex : amiodarone, t½ = 20-100 jours) pour atteindre rapidement l'état d'équilibre sans attendre 5 t½ (D faux).",
       "difficulty": "medium"
     },
@@ -1042,9 +1155,33 @@
         "Environ 80% des effets indésirables médicamenteux sont déclarés par notification spontanée",
         "Le PRAC est le comité européen d'évaluation des risques en pharmacovigilance au sein de l'EMA"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "A, B, C et E sont exactes. D est faux : la notification spontanée souffre d'une forte sous-notification, seuls 5 à 10% des EI médicamenteux sont déclarés.",
       "difficulty": "easy"
+    },
+    {
+      "id": "uec4-a25-q10",
+      "sheetId": "uec4-addictovigilance",
+      "source": "Annale 2024-2025",
+      "isAnnale": true,
+      "question": "À propos de l'addictovigilance, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
+      "options": [
+        "Tous les médicaments agissant sur le système nerveux central présentent un risque d'abus et de pharmacodépendance",
+        "L'addictovigilance est centrée uniquement sur l'identification des cas d'abus et de dépendance liés à des substances illicites",
+        "Les médicaments à potentiel d'abus identifiés sont inscrits systématiquement sur la liste des stupéfiants ou réservés à l'usage hospitalier",
+        "Plus la ½ vie d'une substance psychoactive est courte, moins le risque d'abus est important",
+        "Un signal d'abus pour un médicament psychoactif peut être identifié par l'existence d'un nomadisme médical et/ou d'ordonnances falsifiées"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Correction officielle : E. A faux : tous les médicaments du SNC n'ont pas de potentiel d'abus. B faux : l'addictovigilance surveille AUSSI les médicaments (et les substances licites). C faux : l'inscription n'est pas systématique (mesures graduées : durée de prescription limitée, ordonnance sécurisée…). D faux : c'est l'inverse, une ½ vie courte et un effet rapide AUGMENTENT le risque d'abus. E vrai : nomadisme médical et ordonnances falsifiées sont des signaux classiques.",
+      "difficulty": "medium"
     }
   ],
   "flashcards": [

@@ -54,11 +54,27 @@
             "Extensions récentes : + 7 maladies métaboliques depuis 2023 (homocystinurie, tyrosinémie, acidémie isovalérique, leucinose, acidurie glutarique type 1, déficit AGLC, déficit captation carnitine) et Amyotrophie Spinale Infantile (ASI) depuis 2025 (arrivée de la thérapie génique)."
           ],
           "table": {
-            "headers": ["Niveau", "Équipement", "Public accueilli"],
+            "headers": [
+              "Niveau",
+              "Équipement",
+              "Public accueilli"
+            ],
             "rows": [
-              ["Niveau 1", "Maternité sans unité néonatale", "Grossesses sans risque, terme ≥ 37 SA"],
-              ["Niveau 2", "Service de néonatologie / soins intensifs néonatals", "Prématurés à partir de 33-34 SA sans détresse respiratoire lourde"],
-              ["Niveau 3", "Service de réanimation néonatale", "Grossesses pathologiques (HTA sévère, diabète) et prématurés < 33 SA"]
+              [
+                "Niveau 1",
+                "Maternité sans unité néonatale",
+                "Grossesses sans risque, terme ≥ 37 SA"
+              ],
+              [
+                "Niveau 2",
+                "Service de néonatologie / soins intensifs néonatals",
+                "Prématurés à partir de 33-34 SA sans détresse respiratoire lourde"
+              ],
+              [
+                "Niveau 3",
+                "Service de réanimation néonatale",
+                "Grossesses pathologiques (HTA sévère, diabète) et prématurés < 33 SA"
+              ]
             ]
           },
           "callout": {
@@ -103,13 +119,43 @@
             "Score d'Apgar : score clinique réalisé à 1 min, 5 min et 10 min (par sage-femme ou pédiatre, jamais par automate). Normal si > 7 à 1 min et > 8 à 5 min."
           ],
           "table": {
-            "headers": ["Critère (0 à 2 pts)", "0", "1", "2"],
+            "headers": [
+              "Critère (0 à 2 pts)",
+              "0",
+              "1",
+              "2"
+            ],
             "rows": [
-              ["Couleur", "Blanc ou cyanosé", "Cyanose des extrémités", "Rose"],
-              ["Respiration", "Absente", "Lente et irrégulière", "Bonne"],
-              ["Fréquence cardiaque", "0", "< 100/min", "> 100/min"],
-              ["Réactivité", "0", "Faible", "Cri, vigoureuse"],
-              ["Tonus", "Hypotonie", "Légère flexion des extrémités", "Flexion complète"]
+              [
+                "Couleur",
+                "Blanc ou cyanosé",
+                "Cyanose des extrémités",
+                "Rose"
+              ],
+              [
+                "Respiration",
+                "Absente",
+                "Lente et irrégulière",
+                "Bonne"
+              ],
+              [
+                "Fréquence cardiaque",
+                "0",
+                "< 100/min",
+                "> 100/min"
+              ],
+              [
+                "Réactivité",
+                "0",
+                "Faible",
+                "Cri, vigoureuse"
+              ],
+              [
+                "Tonus",
+                "Hypotonie",
+                "Légère flexion des extrémités",
+                "Flexion complète"
+              ]
             ]
           }
         },
@@ -178,12 +224,27 @@
             "Surveillance : pesée et mesure déshabillé au moins 1 fois/an, PC jusqu'à 5 ans, IMC au moins 1 fois/an dès 2 ans (après 1 an l'IMC diminue jusqu'à 5-6 ans puis remonte = rebond d'adiposité)."
           ],
           "table": {
-            "headers": ["Phase", "Vitesse de croissance / Repères"],
+            "headers": [
+              "Phase",
+              "Vitesse de croissance / Repères"
+            ],
             "rows": [
-              ["1. Croissance fœtale", "Taille de naissance moyenne = 50 cm"],
-              ["2. Naissance à 4 ans", "Rapide avec ralentissement : +25 cm (1re année), +12 cm (2e), +10 cm (3e) → 100 cm à 4 ans (mise sur le couloir génétique)"],
-              ["3. 4 ans au début de la puberté", "Croissance régulière : 5 à 6 cm/an"],
-              ["4. Puberté", "Accélération 8 à 10 cm/an ; gain total 20–25 cm (fille, moy. adulte 165 cm) et 25–30 cm (garçon, moy. adulte 177 cm)"]
+              [
+                "1. Croissance fœtale",
+                "Taille de naissance moyenne = 50 cm"
+              ],
+              [
+                "2. Naissance à 4 ans",
+                "Rapide avec ralentissement : +25 cm (1re année), +12 cm (2e), +10 cm (3e) → 100 cm à 4 ans (mise sur le couloir génétique)"
+              ],
+              [
+                "3. 4 ans au début de la puberté",
+                "Croissance régulière : 5 à 6 cm/an"
+              ],
+              [
+                "4. Puberté",
+                "Accélération 8 à 10 cm/an ; gain total 20–25 cm (fille, moy. adulte 165 cm) et 25–30 cm (garçon, moy. adulte 177 cm)"
+              ]
             ]
           }
         },
@@ -228,13 +289,37 @@
             "Maturation osseuse : évaluée par radiographie de la main et du poignet GAUCHE. L'apparition de l'os sésamoïde du pouce est contemporaine du démarrage pubertaire : Âge Osseux (AO) = 11 ans chez la fille, 13 ans chez le garçon."
           ],
           "table": {
-            "headers": ["Paramètre", "Fille", "Garçon"],
+            "headers": [
+              "Paramètre",
+              "Fille",
+              "Garçon"
+            ],
             "rows": [
-              ["Âge normal de début", "8 à 13 ans", "9,5 à 14 ans"],
-              ["1er signe clinique", "Développement des seins (thélarche, S2)", "Augmentation volume testiculaire (G2, longueur ≥ 25 mm)"],
-              ["Âge osseux au début (sésamoïde)", "11 ans", "13 ans"],
-              ["Gain statural pubertaire", "20 à 25 cm", "25 à 30 cm"],
-              ["Fonction de reproduction", "1res règles (ménarche) entre 12 et 13 ans", "Spermatogenèse dès la 2e moitié de la puberté"]
+              [
+                "Âge normal de début",
+                "8 à 13 ans",
+                "9,5 à 14 ans"
+              ],
+              [
+                "1er signe clinique",
+                "Développement des seins (thélarche, S2)",
+                "Augmentation volume testiculaire (G2, longueur ≥ 25 mm)"
+              ],
+              [
+                "Âge osseux au début (sésamoïde)",
+                "11 ans",
+                "13 ans"
+              ],
+              [
+                "Gain statural pubertaire",
+                "20 à 25 cm",
+                "25 à 30 cm"
+              ],
+              [
+                "Fonction de reproduction",
+                "1res règles (ménarche) entre 12 et 13 ans",
+                "Spermatogenèse dès la 2e moitié de la puberté"
+              ]
             ]
           }
         },
@@ -295,13 +380,43 @@
             "Motricité manuelle : préhension volontaire dès 5 mois, manipulation bimanuelle et pince pouce-index vers 9 mois, empile 2-3 cubes à 12-15 mois, latéralisation manuelle entre 2 et 4 ans (établie vers 6 ans ; jamais avant 1 an !), maîtrise des praxies digitales entre 4 et 5 ans, prise tridigitale du crayon entre 5 et 6 ans."
           ],
           "table": {
-            "headers": ["Âge", "Graphisme", "Construction", "Vie quotidienne / Apprentissages"],
+            "headers": [
+              "Âge",
+              "Graphisme",
+              "Construction",
+              "Vie quotidienne / Apprentissages"
+            ],
             "rows": [
-              ["24 mois", "Trait", "Tour de 6 cubes", "Mange seul de la purée"],
-              ["36 mois (3 ans)", "Rond", "Pont de 3 cubes", "Se déshabille, se brosse les dents"],
-              ["4 ans", "Carré", "—", "S'habille et boutonne sa veste"],
-              ["5 ans", "Triangle", "Pyramide de 6 cubes", "Écriture du prénom en lettres bâtons, nomme les lettres"],
-              ["6 ans", "Losange", "—", "Écriture cursive, attache ses souliers, se mouche, cardinalité/additions doigts"]
+              [
+                "24 mois",
+                "Trait",
+                "Tour de 6 cubes",
+                "Mange seul de la purée"
+              ],
+              [
+                "36 mois (3 ans)",
+                "Rond",
+                "Pont de 3 cubes",
+                "Se déshabille, se brosse les dents"
+              ],
+              [
+                "4 ans",
+                "Carré",
+                "—",
+                "S'habille et boutonne sa veste"
+              ],
+              [
+                "5 ans",
+                "Triangle",
+                "Pyramide de 6 cubes",
+                "Écriture du prénom en lettres bâtons, nomme les lettres"
+              ],
+              [
+                "6 ans",
+                "Losange",
+                "—",
+                "Écriture cursive, attache ses souliers, se mouche, cardinalité/additions doigts"
+              ]
             ]
           }
         },
@@ -370,16 +485,61 @@
             "Signes de gravité / mauvaise tolérance : hémodynamiques (tachycardie, TRC allongé, hypotension), neurologiques (obnubilation, agitation, convulsions), cutanés (PURPURA). Traitement symptomatique visant le confort : paracétamol ou ibuprofène + découvrir, hydrater, aérer."
           ],
           "table": {
-            "headers": ["Maladie", "Agent", "Type / Signes clés", "Complications / Vaccin"],
+            "headers": [
+              "Maladie",
+              "Agent",
+              "Type / Signes clés",
+              "Complications / Vaccin"
+            ],
             "rows": [
-              ["Rougeole", "Paramyxovirus (virus)", "Éruption morbilliforme (maculo-papuleuse) descendante J14, catarrhe + signe de Koplick", "Surinfection resp., encéphalite | ROR obligatoire"],
-              ["Rubéole", "Rubivirus (virus)", "Éruption morbilliforme visage→corps 24-48h + ADP occipitales/cervicales post.", "Rubéole congénitale (femme enceinte!), méningo-encéphalite | ROR obligatoire"],
-              ["Roséole (exanthème subit)", "HHV-6 (virus)", "3 m–3 ans : 3 j fièvre 39-40°C qui chute brutalement puis éruption tronc/membres (respecte face)", "Bénigne | Pas de vaccin"],
-              ["Mégalérythème épidémique", "Parvovirus B19 (virus)", "1-5 ans : joues souffletées (« paires de claques ») puis macules en dentelle sur membres", "Anémie hémolytique aiguë (populations à risque) | Pas de vaccin"],
-              ["Scarlatine", "Streptocoque β-hémolytique A (bactérie)", "Éruption scarlatiniforme (nappes rouges sans peau saine, peau grenue), angine, langue en V, desquamation gants/chaussettes", "Glomérulonéphrite, RAA | ATB : Pénicilline"],
-              ["Varicelle", "VZV (virus)", "Éruption vésiculeuse prurigineuse en 3-5 vagues (macules→vésicules→croûtes), cuir chevelu", "Surinfection cutanée, cérébellite | Vaccin non obligatoire"],
-              ["Oreillons", "Paramyxovirus (virus)", "Fièvre NON éruptive : parotidite uni puis bilatérale, inflammation canal de Sténon", "Orchite (risque stérilité), pancréatite, méningite, surdité | ROR obligatoire"],
-              ["Coqueluche", "Bordetella pertussis (bactérie)", "Fièvre NON éruptive : toux en quintes cyanosantes, chant du coq, vomissements ; pas d'Ac maternels", "Gravité < 3-4 mois (apnées), encéphalite, pneumo-coqueluche | Vaccin obligatoire"]
+              [
+                "Rougeole",
+                "Paramyxovirus (virus)",
+                "Éruption morbilliforme (maculo-papuleuse) descendante J14, catarrhe + signe de Koplick",
+                "Surinfection resp., encéphalite | ROR obligatoire"
+              ],
+              [
+                "Rubéole",
+                "Rubivirus (virus)",
+                "Éruption morbilliforme visage→corps 24-48h + ADP occipitales/cervicales post.",
+                "Rubéole congénitale (femme enceinte!), méningo-encéphalite | ROR obligatoire"
+              ],
+              [
+                "Roséole (exanthème subit)",
+                "HHV-6 (virus)",
+                "3 m–3 ans : 3 j fièvre 39-40°C qui chute brutalement puis éruption tronc/membres (respecte face)",
+                "Bénigne | Pas de vaccin"
+              ],
+              [
+                "Mégalérythème épidémique",
+                "Parvovirus B19 (virus)",
+                "1-5 ans : joues souffletées (« paires de claques ») puis macules en dentelle sur membres",
+                "Anémie hémolytique aiguë (populations à risque) | Pas de vaccin"
+              ],
+              [
+                "Scarlatine",
+                "Streptocoque β-hémolytique A (bactérie)",
+                "Éruption scarlatiniforme (nappes rouges sans peau saine, peau grenue), angine, langue en V, desquamation gants/chaussettes",
+                "Glomérulonéphrite, RAA | ATB : Pénicilline"
+              ],
+              [
+                "Varicelle",
+                "VZV (virus)",
+                "Éruption vésiculeuse prurigineuse en 3-5 vagues (macules→vésicules→croûtes), cuir chevelu",
+                "Surinfection cutanée, cérébellite | Vaccin non obligatoire"
+              ],
+              [
+                "Oreillons",
+                "Paramyxovirus (virus)",
+                "Fièvre NON éruptive : parotidite uni puis bilatérale, inflammation canal de Sténon",
+                "Orchite (risque stérilité), pancréatite, méningite, surdité | ROR obligatoire"
+              ],
+              [
+                "Coqueluche",
+                "Bordetella pertussis (bactérie)",
+                "Fièvre NON éruptive : toux en quintes cyanosantes, chant du coq, vomissements ; pas d'Ac maternels",
+                "Gravité < 3-4 mois (apnées), encéphalite, pneumo-coqueluche | Vaccin obligatoire"
+              ]
             ]
           }
         },
@@ -428,13 +588,31 @@
             "Pronostic : bon pronostic de marche si station assise acquise avant 2 ans, utilisation fonctionnelle des MS, contrôle du bassin à genoux dressés. Mauvais pronostic : athétose, déficience cognitive, épilepsie. Globalement : 31 % ne marchent pas, 30 % DI sévère, 20 % épilepsie active."
           ],
           "table": {
-            "headers": ["Niveau GMFCS", "Capacités fonctionnelles (% des PC)"],
+            "headers": [
+              "Niveau GMFCS",
+              "Capacités fonctionnelles (% des PC)"
+            ],
             "rows": [
-              ["GMFCS 1", "Court et monte les escaliers sans aide des MS (40 %)"],
-              ["GMFCS 2", "Marche sans aide, monte les escaliers avec aide des MS (20 %)"],
-              ["GMFCS 3", "Marche avec aide technique, FRM pour longues distances (12 %)"],
-              ["GMFCS 4", "Marche intérieure avec aide, FRM ou FRE pour la plupart des trajets (14 %)"],
-              ["GMFCS 5", "Pas de tenue de tête, aucune autonomie de déplacement (12 %)"]
+              [
+                "GMFCS 1",
+                "Court et monte les escaliers sans aide des MS (40 %)"
+              ],
+              [
+                "GMFCS 2",
+                "Marche sans aide, monte les escaliers avec aide des MS (20 %)"
+              ],
+              [
+                "GMFCS 3",
+                "Marche avec aide technique, FRM pour longues distances (12 %)"
+              ],
+              [
+                "GMFCS 4",
+                "Marche intérieure avec aide, FRM ou FRE pour la plupart des trajets (14 %)"
+              ],
+              [
+                "GMFCS 5",
+                "Pas de tenue de tête, aucune autonomie de déplacement (12 %)"
+              ]
             ]
           }
         },
@@ -479,7 +657,10 @@
         "En France, les enfants peuvent être vus par un pédiatre ou un médecin généraliste",
         "L'exercice de la pédiatrie en France est majoritairement hospitalier"
       ],
-      "correctIndices": [3, 4],
+      "correctIndices": [
+        3,
+        4
+      ],
       "explanation": "Le pédiatre est le spécialiste de l'enfant de 0 à 18 ans (6 ans d'études + 5 ans d'internat de pédiatrie). En France, l'exercice pédiatrique est majoritairement hospitalier et le suivi des enfants est partagé avec les médecins généralistes et la PMI.",
       "difficulty": "medium"
     },
@@ -496,7 +677,11 @@
         "L'adolescence est une période qui concerne l'enfant et l'adulte",
         "La puberté débute avant chez les filles"
       ],
-      "correctIndices": [1, 3, 4],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
       "explanation": "Le nouveau-né correspond à 0–28 jours (pas 0–3 mois), le nourrisson à 1 mois–2 ans. L'adolescence (10–19 ans selon l'OMS) chevauche l'enfant (<18 ans) et le jeune adulte. La puberté débute plus tôt chez les filles (8–13 ans vs 9,5–14 ans).",
       "difficulty": "medium"
     },
@@ -513,8 +698,12 @@
         "Elle concerne 10 % des nouveau-nés en France",
         "Elle est plus fréquente dans les familles de faible niveau socio-économique"
       ],
-      "correctIndices": [2, 4],
-      "explanation": "La prématurité est définie par une naissance avant 37 SA révolues (< 36+6 SA), concerne 7 à 8 % des naissances en France et n'est pas toujours associée à un RCIU. Elle est un facteur de risque majeur de TND et est plus fréquente dans les milieux socio-économiques défavorisés.",
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Correction officielle : C, D, E. La prématurité = naissance avant 37 SA (A faux, ce n'est pas 38 SA). Elle n'est pas toujours associée à un RCIU (B faux). Le corrigé officiel compte D comme juste : retiens le chiffre « environ 10 % / 1 naissance sur 10 » tel qu'il est donné en cours (les chiffres INSERM récents tournent autour de 7-8 %). Facteur de risque de TND (C) et plus fréquente en milieu socio-économique défavorisé (E).",
       "difficulty": "medium"
     },
     {
@@ -530,7 +719,11 @@
         "Il présente une hypertonie axiale",
         "Les membres supérieurs et inférieurs sont en hyperextension"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Le nouveau-né normal à terme a un PC moyen de 35 cm, des fontanelles ouvertes et des réflexes archaïques présents. En revanche, il présente une HYPOTONIE axiale et une HYPERTONIE périphérique en FLEXION.",
       "difficulty": "easy"
     },
@@ -547,7 +740,13 @@
         "La puberté",
         "La fonction rénale"
       ],
-      "correctIndices": [0, 1, 2, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Toutes ces propositions sont vraies : sommeil (sécrétion de GH), alimentation, maltraitance (facteurs psycho-affectifs / nanisme psycho-social), puberté (pic de croissance puis soudure des cartilages) et fonction rénale (pathologies rénales chroniques).",
       "difficulty": "easy"
     },
@@ -564,7 +763,12 @@
         "On parle de puberté retardée lorsqu'elle n'a pas débuté après 13 ans",
         "La puberté précoce est plus fréquente chez les filles que chez les garçons"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "Chez la fille, la puberté débute par la thélarche (seins) entre 8 et 13 ans. Elle est précoce avant 8 ans (et non 10 ans !), retardée après 13 ans. La puberté précoce est 6 fois plus fréquente chez les filles que chez les garçons.",
       "difficulty": "easy"
     },
@@ -581,7 +785,12 @@
         "La course est acquise à 24 mois",
         "Le saut à cloche-pied est acquis avant 6 ans"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "La tenue de tête est acquise vers 3 mois (ne pas tenir sa tête à 4 mois est un signal d'alerte). La motricité débute dès la vie intra-utérine, la marche s'acquiert vers 12-15 mois, la course à 24 mois et le saut à cloche-pied entre 4 et 5 ans.",
       "difficulty": "easy"
     },
@@ -598,7 +807,11 @@
         "Se caractérise par une grande variabilité interindividuelle",
         "Le niveau socio-économique du milieu familial n'a pas d'impact"
       ],
-      "correctIndices": [0, 1, 3],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
       "explanation": "La compréhension précède la production : les premiers mots sont compris vers 8-10 mois (à 15 mois l'enfant comprend déjà ~50 mots). Les premiers mots produits apparaissent vers 12-15 mois. Le niveau socio-économique a un impact net sur le développement langagier.",
       "difficulty": "medium"
     },
@@ -615,7 +828,11 @@
         "Son risque diminue si on couche les enfants sur le ventre",
         "Son risque augmente avec le tabagisme chez les parents"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "La MSN est multifactorielle (théorie du triple risque) et touche les nourrissons de moins d'1 an (MIN < 2 ans). Le couchage ventral AUGMENTE le risque (il faut coucher sur le dos jusqu'à 1 an). L'allaitement maternel est protecteur et le tabagisme parental augmente le risque.",
       "difficulty": "easy"
     },
@@ -632,7 +849,11 @@
         "Entraînent en général une éruption morbiliforme",
         "Font l'objet d'une vaccination obligatoire"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "Les oreillons sont dus à un Paramyxovirus (origine virale) et donnent une fièvre NON éruptive (parotidite). Très contagieux, ils peuvent se compliquer d'orchite (risque de stérilité) et font partie du vaccin ROR obligatoire.",
       "difficulty": "easy"
     },
@@ -649,7 +870,10 @@
         "Il est réalisé à partir d'une goutte de sang recueillie sur papier buvard",
         "Il concerne des maladies accessibles à des traitements"
       ],
-      "correctIndices": [3, 4],
+      "correctIndices": [
+        3,
+        4
+      ],
       "explanation": "Le DNN existe en France depuis plus de 40 ans, concerne 100 % des nouveau-nés et n'est PAS obligatoire (mais sa proposition par les soignants est obligatoire). Il utilise le papier buvard (Guthrie) pour des maladies graves accessibles à un traitement.",
       "difficulty": "medium"
     },
@@ -666,7 +890,11 @@
         "Le suivi médical des enfants est un devoir pour celui qui détient l'autorité parentale",
         "Un examen dit de transition, obligatoire, doit être réalisé à 18 ans"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Un enfant < 2 ans peut être suivi par un pédiatre, un MG ou un médecin de PMI. Il existe 3 certificats de santé obligatoires (8e jour, 9e mois, 24e mois) et 20 examens obligatoires entre 0 et 18 ans (dernier à 15-16 ans, pas d'examen de transition obligatoire à 18 ans).",
       "difficulty": "medium"
     },
@@ -683,7 +911,11 @@
         "Sont responsables de l'examen pédiatrique en milieu scolaire entre 6 et 7 ans",
         "Jouent un rôle important dans le dépistage de la maltraitance infantile"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "La PMI a été créée par l'ordonnance du 2 novembre 1945 (pas dans les années 60). Elle est départementale, assure le bilan de 3-4 ans en maternelle (celui de 6 ans relève de la médecine scolaire) et dépiste la maltraitance infantile.",
       "difficulty": "medium"
     },
@@ -700,7 +932,12 @@
         "Est constitué de plusieurs examens obligatoires",
         "Est obligatoire jusqu'à 18 ans"
       ],
-      "correctIndices": [1, 2, 3, 4],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Le suivi des enfants ne nécessite pas obligatoirement un pédiatre : il peut être assuré par un médecin généraliste ou un médecin de PMI (0-6 ans), et comporte 20 examens obligatoires jusqu'à 18 ans.",
       "difficulty": "easy"
     },
@@ -717,7 +954,10 @@
         "A une coloration normale entre pâleur et cyanose",
         "Ne réagit pas encore à la lumière"
       ],
-      "correctIndices": [0, 1],
+      "correctIndices": [
+        0,
+        1
+      ],
       "explanation": "Le nouveau-né normal mesure en moyenne 50 cm, a une fontanelle antérieure ouverte/perméable, une attitude en flexion (pas en hyperextension), une coloration rosée (ni pâle ni cyanosée) et réagit à la lumière.",
       "difficulty": "easy"
     },
@@ -734,7 +974,10 @@
         "Est associée à une augmentation de la mortalité infantile",
         "N'est pas considérée comme un facteur de risque de survenue d'un trouble du neuro-développement"
       ],
-      "correctIndices": [0, 3],
+      "correctIndices": [
+        0,
+        3
+      ],
       "explanation": "Prématurité = < 37 SA (7-8 % des naissances en France). La maternité de niveau 3 est requise pour < 33 SA (niveau 2 dès 33-34 SA). Elle augmente la mortalité infantile et constitue un facteur de risque majeur de TND.",
       "difficulty": "medium"
     },
@@ -751,7 +994,11 @@
         "Prend en compte la fréquence cardiaque de l'enfant",
         "Nécessite de vérifier la présence des réflexes archaïques"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Le score d'Apgar est un score clinique (réalisé par la sage-femme ou le pédiatre à 1, 5 et 10 min) évaluant 5 paramètres : couleur, respiration, fréquence cardiaque, réactivité et tonus (pas les réflexes archaïques).",
       "difficulty": "easy"
     },
@@ -768,7 +1015,10 @@
         "Le sourire-réponse en fait partie",
         "Le jumping en fait partie"
       ],
-      "correctIndices": [1, 2],
+      "correctIndices": [
+        1,
+        2
+      ],
       "explanation": "Les réflexes archaïques (grasping, Moro, marche automatique, points cardinaux/succion, redressement, RTAC) sont présents à la naissance et disparaissent entre 2 et 4 mois (leur persistance à 6 mois est un signal d'alerte). Le sourire-réponse est une compétence socio-affective.",
       "difficulty": "easy"
     },
@@ -785,7 +1035,13 @@
         "Les apports nutritionnels",
         "L'âge de survenue de la puberté"
       ],
-      "correctIndices": [0, 1, 2, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Les 5 facteurs interviennent directement dans la croissance normale : hormones (GH, thyroïdiennes, sexuelles), sommeil, facteurs psycho-affectifs, nutrition et chronologie pubertaire.",
       "difficulty": "easy"
     },
@@ -802,7 +1058,10 @@
         "On parle de puberté précoce si elle débute avant 8 ans",
         "Lorsqu'elle survient précocement, elle engage le pronostic de taille"
       ],
-      "correctIndices": [3, 4],
+      "correctIndices": [
+        3,
+        4
+      ],
       "explanation": "Chez la fille, la puberté débute par la thélarche (seins), les 1res règles surviennent vers 12-13 ans, et Tanner cote les seins (S) et la pilosité pubienne (P), pas axillaire. Une puberté précoce (< 8 ans) engage le pronostic de taille par fusion précoce des cartilages de croissance.",
       "difficulty": "medium"
     },
@@ -819,7 +1078,13 @@
         "Est influencée par la croissance pondérale",
         "Est influencée par des facteurs psycho-affectifs"
       ],
-      "correctIndices": [0, 1, 2, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "La croissance staturale dépend de tous ces facteurs : hormones thyroïdiennes, potentiel génétique parental (taille cible), saisonnalité, état nutritionnel/pondéral et facteurs psycho-affectifs.",
       "difficulty": "easy"
     },
@@ -836,7 +1101,11 @@
         "Est influencée par des facteurs environnementaux",
         "Est influencée par l'activité physique"
       ],
-      "correctIndices": [1, 3, 4],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
       "explanation": "La puberté débute plus tôt chez les filles (AO = 11 ans, apparition du sésamoïde du pouce) que chez les garçons (AO = 13 ans). Elle débute par les seins (fille) ou les testicules (garçon). Elle est influencée par l'environnement (nutrition, perturbateurs endocriniens) et l'activité physique intense.",
       "difficulty": "medium"
     },
@@ -853,7 +1122,10 @@
         "L'âge normal d'acquisition est compris entre 18 mois et 24 mois",
         "Son âge peut être décalé chez des enfants victimes de négligences graves"
       ],
-      "correctIndices": [1, 4],
+      "correctIndices": [
+        1,
+        4
+      ],
       "explanation": "La marche présente une grande variabilité interindividuelle (généralement 12-15 mois, toujours avant 18 mois), ne nécessite pas obligatoirement le quatre-pattes, et est influencée par l'environnement (elle peut être retardée en cas de négligences graves).",
       "difficulty": "easy"
     },
@@ -870,7 +1142,12 @@
         "L'enfant de 4 ans est capable de recopier un carré",
         "L'écriture du prénom est possible en lettres bâtons à 5 ans"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "La préhension devient volontaire dès 4-5 mois (et non 12 mois). Le grasping disparaît entre 2 et 4 mois ; à 12-15 mois l'enfant empile 2-3 cubes ; à 4 ans il copie un carré ; à 5 ans il écrit en lettres bâtons.",
       "difficulty": "medium"
     },
@@ -887,7 +1164,11 @@
         "La préhension fine, marquée par l'installation d'une pince pouce-index, n'est pas observée avant l'âge de 15 mois",
         "À 2 ans, un enfant est capable d'empiler 6 cubes"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "La latéralisation s'établit entre 2 et 4 ans (établie vers 6 ans ; une latéralisation avant 1 an est un signe d'alerte d'hémiplégie). La pince pouce-index apparaît vers 9 mois. À 5 mois : préhension volontaire ; à 9 mois : manipulation bimanuelle ; à 24 mois : tour de 6 cubes.",
       "difficulty": "medium"
     },
@@ -904,7 +1185,10 @@
         "Entre 2 et 3 ans les enfants produisent leurs premières phrases",
         "Vers 15 mois le stock lexical moyen est de 500 mots"
       ],
-      "correctIndices": [2, 3],
+      "correctIndices": [
+        2,
+        3
+      ],
       "explanation": "La compréhension précède toujours la production. Le gazouillis (2-3 mois) précède le babillage (6-10 mois). Le babillage canonique s'installe avant 1 an (7-10 mois) et les premières phrases simples (3 mots dont 1 verbe) apparaissent entre 2 et 3 ans. À 15 mois, le stock compris est d'environ 50 mots.",
       "difficulty": "easy"
     },
@@ -921,7 +1205,11 @@
         "Éveillé, il faut encourager l'enfant à rester sur le dos",
         "L'allaitement maternel est un facteur protecteur"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "La MSN est un diagnostic d'exclusion nécessitant une enquête étiologique complète (autopsie incluse). La température de la chambre doit être modérée (18-20 °C, pas ≥ 22 °C). Éveillé et surveillé, il faut encourager le décubitus VENTRAL. L'allaitement maternel est protecteur.",
       "difficulty": "easy"
     },
@@ -938,7 +1226,9 @@
         "Oreillons",
         "Rubéole"
       ],
-      "correctIndices": [4],
+      "correctIndices": [
+        4
+      ],
       "explanation": "Seule la RUBÉOLE cumule les deux critères : éruption fébrile (maculo-papuleuse) ET vaccination obligatoire (ROR). Varicelle = vaccin non obligatoire ; Roséole = pas de vaccin ; Coqueluche et Oreillons = vaccins obligatoires mais fièvres NON éruptives.",
       "difficulty": "hard"
     },
@@ -955,7 +1245,10 @@
         "Diminue continuellement en France depuis la Seconde Guerre mondiale",
         "A diminué grâce aux découvertes des antibiotiques et de la vaccination"
       ],
-      "correctIndices": [2, 4],
+      "correctIndices": [
+        2,
+        4
+      ],
       "explanation": "La mortalité infantile mesure les décès au cours de la 1re année de vie pour 1 000 naissances vivantes (le 1er mois = mortalité néonatale). Elle a fortement diminué grâce aux ATB, vaccins et prévention MSN, mais ne diminue plus continuellement : elle stagne puis réaugmente en France depuis 2021 (4,1‰ en 2024).",
       "difficulty": "medium"
     },
@@ -972,7 +1265,10 @@
         "Est surtout dangereuse pour les femmes enceintes",
         "Fait l'objet d'une vaccination obligatoire"
       ],
-      "correctIndices": [3, 4],
+      "correctIndices": [
+        3,
+        4
+      ],
       "explanation": "La rubéole est virale (Rubivirus), provoque une éruption maculo-papuleuse (non vésiculeuse), est habituellement bénigne chez l'enfant, mais grave chez la femme enceinte (rubéole congénitale). Elle fait partie du vaccin ROR obligatoire.",
       "difficulty": "easy"
     },
@@ -989,7 +1285,11 @@
         "Une maladie neuro-dégénérative avec signes progressifs entre dans la définition de la PC",
         "La forme clinique neurologique spastique représente 70 à 80 % des cas"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "La lésion cérébrale est non évolutive (< 2 ans), mais l'expression clinique évolue avec la croissance (risque de rétractions et déformations). Les maladies neuro-dégénératives sont un critère d'EXCLUSION. La prématurité concerne 45 % des PC et la forme spastique 70-80 %.",
       "difficulty": "medium"
     },
@@ -1006,7 +1306,12 @@
         "L'acquisition de la station assise avant l'âge de 2 ans est un facteur de bon pronostic de marche",
         "Le diagnostic de paralysie cérébrale nécessite obligatoirement une anomalie visible à l'IRM cérébrale"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Le diagnostic de PC est CLINIQUE : l'IRM est normale dans 20 à 25 % des cas ! Les niveaux GMFCS vont de 1 (40 %) à 5 (12 %), et la station assise acquise avant 2 ans est un facteur majeur de bon pronostic.",
       "difficulty": "medium"
     },
@@ -1023,7 +1328,12 @@
         "L'inégalité de longueur des membres inférieurs est fréquente chez l'enfant hémiplégique",
         "Le risque de scoliose diminue lorsque le niveau de GMFCS augmente"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Le risque de scoliose et de luxation de hanche AUGMENTE avec le niveau de GMFCS. La spasticité du triceps donne un pied équin, celle des ischio-jambiers un flessum de genou, la posture assise en W aggrave la luxation de hanche, et l'ILMI est très fréquente dans l'hémiplégie.",
       "difficulty": "easy"
     },
@@ -1040,7 +1350,12 @@
         "Le projet de prise en charge est triple : thérapeutique, éducatif et social",
         "La puberté est une période de vigilance particulière vis-à-vis des complications orthopédiques"
       ],
-      "correctIndices": [1, 2, 3, 4],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "La prise en charge rééducative précoce peut et DOIT démarrer avant même de connaître le diagnostic définitif afin de miser sur la plasticité cérébrale. Toxine botulique/baclofène, HABIT-ILE, projet triple et vigilance pubertaire sont exacts.",
       "difficulty": "medium"
     }

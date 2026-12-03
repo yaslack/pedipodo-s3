@@ -48,15 +48,47 @@
             "Lésions visibles ET palpables — Tissulaires : papule (< 1 cm ; plaque si grande taille par confluence), nodule (> 1 cm, infiltré), végétation, tumeur."
           ],
           "table": {
-            "headers": ["Catégorie", "Lésion élémentaire", "Caractéristiques clés"],
+            "headers": [
+              "Catégorie",
+              "Lésion élémentaire",
+              "Caractéristiques clés"
+            ],
             "rows": [
-              ["Plane (non palpable)", "Macule", "Visible uniquement, aucun relief"],
-              ["En relief liquidienne", "Vésicule", "1 à 2 mm, liquide clair"],
-              ["En relief liquidienne", "Bulle", "> 5 mm, contenu liquidien"],
-              ["En relief liquidienne", "Pustule", "Contenu purulent (non clair)"],
-              ["En relief tissulaire", "Papule / Plaque", "Papule < 1 cm (plaque si grande taille)"],
-              ["En relief tissulaire", "Nodule", "> 1 cm, infiltration profonde"],
-              ["En relief tissulaire", "Végétation / Tumeur", "Prolifération tissulaire en relief"]
+              [
+                "Plane (non palpable)",
+                "Macule",
+                "Visible uniquement, aucun relief"
+              ],
+              [
+                "En relief liquidienne",
+                "Vésicule",
+                "1 à 2 mm, liquide clair"
+              ],
+              [
+                "En relief liquidienne",
+                "Bulle",
+                "> 5 mm, contenu liquidien"
+              ],
+              [
+                "En relief liquidienne",
+                "Pustule",
+                "Contenu purulent (non clair)"
+              ],
+              [
+                "En relief tissulaire",
+                "Papule / Plaque",
+                "Papule < 1 cm (plaque si grande taille)"
+              ],
+              [
+                "En relief tissulaire",
+                "Nodule",
+                "> 1 cm, infiltration profonde"
+              ],
+              [
+                "En relief tissulaire",
+                "Végétation / Tumeur",
+                "Prolifération tissulaire en relief"
+              ]
             ]
           },
           "callout": {
@@ -122,11 +154,23 @@
             "Adulte (3 à 5 % des enfants évoluent vers une DA de l'adulte) : zones bastions (plis des coudes, creux poplités, mains, pieds, cou, visage), formes faciales pures, formes érythrodermiques (rare : érythrodermie atopique), formes à type de prurigo, eczéma chronique des mains."
           ],
           "table": {
-            "headers": ["Âge", "Topographies préférentielles de la DA"],
+            "headers": [
+              "Âge",
+              "Topographies préférentielles de la DA"
+            ],
             "rows": [
-              ["Nourrisson", "Zones convexes du visage et des membres, plis du cou"],
-              ["Enfant > 2 ans", "Plis des coudes + genoux (creux poplités)"],
-              ["Adulte (3–5 %)", "Plis coudes/genoux, mains, pieds, cou, visage ; formes faciales, prurigo, érythrodermie"]
+              [
+                "Nourrisson",
+                "Zones convexes du visage et des membres, plis du cou"
+              ],
+              [
+                "Enfant > 2 ans",
+                "Plis des coudes + genoux (creux poplités)"
+              ],
+              [
+                "Adulte (3–5 %)",
+                "Plis coudes/genoux, mains, pieds, cou, visage ; formes faciales, prurigo, érythrodermie"
+              ]
             ]
           }
         }
@@ -238,13 +282,37 @@
             "Modalités : lésions cutanéo-muqueuses → écouvillon ; atteinte unguéale → découpage d'un fragment de tablette."
           ],
           "table": {
-            "headers": ["Critère", "Dermatophytes", "Candida albicans"],
+            "headers": [
+              "Critère",
+              "Dermatophytes",
+              "Candida albicans"
+            ],
             "rows": [
-              ["Statut", "Toujours pathogène (non saprophyte)", "Endosaprophyte muqueux (opportuniste)"],
-              ["Muqueuses", "JAMAIS atteintes", "Fréquemment atteintes (muguet, génital)"],
-              ["Grands plis", "Unilatéral", "Bilatéral et symétrique, bordure pustuleuse, fissure"],
-              ["Ongles (début)", "Distal et/ou latéral (hyperkératose, onycholyse)", "Proximal : périonyxis douloureux ± pus puis onyxis"],
-              ["Prélèvement peau/muqueuse", "Squames/cheveux/ongles (PAS d'écouvillon)", "Écouvillon (cutanéo-muqueux) ou fragment d'ongle"]
+              [
+                "Statut",
+                "Toujours pathogène (non saprophyte)",
+                "Endosaprophyte muqueux (opportuniste)"
+              ],
+              [
+                "Muqueuses",
+                "JAMAIS atteintes",
+                "Fréquemment atteintes (muguet, génital)"
+              ],
+              [
+                "Grands plis",
+                "Unilatéral",
+                "Bilatéral et symétrique, bordure pustuleuse, fissure"
+              ],
+              [
+                "Ongles (début)",
+                "Distal et/ou latéral (hyperkératose, onycholyse)",
+                "Proximal : périonyxis douloureux ± pus puis onyxis"
+              ],
+              [
+                "Prélèvement peau/muqueuse",
+                "Squames/cheveux/ongles (PAS d'écouvillon)",
+                "Écouvillon (cutanéo-muqueux) ou fragment d'ongle"
+              ]
             ]
           }
         }
@@ -325,7 +393,12 @@
         "En cas d'exposition au froid survient une vasoconstriction cutanée artériolaire qui peut conduire à une ischémie",
         "La barrière cutanée est formée par le complexe mélanocytes-kératinocytes"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : A, B, C, D. L'absorption transcutanée est majorée chez le jeune enfant (rapport surface/poids élevé, couche cornée fine), sous pansement occlusif, et varie selon la zone anatomique et la fréquence d'application. Le froid provoque une vasoconstriction artériolaire pouvant mener à l'ischémie (engelures, gelures). E est fausse : la barrière cutanée est assurée par le stratum corneum (cornéocytes + ciment lipidique intercellulaire), pas par le complexe mélanocytes-kératinocytes (qui assure la photoprotection pigmentaire).",
       "difficulty": "medium"
     },
@@ -342,7 +415,11 @@
         "Un excès de squames peut être dû à un ralentissement de la production de kératinocytes par la membrane basale",
         "Un excès de production de fibres collagène par les fibroblastes est responsable d'une sclérose cutanée"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, C, E. Une macule est visible et non palpable (plane). Les lésions liquidiennes (vésicule, bulle, pustule) sont classées selon leur taille et leur contenu (clair vs purulent). La sclérose cutanée résulte d'un excès de fibres collagène dermiques. Piège en B : c'est la MÉLANINE (et non la mélatonine, hormone du sommeil !). D est fausse : l'excès de squames (ex. psoriasis) est lié à une accélération du renouvellement épidermique ou un défaut de desquamation.",
       "difficulty": "medium"
     },
@@ -359,7 +436,11 @@
         "La chaleur et l'humidité peuvent modifier la flore cutanée normale",
         "La phase de remodelage de la cicatrisation dure en général 6 mois"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : B, C, D. Staphylococcus aureus appartient à la flore pathogène (transitoire, pouvant coloniser durablement les plis/gîtes), alors que S. epidermidis appartient à la flore commensale résidente (A fausse). Chaleur et humidité modifient la flore normale. E est fausse : la phase de remodelage de la cicatrisation dure généralement 1 à 2 ans (12 à 24 mois).",
       "difficulty": "medium"
     },
@@ -376,7 +457,11 @@
         "Le soleil a une action antidépressive par stimulation du globe oculaire",
         "Le risque de mélanome est surtout favorisé par des expositions chroniques à l'âge adulte"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : B, C, D. A est fausse : les UVA SONT carcinogènes (comme les UVB) et responsables du photovieillissement. E est fausse : le mélanome est surtout favorisé par les expositions aiguës intermittentes (coups de soleil), notamment dans l'enfance ; les expositions cumulées chroniques favorisent plutôt les carcinomes épidermoïdes et le vieillissement cutané.",
       "difficulty": "medium"
     },
@@ -393,7 +478,12 @@
         "Un traitement des chaussures par poudre antifongique est nécessaire",
         "Il est conseillé d'examiner tous les membres de la famille à la recherche de foyers d'infections"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, D, E. C est fausse : pour un intertrigo inter-orteils (dermatophyte), le prélèvement mycologique n'est pas indispensable en 1ère intention, et pour les dermatophytes on ne fait JAMAIS d'écouvillonnage (on gratte des squames).",
       "difficulty": "medium"
     },
@@ -410,7 +500,12 @@
         "Les vernis antifongiques permettent la guérison dans 50 % des cas",
         "Un traitement systémique par terbinafine est efficace en cas d'atteinte de plusieurs ongles"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, C, E. Le prélèvement doit cibler la jonction zone saine / zone malade où le champignon est actif. Le dermatophytome (amas fongique dense) impose un débridement mécanique. La terbinafine orale est le traitement de référence en cas d'atteinte matricielle ou de plusieurs ongles. D est fausse : les vernis antifongiques seuls ont un taux de guérison bien inférieur à 50 %.",
       "difficulty": "hard"
     },
@@ -419,7 +514,7 @@
       "sheetId": "dermato-annales-hors-moodle",
       "source": "Annale UECP 27 Session 1 2025-2026 (QRM 7)",
       "isAnnale": true,
-      "question": "Concernant les 5 images d'anomalies unguéales de l'examen : (1) ongle très court et large en raquette ; (2) stries longitudinales fissuraires multiples ; (3) coloration vert-noirâtre de la tablette ; (4) surface unguéale rugueuse et grésée ; (5) bande/fissure longitudinale rougeâtre. Quelles associations image/légende sont exactes ?",
+      "question": "Concernant les images ci-dessous — Légendes : 1 Brachyonychie, 2 Onychoptose, 3 Chloronychie, 4 Onychoschizie, 5 Mélanonychie. Quelles associations image/légende sont exactes ?",
       "options": [
         "L'image 1 (ongle court et large) correspond à une brachyonychie",
         "L'image 2 (stries longitudinales) correspond à une onychoptose",
@@ -427,16 +522,20 @@
         "L'image 4 (ongles rugueux grésés) correspond à une onychoschizie",
         "L'image 5 (bande longitudinale rougeâtre) correspond à une mélanonychie"
       ],
-      "correctIndices": [0, 2],
-      "explanation": "Réponses exactes : A et C. Image 1 = brachyonychie (ongle court et large). Image 3 = chloronychie (coloration verte typique d'une colonisation à Pseudomonas aeruginosa). Image 2 = onychorrhexie (pas onychoptose = chute de l'ongle). Image 4 = trachyonychie / ongles grésés (pas onychoschizie = dédoublement lamellaire distal). Image 5 = érythronychie longitudinale (pas mélanonychie qui est brune/noire).",
-      "difficulty": "hard"
+      "correctIndices": [
+        0,
+        2
+      ],
+      "explanation": "Description des images : (1) ongle très court et large en raquette ; (2) stries longitudinales fissuraires multiples ; (3) coloration vert-noirâtre de la tablette ; (4) surface unguéale rugueuse et grésée ; (5) bande/fissure longitudinale rougeâtre. Quelles associations image/légende sont exactes ? — Réponses exactes : A et C. Image 1 = brachyonychie (ongle court et large). Image 3 = chloronychie (coloration verte typique d'une colonisation à Pseudomonas aeruginosa). Image 2 = onychorrhexie (pas onychoptose = chute de l'ongle). Image 4 = trachyonychie / ongles grésés (pas onychoschizie = dédoublement lamellaire distal). Image 5 = érythronychie longitudinale (pas mélanonychie qui est brune/noire).",
+      "difficulty": "hard",
+      "image": "annales/uecp27-2026-q7.jpg"
     },
     {
       "id": "uecp27-ann26-q8",
       "sheetId": "dermato-annales-hors-moodle",
       "source": "Annale UECP 27 Session 1 2025-2026 (QRM 8)",
       "isAnnale": true,
-      "question": "Mme M, 50 ans, consulte pour une lésion asymptomatique évoluant depuis plusieurs mois : dépression longitudinale large en gouttière sur toute la longueur de la tablette unguéale avec petite voussure translúcide du repli sus-unguéal en regard. Quelles propositions sont exactes ?",
+      "question": "Mme M, 50 ans, vient vous voir car elle présente cette lésion depuis plusieurs mois. Elle est asymptomatique.",
       "options": [
         "On voit un sillon longitudinal",
         "On voit une gouttière longitudinale",
@@ -444,16 +543,21 @@
         "Il s'agit vraisemblablement d'un pseudo-kyste mucoïde",
         "Il s'agit vraisemblablement d'un papillome"
       ],
-      "correctIndices": [1, 2, 3],
-      "explanation": "Réponses exactes : B, C, D. Le pseudo-kyste mucoïde du repli proximal, secondaire à une arthrose de l'articulation interphalangienne distale (IPD), comprime la matrice unguéale et entraîne une gouttière longitudinale (dépression large, distincte d'un simple sillon fin).",
-      "difficulty": "medium"
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Description de la photo : Mme M, 50 ans, consulte pour une lésion asymptomatique évoluant depuis plusieurs mois : dépression longitudinale large en gouttière sur toute la longueur de la tablette unguéale avec petite voussure translúcide du repli sus-unguéal en regard. Quelles propositions sont exactes ? — Réponses exactes : B, C, D. Le pseudo-kyste mucoïde du repli proximal, secondaire à une arthrose de l'articulation interphalangienne distale (IPD), comprime la matrice unguéale et entraîne une gouttière longitudinale (dépression large, distincte d'un simple sillon fin).",
+      "difficulty": "medium",
+      "image": "annales/uecp27-2026-q8.jpg"
     },
     {
       "id": "uecp27-ann26-q9",
       "sheetId": "dermato-psoriasis-da",
       "source": "Annale UECP 27 Session 1 2025-2026 (QRM 9)",
       "isAnnale": true,
-      "question": "Un patient présente sur les faces d'extension des genoux et des coudes des plaques rouges recouvertes de squames blanchâtres épaisses, aux contours très nets. Quelles sont vos hypothèses ?",
+      "question": "Votre patient présente ces lésions. Vos hypothèses :",
       "options": [
         "Plaques érythémato-squameuses",
         "Placards vésiculo-bulleux",
@@ -461,9 +565,14 @@
         "Eczéma",
         "Psoriasis"
       ],
-      "correctIndices": [0, 2, 4],
-      "explanation": "Réponses exactes : A, C, E. Tableau typique de psoriasis vulgaire sur zones bastions (coudes et genoux) : plaques érythémato-squameuses BIEN LIMITÉES (à la différence de l'eczéma, dont les contours sont émiettés/mal limités et qui comporte des vésicules en phase aiguë).",
-      "difficulty": "easy"
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Description de la photo : Un patient présente sur les faces d'extension des genoux et des coudes des plaques rouges recouvertes de squames blanchâtres épaisses, aux contours très nets. Quelles sont vos hypothèses ? — Réponses exactes : A, C, E. Tableau typique de psoriasis vulgaire sur zones bastions (coudes et genoux) : plaques érythémato-squameuses BIEN LIMITÉES (à la différence de l'eczéma, dont les contours sont émiettés/mal limités et qui comporte des vésicules en phase aiguë).",
+      "difficulty": "easy",
+      "image": "annales/uecp27-2026-q9.jpg"
     },
     {
       "id": "uecp27-ann26-q10",
@@ -478,7 +587,12 @@
         "Au niveau unguéal, l'infection à Candida débute par un périonyxis",
         "L'humidité et la macération sont des facteurs favorisant les infections à Candida"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, C, D, E. B est fausse : les dermatophytes ont une affinité exclusive pour la kératine et n'atteignent JAMAIS les muqueuses (contrairement à Candida albicans, endosaprophyte des muqueuses digestives et génitales).",
       "difficulty": "easy"
     },
@@ -495,7 +609,12 @@
         "Elle peut être induite par certains traitements médicamenteux",
         "Sa survenue concomitante sur plusieurs ongles est plutôt rassurante"
       ],
-      "correctIndices": [1, 2, 3, 4],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : B, C, D, E. A est fausse : une mélanonychie a de nombreuses causes bénignes (ethnique, médicamenteuse, traumatique, nævus). En revanche, une mélanonychie isolée (monodactylique) doit faire demander un avis dermatologique pour éliminer un mélanome unguéal, tandis qu'une atteinte polydactylique concomitante est rassurante.",
       "difficulty": "medium"
     },
@@ -512,7 +631,11 @@
         "Il est localisé et souvent hyperkératosique avec les thérapies ciblées",
         "Il est classiquement bilatéral"
       ],
-      "correctIndices": [0, 3, 4],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, D, E. Le syndrome main-pied est une toxicité cutanée bilatérale de certains anticancéreux (notamment 5-FU, capécitabine, doxorubicine liposomale, inhibiteurs multikinases). Il ne survient pas avec toutes les chimiothérapies (C fausse) et n'est pas caractéristique de l'immunothérapie (B fausse). Sous thérapies ciblées, il prend un aspect localisé aux zones de pression et volontiers hyperkératosique.",
       "difficulty": "medium"
     },
@@ -521,7 +644,7 @@
       "sheetId": "dermato-annales-hors-moodle",
       "source": "Annale UECP 27 Session 1 2024-2025 (QRM 3)",
       "isAnnale": true,
-      "question": "Sur une photographie des doigts d'un patient sous chimiothérapie, on observe un décollement jaunâtre distal de plusieurs tablettes, des dépressions transversales parallèles à la lunule et des taches brun-rougeâtres sous-unguéales disto-latérales. Que retenez-vous ?",
+      "question": "Qu'observez-vous sur cette image ? (doigts d'un patient sous chimiothérapie)",
       "options": [
         "Présence d'une onychomadèse",
         "Présence d'onycholyse",
@@ -529,16 +652,21 @@
         "Présence d'hématomes sous-unguéaux",
         "Présence d'une ou plusieurs mélanonychies"
       ],
-      "correctIndices": [1, 2, 3],
-      "explanation": "Réponses exactes : B, C, D. L'image montre une onycholyse distale (décollement jaunâtre), des lignes de Beau (sillons transversaux traduisant un arrêt temporaire de l'activité matricielle) et des hématomes sous-unguéaux. Il n'y a ni onychomadèse (décollement proximal complet de la tablette) ni mélanonychie.",
-      "difficulty": "medium"
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Description de la photo : un décollement jaunâtre distal de plusieurs tablettes, des dépressions transversales parallèles à la lunule et des taches brun-rougeâtres sous-unguéales disto-latérales. — Réponses exactes : B, C, D. L'image montre une onycholyse distale (décollement jaunâtre), des lignes de Beau (sillons transversaux traduisant un arrêt temporaire de l'activité matricielle) et des hématomes sous-unguéaux. Il n'y a ni onychomadèse (décollement proximal complet de la tablette) ni mélanonychie.",
+      "difficulty": "medium",
+      "image": "annales/uecp27-2025-q3.jpg"
     },
     {
       "id": "uecp27-ann25-q4",
       "sheetId": "dermato-semiologie",
       "source": "Annale UECP 27 Session 1 2024-2025 (QRM 4)",
       "isAnnale": true,
-      "question": "Sur une photographie, on observe une tache cutanée complètement blanche (achromique), sans aucun relief, de forme ovalaire et aux contours nets. Comment la décririez-vous ?",
+      "question": "Comment décririez-vous cette lésion ?",
       "options": [
         "C'est une macule",
         "C'est une papule",
@@ -546,16 +674,21 @@
         "La lésion est assez bien limitée",
         "La forme est ovalaire"
       ],
-      "correctIndices": [0, 3, 4],
-      "explanation": "Réponses exactes : A, D, E. C'est une macule (plane, non palpable, donc pas une papule), assez bien limitée et ovalaire. Piège en C : la lésion est totalement blanche = ACHROMIQUE (dépigmentée, type vitiligo), et non simplement hypopigmentée.",
-      "difficulty": "hard"
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Description de la photo : une tache cutanée complètement blanche (achromique), sans aucun relief, de forme ovalaire et aux contours nets. — Réponses exactes : A, D, E. C'est une macule (plane, non palpable, donc pas une papule), assez bien limitée et ovalaire. Piège en C : la lésion est totalement blanche = ACHROMIQUE (dépigmentée, type vitiligo), et non simplement hypopigmentée.",
+      "difficulty": "hard",
+      "image": "annales/uecp27-2025-q4.jpg"
     },
     {
       "id": "uecp27-ann25-q5",
       "sheetId": "dermato-semiologie",
       "source": "Annale UECP 27 Session 1 2024-2025 (QRM 5)",
       "isAnnale": true,
-      "question": "Sur une photographie d'une kératodermie palmaire (paume épaissie, rugueuse, discrètement jaunâtre), que retenir ?",
+      "question": "Que retenir au sujet de cette lésion palmaire ?",
       "options": [
         "Il existe une atrophie cutanée",
         "La couleur de la peau est un peu jaunâtre",
@@ -563,9 +696,14 @@
         "Il existe probablement un excès de fibres collagène dans le derme",
         "L'anomalie se fait probablement aux dépens du stratum corneum"
       ],
-      "correctIndices": [1, 2, 4],
-      "explanation": "Réponses exactes : B, C, E. Une hyperkératose / kératodermie palmaire se traduit par une peau épaissie, rugueuse, d'aspect jaunâtre liée à un épaississement de la couche cornée (stratum corneum). Il ne s'agit ni d'atrophie cutanée (A fausse) ni de sclérose dermique par excès de collagène (D fausse).",
-      "difficulty": "medium"
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Description de la photo : Sur une photographie d'une kératodermie palmaire (paume épaissie, rugueuse, discrètement jaunâtre), que retenir ? — Réponses exactes : B, C, E. Une hyperkératose / kératodermie palmaire se traduit par une peau épaissie, rugueuse, d'aspect jaunâtre liée à un épaississement de la couche cornée (stratum corneum). Il ne s'agit ni d'atrophie cutanée (A fausse) ni de sclérose dermique par excès de collagène (D fausse).",
+      "difficulty": "medium",
+      "image": "annales/uecp27-2025-q5.jpg"
     },
     {
       "id": "uecp27-ann25-q6",
@@ -580,7 +718,10 @@
         "Une lésion annulaire s'étend de manière centripète",
         "Les lésions cutanées ont le plus souvent une forme irrégulière"
       ],
-      "correctIndices": [1, 2],
+      "correctIndices": [
+        1,
+        2
+      ],
       "explanation": "Réponses exactes : B, C. A est fausse : la pustule contient du pus (liquide trouble), pas un liquide clair. D est fausse : une lésion annulaire s'étend de manière CENTRIFUGE (du centre vers la périphérie). E est fausse : la majorité des lésions cutanées ont des formes géométriques simples (arrondies, ovalaires, annulaires).",
       "difficulty": "medium"
     },
@@ -597,8 +738,11 @@
         "L'onycholyse peut être d'origine traumatique",
         "Une striation longitudinale du lit de l'ongle peut s'observer en cas de manipulation répétée de la cuticule"
       ],
-      "correctIndices": [2, 3, 4],
-      "explanation": "Réponses exactes : C, D, E. A est fausse : les ongles des mains poussent ~3 fois plus vite que ceux des pieds (~3 mm/mois vs ~1 mm/mois). B est fausse : la 1ère cause de leuconychie ponctuée est microtraumatique (mythe de la carence calcique).",
+      "correctIndices": [
+        2,
+        3
+      ],
+      "explanation": "Correction officielle : C, D. A faux : les ongles des mains poussent environ 3 fois plus vite que ceux des pieds. B faux : la 1re cause de leuconychie est microtraumatique, pas une carence en calcium. C vrai : hippocratisme digital = hypercourbure transversale et longitudinale. D vrai : l'onycholyse peut être traumatique. E compté faux par le corrigé : la manipulation répétée de la cuticule donne une dystrophie médiane / en « planche à laver » (striation transversale), pas une striation longitudinale du lit.",
       "difficulty": "easy"
     },
     {
@@ -614,9 +758,14 @@
         "Vous mettez en place un traitement local antimycosique",
         "Vous mettez d'emblée en place un traitement systémique par terbinafine"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : A, C, D. L'atteinte des 3ème et 4ème espaces inter-orteils est la localisation préférentielle de l'intertrigo dermatophytique (« pied d'athlète »). Le traitement de 1ère intention est un antimycosique local (crème), sans recours d'emblée à la terbinafine systémique.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "image": "annales/uecp27-2025-q8.jpg"
     },
     {
       "id": "uecp27-ann25-q9",
@@ -631,9 +780,13 @@
         "La prise en charge repose sur des antibiotiques per os",
         "Le plus souvent ce type d'atteinte est bilatéral et symétrique"
       ],
-      "correctIndices": [1, 3],
+      "correctIndices": [
+        1,
+        3
+      ],
       "explanation": "Réponses exactes : B, D. Tableau typique d'érysipèle (dermo-hypodermite bactérienne aiguë non nécrosante) : grosse jambe rouge aiguë fébrile, classiquement UNILATÉRALE (E fausse). La prise en charge repose sur une antibiothérapie systémique (per os, type amoxicilline), jamais sur des antibiotiques topiques (C fausse).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "image": "annales/uecp27-2025-q9.jpg"
     },
     {
       "id": "uecp27-ann25-q10",
@@ -648,9 +801,14 @@
         "Il faut organiser des tests allergologiques",
         "Il faut dire à la patiente de ne plus porter ces chaussures"
       ],
-      "correctIndices": [2, 3, 4],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : C, D, E. La topographie bilatérale reproduisant exactement la zone de contact avec la chaussure est pathognomonique d'un eczéma de contact allergique (cuir, chrome, colles). Il faut évincer l'allergène (ne plus porter ces chaussures) et réaliser un bilan allergologique (patch-tests).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "image": "annales/uecp27-2025-q10.jpg"
     }
   ],
   "flashcards": [

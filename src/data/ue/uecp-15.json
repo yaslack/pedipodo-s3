@@ -26,12 +26,32 @@
             "Terminologie du déficit : plégie (complet) vs parésie (partiel) ; monoparésie (1 membre), hémiplégie (1 hémicorps), paraplégie (2 MI → moelle thoraco-lombaire), tétraplégie/quadriplégie (4 membres → atteinte bilatérale des voies pyramidales au niveau cervical ou au-dessus)."
           ],
           "table": {
-            "headers": ["Critère", "Syndrome pyramidal (central)", "Syndrome neurogène (périphérique)"],
+            "headers": [
+              "Critère",
+              "Syndrome pyramidal (central)",
+              "Syndrome neurogène (périphérique)"
+            ],
             "rows": [
-              ["Tonus", "Hypertonie spastique (élastique) — flasque au stade aigu", "Hypotonie (déficit flasque)"],
-              ["ROT", "Vifs, diffusés, polycinétiques, zone élargie", "Diminués ou abolis (hypo/aréflexie)"],
-              ["Réflexe cutané plantaire", "Signe de Babinski (extension gros orteil)", "Normal ou indifférent"],
-              ["Trophicité musculaire", "Pas d'amyotrophie ni de fasciculations", "Amyotrophie ± fasciculations, crampes"]
+              [
+                "Tonus",
+                "Hypertonie spastique (élastique) — flasque au stade aigu",
+                "Hypotonie (déficit flasque)"
+              ],
+              [
+                "ROT",
+                "Vifs, diffusés, polycinétiques, zone élargie",
+                "Diminués ou abolis (hypo/aréflexie)"
+              ],
+              [
+                "Réflexe cutané plantaire",
+                "Signe de Babinski (extension gros orteil)",
+                "Normal ou indifférent"
+              ],
+              [
+                "Trophicité musculaire",
+                "Pas d'amyotrophie ni de fasciculations",
+                "Amyotrophie ± fasciculations, crampes"
+              ]
             ]
           },
           "callout": {
@@ -83,19 +103,79 @@
             "Nerfs mixtes (5 selon cours) : V (Trijumeau), VII (Facial), IX (Glossopharyngien), X (Vague), XII (Hypoglosse — moteur de la langue)."
           ],
           "table": {
-            "headers": ["Paire", "Nom", "Fonction principale", "Signes d'atteinte clés"],
+            "headers": [
+              "Paire",
+              "Nom",
+              "Fonction principale",
+              "Signes d'atteinte clés"
+            ],
             "rows": [
-              ["I", "Olfactif", "Odorat", "Anosmie / hyposmie (plainte de perte du goût)"],
-              ["II", "Optique", "Vision + afférence RPM", "Amblyopie, cécité ; lésion rétro-chiasmatique = HLH"],
-              ["III", "Oculomoteur commun", "Haut, bas, adduction, paupière, myosis", "Diplopie verticale, strabisme externe, PTOSIS, MYDRIASE"],
-              ["IV", "Trochléaire (pathétique)", "Bas et adduction (oblique sup.)", "Diplopie verticale (escaliers/lecture), tête inclinée côté sain"],
-              ["V", "Trijumeau (V1, V2, V3)", "Sensibilité de la face + mastication", "Hypoesthésie faciale, névralgie du trijumeau"],
-              ["VI", "Abducens", "Abduction de l'œil (droit latéral)", "Diplopie horizontale, strabisme convergent"],
-              ["VII", "Facial", "Motricité face + 2/3 ant. langue + glandes", "Paralysie faciale (bouche déviée côté SAIN)"],
-              ["VIII", "Cochléo-vestibulaire", "Audition + équilibre", "Surdité de perception, acouphènes, vertiges, ataxie"],
-              ["IX / X", "Glossopharyngien / Vague", "Voile du palais, déglutition, phonation", "Signe du rideau, troubles déglutition, dysphonie (X)"],
-              ["XI", "Accessoire (spinal)", "SCM et trapèze", "Déficit élévation de l'épaule et rotation tête côté sain"],
-              ["XII", "Grand hypoglosse", "Motricité de la langue", "Déviation de la langue du côté ATTEINT à la protraction"]
+              [
+                "I",
+                "Olfactif",
+                "Odorat",
+                "Anosmie / hyposmie (plainte de perte du goût)"
+              ],
+              [
+                "II",
+                "Optique",
+                "Vision + afférence RPM",
+                "Amblyopie, cécité ; lésion rétro-chiasmatique = HLH"
+              ],
+              [
+                "III",
+                "Oculomoteur commun",
+                "Haut, bas, adduction, paupière, myosis",
+                "Diplopie verticale, strabisme externe, PTOSIS, MYDRIASE"
+              ],
+              [
+                "IV",
+                "Trochléaire (pathétique)",
+                "Bas et adduction (oblique sup.)",
+                "Diplopie verticale (escaliers/lecture), tête inclinée côté sain"
+              ],
+              [
+                "V",
+                "Trijumeau (V1, V2, V3)",
+                "Sensibilité de la face + mastication",
+                "Hypoesthésie faciale, névralgie du trijumeau"
+              ],
+              [
+                "VI",
+                "Abducens",
+                "Abduction de l'œil (droit latéral)",
+                "Diplopie horizontale, strabisme convergent"
+              ],
+              [
+                "VII",
+                "Facial",
+                "Motricité face + 2/3 ant. langue + glandes",
+                "Paralysie faciale (bouche déviée côté SAIN)"
+              ],
+              [
+                "VIII",
+                "Cochléo-vestibulaire",
+                "Audition + équilibre",
+                "Surdité de perception, acouphènes, vertiges, ataxie"
+              ],
+              [
+                "IX / X",
+                "Glossopharyngien / Vague",
+                "Voile du palais, déglutition, phonation",
+                "Signe du rideau, troubles déglutition, dysphonie (X)"
+              ],
+              [
+                "XI",
+                "Accessoire (spinal)",
+                "SCM et trapèze",
+                "Déficit élévation de l'épaule et rotation tête côté sain"
+              ],
+              [
+                "XII",
+                "Grand hypoglosse",
+                "Motricité de la langue",
+                "Déviation de la langue du côté ATTEINT à la protraction"
+              ]
             ]
           }
         },
@@ -157,12 +237,37 @@
             "Névralgie du trijumeau : décharges électriques fulgurantes de quelques secondes dans V1/V2/V3, déclenchées par une zone gâchette → traitement par carbamazépine (Tégrétol®)."
           ],
           "table": {
-            "headers": ["Céphalée primaire", "Durée crise", "Topographie & Qualité", "Signes associés"],
+            "headers": [
+              "Céphalée primaire",
+              "Durée crise",
+              "Topographie & Qualité",
+              "Signes associés"
+            ],
             "rows": [
-              ["Migraine sans aura", "4 à 72 heures", "Unilatérale, pulsatile, aggravée à l'effort", "Nausées/vomissements OU photo+phonophobie"],
-              ["AVF", "15 à 180 min", "Strictement unilatérale orbitaire/temporale", "Signes dysautonomiques ipsilatéraux / agitation"],
-              ["Céphalée de tension", "Variable", "Bilatérale, en étau/pression, non aggravée effort", "AUCUN (ni nausées, ni photo-phonophobie)"],
-              ["Névralgie du V", "Quelques secondes", "Territoire V1/V2/V3, décharge électrique", "Zone gâchette (parole, mastication, effleurement)"]
+              [
+                "Migraine sans aura",
+                "4 à 72 heures",
+                "Unilatérale, pulsatile, aggravée à l'effort",
+                "Nausées/vomissements OU photo+phonophobie"
+              ],
+              [
+                "AVF",
+                "15 à 180 min",
+                "Strictement unilatérale orbitaire/temporale",
+                "Signes dysautonomiques ipsilatéraux / agitation"
+              ],
+              [
+                "Céphalée de tension",
+                "Variable",
+                "Bilatérale, en étau/pression, non aggravée effort",
+                "AUCUN (ni nausées, ni photo-phonophobie)"
+              ],
+              [
+                "Névralgie du V",
+                "Quelques secondes",
+                "Territoire V1/V2/V3, décharge électrique",
+                "Zone gâchette (parole, mastication, effleurement)"
+              ]
             ]
           }
         }
@@ -488,7 +593,12 @@
         "Une tétraplégie est due à une atteinte des deux voies pyramidales au niveau cervical ou au-dessus",
         "Un déficit moteur peut avoir une cause centrale ou périphérique"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, C, D, E. B est fausse : le déficit moteur d'un membre isolé correspond à une MONOPARÉSIE (ou monoplégie) ; la paraparésie désigne le déficit des deux membres inférieurs.",
       "difficulty": "easy"
     },
@@ -505,7 +615,9 @@
         "La sensibilité thermique",
         "La sensibilité à la douleur"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Réponse exacte : C. La proprioception correspond à la sensibilité profonde (position du corps/articulations dans l'espace et sensibilité vibratoire). La sensibilité fine = épicritique ; tact grossier = protopathique ; thermique et douleur = thermo-algique.",
       "difficulty": "easy"
     },
@@ -522,7 +634,11 @@
         "Nerfs trijumeaux",
         "Nerfs abducens"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : B, C, E. Les 3 paires crâniennes oculomotrices sont le III (oculomoteur commun), le IV (trochléaire ou pathétique) et le VI (abducens). Le II (optique) assure la vision et le V (trijumeau) la sensibilité faciale et la mastication.",
       "difficulty": "easy"
     },
@@ -539,7 +655,12 @@
         "Signe de focalisation",
         "Vomissements en jet"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, C, E. Une méningite associe fièvre et syndrome méningé (céphalée intense, raideur de nuque, vomissements en jet, photo-phonophobie). D est fausse : l'existence d'un signe de focalisation traduit une atteinte encéphalique associée (méningo-encéphalite ou abcès).",
       "difficulty": "easy"
     },
@@ -556,7 +677,9 @@
         "L'IRM cérébrale",
         "Une PCR nasopharyngée"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Réponse exacte : A. Seule la ponction lombaire (analyse du liquide céphalo-rachidien : cellularité, protéinorachie, glycorachie, examen direct/culture/PCR) permet de confirmer le diagnostic positif et étiologique de méningite.",
       "difficulty": "easy"
     },
@@ -573,7 +696,11 @@
         "Un trouble cognitif",
         "Un tremblement"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, E. Le syndrome parkinsonien est défini par la triade motrice RAT : Rigidité (raideur plastique), Akinésie (obligatoire) et Tremblement (de repos). Les troubles urinaires ou cognitifs ne font pas partie de la définition du syndrome parkinsonien.",
       "difficulty": "easy"
     },
@@ -590,7 +717,11 @@
         "C'est une maladie qui altère la qualité de vie",
         "C'est une maladie chronique"
       ],
-      "correctIndices": [1, 3, 4],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : B, D, E. A est fausse : l'âge médian de début est de 60 ans (elle débute fréquemment avant 65 ans). C est fausse : c'est la 2ème maladie neurodégénérative la plus fréquente (~160 000 patients en France).",
       "difficulty": "easy"
     },
@@ -607,7 +738,12 @@
         "La mémoire sémantique est décontextualisée",
         "La mémoire procédurale est implicite"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, C, D, E. B est fausse : la mémoire à long terme a des capacités ILLIMITÉES (c'est la mémoire à court terme qui a des capacités limitées et est labile).",
       "difficulty": "medium"
     },
@@ -624,8 +760,12 @@
         "Il faut tester à la fois l'expression et la compréhension",
         "Il faut tester à la fois le versant oral et écrit"
       ],
-      "correctIndices": [1, 2, 3, 4],
-      "explanation": "Réponses exactes : B, C, D, E. A est fausse : les aires du langage se situent dans l'hémisphère GAUCHE chez les droitiers (et chez la majorité des gauchers).",
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Correction officielle : C, D, E. A faux : le langage est latéralisé à GAUCHE chez les droitiers. B compté faux : le cours décrit deux aires principales (Broca = expression, Wernicke = compréhension) et non « trois zones ». On teste le langage en dénomination d'images (C), en expression ET compréhension (D), à l'oral ET à l'écrit (E).",
       "difficulty": "easy"
     },
     {
@@ -641,7 +781,11 @@
         "La prosopagnosie correspond à la difficulté à reconnaître les animaux",
         "La prosopagnosie correspond à la difficulté à reconnaître les visages"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : B, C, E. A est fausse : le trouble de la reconnaissance est l'AGNOSIE (l'apraxie est un trouble de l'exécution du geste). D est fausse : la prosopagnosie concerne la reconnaissance des VISAGES.",
       "difficulty": "easy"
     },
@@ -658,7 +802,12 @@
         "Oubli du traitement antiépileptique",
         "Faire du sport régulièrement"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : A, B, C, D. La dette de sommeil, l'alcoolisation, la stimulation lumineuse intermittente (jeux vidéo chez les sujets photosensibles) et l'oubli du traitement sont des facteurs déclenchants classiques. E est fausse : la pratique régulière du sport est bénéfique et ne favorise pas les crises.",
       "difficulty": "easy"
     },
@@ -675,7 +824,10 @@
         "Elle est définie comme une seule crise d'épilepsie dans la vie d'un patient",
         "Elle correspond à la répétition de crises épileptiques non provoquées"
       ],
-      "correctIndices": [1, 4],
+      "correctIndices": [
+        1,
+        4
+      ],
       "explanation": "Réponses exactes : B, E. L'épilepsie est une maladie neurologique chronique (non psychiatrique) touchant tous les âges (2 pics : enfant et sujet âgé), définie par la répétition de crises épileptiques non provoquées (une crise unique ne suffit pas).",
       "difficulty": "easy"
     },
@@ -692,7 +844,11 @@
         "Mettre en sécurité l'environnement en éloignant les objets dangereux autour du patient",
         "Pendant la phase post-critique, rester auprès de la personne et la rassurer"
       ],
-      "correctIndices": [1, 3, 4],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : B, D, E. A est dangereuse et fausse (risque de traumatisme dentaire/inhalation, on n'avale pas sa langue). C est fausse : on ne force pas la mise en PLS pendant les secousses (on la place en PLS en phase post-critique, dès l'arrêt des secousses).",
       "difficulty": "easy"
     },
@@ -709,7 +865,9 @@
         "Les troubles urinaires et vésico-sphinctériens sont extrêmement rares",
         "La SEP se manifeste toujours par des troubles moteurs initiaux"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Réponse exacte : C. A est fausse (3 femmes pour 1 homme). B est fausse (maladie inflammatoire auto-immune démyélinisante du SNC). D est fausse (troubles vésico-sphinctériens fréquents). E est fausse (début très variable : NORB, troubles sensitifs, ataxie, etc.).",
       "difficulty": "easy"
     },
@@ -726,7 +884,12 @@
         "Une fièvre persistante d'origine inflammatoire",
         "Des troubles sensitifs (fourmillements, paresthésies)"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, C, E. On observe classiquement NORB (baisse d'acuité visuelle douloureuse), ataxie cérébelleuse/proprioceptive, fatigue chronique et paresthésies. D est fausse : la SEP ne provoque pas de fièvre (attention, une fièvre intercurrente peut toutefois déclencher un phénomène d'Uhthoff).",
       "difficulty": "easy"
     },
@@ -743,8 +906,12 @@
         "Une thrombectomie mécanique peut dans certains cas être réalisée plus de 6 heures après le début des symptômes",
         "La thrombectomie mécanique est indiquée dans les AVC ischémiques par occlusion distale d'un vaisseau intracrânien"
       ],
-      "correctIndices": [1, 3],
-      "explanation": "Réponses exactes : B, D. A est fausse : une imagerie cérébrale est indispensable, mais un SCANNER cérébral suffit si l'IRM n'est pas disponible rapidement. C est fausse : la thrombolyse est formellement contre-indiquée dans les AVC hémorragiques. E est fausse : la thrombectomie cible les occlusions PROXIMALES de gros vaisseaux.",
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Correction officielle : A, B, D. A est compté vrai : l'imagerie cérébrale (IRM en 1re intention selon le cours) est indispensable avant tout traitement. B vrai : thrombolyse IV jusqu'à 4h30. C faux : la thrombolyse est contre-indiquée dans l'AVC hémorragique. D vrai : la thrombectomie peut être réalisée au-delà de 6 h chez des patients sélectionnés. E faux : elle concerne les occlusions PROXIMALES des gros vaisseaux.",
       "difficulty": "hard"
     },
     {
@@ -760,7 +927,11 @@
         "Les AVC hémorragiques sont de meilleur pronostic que les AVC ischémiques",
         "L'AVC est la première cause de handicap acquis de l'adulte et une cause de mortalité fréquente"
       ],
-      "correctIndices": [1, 2, 4],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : B, C, E. A est fausse : les AVC ischémiques représentent 80 % des cas vs 20 % d'hémorragiques. D est fausse : les AVC hémorragiques sont de moins bon pronostic que les ischémiques.",
       "difficulty": "easy"
     },
@@ -777,7 +948,11 @@
         "Un AVC sylvien droit chez un droitier occasionne une aphasie",
         "Un AVC sylvien droit occasionne des troubles sensitifs hémi-corporels droits"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Réponses exactes : A, B, C. D est fausse : chez le droitier, l'hémisphère droit est l'hémisphère mineur (héminégligence, anosognosie, pas d'aphasie). E est fausse : un AVC sylvien droit occasionne des troubles sensitifs hémi-corporels GAUCHES (controlatéraux).",
       "difficulty": "easy"
     },
@@ -794,7 +969,11 @@
         "Il existe 2 grands types de neuropathies : axonale et démyélinisante",
         "L'électromyographie est l'examen-clé afin de diagnostiquer une atteinte du système nerveux central"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : B, C, D. A est fausse : le syndrome de Guillain-Barré peut engager le pronostic vital (atteinte respiratoire/déglutition). E est fausse : l'EMG est l'examen-clé du système nerveux PÉRIPHÉRIQUE (et des muscles), pas du SNC.",
       "difficulty": "easy"
     },
@@ -811,7 +990,12 @@
         "Les anticorps de la myasthénie ciblent la noradrénaline",
         "L'électromyographie permet l'examen des nerfs et des muscles"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, C, E. D est fausse : les anticorps de la myasthénie ciblent les récepteurs de l'ACÉTYLCHOLINE (anti-RAch, 80 %) ou la protéine MuSK (10 %), jamais la noradrénaline.",
       "difficulty": "easy"
     },
@@ -828,7 +1012,10 @@
         "La sensibilité proprioceptive s'étudie avec un diapason",
         "La sensibilité épicritique s'étudie avec un tube d'eau froide et un tube d'eau chaude"
       ],
-      "correctIndices": [1, 3],
+      "correctIndices": [
+        1,
+        3
+      ],
       "explanation": "Réponses exactes : B, D. A est fausse : mouvement dans le plan du lit sans pesanteur = 2/5 (3/5 = contre la pesanteur). C est fausse : 1 membre = monoparésie. E est fausse : les tubes d'eau chaude/froide testent la sensibilité THERMIQUE (épicritique = coton/tact fin).",
       "difficulty": "medium"
     },
@@ -845,7 +1032,11 @@
         "Le huitième nerf crânien s'appelle le nerf cochléo-vestibulaire",
         "Le nerf hypoglosse permet la protraction de la langue"
       ],
-      "correctIndices": [0, 3, 4],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, D, E. B est fausse : le trijumeau (V) est le nerf de la SENSIBILITÉ du visage (et des muscles masticateurs). C est fausse : l'abduction de l'œil est assurée par le VI (abducens).",
       "difficulty": "easy"
     },
@@ -862,7 +1053,11 @@
         "Photophobie et phonophobie",
         "Trouble visuel scintillant"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : B, C, D. A est fausse : une crise de migraine dure de 4 à 72 heures (15 à 180 minutes correspond à l'algie vasculaire de la face !). E est fausse : le trouble visuel scintillant (scotome scintillant) définit la migraine AVEC aura.",
       "difficulty": "medium"
     },
@@ -879,7 +1074,11 @@
         "Se rappeler que Paris est la capitale de la France correspond à de la mémoire sémantique",
         "Se rappeler ce qu'on a fait pour notre dernier Noël correspond à de la mémoire épisodique"
       ],
-      "correctIndices": [1, 3, 4],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : B, D, E. A est fausse : ce qu'on a fait la veille au soir relève de la mémoire ÉPISODIQUE (contextualisée). C est fausse : faire du vélo relève de la mémoire PROCÉDURALE (implicite).",
       "difficulty": "easy"
     },
@@ -896,7 +1095,11 @@
         "Un néologisme correspond à dire un mot qui n'existe pas",
         "Les difficultés d'articulation font partie des troubles du langage"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Réponses exactes : B, C, D. A est fausse : à GAUCHE chez les droitiers. E est fausse : les difficultés d'articulation (dysarthries) sont des troubles moteurs de la parole et ne font pas partie des troubles du langage (aphasies).",
       "difficulty": "medium"
     },
@@ -913,7 +1116,11 @@
         "La capacité à réaliser les gestes fait partie des fonctions exécutives",
         "Les capacités d'inhibition font partie des fonctions exécutives"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, E. C est fausse : reconnaître des visages relève des GNOSIES (prosopagnosie si trouble). D est fausse : réaliser des gestes élaborés relève des PRAXIES.",
       "difficulty": "medium"
     },
@@ -930,7 +1137,12 @@
         "Les drapeaux rouges correspondent aux signes atypiques pour une maladie de Parkinson",
         "Certaines maladies génétiques peuvent causer des syndromes parkinsoniens"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, D, E. Les syndromes parkinsoniens peuvent être causés par la MP, des médicaments (neuroleptiques, Primperan®, Vogalène®), des AVC (vasculaires), des maladies génétiques/métaboliques (Wilson) ou des syndromes parkinsoniens atypiques (« Parkinson plus »). C est fausse : la maladie d'Alzheimer ne cause pas de syndrome parkinsonien.",
       "difficulty": "medium"
     },
@@ -947,7 +1159,11 @@
         "On observe des troubles de la mémoire précoces dans cette maladie",
         "On observe des troubles digestifs (constipation) dans cette maladie"
       ],
-      "correctIndices": [0, 2, 4],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : A, C, E. Les troubles comportementaux en sommeil paradoxal (RBD) et la constipation précèdent souvent de 10 à 20 ans les signes moteurs. B est fausse (pas de déficit sensitif typique). D est fausse : des troubles cognitifs/mnésiques précoces sont un drapeau rouge orientant vers une autre pathologie.",
       "difficulty": "medium"
     },
@@ -964,7 +1180,10 @@
         "Une thrombectomie mécanique ne peut jamais être réalisée au-delà d'un délai de 6h après le début des symptômes",
         "La thrombectomie mécanique est indiquée dans les AVC ischémiques par occlusion proximale d'un vaisseau intracrânien"
       ],
-      "correctIndices": [1, 4],
+      "correctIndices": [
+        1,
+        4
+      ],
       "explanation": "Réponses exactes : B, E. A est fausse : l'imagerie cérébrale en urgence est obligatoire pour distinguer ischémique vs hémorragique. C est fausse (CI absolue). D est fausse : la thrombectomie peut être réalisée jusqu'à 24h en cas de pénombre persistante (mismatch).",
       "difficulty": "medium"
     },
@@ -981,7 +1200,10 @@
         "Un AVC sylvien droit chez un droitier occasionne une aphasie",
         "Un AVC sylvien gauche occasionne des troubles sensitifs hémi-corporels droits"
       ],
-      "correctIndices": [1, 4],
+      "correctIndices": [
+        1,
+        4
+      ],
       "explanation": "Réponses exactes : B, E. Les déficits moteurs et sensitifs sont controlatéraux à l'hémisphère lésé (donc AVC droit → hémiplégie gauche ; AVC gauche → troubles sensitifs droits). Un AVC du tronc cérébral peut être gravissime voire mortel.",
       "difficulty": "easy"
     },
@@ -998,7 +1220,13 @@
         "Une fièvre élevée",
         "La mauvaise observance du traitement"
       ],
-      "correctIndices": [0, 1, 2, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
       "explanation": "Réponses exactes : A, B, C, D, E (toutes vraies !). Stress, privation de sommeil, alcool, fièvre élevée et mauvaise observance du traitement antiépileptique sont tous des facteurs déclenchants reconnus de crises épileptiques.",
       "difficulty": "easy"
     },
@@ -1015,7 +1243,11 @@
         "La forme secondairement régressive qui suit parfois la forme progressive",
         "La forme héréditaire, qui est directement transmissible à la descendance"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Réponses exactes : A, B, C. Les 3 formes évolutives classiques de SEP sont la forme rémittente-récurrente (RR), secondairement progressive (SP) et primaire progressive (PP). Il n'existe ni forme « secondairement régressive » ni forme héréditaire directement transmissible.",
       "difficulty": "easy"
     },
@@ -1032,7 +1264,9 @@
         "Le polygone de Willis permet la communication entre les différentes artères cérébrales",
         "L'artère cérébrale antérieure relie l'artère cérébrale moyenne à l'artère cérébrale antérieure"
       ],
-      "correctIndices": [3],
+      "correctIndices": [
+        3
+      ],
       "explanation": "Réponse exacte : D. Le polygone de Willis assure les anastomoses entre les circulations carotidiennes et vertébro-basilaire. Le tronc basilaire est formé par la réunion des deux artères vertébrales (A fausse), et les carotides internes donnent les ACA et ACM (C fausse).",
       "difficulty": "medium"
     },
@@ -1049,7 +1283,9 @@
         "Un AVC sylvien superficiel peut être responsable d'une hémiplégie totale et proportionnelle controlatérale",
         "Un AVC dans le territoire de l'artère cérébrale antérieure peut être responsable d'un déficit sensitif et moteur du membre inférieur homolatéral"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Réponse exacte : B (selon corrigé officiel). La capsule interne regroupe toutes les fibres motrices : sa lésion entraîne une hémiplégie massive, totale et proportionnelle controlatérale. L'hémisphère mineur est droit chez le droitier (A fausse), l'AVC sylvien superficiel est brachio-facial (D fausse), et le déficit de l'ACA est controlatéral (E fausse).",
       "difficulty": "hard"
     },
@@ -1066,8 +1302,153 @@
         "La fibrinolyse est le traitement de l'AVC hémorragique",
         "Lors d'une hémorragie cérébrale, la tension artérielle doit être baissée en dessous de 14/9 en urgence"
       ],
-      "correctIndices": [2, 4],
+      "correctIndices": [
+        2,
+        4
+      ],
       "explanation": "Réponses exactes : C, E. La thrombectomie mécanique s'adresse aux occlusions proximales des artères de gros calibre (jusqu'à 6h, voire 24h si mismatch). La thrombolyse/fibrinolyse a un délai de 4h30 (A fausse) et est CI dans l'AVC hémorragique (D fausse). Dans l'hémorragie cérébrale aiguë, l'objectif tensionnel immédiat est TA < 14/9.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-ann25-q3",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q3)",
+      "isAnnale": true,
+      "question": "Quels sont les signes cliniques de la méningite ?",
+      "options": [
+        "Fièvre",
+        "Présence d'un signe de focalisation",
+        "Confusion mentale",
+        "Raideur à la flexion de la nuque",
+        "Vomissements en jet"
+      ],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Correction officielle : A, D, E. Syndrome méningé = céphalées + vomissements en jet + raideur de nuque (+ photophobie), associé à la fièvre dans le syndrome infectieux. B et C faux : signe de focalisation et confusion font évoquer une MÉNINGO-ENCÉPHALITE (atteinte du parenchyme), pas une méningite pure.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp15-ann25-q4",
+      "sheetId": "neuro-meningites-cephalees",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q4)",
+      "isAnnale": true,
+      "question": "Quel examen permet de faire le diagnostic de méningite ?",
+      "options": [
+        "L'IRM cérébrale",
+        "Le scanner cérébral",
+        "La ponction lombaire",
+        "L'IRM lombaire",
+        "Une prise de sang"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Correction officielle : C. Seule la ponction lombaire (analyse du LCR : cellules, protéines, glucose, germes) fait le diagnostic de méningite. L'imagerie peut être faite AVANT la PL s'il y a des signes de focalisation ou d'hypertension intracrânienne, mais elle ne pose pas le diagnostic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp15-ann25-q14",
+      "sheetId": "neuro-neuropathies-myasthenie",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q14)",
+      "isAnnale": true,
+      "question": "À propos du système nerveux périphérique et des neuropathies :",
+      "options": [
+        "Le syndrome de Guillain-Barré n'engage jamais le pronostic vital",
+        "La sclérose latérale amyotrophique associe une atteinte du motoneurone central et du motoneurone périphérique",
+        "Le diabète est une cause fréquente de neuropathie",
+        "Il existe 3 grands types de neuropathies : axonale, démyélinisante et atrophiante",
+        "L'électromyographie est l'examen-clé afin de diagnostiquer une atteinte du système nerveux central"
+      ],
+      "correctIndices": [
+        1,
+        2
+      ],
+      "explanation": "Correction officielle : B, C. A faux : le Guillain-Barré peut engager le pronostic vital (atteinte respiratoire, dysautonomie) → surveillance en réanimation. B vrai : la SLA atteint le motoneurone central ET périphérique. C vrai : le diabète est la 1re cause de polyneuropathie dans les pays occidentaux. D faux : on distingue les neuropathies axonales et démyélinisantes (« atrophiante » n'est pas un type). E faux : l'EMG explore le système nerveux PÉRIPHÉRIQUE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uecp15-ann25-q15",
+      "sheetId": "neuro-neuropathies-myasthenie",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q15)",
+      "isAnnale": true,
+      "question": "À propos de la myasthénie et de la jonction neuro-musculaire :",
+      "options": [
+        "La jonction neuro-musculaire correspond à la zone de connexion entre le nerf moteur périphérique et la cellule musculaire",
+        "La myasthénie est une maladie auto-immune",
+        "Les signes principaux de myasthénie sont le ptosis, les troubles de la déglutition et la faiblesse musculaire",
+        "Les anticorps de la myasthénie ciblent la noradrénaline",
+        "L'électromyographie permet d'identifier un décrément dans la myasthénie"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Correction officielle : A, B, C, E. Myasthénie = maladie auto-immune de la jonction neuromusculaire (A, B), avec fatigabilité : ptosis, diplopie, troubles de déglutition, faiblesse des membres (C). D faux : les anticorps ciblent le RÉCEPTEUR À L'ACÉTYLCHOLINE (ou MuSK). E vrai : décrément à la stimulation nerveuse répétitive à l'EMG.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp15-ann25-q16",
+      "sheetId": "neuro-epilepsie",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q16)",
+      "isAnnale": true,
+      "question": "Parmi les propositions suivantes, lesquelles permettent de décrire l'épilepsie ?",
+      "options": [
+        "Elle est définie comme une seule crise épileptique dans la vie d'un patient",
+        "Il s'agit d'une pathologie rare",
+        "Il s'agit d'une maladie psychiatrique liée à l'anxiété",
+        "Il s'agit d'une pathologie où tous les patients voient leur maladie bien contrôlée avec un traitement anti-épileptique",
+        "Il s'agit d'une prédisposition cérébrale à générer des crises épileptiques répétées et imprévisibles"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Correction officielle : E. L'épilepsie = prédisposition durable du cerveau à générer des crises répétées et imprévisibles. A faux : une crise unique ne suffit pas (il faut ≥ 2 crises non provoquées, ou 1 crise + risque de récidive élevé). B faux : maladie fréquente (~1 % de la population). C faux : maladie NEUROLOGIQUE. D faux : environ 30 % des patients sont pharmacorésistants.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp15-ann25-q17",
+      "sheetId": "neuro-epilepsie",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q17)",
+      "isAnnale": true,
+      "question": "Quelle est la conduite à tenir en priorité face à une crise tonico-clonique généralisée ?",
+      "options": [
+        "Il faut bloquer la mâchoire afin d'éviter que le patient n'avale sa langue",
+        "Appeler les secours (15) si les mouvements cloniques durent plus de 5 minutes",
+        "Il faut maintenir le patient en position latérale de sécurité pendant la crise tonico-clonique",
+        "Protéger la personne en éloignant les objets dangereux autour d'elle",
+        "Lors de la phase post-critique, il faut rassurer le patient"
+      ],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Correction officielle : B, D, E. Protéger (éloigner les objets, protéger la tête : D), chronométrer, appeler le 15 si la crise dure > 5 min (état de mal : B), rassurer en phase post-critique (E). A faux : ne JAMAIS rien mettre dans la bouche. C faux : on ne maintient pas le patient pendant la crise ; la PLS se fait APRÈS, à la fin des mouvements.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uecp15-ann25-q19",
+      "sheetId": "neuro-sep",
+      "source": "Annale UECP 15 Session 1 2024-2025 (Q19)",
+      "isAnnale": true,
+      "question": "Quels symptômes sont fréquemment associés à la sclérose en plaques ?",
+      "options": [
+        "Les troubles urinaires et vésico-sphinctériens sont extrêmement rares",
+        "Les crises d'épilepsie sont une manifestation typique",
+        "Une fatigue chronique est souvent rapportée par les patients",
+        "Des troubles du langage (phasiques) surviennent fréquemment",
+        "Des troubles de la coordination et de l'équilibre sont fréquents"
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "Correction officielle : C, E. Fatigue chronique (C) et troubles de l'équilibre / syndrome cérébelleux (E) sont très fréquents. A faux : les troubles vésico-sphinctériens sont FRÉQUENTS. B faux : l'épilepsie est rare dans la SEP (atteinte de la substance blanche). D faux : l'aphasie est rare (atteinte corticale). (Sur le sujet original, l'option E était imprimée « A. » par erreur.)",
       "difficulty": "medium"
     }
   ],
