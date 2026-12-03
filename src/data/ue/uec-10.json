@@ -8,7 +8,7 @@
   "examFormat": "QCM",
   "status": "reste-2h",
   "color": "cyan",
-  "coverageNote": "Il restera 2 h de cours après la sem. 50. Cours Dr Mommeja 2026 verrouillé sur Moodle (version 2025 incluse). Annale 2025-2026 en quiz Moodle interactif.",
+  "coverageNote": "Il restera 2 h de cours après la sem. 50. Cours Dr Mommeja 2026 verrouillé sur Moodle (version 2025 incluse). Annale 2025-2026 en quiz Moodle interactif. Nutrition : cours 2026 du Dr Briand intégré (quiz officiels du cours inclus).",
   "sheets": [
     {
       "id": "vieillissement-egs",
@@ -445,10 +445,10 @@
     {
       "id": "nutrition-denutrition",
       "title": "Nutrition, vieillissement et dénutrition (HAS 2021 & ICOPE)",
-      "teacher": "Dr Briand / Pr Sophie Guyonnet (archive PDF)",
-      "durationMin": 30,
+      "teacher": "Dr M. Briand — cours 2026-2027 (16/11/2026), Gérontopôle CHU Toulouse",
+      "durationMin": 45,
       "priority": "high",
-      "summary": "Enjeux nutritionnels du sujet âgé, besoins énergétiques et protéiques, conseils PNNS et activité physique, dépistage ICOPE/MNA, critères diagnostiques et de sévérité HAS 2021 pour les ≥ 70 ans et stratégie de prise en charge (enrichissement, CNO, nutrition entérale).",
+      "summary": "Cours 2026 du Dr Briand : PNNS 4 et repères HCSP 2021 (≥ 75 ans), besoins nutritionnels, dépistage (outils de repérage, ICOPE étapes 1 à 5, MNA), mesures (poids, taille par Chumlea, IMC), diagnostic et sévérité HAS 2021 (≥ 70 ans), complications, conduite à tenir selon le MNA, CNO, 5 écueils et cas cliniques.",
       "sections": [
         {
           "heading": "Enjeux nutritionnels et besoins du sujet âgé",
@@ -461,6 +461,57 @@
           ]
         },
         {
+          "heading": "Nouveau 2026 : santé publique, repères et activité physique",
+          "bullets": [
+            "Recommandations à connaître : HAS 2007 (70 ans et +), HAS 2019 (≥ 18 et < 70 ans), HAS 2021 (≥ 70 ans) — c'est la HAS 2021 qui fait foi pour le diagnostic chez le sujet âgé.",
+            "PNNS 4 (2019-2023) : Axe 2 « encourager les comportements favorables » (Nutri-Score, repères alimentation/activité, lutte contre la sédentarité) ; Axe 3 « mieux prendre en charge les personnes en surpoids, dénutries ou malades » (semaine nationale de la dénutrition, dépistage précoce des seniors, surveillance en EMS, activité physique adaptée).",
+            "Repères HCSP 2021 après 75 ans (ou plus jeune si fragile) : 2 à 3 produits laitiers/j (calcium + protéines) ; volaille, poisson, œuf ou viande AU MOINS 1 fois/j (contre la sarcopénie) ; maintenir l'activité physique et limiter la sédentarité.",
+            "Nutri-Score : 5 lettres de A (meilleure qualité) à E, sert à comparer des produits d'une MÊME catégorie ; privilégier A et B.",
+            "Activité physique idéale : endurance 3 à 7 j/semaine, 30 min ; assouplissement TOUS les jours, 5 à 20 min ; force et équilibre 2 à 3 j/semaine, 5 à 20 min (ateliers mobilisation articulaire, résistance, équilibre : station uni/bipodale, marche funambule, marche arrière, franchissement d'obstacle).",
+            "Idées reçues à combattre : « les besoins diminuent avec l'âge » (FAUX, idée reçue n°1) et « la perte de poids est normale avec l'âge » (FAUX)."
+          ],
+          "table": {
+            "headers": [
+              "Repère",
+              "Valeur (sujet âgé en bonne santé)"
+            ],
+            "rows": [
+              [
+                "Énergie",
+                "30 kcal/kg/j (dénutri : 30-40)"
+              ],
+              [
+                "Protéines",
+                "1 à 1,2 g/kg/j (dénutri : 1,2 à 1,5)"
+              ],
+              [
+                "Glucides / lipides",
+                "50 % / 40 % de l'AET"
+              ],
+              [
+                "Eau",
+                "40 ml/kg/j"
+              ],
+              [
+                "Fibres",
+                "30 g/j"
+              ],
+              [
+                "Calcium",
+                "1 000 mg/j"
+              ],
+              [
+                "Vitamine D",
+                "15 µg/j"
+              ],
+              [
+                "Apport minimal",
+                "≥ 1 500 kcal/j (sinon carences C, D, B9, B12)"
+              ]
+            ]
+          }
+        },
+        {
           "heading": "Dépistage, surveillance et programme ICOPE",
           "bullets": [
             "Prévalence de la dénutrition : 4 à 10 % à domicile, 15 à 38 % en institution, 30 à 70 % à l'hôpital.",
@@ -468,6 +519,50 @@
             "Évaluation taille impossible debout → formule de Chumlea (hauteur talon-genou). Attention : les œdèmes peuvent masquer une perte de poids, et un IMC normal ou élevé n'exclut pas une dénutrition (obésité sarcopénique).",
             "ICOPE Étape 1 (dépistage) : perte involontaire ≥ 3 kg en 3 mois OU perte d'appétit récente → si ≥ 1 OUI, passer à l'Étape 2 (MNA complet : 24-30 normal ; 17-23,5 risque de malnutrition ; < 17 malnutrition)."
           ]
+        },
+        {
+          "heading": "Nouveau 2026 : outils de dépistage, mesures et MNA",
+          "bullets": [
+            "Évaluation en 2 temps : 1) repérer les situations à risque (interrogatoire, outils validés DETERMINE, MUST, MNA-SF, SNAQ, ou ICOPE étape 1) ; 2) évaluer pour poser le diagnostic et la sévérité.",
+            "La surveillance repose sur : poids, IMC, appétit et consommation (EVA/échelle verbale, portions, diététicien), FORCE musculaire (préhension, lever de chaise), état bucco-dentaire, mastication et déglutition.",
+            "Pesée : balance calibrée remise à zéro, sans chaussures ni vêtements épais ; si impossible, poids récent du dossier ou auto-déclaré (si fiable).",
+            "Variation de poids (%) = (poids antérieur − poids actuel) / poids antérieur × 100. Attention : les œdèmes masquent une perte de poids.",
+            "Taille : toise en priorité ; si station debout impossible → formule de Chumlea (hauteur talon-genou, patient couché, genou et cheville à 90°) ou taille déclarée ; alternative : longueur du cubitus.",
+            "Chumlea : Femme = 84,88 − 0,24 × âge + 1,83 × hauteur talon-genou (cm) ; Homme = 64,19 − 0,04 × âge + 2,03 × hauteur talon-genou (cm).",
+            "ICOPE (OMS 2019) — préserver la capacité intrinsèque (locomotion, cognition, psychologie, vision, audition, vitalité/nutrition). 5 étapes : 1 Dépister, 2 Évaluer (MNA complet + pathologies associées + environnement), 3 Prendre en charge, 4 Assurer le suivi, 5 Mobiliser la communauté / soutenir les aidants.",
+            "MNA complet : poids, taille, IMC, circonférences brachiale et du mollet, ingesta solides/liquides, perte d'appétit et de poids, mobilité/autonomie, stress ou maladie aiguë, problèmes psychologiques, lieu de vie.",
+            "Compléter l'évaluation : santé bucco-dentaire (score OHAT), goût/odorat, mastication/déglutition, dépression (PHQ-9), fragilité (critères de Fried), sarcopénie (SARC-F) + besoins sociaux (isolement, pauvreté, aidants, portage de repas, restaurants seniors).",
+            "Quantifier les ingesta (diététicien) : relevé de tout ce qui est consommé pendant 3 jours ; plus simplement, échelle de prise alimentaire cotée de 0 à 10 ou fiches remplies au débarrassage du plateau."
+          ],
+          "table": {
+            "headers": [
+              "Score MNA complet",
+              "Statut",
+              "Conduite (ICOPE étape 3)"
+            ],
+            "rows": [
+              [
+                "24 – 30",
+                "État nutritionnel normal",
+                "Conseils ; réévaluer 1/an à domicile, 1/trimestre si problèmes sociaux, et à chaque maladie/stress"
+              ],
+              [
+                "17 – 23,5",
+                "Risque de malnutrition",
+                "Contrôle fréquent du poids, réévaluation tous les 3 mois ; si perte de poids → conseils, alimentation enrichie, CNO si échec"
+              ],
+              [
+                "< 17",
+                "Malnutrition (mauvais état nutritionnel)",
+                "Intervention nutritionnelle spécialisée, CNO, contrôle fréquent du poids, orientation dentiste/diététicien"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "key",
+            "title": "Rythme de surveillance (à connaître par cœur)",
+            "text": "Ville : 1 fois/mois à domicile et à chaque consultation. Hôpital MCO/SSR : à l'entrée, puis au moins 1 fois/semaine, et à la sortie. EHPAD/USLD : à l'entrée, puis au moins 1 fois/mois. En cas d'événement intercurrent ou de baisse d'appétit : au moins 1 fois/semaine."
+          }
         },
         {
           "heading": "Diagnostic et sévérité de la dénutrition ≥ 70 ans (HAS 2021)",
@@ -485,20 +580,54 @@
           }
         },
         {
+          "heading": "Complications de la dénutrition",
+          "bullets": [
+            "Morbi-mortalité : hospitalisations plus fréquentes, plus longues, plus coûteuses ; facteur de risque indépendant de mauvais pronostic (chutes, infections, perte d'autonomie, décès).",
+            "Fonctionnelles : sarcopénie, fragilité, troubles de la marche, chutes.",
+            "Immunodépression : infections plus fréquentes et plus graves.",
+            "Métaboliques : réserves protéiques épuisées, mauvaise cicatrisation, escarres, déshydratation, carences en micronutriments (surtout B9 et B12).",
+            "Spirale : la dénutrition aggrave les comorbidités, qui elles-mêmes entretiennent la dénutrition.",
+            "Sarcopénie (EWGSOP 2019) : sarcopénie confirmée = baisse de la FORCE + baisse de la MASSE musculaire. Le poids peut rester stable (la masse grasse remplace le muscle) : un IMC « normal » n'exclut rien → mesurer la force de préhension."
+          ]
+        },
+        {
           "heading": "Stratégie de prise en charge nutritionnelle",
           "bullets": [
             "Prise en charge globale et personnalisée : lever les régimes restrictifs inutiles, soins bucco-dentaires, fractionner les repas (2-3 collations à 10h/16h), maintenir le plaisir et le lien social, associer activité physique.",
             "Enrichissement calorique ET protidique (ex. lait en poudre, fromage, jaune d'œuf, huile, jambon — éviter la poudre de protéines seule qui n'apporte que 20 kcal/cuillère).",
             "Compléments Nutritionnels Oraux (CNO) : 400 kcal/j et/ou 30 g de protéines/j, EN PLUS et non à la place des repas (en 1re intention si dénutrition sévère ou apports < 50 %, sinon après échec de l'enrichissement).",
-            "Nutrition entérale (NE) : si tube digestif fonctionnel et apports effondrés / dénutrition sévère ou échec CNO. Nutrition parentérale uniquement si occlusion, malabsorption sévère ou échec NE."
+            "Nutrition entérale (NE) : si tube digestif fonctionnel et apports effondrés / dénutrition sévère ou échec CNO. Nutrition parentérale uniquement si occlusion, malabsorption sévère ou échec NE.",
+            "Objectifs chez le dénutri (MNA < 17) : 30 à 40 kcal/kg/j et 1,2 à 1,5 g/protéines/kg/j ; en cas de dénutrition SÉVÈRE, débuter directement par un CNO ; réévaluation à 7 ou 15 jours selon le statut et les apports spontanés.",
+            "Exemple de calcul : une personne de 50 kg a besoin de 50 à 60 g de protéines/j (≈ 100 g de steak haché + 1 œuf + 3 produits laitiers + ½ bol de lait + ½ assiette de pommes de terre + ½ baguette = 58 g). Protéines animales > végétales.",
+            "Formes de CNO : boissons lactées, jus de fruits, crèmes, soupes et plats, biscuits, compotes (≈ 125-300 ml, 300 à 720 kcal, 8 à 30 g de protéines par unité).",
+            "2 usages des CNO : combler la « dette » calorique (stabiliser le poids : ex. 1 600 kcal mangées + 400 kcal de CNO = besoin de 2 000) OU apporter un « surplus » pour reprendre poids et muscle (usage temporaire).",
+            "Ne jamais oublier le plaisir de manger, de cuisiner, de faire ses courses, de choisir ses menus (dimension sociale)."
           ]
+        },
+        {
+          "heading": "Les 5 écueils à éviter & quand rechercher la dénutrition",
+          "bullets": [
+            "1) Ne pas peser un patient âgé. 2) Considérer anorexie et amaigrissement comme normaux. 3) Oublier que la dénutrition est SILENCIEUSE (le patient n'en parle jamais spontanément). 4) Ne pas aborder le sujet chez les plus à risque (polypathologiques, polymédiqués, troubles neurocognitifs majeurs). 5) Ne pas surveiller l'efficacité de la renutrition sur des critères adaptés.",
+            "QUAND la rechercher : 1re consultation ou hospitalisation, consultations de suivi, sortie d'hospitalisation (projet nutritionnel pour le retour à domicile), après un décubitus prolongé.",
+            "Cas clinique 1 (Mme C., 75 ans) : poids stable, MNA 25/30 → statut nutritionnel NORMAL ; Fried 2/5 (faible préhension + épuisement) → PRÉ-FRAGILE ; moins d'appétit → surveiller.",
+            "Cas clinique 2 (Mme X., 84 ans, chutes) : 48 → 40 kg en 1 an (−16,7 %), IMC = 40 / 1,65² ≈ 14,7 → dénutrition SÉVÈRE (IMC < 20). Facteurs de risque : veuvage et isolement sans aide, régime sans sel et pauvre en sucre injustifié, baisse des prises (2 repas/j), médicaments (fluoxétine, furosémide, zolpidem), chutes."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pièges des quiz du cours",
+            "text": "Besoins = ceux de l'adulte mais à 30 kcal/kg/j (pas 40). Protéines 1 à 1,2 g/kg/j chez le sujet sain (1,2-1,5 = DÉNUTRI). Les critères phénotypiques sont exclusivement NON biologiques. L'hypoalbuminémie n'est PLUS un critère diagnostique, seulement de sévérité."
+          }
         }
       ],
       "keyTakeaways": [
         "Besoins PA en bonne santé : 30 kcal/kg/j et 1 à 1,2 g/kg/j de protéines (augmentés avec l'âge, pas diminués !).",
         "HAS 2021 (≥ 70 ans) : diagnostic = ≥ 1 critère phénotypique (NON biologique : perte poids, IMC < 22, sarcopénie confirmée) + ≥ 1 critère étiologique.",
         "Albuminémie ≤ 30 g/L = critère de dénutrition SÉVÈRE (pas de diagnostic).",
-        "Les CNO s'ajoutent aux repas (400 kcal/j et/ou 30 g protéines/j) pour combler la dette ou créer un surplus."
+        "Les CNO s'ajoutent aux repas (400 kcal/j et/ou 30 g protéines/j) pour combler la dette ou créer un surplus.",
+        "Surveillance du poids : 1/mois en ville et en EHPAD, 1/semaine à l'hôpital (et si événement aigu).",
+        "MNA complet : ≥ 24 normal, 17-23,5 à risque, < 17 malnutrition. ICOPE étape 1 = perte ≥ 3 kg en 3 mois ou perte d'appétit.",
+        "Après 75 ans (HCSP 2021) : 2-3 produits laitiers/j + viande/poisson/œuf au moins 1 fois/j + activité physique.",
+        "Dénutri : 30-40 kcal/kg/j et 1,2-1,5 g/kg/j de protéines ; réévaluer à J7-J15."
       ]
     },
     {
@@ -1411,6 +1540,189 @@
       "difficulty": "medium",
       "annaleYear": "2024-2025",
       "annaleNum": 17
+    },
+    {
+      "id": "uec10-briand-quiz1",
+      "sheetId": "nutrition-denutrition",
+      "source": "Quiz du cours Dr Briand 2026 (corrigé officiel)",
+      "isAnnale": false,
+      "question": "Les besoins nutritionnels des personnes âgées en bonne santé… (quiz 1 du cours)",
+      "options": [
+        "…sont identiques à ceux de l'adulte jeune, de l'ordre de 40 kcal/kg/j",
+        "…en protéines sont de l'ordre de 1,2 à 1,5 g/kg/j",
+        "Un apport de 1 500 kcal/j suffit en général à couvrir les besoins en vitamines et minéraux"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Corrigé officiel : C seulement. A faux : identiques à l'adulte mais de l'ordre de 30 kcal/kg/j. B faux : 1 à 1,2 g/kg/j chez le sujet sain ; 1,2 à 1,5 g/kg/j concerne la personne DÉNUTRIE. C vrai : en dessous de 1 500 kcal/j, le risque de carences (C, D, B9, B12) augmente.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-briand-quiz2",
+      "sheetId": "nutrition-denutrition",
+      "source": "Quiz du cours Dr Briand 2026 (corrigé officiel)",
+      "isAnnale": false,
+      "question": "Les repères de consommation des personnes âgées en bonne santé (quiz 2 du cours) :",
+      "options": [
+        "En vieillissant, on a besoin de manger moins",
+        "Il est important de consommer au moins 5 fruits et légumes par jour : frais, surgelés ou en conserve",
+        "Il est important de privilégier les aliments classés D et E au Nutri-Score"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Corrigé officiel : B seulement. A faux : c'est l'idée reçue n°1, les besoins ne diminuent pas. B vrai : toutes les formes comptent. C faux : on privilégie A et B.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "uec10-briand-quiz3",
+      "sheetId": "nutrition-denutrition",
+      "source": "Quiz du cours Dr Briand 2026 (corrigé officiel)",
+      "isAnnale": false,
+      "question": "La dénutrition chez l'adulte de 70 ans et plus (quiz 3 du cours) :",
+      "options": [
+        "Les critères phénotypiques reposent exclusivement sur des critères biologiques",
+        "La sévérité est établie selon les seuils d'IMC, le pourcentage de perte de poids ou l'albuminémie",
+        "L'hypoalbuminémie est un critère de diagnostic et un critère de sévérité"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Corrigé officiel : B seulement. A faux : ils sont exclusivement NON biologiques (poids, IMC, sarcopénie). B vrai : un seul de ces critères suffit pour classer la sévérité. C faux : l'hypoalbuminémie n'est plus un critère diagnostique, seulement de sévérité.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-briand-q1",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Concernant la surveillance de l'état nutritionnel du sujet âgé (HAS) :",
+      "options": [
+        "En ville, le poids doit être surveillé 1 fois par mois et à chaque consultation",
+        "À l'hôpital (MCO/SSR), on pèse à l'entrée, au moins 1 fois par semaine et à la sortie",
+        "En EHPAD, une pesée par an suffit",
+        "En cas d'infection ou de baisse d'appétit, la surveillance est rapprochée à au moins 1 fois par semaine",
+        "Les œdèmes peuvent masquer une perte de poids"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "A, B, D, E. C faux : en EHPAD/USLD, pesée à l'entrée puis au moins 1 fois par MOIS. Les œdèmes (et l'obésité sarcopénique) peuvent masquer une dénutrition.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-briand-q2",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Concernant le programme ICOPE de l'OMS appliqué à la nutrition :",
+      "options": [
+        "L'étape 1 repose sur 2 questions : perte involontaire d'au moins 3 kg en 3 mois et perte d'appétit récente",
+        "Une seule réponse OUI à l'étape 1 fait passer à l'étape 2",
+        "L'étape 2 utilise le MNA version complète",
+        "Un MNA entre 17 et 23,5 signe une malnutrition avérée",
+        "L'étape 5 consiste à mobiliser la communauté et soutenir les aidants"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "A, B, C, E. D faux : MNA 17-23,5 = RISQUE de malnutrition ; < 17 = malnutrition ; 24-30 = normal.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-briand-q3",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Un patient alité ne peut pas être mesuré debout. Pour estimer sa taille :",
+      "options": [
+        "On utilise la formule de Chumlea à partir de la hauteur talon-genou",
+        "La mesure se fait patient couché, genou et cheville à 90°",
+        "On peut utiliser la longueur du cubitus",
+        "On peut utiliser la taille déclarée",
+        "On utilise l'envergure des bras sans autre mesure"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A, B, C, D (cours Dr Briand). Chumlea : femme = 84,88 − 0,24 × âge + 1,83 × talon-genou ; homme = 64,19 − 0,04 × âge + 2,03 × talon-genou. Le cubitus et la taille déclarée sont des alternatives citées dans le cours ; l'envergure n'y figure pas.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "uec10-briand-q4",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Concernant les repères nutritionnels et l'activité physique du sujet âgé :",
+      "options": [
+        "Après 75 ans, le HCSP recommande 2 à 3 produits laitiers par jour",
+        "Après 75 ans, il faut consommer volaille, poisson, œuf ou viande au moins 1 fois par jour",
+        "Les exercices d'assouplissement sont recommandés tous les jours, 5 à 20 minutes",
+        "Le travail de force et d'équilibre est recommandé 2 à 3 jours par semaine",
+        "Le Nutri-Score permet de comparer des produits de catégories différentes"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A, B, C, D. E faux : le Nutri-Score sert à comparer des produits d'une MÊME catégorie (privilégier A et B). Endurance : 3 à 7 jours/semaine, 30 min.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-briand-q5",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Mme X., 84 ans, 1,65 m, pesait 48 kg il y a 1 an et pèse 40 kg. Veuve depuis 6 mois, sans aide, elle suit un régime sans sel et pauvre en sucre et prend fluoxétine, furosémide et zolpidem. Depuis 1 mois, elle ne fait que 2 repas par jour :",
+      "options": [
+        "Son IMC est d'environ 14,7 kg/m²",
+        "Elle présente un critère de dénutrition sévère",
+        "Le régime sans sel et pauvre en sucre est un facteur de risque de dénutrition",
+        "L'isolement social est un facteur de risque",
+        "Ses médicaments n'ont aucun lien avec le risque nutritionnel"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Cas clinique du cours (corrigé rédigé). IMC = 40 / 1,65² ≈ 14,7 → < 20 = dénutrition SÉVÈRE (perte de 16,7 % sur 1 an). Facteurs de risque : régime restrictif injustifié, veuvage/isolement, baisse des prises, et médicaments (la fluoxétine peut couper l'appétit, le furosémide expose à la déshydratation, le zolpidem et la polymédication aux chutes) : E faux.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "uec10-briand-q6",
+      "sheetId": "nutrition-denutrition",
+      "source": "Cours Dr Briand 2026",
+      "isAnnale": false,
+      "question": "Concernant les compléments nutritionnels oraux (CNO) :",
+      "options": [
+        "Ils se prennent en plus et non à la place des repas",
+        "La prescription type est de 400 kcal/j et/ou 30 g de protéines/j",
+        "En cas de dénutrition sévère, on peut débuter d'emblée par un CNO",
+        "Ils peuvent servir à combler une « dette » calorique ou à apporter un « surplus » pour reprendre du poids",
+        "La réévaluation se fait à 6 mois"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A, B, C, D. E faux : réévaluation à 7 ou 15 jours selon le statut nutritionnel et les apports spontanés.",
+      "difficulty": "medium"
     }
   ],
   "flashcards": [
@@ -1609,6 +1921,76 @@
       "front": "Qu'est-ce que le 3133 et quelle est l'obligation des professionnels médico-sociaux ?",
       "back": "Le 3133 est le numéro national gratuit d'écoute contre la maltraitance (7j/7, 9h-19h). Les professionnels médico-sociaux ont une obligation légale de signalement en cas de maltraitance avérée ou suspectée, même soumis au secret professionnel.",
       "tag": "Protection"
+    },
+    {
+      "id": "uec10-fc-br1",
+      "sheetId": "nutrition-denutrition",
+      "front": "Rythme de pesée du sujet âgé selon le lieu de vie ?",
+      "back": "Ville : 1/mois + chaque consultation. Hôpital MCO/SSR : entrée, ≥ 1/semaine, sortie. EHPAD/USLD : entrée puis ≥ 1/mois. Événement aigu ou baisse d'appétit : ≥ 1/semaine.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br2",
+      "sheetId": "nutrition-denutrition",
+      "front": "Seuils du MNA complet ?",
+      "back": "24-30 : normal • 17-23,5 : risque de malnutrition • < 17 : malnutrition.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br3",
+      "sheetId": "nutrition-denutrition",
+      "front": "Les 2 questions de l'étape 1 ICOPE (nutrition) ?",
+      "back": "Perte involontaire ≥ 3 kg en 3 mois ? Perte d'appétit récente ? (+ noter le poids). 1 OUI → étape 2 (MNA).",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br4",
+      "sheetId": "nutrition-denutrition",
+      "front": "Les 5 étapes ICOPE ?",
+      "back": "1 Dépister • 2 Évaluer (MNA, pathologies, environnement) • 3 Prendre en charge • 4 Suivre • 5 Mobiliser la communauté / soutenir les aidants.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br5",
+      "sheetId": "nutrition-denutrition",
+      "front": "Formule de Chumlea (taille) ?",
+      "back": "Femme = 84,88 − 0,24 × âge + 1,83 × talon-genou. Homme = 64,19 − 0,04 × âge + 2,03 × talon-genou (cm, couché, genou et cheville à 90°).",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br6",
+      "sheetId": "nutrition-denutrition",
+      "front": "Repères HCSP 2021 après 75 ans ?",
+      "back": "2 à 3 produits laitiers/j • viande, poisson, œuf ou volaille ≥ 1 fois/j • maintenir l'activité physique, limiter la sédentarité.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br7",
+      "sheetId": "nutrition-denutrition",
+      "front": "Programme d'activité physique idéal du sujet âgé ?",
+      "back": "Endurance 3-7 j/sem, 30 min • Assouplissement tous les jours, 5-20 min • Force & équilibre 2-3 j/sem, 5-20 min.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br8",
+      "sheetId": "nutrition-denutrition",
+      "front": "Objectifs nutritionnels chez le sujet âgé dénutri ?",
+      "back": "30-40 kcal/kg/j et 1,2-1,5 g/kg/j de protéines ; CNO 400 kcal et/ou 30 g de protéines/j en plus des repas ; réévaluer à 7-15 j.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br9",
+      "sheetId": "nutrition-denutrition",
+      "front": "Les 5 écueils face à la dénutrition ?",
+      "back": "Ne pas peser • croire l'amaigrissement normal • oublier qu'elle est silencieuse • ne pas l'aborder chez les plus à risque (polypatho, polymédiqués, TNC) • ne pas suivre l'efficacité de la renutrition.",
+      "tag": "Nutrition"
+    },
+    {
+      "id": "uec10-fc-br10",
+      "sheetId": "nutrition-denutrition",
+      "front": "Outils de repérage de la dénutrition cités en cours ?",
+      "back": "DETERMINE, MUST, MNA-SF, SNAQ (+ ICOPE étape 1). Évaluation complémentaire : OHAT (bouche), PHQ-9 (dépression), Fried (fragilité), SARC-F (sarcopénie).",
+      "tag": "Nutrition"
     }
   ]
 }
