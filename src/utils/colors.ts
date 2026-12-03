@@ -106,3 +106,12 @@ export const STATUS_LABELS = {
   'finit-sem-50': { label: 'Derniers cours sem. 50', className: 'bg-amber-500/10 text-amber-300 border-amber-500/25' },
   'reste-2h': { label: '2 h de cours à venir', className: 'bg-slate-700/50 text-slate-300 border-slate-600' },
 } as const;
+
+/** Couleur RemPodo (variable CSS) d'une matière. */
+export const UE_HEX: Record<string, string> = {
+  teal: 'var(--p5)', blue: 'var(--p1)', indigo: '#5B5BD6', violet: 'var(--p3)', rose: 'var(--p7)',
+  amber: 'var(--p4)', emerald: 'var(--p6)', cyan: 'var(--p8)', orange: '#E8743B', red: 'var(--p2)', sky: '#2F8FD8', pink: 'var(--p7)', lime: '#6E9F2A',
+};
+export const ueHex = (c: string) => UE_HEX[c] ?? 'var(--p5)';
+/** Code court (« 1-3 » pour « UEM 1-3 »). */
+export const ueShortCode = (code: string) => code.replace(/^UE[CMP]*\s*/i, '') || code;

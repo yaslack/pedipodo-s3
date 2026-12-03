@@ -1,0 +1,199 @@
+{
+"sheets": [
+{
+"id": "zab-s2-goutte-cca",
+"title": "Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 20,
+"priority": "high",
+"summary": "Goutte : hyperuricémie chronique, podagre, goutte chronique et tophus, diagnostic par cristaux d'urate, traitement de la crise et traitement de fond (uricémie < 360 µmol/L). Chondrocalcinose (pyrophosphate de calcium) du sujet âgé, formes cliniques et causes secondaires. Rhumatisme à apatite.",
+"sections": [
+{
+"heading": "Goutte : épidémiologie et causes",
+"bullets": [
+"Dépôts de cristaux d'URATE DE SODIUM dans les articulations, dus à une hyperuricémie chronique. Arthrite la plus fréquente chez l'HOMME (1-2 % des adultes, 600 000 à 800 000 goutteux en France), prévalence qui augmente avec l'âge. Ratio H/F de 4/1 à 9/1.",
+"Rare chez la femme avant la ménopause (les œstrogènes sont uricosuriques). Les goutteux ont une mortalité cardiovasculaire élevée. La goutte est une maladie CURABLE.",
+"Seulement ~10 % des hyperuricémiques font une goutte. Acide urique = produit final du métabolisme des purines (endogènes ou alimentaires) ; point de solubilité de l'urate ~408 µmol/L à 37 °C.",
+"Goutte PRIMITIVE > 80 % (alimentation, anomalies génétiques des transporteurs ; 40 % ont un parent atteint ; 90 % par défaut d'excrétion urinaire). Goutte SECONDAIRE : hémopathies, insuffisance rénale, médicaments hyperuricémiants (diurétiques au long cours, ciclosporine, tacrolimus)."
+]
+},
+{
+"heading": "Goutte : clinique",
+"bullets": [
+"Crise aiguë : inflammation mono-articulaire, extrêmement douloureuse, début BRUTAL, NOCTURNE ou au petit matin, presque toujours au membre inférieur ; site classique = MTP du gros orteil (PODAGRE). Gonflement, rougeur, chaleur ; cède en 7-10 jours même sans traitement ; desquamation « en peau d'oignon ».",
+"Les crises se répètent après une intercrise asymptomatique variable, touchent de nouvelles articulations (jamais la hanche), d'abord membres inférieurs puis supérieurs, deviennent plus longues et rapprochées.",
+"Goutte chronique (ancienne, sévère ou secondaire) : arthropathies uratiques avec déformations, douleurs de fonction et TOPHUS. Radio : géodes et érosions de l'os sous-chondral, ostéophytose, interligne longtemps conservé, opacités des tophus.",
+"Tophus : concrétion sous-cutanée d'urate (doigts, hélix de l'oreille, pieds…), peut s'enflammer ou se fistuliser ; l'échographie dépiste les tophus infra-cliniques.",
+"Complications : rénales (lithiase urique radiotransparente, insuffisance rénale cause ou conséquence) et cardiovasculaires (HTA, AVC, infarctus)."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Gros orteil rouge, chaud, gonflé, réveillé la nuit chez un homme mûr avec syndrome métabolique = podagre. Tophus en regard de la 1re MTP : attention au chaussage et aux fistulisations."}
+},
+{
+"heading": "Goutte : diagnostic",
+"bullets": [
+"Diagnostic de certitude = cristaux d'urate dans le liquide synovial ou un tophus : longues AIGUILLES intracellulaires (10-20 µm), en lumière polarisée.",
+"Diagnostic possible sans ponction si : podagre typique + terrain goutteux (homme mûr, syndrome métabolique) + antécédents de crises et hyperuricémie.",
+"Autres arguments : tophus, efficacité de la colchicine en 24 h, radio/écho.",
+"L'uricémie n'est ni sensible ni spécifique : normale dans ~50 % des crises → la doser à distance (2-3 semaines après)."
+],
+"callout": {"type": "trap", "title": "Piège", "text": "Une uricémie normale pendant la crise n'élimine pas la goutte, et une hyperuricémie ne suffit pas à l'affirmer."}
+},
+{
+"heading": "Goutte : traitement",
+"bullets": [
+"Crise : repos, membre surélevé, froid ; COLCHICINE (attention insuffisance rénale/hépatique, > 70 ans, interactions, diarrhée = 1er signe de surdosage) ou AINS/coxib (toxicité digestive et rénale) ; corticoïdes (infiltration ou per os) si contre-indication. Chercher et traiter le facteur déclenchant.",
+"Hygiène de vie : interdire bière, alcools forts, sodas sucrés ; limiter viande, poissons, crustacés, abats ; encourager laitages maigres ; perte de poids progressive ; > 2 L d'eau/j si lithiase. Impact faible (−10 mg/L) → médicament souvent nécessaire.",
+"Traitement de fond : CIBLE uricémie < 360 µmol/L (60 mg/L) → dissolution des dépôts et guérison. Hypo-uricémiants : inhibiteurs de synthèse en 1re intention (ALLOPURINOL, febuxostat), uricosuriques, urate oxydase (exceptionnel).",
+"Indications : après une 2e crise dans l'année, tophus, arthropathie uratique, insuffisance rénale ou lithiase (décision personnalisée).",
+"Initiation : PAS pendant une crise (2-4 semaines après), dose faible puis augmentation progressive ; prévention des crises 6 premiers mois par colchicine faible dose ou AINS ; NE PAS ARRÊTER l'hypo-uricémiant en cas de crise. Traitement À VIE + éducation (1re cause d'échec = mauvaise observance).",
+"Suivi tous les 6 mois : uricémie, poids, PA, créatinine. Traiter HTA (stop diurétiques, losartan baisse l'uricémie), dyslipidémie (fénofibrate), diabète, tabac."
+]
+},
+{
+"heading": "Chondrocalcinose (CCA) et apatite",
+"bullets": [
+"CCA = dépôts de cristaux de PYROPHOSPHATE DE CALCIUM (PPCD) radiovisibles dans le cartilage hyalin et le fibrocartilage (ménisques). Prévalence 10-15 % entre 65 et 75 ans, > 30 % au-delà ; prédominance féminine qui s'atténue avec l'âge ; souvent primitive ou post-traumatique.",
+"Formes : monoarthrite aiguë (genou, poignet) fébrile avec gros syndrome inflammatoire chez un sujet > 60 ans ; polyarthrite chronique pseudo-PR ; forme arthrosique sur des sites inhabituels (poignet, MCP, cheville, épaule) ; arthropathie destructrice rapide (femme âgée, hanche, épaule) ; atteintes rachidiennes ; ASYMPTOMATIQUE très souvent.",
+"Diagnostic : liquide inflammatoire, stérile, avec cristaux de pyrophosphate INTRACELLULAIRES. Des calcifications radiologiques seules ne prouvent rien (souvent asymptomatiques ou associées à une arthrose).",
+"CCA secondaires à rechercher : hémochromatose (atteinte des 2e-3e MCP, saturation de la transferrine > 45 %), hyperparathyroïdie primitive (calcémie + PTH), plus rarement hypomagnésémie, hypophosphatasie.",
+"Rhumatisme à APATITE : calcifications tendineuses péri-articulaires (épaule et hanche surtout, possible partout) : épaule aiguë hyperalgique, monoarthrite aiguë, conflits tendineux, ou asymptomatique."
+]
+}
+],
+"keyTakeaways": [
+"Goutte = urate de sodium, homme, podagre nocturne brutale, cède en 7-10 j, peau d'oignon.",
+"Certitude : aiguilles d'urate intracellulaires ; uricémie trompeuse pendant la crise.",
+"Cible du traitement de fond : uricémie < 360 µmol/L (60 mg/L), allopurinol en 1re intention, à vie.",
+"Ne pas débuter pendant une crise, ne pas arrêter en cas de crise, colchicine les 6 premiers mois.",
+"CCA = pyrophosphate de calcium, sujet âgé, genou/poignet ; chercher hémochromatose et hyperparathyroïdie."
+]
+},
+{
+"id": "zab-s2-arthrose",
+"title": "L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 20,
+"priority": "high",
+"summary": "Définition et facteurs de risque, diagnostic radio-clinique (4 signes cardinaux), arthrose digitale, gonarthrose, coxarthrose, arthroses du pied et de la cheville (hallux rigidus, Lisfranc, médio-tarse, sous-talienne, tibio-talienne), recommandations OARSI et choix prothèse/arthrodèse de cheville.",
+"sections": [
+{
+"heading": "Définition et facteurs de risque",
+"bullets": [
+"Pathologie très fréquente, priorité de santé publique (≈ 2 millions de cox- et gonarthroses symptomatiques en France). PAS une fatalité, pas seulement une maladie du sujet âgé : cartilage arthrosique ≠ cartilage sénescent.",
+"Cartilage = protéoglycanes + collagène + chondrocytes, non vascularisé, non innervé. Arthrose = maladie de TOUTE l'articulation (cartilage, os sous-chondral, synoviale) par déséquilibre synthèse/destruction.",
+"Facteurs de risque : sexe féminin après 50 ans (doigts, genoux), obésité (genoux, doigts), hérédité (polyarthrose familiale), traumatismes et microtraumatismes répétés.",
+"Arthroses secondaires : traumatismes, anomalies architecturales (dysplasies, instabilités), maladies du cartilage (chondrocalcinose, hémochromatose), ostéonécrose, Paget, hyperparathyroïdie, hémophilie, PR."
+]
+},
+{
+"heading": "Diagnostic radio-clinique",
+"bullets": [
+"Interrogatoire : douleur à horaire MÉCANIQUE, épisodes de gonflement (ponctionner, liquide mécanique), retentissement (indice algofonctionnel de LEQUESNE pour hanche et genou).",
+"Examen : déformations, boiterie, amplitudes, épanchement. Radiographies BILATÉRALES et comparatives. Aucun examen biologique n'est nécessaire ni suffisant.",
+"4 signes radiologiques cardinaux : 1) pincement LOCALISÉ de l'interligne, 2) condensation de l'os sous-chondral, 3) géodes d'hyperpression sous-chondrales, 4) ostéophytes."
+]
+},
+{
+"heading": "Localisations principales",
+"bullets": [
+"Arthrose digitale (femme ménopausée) : nodules d'HEBERDEN = IPD, de BOUCHARD = IPP ; rhizarthrose (trapézo-métacarpienne), très invalidante.",
+"Gonarthrose (femme > 50 ans, sinon secondaire : genu varum/valgum, traumatisme, méniscectomie) : douleur mécanique souvent bilatérale ; syndrome rotulien (descente des escaliers, signe du cinéma, rabot, Zohlen) ; épanchements, kyste poplité. Radio des 2 genoux en charge à 30° de flexion (schuss) + défilé fémoro-patellaire.",
+"Coxarthrose : douleur mécanique du pli de l'aine irradiant à la face antérieure de cuisse, parfois au genou. SECONDAIRE dans > 50 % (dysplasies, fracture du cotyle, inégalité de longueur > 2 cm). Radio : bassin de face + faux profil de Lequesne. Vices : coxa valga (> 135°), insuffisance de couverture (VCE < 20°), coxa profunda, coxa plana (séquelle d'ostéochondrite), coxa retorsa (séquelle d'épiphysiolyse)."
+]
+},
+{
+"heading": "Arthroses du pied et de la cheville",
+"bullets": [
+"Rares (< 10 % des arthroses) mais invalidantes : douleur mécanique, boiterie, report de contraintes. Souvent secondaires ; primitives pour l'hallux rigidus et la 1re cunéo-métatarsienne.",
+"Fréquences : 1re MTP 50 %, Lisfranc (1re cunéo-métatarsienne) 20 %, médio-tarse 10 %, puis sous-talienne et cheville.",
+"HALLUX RIGIDUS (1re MTP) : perte de dorsiflexion, marche en supination avec surcharge du 5e rayon ; stade dolorosus puis limitatus ; cors pulpaire sous l'IP, dorsal et sous la 5e tête. Causes : primitif, trauma, microtraumas sur pied égyptien, valgus calcanéen, dysplasie en « toit de pagode ». Traitement : orthèse et chaussage, antalgiques, infiltration, auto-mobilisation, chirurgie.",
+"LISFRANC : post-traumatique (homme < 40 ans, unilatéral, fracture ou entorse passée inaperçue) ou « rhizarthrose podale » (femme > 60 ans, bilatérale, hypermobilité, pied creux interne ou plat sans valgus). Radio 3/4 et profil en charge ; orthèse, infiltration, chirurgie.",
+"Talo-naviculaire (douleur dorsale à la torsion du tarse), sous-talienne (douleur du sinus du tarse en terrain accidenté, inversion/éversion) : orthèse, infiltration guidée, arthrodèse.",
+"Tibio-talienne : douleur à la dorsiflexion, TOUJOURS secondaire (trauma, hémophilie, arthrite). Économie articulaire, chaussure à talon, rééducation, infiltration, débridement arthroscopique précoce, puis prothèse ou arthrodèse."
+],
+"table": {
+"headers": ["", "Prothèse de cheville", "Arthrodèse de cheville"],
+"rows": [
+["Pour", "Garde la mobilité, protège les articulations voisines, marche moins coûteuse", "Définitive, supprime la douleur, presque toujours possible, pas de corps étranger"],
+["Contre", "Durée de vie ~15 ans, pas sur cheville trop déformée, CI si infection", "Plus de dépense énergétique, 10 % de non-fusion, usure des articulations voisines"]
+]
+}
+},
+{
+"heading": "Traitement (recommandations OARSI, HAS)",
+"bullets": [
+"Objectifs : soulager, améliorer la fonction, retarder la progression, éduquer. Règle n° 1 : toujours ASSOCIER pharmacologique et non pharmacologique, priorité à ce que le patient fait lui-même.",
+"Non pharmacologique : éducation, kiné, exercice régulier (aérobie, renforcement, aquatique pour la hanche), PERTE DE POIDS (+1 point d'IMC = +15 % de risque de gonarthrose), canne du côté CONTROLATÉRAL, genouillère, chaussures adaptées, semelles (coin latéral pour l'arthrose fémoro-tibiale interne), froid/chaud, TENS.",
+"Pharmacologique : paracétamol 1re intention (jusqu'à 4 g/j), AINS oraux à dose minimale et durée courte (prudence digestive, rénale, cardiovasculaire), AINS topiques, infiltrations de corticoïdes (poussée avec épanchement), acide hyaluronique (effet retardé mais prolongé), opioïdes faibles si échec.",
+"Anti-arthrosiques symptomatiques d'action lente (glucosamine, chondroïtine, diacerhéine, insaponifiables avocat-soja) : effet minime, service médical rendu insuffisant (déremboursés). Chirurgie en dernier recours (prothèse, arthrodèse)."
+]
+}
+],
+"keyTakeaways": [
+"Arthrose = maladie de toute l'articulation, pas un simple vieillissement.",
+"4 signes radio : pincement localisé, condensation sous-chondrale, géodes, ostéophytes.",
+"Heberden = IPD, Bouchard = IPP ; coxarthrose secondaire dans > 50 %.",
+"Pied : 1re MTP (hallux rigidus) 50 %, Lisfranc 20 % ; tibio-talienne toujours secondaire.",
+"Traitement : associer non médicamenteux (poids, exercice, orthèses, chaussage) et médicamenteux (paracétamol, AINS courts, infiltrations)."
+]
+},
+{
+"id": "zab-s2-metabolisme-osseux",
+"title": "Métabolisme osseux : l'os, un tissu vivant",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 5,
+"priority": "medium",
+"summary": "Rôles mécanique et métabolique de l'os, les 3 cellules du remodelage (ostéoclastes, ostéoblastes, ostéocytes) et leurs marqueurs, évolution de la masse osseuse au cours de la vie et facteurs qui l'influencent.",
+"sections": [
+{
+"heading": "Rôles et remodelage",
+"bullets": [
+"Rôle MÉCANIQUE : squelette porteur et protecteur (cerveau, moelle) ; s'adapte en quelques jours aux contraintes mécaniques.",
+"Rôle MÉTABOLIQUE : maintien de l'équilibre phosphocalcique avec les reins et le tube digestif ; répond en quelques heures aux hormones (vitamine D, PTH, calcitonine, stéroïdes, hormones sexuelles, GH).",
+"Remodelage permanent : OSTÉOCLASTES résorbent l'os (marqueur : CTX) ; OSTÉOBLASTES le fabriquent (phosphatases alcalines, ostéocalcine) ; OSTÉOCYTES = chefs d'orchestre qui équilibrent lyse et formation.",
+"Structure : épiphyses (os spongieux), diaphyse (os compact cortical, cavité médullaire), périoste ; os longs, courts et plats."
+]
+},
+{
+"heading": "Masse osseuse au cours de la vie",
+"bullets": [
+"Enfance : formation >> lyse, le stock augmente rapidement jusqu'à ~20 ans.",
+"~20 ans : PIC DE MASSE OSSEUSE puis plateau (lyse = formation).",
+"Adulte : perte osseuse (lyse > formation), qui s'ACCÉLÈRE à la ménopause chez la femme.",
+"Facteurs : capital génétique (majeur chez l'enfant), alimentation (calcium, vitamine D, protéines) et toxiques (alcool, tabac), activité physique vs sédentarité/alitement, hormones (carence œstrogénique, PTH, stéroïdes, GH), médicaments (cortisone)."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Fracture de fatigue chez une femme ménopausée ou une sportive en aménorrhée = penser à la qualité de l'os (ostéoporose, carence en vitamine D)."}
+}
+],
+"keyTakeaways": [
+"Ostéoclastes = résorption (CTX) ; ostéoblastes = formation (PAL, ostéocalcine) ; ostéocytes = régulation.",
+"Pic de masse osseuse vers 20 ans, puis perte, accélérée à la ménopause.",
+"Facteurs : génétique, calcium/vitamine D, activité physique, hormones, cortisone, alcool, tabac."
+]
+}
+],
+"questions": [
+{"id":"q-zs2-14","sheetId":"zab-s2-goutte-cca","question":"Quelles caractéristiques sont typiques de la crise de goutte ?","options":["Début brutal, nocturne ou au petit matin","Atteinte de la MTP du gros orteil (podagre)","Résolution spontanée en 7 à 10 jours","Atteinte fréquente de la hanche"],"correctIndices":[0,1,2],"explanation":"Les crises touchent de nouvelles articulations au fil du temps, mais JAMAIS la hanche.","difficulty":"easy"},
+{"id":"q-zs2-15","sheetId":"zab-s2-goutte-cca","question":"Quel est l'objectif d'uricémie du traitement de fond de la goutte ?","options":["< 360 µmol/L (60 mg/L)","< 600 µmol/L","< 120 µmol/L","Normaliser seulement pendant les crises"],"correctIndices":[0],"explanation":"Cible EULAR < 360 µmol/L (60 mg/L), qui permet la dissolution des dépôts et la guérison.","difficulty":"easy"},
+{"id":"q-zs2-16","sheetId":"zab-s2-goutte-cca","question":"Règles d'initiation d'un hypo-uricémiant (allopurinol) ?","options":["Ne pas débuter pendant une crise, mais 2 à 4 semaines après","Commencer à faible dose et augmenter progressivement","Prévenir les crises 6 mois par colchicine faible dose ou AINS","Arrêter l'hypo-uricémiant si une crise survient"],"correctIndices":[0,1,2],"explanation":"On ne l'arrête PAS en cas de crise : on traite la crise par colchicine ou AINS.","difficulty":"medium"},
+{"id":"q-zs2-17","sheetId":"zab-s2-goutte-cca","question":"Homme de 70 ans, monoarthrite fébrile du genou, VS 120, CRP 200. Quel liquide articulaire confirme une chondrocalcinose ?","options":["Inflammatoire, stérile, cristaux de pyrophosphate intracellulaires","200 éléments, rares cristaux de pyrophosphate extracellulaires","Inflammatoire, stérile, cristaux d'urate intracellulaires","Inflammatoire, stérile, sans cristaux"],"correctIndices":[0],"explanation":"Un liquide mécanique avec rares cristaux extracellulaires évoque une CCA asymptomatique sur arthrose ; urate = goutte ; sans cristaux = arthrite inclassée.","difficulty":"hard"},
+{"id":"q-zs2-18","sheetId":"zab-s2-goutte-cca","question":"Quelles causes de chondrocalcinose secondaire faut-il rechercher ?","options":["Hémochromatose","Hyperparathyroïdie primitive","Hypomagnésémie","Hypothyroïdie"],"correctIndices":[0,1,2],"explanation":"Hémochromatose (2e-3e MCP, saturation de la transferrine > 45 %), hyperparathyroïdie (calcémie + PTH), plus rarement hypomagnésémie ou hypophosphatasie.","difficulty":"medium"},
+{"id":"q-zs2-19","sheetId":"zab-s2-arthrose","question":"Quels sont les 4 signes radiologiques cardinaux de l'arthrose ?","options":["Pincement localisé de l'interligne","Condensation de l'os sous-chondral","Géodes d'hyperpression sous-chondrales","Ostéophytes","Déminéralisation en bande"],"correctIndices":[0,1,2,3],"explanation":"La déminéralisation est un signe d'arthrite, pas d'arthrose.","difficulty":"easy"},
+{"id":"q-zs2-20","sheetId":"zab-s2-arthrose","question":"Arthroses du pied : quelle est la localisation la plus fréquente ?","options":["1re MTP (hallux rigidus) ~50 %","Lisfranc ~50 %","Tibio-talienne ~50 %","Sous-talienne ~50 %"],"correctIndices":[0],"explanation":"1re MTP 50 %, Lisfranc 20 %, médio-tarse 10 %, puis sous-talienne et cheville.","difficulty":"easy"},
+{"id":"q-zs2-21","sheetId":"zab-s2-arthrose","question":"Concernant l'arthrose tibio-talienne :","options":["Elle est toujours secondaire (trauma, hémophilie, arthrite)","La douleur est mécanique, à la dorsiflexion","L'arthrodèse augmente la dépense énergétique à la marche","La prothèse a une durée de vie illimitée"],"correctIndices":[0,1,2],"explanation":"La prothèse a une durée de vie limitée (~15 ans).","difficulty":"medium"},
+{"id":"q-zs2-22","sheetId":"zab-s2-arthrose","question":"Selon l'OARSI, de quel côté utiliser une canne dans la gonarthrose ?","options":["Du côté controlatéral à l'articulation lésée","Du même côté que l'articulation lésée","Des deux côtés systématiquement","La canne est déconseillée"],"correctIndices":[0],"explanation":"La canne se tient du côté opposé au genou ou à la hanche atteint.","difficulty":"medium"},
+{"id":"q-zs2-23","sheetId":"zab-s2-metabolisme-osseux","question":"Quelles cellules résorbent l'os et quel est leur marqueur ?","options":["Ostéoclastes, CTX","Ostéoblastes, ostéocalcine","Ostéocytes, PTH","Chondrocytes, phosphatases alcalines"],"correctIndices":[0],"explanation":"Les ostéoclastes résorbent (CTX), les ostéoblastes forment (PAL, ostéocalcine), les ostéocytes régulent.","difficulty":"easy"}
+],
+"flashcards": [
+{"id":"fc-zs2-15","sheetId":"zab-s2-goutte-cca","front":"Crise de goutte typique ?","back":"Homme mûr, MTP du gros orteil (podagre), début brutal nocturne, rouge chaud gonflé, cède en 7-10 j, desquamation en peau d'oignon.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-16","sheetId":"zab-s2-goutte-cca","front":"Cristaux de la goutte ?","back":"Urate de sodium : longues aiguilles intracellulaires (10-20 µm), en lumière polarisée.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-17","sheetId":"zab-s2-goutte-cca","front":"Goutte : traitement de la crise ?","back":"Repos, glace, membre surélevé + colchicine ou AINS (corticoïdes si CI). Chercher le facteur déclenchant.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-18","sheetId":"zab-s2-goutte-cca","front":"Goutte : traitement de fond ?","back":"Uricémie < 360 µmol/L ; allopurinol (ou febuxostat), débuté à distance de la crise, dose progressive, colchicine 6 mois, à vie, ne pas arrêter en cas de crise.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-19","sheetId":"zab-s2-goutte-cca","front":"Chondrocalcinose : cristaux et terrain ?","back":"Pyrophosphate de calcium (PPCD) dans cartilage et ménisques ; sujet > 60 ans ; genou, poignet. Chercher hémochromatose, hyperparathyroïdie.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-20","sheetId":"zab-s2-arthrose","front":"Heberden vs Bouchard ?","back":"Heberden = nodules des IPD ; Bouchard = nodules des IPP.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-21","sheetId":"zab-s2-arthrose","front":"Hallux rigidus : signes ?","back":"Arthrose 1re MTP : perte de dorsiflexion, marche en supination, surcharge du 5e rayon, cors sous l'IP, dorsal et sous la 5e tête.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-22","sheetId":"zab-s2-arthrose","front":"Arthrose de Lisfranc : 2 profils ?","back":"Post-traumatique (homme < 40 ans, unilatérale) ou rhizarthrose podale (femme > 60 ans, bilatérale, hypermobilité).","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-23","sheetId":"zab-s2-arthrose","front":"Radio de la gonarthrose ?","back":"2 genoux en charge à 30° de flexion (schuss) + défilé fémoro-patellaire.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-24","sheetId":"zab-s2-metabolisme-osseux","front":"Pic de masse osseuse ?","back":"Vers 20 ans, puis plateau, puis perte à l'âge adulte, accélérée à la ménopause.","tag":"Zabraniecki S2"}
+]
+}

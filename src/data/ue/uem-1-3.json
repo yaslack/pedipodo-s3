@@ -8,7 +8,7 @@
   "examFormat": "Écrit 1h30 (Dr Glintzbeck & Dr Zabraniecki)",
   "status": "termine",
   "color": "blue",
-  "coverageNote": "L'évaluation écrite d'1h30 du 5 jan. 2027 porte spécifiquement sur les cours du Dr Agathe Glintzbeck (3 cours) et du Dr Zabraniecki (4 cours).",
+  "coverageNote": "L'évaluation écrite d'1h30 du 5 jan. 2027 porte sur les cours du Dr Agathe Glintzbeck (3 cours) et du Dr Zabraniecki (4 cours S3). Ajouts : les 7 cours de rhumato du Dr Zabraniecki en S2 (pré-requis) et les compléments des archives 2024 (fausses entorses, fractures de fatigue, rachis, cours du Dr Dechir).",
   "sheets": [
     {
       "id": "glintzbeck-bassin-sportif",
@@ -482,6 +482,927 @@
         "ILMI anatomique (longueur réelle EIAS-malléole différente → compenser) vs posturale (longueur réelle égale → traiter la cause).",
         "Genou : Lachman (LCA), McMurray/Trillat (ménisques), Smillie (instabilité rotulienne), Noble/Ober/Renne (TFL/essuie-glace)."
       ]
+    },
+    {
+      "id": "zab-s2-rhumato-generalites",
+      "title": "Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Rôle du rhumatologue, classification des rhumatismes (mécaniques / inflammatoires / métaboliques), comparaison point par point arthrose vs arthrite (clinique, biologie, liquide synovial, radio), étiologies des arthrites et démarche diagnostique en 4 étapes.",
+      "sections": [
+        {
+          "heading": "Le rhumatologue et la classification des rhumatismes",
+          "bullets": [
+            "Rhumatologue = spécialiste des atteintes NON chirurgicales de l'appareil locomoteur : articulaires (rhumatismes), péri-articulaires (tendons, bourses, muscles, aponévroses), osseuses (ostéoporose, rachitisme, Paget) et neurologiques périphériques.",
+            "3 familles de rhumatismes : MÉCANIQUES = arthroses ; INFLAMMATOIRES = arthrites ; MÉTABOLIQUES = surtout microcristallins (goutte, chondrocalcinose) mais aussi diabète, acromégalie, hyperparathyroïdie.",
+            "Articulation mobile : cartilage (glissement + amortissement, chondrocytes, NI innervé NI vascularisé), synoviale (synoviocytes qui fabriquent le liquide synovial qui lubrifie et nourrit le cartilage + cellules immunitaires), capsule/ligaments/tendons (stabilité et mobilité)."
+          ]
+        },
+        {
+          "heading": "Arthrose vs arthrite : le tableau à connaître",
+          "bullets": [
+            "Nombre d'articulations : mono (1), oligo (2-3), poly (> 3). Durée : < 1 mois = aiguë, > 3 mois = chronique.",
+            "Arthrose : point de départ le cartilage (chondropathie), évolution chronique par poussées, douleur MÉCANIQUE (à l'effort et à la mobilisation), pas de signes locaux ni généraux, perte fonctionnelle lente.",
+            "Arthrite : signes locaux (rougeur, chaleur, gonflement, douleur) ± généraux (fièvre), douleur INFLAMMATOIRE (réveils nocturnes, raideur matinale > 30 min), perte fonctionnelle rapide."
+          ],
+          "table": {
+            "headers": [
+              "",
+              "Arthrose (mécanique)",
+              "Arthrite (inflammatoire)"
+            ],
+            "rows": [
+              [
+                "Douleur",
+                "À l'effort, calmée par le repos",
+                "Nocturne, dérouillage matinal > 30 min"
+              ],
+              [
+                "Sang",
+                "VS, CRP, NFS normales",
+                "VS accélérée, CRP élevée, anémie si chronique"
+              ],
+              [
+                "Liquide synovial",
+                "Clair, < 1000 éléments/mm³, ni cristaux ni germes",
+                "Trouble, > 2000 éléments/mm³, chercher cristaux / germes"
+              ],
+              [
+                "Radio",
+                "Pincement LOCALISÉ, ostéocondensation sous-chondrale, géodes, ostéophytes",
+                "Déminéralisation, pincement GLOBAL, érosions, destruction ou ankylose"
+              ],
+              [
+                "Évolution",
+                "Lente, sur des années",
+                "Parfois en quelques jours"
+              ]
+            ]
+          },
+          "callout": {
+            "type": "trap",
+            "title": "Piège",
+            "text": "Les deux ont un retard radio-clinique : les radios sont NORMALES au début. Un épanchement (hydarthrose) est possible aussi dans l'arthrose."
+          }
+        },
+        {
+          "heading": "Les étiologies des arthrites",
+          "bullets": [
+            "INFECTIEUSES : monoarthrite aiguë fébrile le plus souvent ; URGENCE à éliminer en priorité (risque fonctionnel en quelques heures, parfois vital). Chercher terrain, porte d'entrée, germe.",
+            "MICROCRISTALLINES : monoarthrite aiguë fébrile au début puis oligo voire polyarthrite. Goutte, chondrocalcinose, apatite. Chercher terrain et facteur déclenchant.",
+            "DYSIMMUNITAIRES : polyarthrite rhumatoïde (femme de 40 ans, synovite distale bilatérale symétrique, FR et anti-CCP, érosion de la 5e MTP), spondyloarthrites, connectivites.",
+            "Connectivites : lupus (femme, masque lupique, photosensibilité, Raynaud, arthrites distales non destructrices, atteintes viscérales graves, ACAN et anti-ADN natifs), Gougerot-Sjögren (femme ~50 ans, syndrome sec oculo-buccal, BGSA), polymyosites/dermatopolymyosites (parfois paranéoplasiques).",
+            "VASCULARITES des gros vaisseaux : pseudo-polyarthrite rhizomélique et Horton (> 60 ans, ceintures scapulaire et pelvienne, AEG, céphalées, risque de cécité → biopsie de l'artère temporale, cortisone), Takayasu (femme « sans pouls »)."
+          ]
+        },
+        {
+          "heading": "Les spondyloarthrites et le territoire enthésique",
+          "bullets": [
+            "SPA : homme jeune, enthèses (rachis, sacro-iliaques) + synovites asymétriques, très sensible aux AINS, HLA B27, radio : sacro-iliite et syndesmophytes (ankylose).",
+            "Rhumatisme psoriasique : psoriasis cutané ou unguéal (ou familial), enthèses (IPD) + synovites type PR mais ASYMÉTRIQUES, HLA B16-17 ou B27.",
+            "Arthrites réactionnelles : sujet jeune, oligoarthrite migratrice, uvéite, infection uro-génitale ou digestive (chlamydiae, mycoplasmes, shigelles, salmonelles, yersinia), HLA B27.",
+            "Entérocolopathies (RCH, Crohn) : oligo/monoarthrites + enthésites.",
+            "Enthèses touchées : rachis, sternum, sacro-iliaques, TALONS, IPD. L'enthésite évolue vers l'ossification ou l'ankylose."
+          ]
+        },
+        {
+          "heading": "La démarche diagnostique en 4 étapes",
+          "bullets": [
+            "1) Clinique et interrogatoire (la base) : mode de survenue, facteurs déclenchants et calmants, antécédents personnels et familiaux, état général, rythme, topographie (enthèses ou synoviale), symétrie, signes extra-articulaires (peau, digestif, yeux, uro-génital…).",
+            "2) Radiographies de base, comparatives : souvent 2 mains, 2 pieds, bassin ± rachis.",
+            "3) Biologie de débrouillage : NFS, VS, CRP, électrophorèse ; ionogramme, créatinine, bilan hépatique ; TSH ; immunologie (ACAN, FR, anti-CCP, HLA).",
+            "4) Liquide articulaire = la confirmation locale (cytologie, cristaux, germes).",
+            "Plus on traite tôt, moins il y a de lésions irréversibles ; partenariat médecin traitant / spécialiste. Rhumatismes inclassés = 30 % des cas (dont le rhumatisme palindromique) : seul le suivi permet de conclure."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Règle d'or",
+            "text": "Tout épanchement doit être ponctionné et tout liquide ponctionné doit être analysé."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Arthrose = mécanique, cartilage, biologie normale, liquide clair < 1000 éléments, pincement localisé + ostéophytes.",
+        "Arthrite = inflammatoire, réveils nocturnes + raideur > 30 min, VS/CRP élevées, liquide trouble > 2000 éléments, pincement global + érosions.",
+        "Arthrite infectieuse = urgence à éliminer en premier.",
+        "PR = femme de 40 ans, synovite distale bilatérale symétrique, FR + anti-CCP, érosion de la 5e MTP.",
+        "Démarche : clinique → radios comparatives → biologie → liquide articulaire."
+      ]
+    },
+    {
+      "id": "zab-s2-pr-spa-pieds",
+      "title": "Les pieds dans la polyarthrite rhumatoïde et les spondyloarthropathies",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Atteintes podologiques de la SPA (talalgies inflammatoires, orteil en saucisse), du rhumatisme psoriasique et de la PR (métatarsalgies inflammatoires, avant-pied rond/triangulaire, hallux valgus instable, plat valgus par ténosynovite du tibial postérieur) et rôle du pédicure-podologue.",
+      "sections": [
+        {
+          "heading": "Rappels : spondyloarthropathies et PR",
+          "bullets": [
+            "Spondyloarthropathies : SPA, rhumatisme psoriasique, arthrites réactionnelles, entérocolopathies (RCH, Crohn), SAPHO (acné, pustulose).",
+            "PR : femme de 40 ans, atteinte synoviale distale bilatérale et symétrique (parfois rhizomélique chez le sujet âgé), syndrome inflammatoire, FR et anti-CCP, érosions (5e MTP).",
+            "Unité anatomopathologique de la PR : membrane synoviale (et péritenon) → pannus synovial (synovite rhumatoïde) → destruction articulaire (érosions, pincements)."
+          ]
+        },
+        {
+          "heading": "Le pied des spondyloarthropathies",
+          "bullets": [
+            "Atteintes fréquentes, parfois INITIALES, du talon au bout des orteils : ostéo-articulaires, tendineuses, cutanées ou unguéales.",
+            "SPA : talalgies plantaires INFLAMMATOIRES (enthésite), pseudo-gouttes, atteinte des IPD, orteils « en saucisse » (dactylite).",
+            "Rhumatisme psoriasique : talalgies, 1re MTP, IPD et dactylites, synovites et tarsites, ténosynovites, psoriasis cutané et/ou unguéal ; 30 % de formes destructrices (orteils en lorgnette)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Réflexe podo",
+            "text": "Talalgie plantaire chez un homme jeune, qui réveille la nuit et se calme sous AINS + ongles psoriasiques ou orteil en saucisse → penser spondyloarthrite et adresser."
+          }
+        },
+        {
+          "heading": "Le pied rhumatoïde",
+          "bullets": [
+            "Atteinte très fréquente, parfois initiale (30 %). Intrication des atteintes inflammatoires (synoviales, ténosynoviales du tibial postérieur) et mécaniques (marche avec chaussures).",
+            "AVANT-PIED : métatarsalgies inflammatoires puis déformations progressives ; griffes d'orteils et conflits pied-chaussure ; avant-pied rond, avant-pied triangulaire, coup de vent fibulaire.",
+            "Hallux valgus rhumatoïde très instable avec report de charge sur le 2e rayon ; hallux rigidus possible. Atteinte des MTP et IPP mais aussi du médio-tarse (Lisfranc). Bursites sous- et surtout inter-capitales. 1re érosion sur la 5e MTP.",
+            "MÉDIO et ARRIÈRE-PIED : PLAT VALGUS = effondrement de la voûte par atteinte du tarse et des systèmes capsulo-ligamentaires sous la mise en charge ; le valgus s'explique par l'atteinte sous-talienne et la ténosynovite du TIBIAL POSTÉRIEUR.",
+            "Plus rares : ténosynovite des fibulaires, talalgie postérieure sur bursite rétro-achilléenne, talalgie plantaire de myo-aponévrosite sur pied plat."
+          ]
+        },
+        {
+          "heading": "Prise en charge et rôle du podologue",
+          "bullets": [
+            "Prise en charge pluridisciplinaire : « on traite un patient avec sa maladie ». Information, rééducation, traitements locaux (orthèses, infiltrations), AINS et antalgiques, traitements de fond (salazopyrine, méthotrexate, léflunomide, biothérapies).",
+            "Pieds : antalgiques, traitements physiques (kiné, cryothérapie, ondes de choc), chirurgie, soins de pédicurie, conseils de chaussage (ville, CHUP, thérapeutiques sur mesure), orthèses et orthoplasties.",
+            "Podologue : soins classiques et conseils de chaussage en tenant compte du handicap des mains, hanches et genoux ; orthèses plantaires thermoformées sur moulage ou PU ; orthoplasties ; suivi régulier.",
+            "Surveiller les PORTES D'ENTRÉE infectieuses (plaies) : patients souvent sous immunosuppresseurs.",
+            "Problème : pas de remboursement des soins de podologie au titre de l'ALD pour la PR."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "SPA : talalgies inflammatoires, orteil en saucisse, IPD ; psoriasique : 30 % de formes destructrices.",
+        "PR : atteinte du pied dans 30 % des cas au début ; 1re érosion = 5e MTP.",
+        "Avant-pied rhumatoïde : rond, triangulaire, coup de vent fibulaire, HV instable avec report sur le 2e rayon.",
+        "Plat valgus rhumatoïde = sous-talienne + ténosynovite du tibial postérieur.",
+        "Podo : orthèses, orthoplasties, chaussage, surveillance des plaies ; pas de remboursement ALD."
+      ]
+    },
+    {
+      "id": "zab-s2-infections-osteo-articulaires",
+      "title": "Infections ostéo-articulaires : arthrite septique, spondylodiscite, ostéite",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Définitions, modes de contamination et germes ; arthrite septique (urgence : ponction avant antibiotiques), arthrite sur prothèse, spondylodiscite, ostéite et ostéomyélite aiguës, ostéite chronique.",
+      "sections": [
+        {
+          "heading": "Définitions, contamination, germes",
+          "bullets": [
+            "Os = ostéite ou ostéomyélite ; articulation = arthrite ; rachis = spondylodiscite. < 3 semaines = aiguë, > 3 semaines = chronique.",
+            "3 modes : inoculation directe (infiltration, chirurgie) ; extension par contiguïté (troubles trophiques vasculaires ou neurologiques : mal perforant, ulcère) ; voie hématogène (cutanée, digestive, uro-génitale, endovasculaire).",
+            "Germes : post-chirurgie, infiltration, cathéter, diabète, artérite → Staphylocoque doré, streptocoque, staph à coagulase négative ; uro-génital → BGN, gonocoque ; animaux, produits laitiers → brucellose, pasteurellose, Lyme ; immunodéprimés, migrants → BK, champignons ; enfant → Haemophilus influenzae."
+          ]
+        },
+        {
+          "heading": "Arthrite septique : URGENCE rhumatologique",
+          "bullets": [
+            "Terrain +++ : immunodépression, diabète, alcoolisme, corticothérapie, rhumatisme inflammatoire, matériel étranger. Incidence 2 à 10/100 000.",
+            "Monoarthrite dans 80-90 % (genou > épaule > hanche), polyarticulaire ~10 %, voie hématogène la plus fréquente.",
+            "Clinique : douleur articulaire BRUTALE, impotence fonctionnelle majeure, signes inflammatoires locaux marqués, signes généraux inconstants (fièvre, frissons), chercher terrain et porte d'entrée.",
+            "Biologie : hyperleucocytose à PNN, VS et CRP élevées. PONCTION AVANT TOUTE ANTIBIOTHÉRAPIE : liquide inflammatoire > 2000 éléments, souvent 50 000 à 100 000, PNN altérés, sans cristaux. Examen direct + culture ; hémocultures, ECBU, prélèvement de la porte d'entrée.",
+            "Imagerie : radio normale au début ; 10-15 j déminéralisation épiphysaire ; 3-4 semaines pincement global et érosions. Écho (hanche, guide la ponction), IRM si doute.",
+            "Diagnostic différentiel : arthrite inflammatoire (PR, SPA), microcristalline (goutte, chondrocalcinose +++).",
+            "Traitement : immobilisation antalgique, antibiothérapie DOUBLE, synergique, probabiliste puis adaptée, IV puis per os, 6 à 12 semaines ; évacuation du liquide (ponctions, lavage) ; kiné passive ; traitement de la porte d'entrée. Complications : ankylose, arthrose secondaire, septicémie, endocardite, choc septique."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "À retenir",
+            "text": "Toute monoarthrite aiguë fébrile = arthrite septique jusqu'à preuve du contraire : ponction AVANT les antibiotiques."
+          }
+        },
+        {
+          "heading": "Arthrite sur prothèse et spondylodiscite",
+          "bullets": [
+            "Prothèse (hanche >> genou) : précoce (< 3-4 semaines, péri-opératoire) ou tardive (hématogène). Clinique pauvre (douleur, impotence, parfois fistule), syndrome inflammatoire inconstant, liseré clair péri-prothétique sur radios successives ; arthrographie +++ ; traitement médico-chirurgical difficile.",
+            "Spondylodiscite : infection du disque et des plateaux adjacents, voie hématogène +++. Staph aureus et epidermidis > 50 %, BGN, strepto, BK (mal de Pott), brucellose. 2 hommes/1 femme, > 50 ans. Lombaire 50 % > dorsal 40 % > cervical 10 %, 1 étage dans 80 %.",
+            "Clinique : rachialgie d'allure inflammatoire ± radiculalgie, raideur, percussion des épineuses douloureuse, signes généraux, signes neuro à rechercher, porte d'entrée (peau, endocardite, ORL, dents).",
+            "Radio en retard de 3-4 semaines : pincement discal (1er signe) puis érosions des plateaux en miroir. IRM = référence. Preuve : ponction-biopsie disco-vertébrale radioguidée.",
+            "Traitement : immobilisation ± corset 1-2 mois, antibiotiques prolongés (3 à 12 mois pour BK), chirurgie si compression neurologique."
+          ]
+        },
+        {
+          "heading": "Ostéite et ostéomyélite",
+          "bullets": [
+            "Ostéite = post-traumatique, post-chirurgicale ou par contiguïté ; ostéomyélite = voie hématogène (ostéo-thrombophlébite métaphysaire), surtout chez l'ENFANT (« près du genou, loin du coude »).",
+            "Ostéite aiguë (adulte, après chirurgie ou fracture ouverte) : douleur osseuse localisée, inflammation, écoulement ou simple retard de cicatrisation, fièvre vespérale. Biopsie osseuse avant antibiotiques (staph doré +++). Antibiotiques 6 semaines à plusieurs mois + chirurgie (excision des tissus nécrosés).",
+            "Ostéomyélite aiguë : douleur métaphysaire intense pseudo-fracturaire, fièvre élevée ; radio normale au début puis appositions périostées, abcès, séquestre après 3 semaines ; IRM précoce.",
+            "Ostéite CHRONIQUE : infection aiguë méconnue ou mal traitée ; clinique pauvre, FISTULE avec écoulement = pathognomonique ; géodes, ostéocondensation ; prélèvements profonds chirurgicaux (le germe de surface n'est pas toujours le bon) ; antibiotiques adaptés (jamais probabilistes) ≥ 3 mois + chirurgie."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Mal perforant plantaire du diabétique qui ne cicatrise pas, os au contact du stylet = ostéite par contiguïté : adresser en urgence."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Contamination : directe, contiguïté, hématogène (la plus fréquente pour l'arthrite).",
+        "Arthrite septique : monoarthrite brutale (genou), ponction avant antibiotiques, liquide > 50 000 PNN sans cristaux.",
+        "Antibiothérapie double, IV puis per os, 6-12 semaines.",
+        "Spondylodiscite : pincement discal = 1er signe radio, IRM = référence, biopsie disco-vertébrale.",
+        "Ostéite chronique : fistule pathognomonique, prélèvements profonds."
+      ]
+    },
+    {
+      "id": "zab-s2-algodystrophie",
+      "title": "Algodystrophie (syndrome douloureux régional complexe)",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Définition, facteurs déclenchants (traumatisme après intervalle libre), phase chaude puis froide, biologie normale, radio « pommelée » retardée, scintigraphie, les 3 réflexes diagnostiques et le traitement (rassurer, décharge sans immobilisation au membre inférieur).",
+      "sections": [
+        {
+          "heading": "Définition et causes",
+          "bullets": [
+            "Atteinte douloureuse centrée sur une articulation avec phénomènes para-articulaires : cutanés, capsulo-ligamentaires, vasculaires, sympathiques. Physiopathologie mal connue : « orage neurosympathique » avec hypervascularisation, stase et hyper-remodelage osseux (déminéralisation localisée réversible).",
+            "Facteurs déclenchants : TRAUMATISME +++ majeur (fracture, chirurgie) ou mineur, après un INTERVALLE LIBRE de plusieurs semaines ; médicaments (barbituriques, isoniazide) ; neuro (AVC côté hémiplégique, zona, neuropathie) ; pathologie intra-thoracique (épaule) ; grossesse (hanche) ; 20 % sans cause.",
+            "Terrain favorisant : anxiété, dépression, diabète, dysthyroïdie, dyslipidémie, séquelles de phlébite."
+          ]
+        },
+        {
+          "heading": "Évolution en phases",
+          "bullets": [
+            "Phase CHAUDE pseudo-inflammatoire (15-60 j) : douleurs intenses centrées sur une région (main, pied), œdème péri-articulaire, peau « succulente », hypersudation. Biologie : PAS de syndrome inflammatoire, liquide articulaire MÉCANIQUE.",
+            "Phase FROIDE (2-12 mois ou plus) : douleurs qui diminuent, RAIDEUR +++ par rétraction capsulo-tendineuse, peau atrophique et froide, chute des poils, cyanose de déclivité ; radio : déminéralisation hétérogène « pommelée ».",
+            "Guérison avec risque de séquelles (rétractions). Formes : épaule (rétraction capsulaire), syndrome épaule-main ; genou avec rotule « blindée » ; formes parcellaires ; pied/cheville souvent post-traumatique, douleurs moins intenses."
+          ]
+        },
+        {
+          "heading": "Examens complémentaires",
+          "bullets": [
+            "Biologie (NFS, VS, CRP) NORMALE ; liquide articulaire mécanique et stérile (toujours ponctionner un épanchement).",
+            "Radio (articulation atteinte et voisines) retardée de 3-4 semaines : déminéralisation hétérogène « pommelée » avec INTERLIGNE NORMAL.",
+            "Scintigraphie si doute : positive > 90 % en phase chaude (hyperfixation diffuse, et des articulations sus/sous-jacentes dans > 50 %), peut s'inverser en phase froide.",
+            "IRM si doute : œdème intra-osseux étendu aux métaphyses (hypo T1, hyper T2). Arthrographie de l'épaule en phase froide : volume articulaire diminué."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège",
+            "text": "Pseudo-inflammatoire ne veut pas dire inflammatoire : VS et CRP sont NORMALES dans l'algodystrophie."
+          }
+        },
+        {
+          "heading": "Les 3 réflexes et le traitement",
+          "bullets": [
+            "Réflexe 1 (toutes articulations) : éliminer une ARTHRITE SEPTIQUE, surtout en post-chirurgical.",
+            "Réflexe 2 (membre supérieur) : éliminer une pathologie de proximité : intra-thoracique (coronarienne, cancer du poumon), neurologique (tumeur cérébrale, AVC), thyroïdienne.",
+            "Réflexe 3 (membre inférieur) : éliminer une ostéoporose/ostéopénie et ses causes si algodystrophie spontanée et migrante.",
+            "Diagnostics différentiels : phase chaude → arthrite septique, autre arthrite ; phase froide → contusion osseuse, fissure de fatigue, ostéonécrose (hanche).",
+            "Traitement : RASSURER (guérison constante, jamais de récidive sur la même articulation), PRÉVENIR (12 à 15 mois d'évolution), antalgiques, anxiolytiques. Membre sup : pas d'immobilisation, arthrodistension + infiltration, kiné douce intensive. Membre INF : DÉCHARGE SANS IMMOBILISATION, kiné (bains écossais) ± infiltration. Bisphosphonates dans les formes résistantes (hors AMM)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Traumatisme + intervalle libre de quelques semaines → douleur, œdème, peau succulente.",
+        "Biologie normale, liquide mécanique, radio pommelée à interligne conservé (retard 3-4 semaines).",
+        "Phase chaude puis froide (raideur, rétractions), 12-15 mois.",
+        "3 réflexes : arthrite septique, cause de proximité (MS), ostéoporose (MI).",
+        "Membre inférieur : décharge sans immobilisation, bains écossais."
+      ]
+    },
+    {
+      "id": "zab-s2-goutte-cca",
+      "title": "Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Goutte : hyperuricémie chronique, podagre, goutte chronique et tophus, diagnostic par cristaux d'urate, traitement de la crise et traitement de fond (uricémie < 360 µmol/L). Chondrocalcinose (pyrophosphate de calcium) du sujet âgé, formes cliniques et causes secondaires. Rhumatisme à apatite.",
+      "sections": [
+        {
+          "heading": "Goutte : épidémiologie et causes",
+          "bullets": [
+            "Dépôts de cristaux d'URATE DE SODIUM dans les articulations, dus à une hyperuricémie chronique. Arthrite la plus fréquente chez l'HOMME (1-2 % des adultes, 600 000 à 800 000 goutteux en France), prévalence qui augmente avec l'âge. Ratio H/F de 4/1 à 9/1.",
+            "Rare chez la femme avant la ménopause (les œstrogènes sont uricosuriques). Les goutteux ont une mortalité cardiovasculaire élevée. La goutte est une maladie CURABLE.",
+            "Seulement ~10 % des hyperuricémiques font une goutte. Acide urique = produit final du métabolisme des purines (endogènes ou alimentaires) ; point de solubilité de l'urate ~408 µmol/L à 37 °C.",
+            "Goutte PRIMITIVE > 80 % (alimentation, anomalies génétiques des transporteurs ; 40 % ont un parent atteint ; 90 % par défaut d'excrétion urinaire). Goutte SECONDAIRE : hémopathies, insuffisance rénale, médicaments hyperuricémiants (diurétiques au long cours, ciclosporine, tacrolimus)."
+          ]
+        },
+        {
+          "heading": "Goutte : clinique",
+          "bullets": [
+            "Crise aiguë : inflammation mono-articulaire, extrêmement douloureuse, début BRUTAL, NOCTURNE ou au petit matin, presque toujours au membre inférieur ; site classique = MTP du gros orteil (PODAGRE). Gonflement, rougeur, chaleur ; cède en 7-10 jours même sans traitement ; desquamation « en peau d'oignon ».",
+            "Les crises se répètent après une intercrise asymptomatique variable, touchent de nouvelles articulations (jamais la hanche), d'abord membres inférieurs puis supérieurs, deviennent plus longues et rapprochées.",
+            "Goutte chronique (ancienne, sévère ou secondaire) : arthropathies uratiques avec déformations, douleurs de fonction et TOPHUS. Radio : géodes et érosions de l'os sous-chondral, ostéophytose, interligne longtemps conservé, opacités des tophus.",
+            "Tophus : concrétion sous-cutanée d'urate (doigts, hélix de l'oreille, pieds…), peut s'enflammer ou se fistuliser ; l'échographie dépiste les tophus infra-cliniques.",
+            "Complications : rénales (lithiase urique radiotransparente, insuffisance rénale cause ou conséquence) et cardiovasculaires (HTA, AVC, infarctus)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Gros orteil rouge, chaud, gonflé, réveillé la nuit chez un homme mûr avec syndrome métabolique = podagre. Tophus en regard de la 1re MTP : attention au chaussage et aux fistulisations."
+          }
+        },
+        {
+          "heading": "Goutte : diagnostic",
+          "bullets": [
+            "Diagnostic de certitude = cristaux d'urate dans le liquide synovial ou un tophus : longues AIGUILLES intracellulaires (10-20 µm), en lumière polarisée.",
+            "Diagnostic possible sans ponction si : podagre typique + terrain goutteux (homme mûr, syndrome métabolique) + antécédents de crises et hyperuricémie.",
+            "Autres arguments : tophus, efficacité de la colchicine en 24 h, radio/écho.",
+            "L'uricémie n'est ni sensible ni spécifique : normale dans ~50 % des crises → la doser à distance (2-3 semaines après)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège",
+            "text": "Une uricémie normale pendant la crise n'élimine pas la goutte, et une hyperuricémie ne suffit pas à l'affirmer."
+          }
+        },
+        {
+          "heading": "Goutte : traitement",
+          "bullets": [
+            "Crise : repos, membre surélevé, froid ; COLCHICINE (attention insuffisance rénale/hépatique, > 70 ans, interactions, diarrhée = 1er signe de surdosage) ou AINS/coxib (toxicité digestive et rénale) ; corticoïdes (infiltration ou per os) si contre-indication. Chercher et traiter le facteur déclenchant.",
+            "Hygiène de vie : interdire bière, alcools forts, sodas sucrés ; limiter viande, poissons, crustacés, abats ; encourager laitages maigres ; perte de poids progressive ; > 2 L d'eau/j si lithiase. Impact faible (−10 mg/L) → médicament souvent nécessaire.",
+            "Traitement de fond : CIBLE uricémie < 360 µmol/L (60 mg/L) → dissolution des dépôts et guérison. Hypo-uricémiants : inhibiteurs de synthèse en 1re intention (ALLOPURINOL, febuxostat), uricosuriques, urate oxydase (exceptionnel).",
+            "Indications : après une 2e crise dans l'année, tophus, arthropathie uratique, insuffisance rénale ou lithiase (décision personnalisée).",
+            "Initiation : PAS pendant une crise (2-4 semaines après), dose faible puis augmentation progressive ; prévention des crises 6 premiers mois par colchicine faible dose ou AINS ; NE PAS ARRÊTER l'hypo-uricémiant en cas de crise. Traitement À VIE + éducation (1re cause d'échec = mauvaise observance).",
+            "Suivi tous les 6 mois : uricémie, poids, PA, créatinine. Traiter HTA (stop diurétiques, losartan baisse l'uricémie), dyslipidémie (fénofibrate), diabète, tabac."
+          ]
+        },
+        {
+          "heading": "Chondrocalcinose (CCA) et apatite",
+          "bullets": [
+            "CCA = dépôts de cristaux de PYROPHOSPHATE DE CALCIUM (PPCD) radiovisibles dans le cartilage hyalin et le fibrocartilage (ménisques). Prévalence 10-15 % entre 65 et 75 ans, > 30 % au-delà ; prédominance féminine qui s'atténue avec l'âge ; souvent primitive ou post-traumatique.",
+            "Formes : monoarthrite aiguë (genou, poignet) fébrile avec gros syndrome inflammatoire chez un sujet > 60 ans ; polyarthrite chronique pseudo-PR ; forme arthrosique sur des sites inhabituels (poignet, MCP, cheville, épaule) ; arthropathie destructrice rapide (femme âgée, hanche, épaule) ; atteintes rachidiennes ; ASYMPTOMATIQUE très souvent.",
+            "Diagnostic : liquide inflammatoire, stérile, avec cristaux de pyrophosphate INTRACELLULAIRES. Des calcifications radiologiques seules ne prouvent rien (souvent asymptomatiques ou associées à une arthrose).",
+            "CCA secondaires à rechercher : hémochromatose (atteinte des 2e-3e MCP, saturation de la transferrine > 45 %), hyperparathyroïdie primitive (calcémie + PTH), plus rarement hypomagnésémie, hypophosphatasie.",
+            "Rhumatisme à APATITE : calcifications tendineuses péri-articulaires (épaule et hanche surtout, possible partout) : épaule aiguë hyperalgique, monoarthrite aiguë, conflits tendineux, ou asymptomatique."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Goutte = urate de sodium, homme, podagre nocturne brutale, cède en 7-10 j, peau d'oignon.",
+        "Certitude : aiguilles d'urate intracellulaires ; uricémie trompeuse pendant la crise.",
+        "Cible du traitement de fond : uricémie < 360 µmol/L (60 mg/L), allopurinol en 1re intention, à vie.",
+        "Ne pas débuter pendant une crise, ne pas arrêter en cas de crise, colchicine les 6 premiers mois.",
+        "CCA = pyrophosphate de calcium, sujet âgé, genou/poignet ; chercher hémochromatose et hyperparathyroïdie."
+      ]
+    },
+    {
+      "id": "zab-s2-arthrose",
+      "title": "L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 20,
+      "priority": "high",
+      "summary": "Définition et facteurs de risque, diagnostic radio-clinique (4 signes cardinaux), arthrose digitale, gonarthrose, coxarthrose, arthroses du pied et de la cheville (hallux rigidus, Lisfranc, médio-tarse, sous-talienne, tibio-talienne), recommandations OARSI et choix prothèse/arthrodèse de cheville.",
+      "sections": [
+        {
+          "heading": "Définition et facteurs de risque",
+          "bullets": [
+            "Pathologie très fréquente, priorité de santé publique (≈ 2 millions de cox- et gonarthroses symptomatiques en France). PAS une fatalité, pas seulement une maladie du sujet âgé : cartilage arthrosique ≠ cartilage sénescent.",
+            "Cartilage = protéoglycanes + collagène + chondrocytes, non vascularisé, non innervé. Arthrose = maladie de TOUTE l'articulation (cartilage, os sous-chondral, synoviale) par déséquilibre synthèse/destruction.",
+            "Facteurs de risque : sexe féminin après 50 ans (doigts, genoux), obésité (genoux, doigts), hérédité (polyarthrose familiale), traumatismes et microtraumatismes répétés.",
+            "Arthroses secondaires : traumatismes, anomalies architecturales (dysplasies, instabilités), maladies du cartilage (chondrocalcinose, hémochromatose), ostéonécrose, Paget, hyperparathyroïdie, hémophilie, PR."
+          ]
+        },
+        {
+          "heading": "Diagnostic radio-clinique",
+          "bullets": [
+            "Interrogatoire : douleur à horaire MÉCANIQUE, épisodes de gonflement (ponctionner, liquide mécanique), retentissement (indice algofonctionnel de LEQUESNE pour hanche et genou).",
+            "Examen : déformations, boiterie, amplitudes, épanchement. Radiographies BILATÉRALES et comparatives. Aucun examen biologique n'est nécessaire ni suffisant.",
+            "4 signes radiologiques cardinaux : 1) pincement LOCALISÉ de l'interligne, 2) condensation de l'os sous-chondral, 3) géodes d'hyperpression sous-chondrales, 4) ostéophytes."
+          ]
+        },
+        {
+          "heading": "Localisations principales",
+          "bullets": [
+            "Arthrose digitale (femme ménopausée) : nodules d'HEBERDEN = IPD, de BOUCHARD = IPP ; rhizarthrose (trapézo-métacarpienne), très invalidante.",
+            "Gonarthrose (femme > 50 ans, sinon secondaire : genu varum/valgum, traumatisme, méniscectomie) : douleur mécanique souvent bilatérale ; syndrome rotulien (descente des escaliers, signe du cinéma, rabot, Zohlen) ; épanchements, kyste poplité. Radio des 2 genoux en charge à 30° de flexion (schuss) + défilé fémoro-patellaire.",
+            "Coxarthrose : douleur mécanique du pli de l'aine irradiant à la face antérieure de cuisse, parfois au genou. SECONDAIRE dans > 50 % (dysplasies, fracture du cotyle, inégalité de longueur > 2 cm). Radio : bassin de face + faux profil de Lequesne. Vices : coxa valga (> 135°), insuffisance de couverture (VCE < 20°), coxa profunda, coxa plana (séquelle d'ostéochondrite), coxa retorsa (séquelle d'épiphysiolyse)."
+          ]
+        },
+        {
+          "heading": "Arthroses du pied et de la cheville",
+          "bullets": [
+            "Rares (< 10 % des arthroses) mais invalidantes : douleur mécanique, boiterie, report de contraintes. Souvent secondaires ; primitives pour l'hallux rigidus et la 1re cunéo-métatarsienne.",
+            "Fréquences : 1re MTP 50 %, Lisfranc (1re cunéo-métatarsienne) 20 %, médio-tarse 10 %, puis sous-talienne et cheville.",
+            "HALLUX RIGIDUS (1re MTP) : perte de dorsiflexion, marche en supination avec surcharge du 5e rayon ; stade dolorosus puis limitatus ; cors pulpaire sous l'IP, dorsal et sous la 5e tête. Causes : primitif, trauma, microtraumas sur pied égyptien, valgus calcanéen, dysplasie en « toit de pagode ». Traitement : orthèse et chaussage, antalgiques, infiltration, auto-mobilisation, chirurgie.",
+            "LISFRANC : post-traumatique (homme < 40 ans, unilatéral, fracture ou entorse passée inaperçue) ou « rhizarthrose podale » (femme > 60 ans, bilatérale, hypermobilité, pied creux interne ou plat sans valgus). Radio 3/4 et profil en charge ; orthèse, infiltration, chirurgie.",
+            "Talo-naviculaire (douleur dorsale à la torsion du tarse), sous-talienne (douleur du sinus du tarse en terrain accidenté, inversion/éversion) : orthèse, infiltration guidée, arthrodèse.",
+            "Tibio-talienne : douleur à la dorsiflexion, TOUJOURS secondaire (trauma, hémophilie, arthrite). Économie articulaire, chaussure à talon, rééducation, infiltration, débridement arthroscopique précoce, puis prothèse ou arthrodèse."
+          ],
+          "table": {
+            "headers": [
+              "",
+              "Prothèse de cheville",
+              "Arthrodèse de cheville"
+            ],
+            "rows": [
+              [
+                "Pour",
+                "Garde la mobilité, protège les articulations voisines, marche moins coûteuse",
+                "Définitive, supprime la douleur, presque toujours possible, pas de corps étranger"
+              ],
+              [
+                "Contre",
+                "Durée de vie ~15 ans, pas sur cheville trop déformée, CI si infection",
+                "Plus de dépense énergétique, 10 % de non-fusion, usure des articulations voisines"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Traitement (recommandations OARSI, HAS)",
+          "bullets": [
+            "Objectifs : soulager, améliorer la fonction, retarder la progression, éduquer. Règle n° 1 : toujours ASSOCIER pharmacologique et non pharmacologique, priorité à ce que le patient fait lui-même.",
+            "Non pharmacologique : éducation, kiné, exercice régulier (aérobie, renforcement, aquatique pour la hanche), PERTE DE POIDS (+1 point d'IMC = +15 % de risque de gonarthrose), canne du côté CONTROLATÉRAL, genouillère, chaussures adaptées, semelles (coin latéral pour l'arthrose fémoro-tibiale interne), froid/chaud, TENS.",
+            "Pharmacologique : paracétamol 1re intention (jusqu'à 4 g/j), AINS oraux à dose minimale et durée courte (prudence digestive, rénale, cardiovasculaire), AINS topiques, infiltrations de corticoïdes (poussée avec épanchement), acide hyaluronique (effet retardé mais prolongé), opioïdes faibles si échec.",
+            "Anti-arthrosiques symptomatiques d'action lente (glucosamine, chondroïtine, diacerhéine, insaponifiables avocat-soja) : effet minime, service médical rendu insuffisant (déremboursés). Chirurgie en dernier recours (prothèse, arthrodèse)."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Arthrose = maladie de toute l'articulation, pas un simple vieillissement.",
+        "4 signes radio : pincement localisé, condensation sous-chondrale, géodes, ostéophytes.",
+        "Heberden = IPD, Bouchard = IPP ; coxarthrose secondaire dans > 50 %.",
+        "Pied : 1re MTP (hallux rigidus) 50 %, Lisfranc 20 % ; tibio-talienne toujours secondaire.",
+        "Traitement : associer non médicamenteux (poids, exercice, orthèses, chaussage) et médicamenteux (paracétamol, AINS courts, infiltrations)."
+      ]
+    },
+    {
+      "id": "zab-s2-metabolisme-osseux",
+      "title": "Métabolisme osseux : l'os, un tissu vivant",
+      "teacher": "Dr Laurent Zabraniecki (S2)",
+      "durationMin": 5,
+      "priority": "medium",
+      "summary": "Rôles mécanique et métabolique de l'os, les 3 cellules du remodelage (ostéoclastes, ostéoblastes, ostéocytes) et leurs marqueurs, évolution de la masse osseuse au cours de la vie et facteurs qui l'influencent.",
+      "sections": [
+        {
+          "heading": "Rôles et remodelage",
+          "bullets": [
+            "Rôle MÉCANIQUE : squelette porteur et protecteur (cerveau, moelle) ; s'adapte en quelques jours aux contraintes mécaniques.",
+            "Rôle MÉTABOLIQUE : maintien de l'équilibre phosphocalcique avec les reins et le tube digestif ; répond en quelques heures aux hormones (vitamine D, PTH, calcitonine, stéroïdes, hormones sexuelles, GH).",
+            "Remodelage permanent : OSTÉOCLASTES résorbent l'os (marqueur : CTX) ; OSTÉOBLASTES le fabriquent (phosphatases alcalines, ostéocalcine) ; OSTÉOCYTES = chefs d'orchestre qui équilibrent lyse et formation.",
+            "Structure : épiphyses (os spongieux), diaphyse (os compact cortical, cavité médullaire), périoste ; os longs, courts et plats."
+          ]
+        },
+        {
+          "heading": "Masse osseuse au cours de la vie",
+          "bullets": [
+            "Enfance : formation >> lyse, le stock augmente rapidement jusqu'à ~20 ans.",
+            "~20 ans : PIC DE MASSE OSSEUSE puis plateau (lyse = formation).",
+            "Adulte : perte osseuse (lyse > formation), qui s'ACCÉLÈRE à la ménopause chez la femme.",
+            "Facteurs : capital génétique (majeur chez l'enfant), alimentation (calcium, vitamine D, protéines) et toxiques (alcool, tabac), activité physique vs sédentarité/alitement, hormones (carence œstrogénique, PTH, stéroïdes, GH), médicaments (cortisone)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Fracture de fatigue chez une femme ménopausée ou une sportive en aménorrhée = penser à la qualité de l'os (ostéoporose, carence en vitamine D)."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Ostéoclastes = résorption (CTX) ; ostéoblastes = formation (PAL, ostéocalcine) ; ostéocytes = régulation.",
+        "Pic de masse osseuse vers 20 ans, puis perte, accélérée à la ménopause.",
+        "Facteurs : génétique, calcium/vitamine D, activité physique, hormones, cortisone, alcool, tabac."
+      ]
+    },
+    {
+      "id": "zab-2024-fausses-entorses",
+      "title": "Les fausses entorses de cheville de l'adulte",
+      "teacher": "Dr Laurent Zabraniecki (archives 2024)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Ce qu'il ne faut pas laisser passer derrière une « entorse » : fractures (critères d'Ottawa), entorses de Chopart et de Lisfranc, syndesmose ; puis les causes de douleur chronique et d'instabilité (carrefour postérieur, conflit antéro-latéral, sinus du tarse, fibulaires, synostoses, os naviculaire accessoire, spring ligament, tibial postérieur).",
+      "sections": [
+        {
+          "heading": "Vocabulaire et enjeux",
+          "bullets": [
+            "Nouvelle nomenclature : péroné → FIBULA, astragale → TALUS, calcanéum → CALCANEUS, scaphoïde → os NAVICULAIRE, cunéiformes → médial/intermédiaire/latéral ; tibio-astragalienne → TALO-CRURALE, sous-astragalienne → SUB-TALIENNE, ligament en haie → talo-calcanéen.",
+            "Entorse : LCL >>> LCM ; 6000 cas/jour en France, 20 % graves. Séquelles dans 20-40 % (douleurs, raideur, jusqu'à 34 % de récidives à 2 ans, instabilité, algodystrophie, arthrose).",
+            "La qualité de la prise en charge initiale est déterminante (contexte médico-légal : accident du travail, sportifs)."
+          ]
+        },
+        {
+          "heading": "Phase aiguë : ne pas laisser passer",
+          "bullets": [
+            "FRACTURES : parcellaires (talus, tibia), base du 5e métatarsien, dôme du talus (fracture, nécrose, géode). Suspecter par la PALPATION OSSEUSE.",
+            "Critères d'OTTAWA → radio si douleur à la palpation des zones clés ou appui impossible ; aussi si < 18 ans ou > 60 ans, ou pas d'amélioration à J5. Palper en plus : fibula haute (fracture de MAISONNEUVE), tubercules postérieur et latéral du talus, sustentaculum tali, Chopart latéral. Ecchymose PLANTAIRE = fracture du tarse.",
+            "Entorse de CHOPART (talo-naviculaire + calcanéo-cuboïdienne) : lésion du ligament bifurqué (inversion) ou talo-naviculaire (flexion plantaire) ; radio profil + 3/4 : arrachement du rostre calcanéen.",
+            "Entorse de LISFRANC (C1/M1, C2-C3/M2-M3, cuboïde/M4-M5) : rares, souvent méconnues → arthrose en 1 an ; radio de face et 3/4 EN CHARGE (diastasis), écho ou TDM.",
+            "Lésion de la SYNDESMOSE (ligament tibio-fibulaire antéro-inférieur + membrane interosseuse) : écho ou IRM. Lésion du LLI (spring ligament)."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Réflexe",
+            "text": "Une « entorse » qui ne s'améliore pas à J5 = refaire l'examen, palper os par os et faire une radio."
+          }
+        },
+        {
+          "heading": "Douleur chronique et instabilité : les vraies causes",
+          "bullets": [
+            "Syndrome du CARREFOUR POSTÉRIEUR (impingement) : douleur en FLEXION PLANTAIRE (course, saut, escaliers, danseuses sur pointes, shoot raté). Favorisé par os TRIGONE, longue queue du talus, arthrose sub-talienne, muscles accessoires ; lésions possibles du long fléchisseur de l'hallux.",
+            "CONFLIT ANTÉRO-LATÉRAL : lésion du faisceau accessoire entre talo-fibulaire antérieur et calcanéo-fibulaire, douleur réveillée en FLEXION DORSALE, parfois gonflement antérieur ; arthro-TDM ou arthroscopie.",
+            "Syndrome du SINUS DU TARSE : laxité sub-talienne post-traumatique, douleur en avant et sous la malléole latérale en terrain irrégulier ; écho/TDM/IRM (perte du signal graisseux, fibrose) ; infiltration, orthèses.",
+            "Lésions des FIBULAIRES : douleur à l'éversion contrariée et à la flexion plantaire passive ; chercher un varus calcanéen, l'os peroneum ; tendinose, fissure, rupture, luxation ; échographie.",
+            "SYNOSTOSES (talo-calcanéenne, calcanéo-naviculaire, 50 % bilatérales) : pied plat valgus contracturé de l'adolescent, décompensation chez l'adulte ; radio, TDM, IRM.",
+            "Os NAVICULAIRE : Köhler (ostéochondrite de l'enfant 4-8 ans), Mueller-Weiss (ostéonécrose, femme, souvent bilatérale), fractures de stress, os naviculaire ACCESSOIRE (4-20 %, type II symptomatique).",
+            "SPRING LIGAMENT (calcanéo-naviculaire plantaire) : hamac sous la tête du talus, soutien majeur de la voûte, lésé en éversion avec le tibial postérieur → pied plat valgus douloureux et instable.",
+            "Tendinopathie du TIBIAL POSTÉRIEUR : sportif (course, patinage, valgus calcanéen, Achille court) ; ténosynovite, enthésopathie, rupture progressive ou luxation."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Ottawa + palpation osseuse (base M5, fibula haute, talus) → radio ; ecchymose plantaire = fracture du tarse.",
+        "Lisfranc et Chopart : souvent ratés, radio en charge, arthrose précoce.",
+        "Flexion plantaire douloureuse = carrefour postérieur (os trigone) ; flexion dorsale = conflit antéro-latéral.",
+        "Instabilité en terrain irrégulier = sinus du tarse.",
+        "Pied plat valgus douloureux : spring ligament + tibial postérieur, synostose chez l'ado."
+      ]
+    },
+    {
+      "id": "zab-2024-fractures-fatigue",
+      "title": "Douleur osseuse d'effort, fractures de fatigue et de contrainte",
+      "teacher": "Dr Laurent Zabraniecki (archives 2024)",
+      "durationMin": 15,
+      "priority": "high",
+      "summary": "Pathologie d'adaptation de l'os à l'effort : du stade pré-fracturaire à la fracture ; fracture de stress (os normal, effort inhabituel) vs fracture de fatigue/insuffisance (os fragile) ; localisations du pied (dont les sites à risque), imagerie retardée, traitement par décharge et règle de l'indolence.",
+      "sections": [
+        {
+          "heading": "Définitions et terrain",
+          "bullets": [
+            "Inadéquation entre la résistance de l'os et les contraintes : surmenage localisé avec déséquilibre résorption/reconstruction, de la simple DOULEUR OSSEUSE D'EFFORT (stade pré-fracturaire, fissure) à la fracture.",
+            "Fracture de STRESS (contrainte) : os NORMAL soumis à un effort INHABITUEL → sujet jeune, sportif, homme, militaire en début de classes, passage d'un sport en décharge à un sport en charge.",
+            "Fracture de FATIGUE (insuffisance) : os FRAGILE (ostéoporose, ostéomalacie) et contraintes « normales » → sujet plus âgé, femme.",
+            "Circonstances : augmentation ou modification de la répartition des contraintes → toujours chercher le facteur déclenchant."
+          ]
+        },
+        {
+          "heading": "Clinique et localisations",
+          "bullets": [
+            "Début le plus souvent brutal après un effort (parfois progressif) ; douleur LOCALISÉE sur une pièce osseuse, œdème, parfois ecchymose. Évolution : guérison spontanée fréquente, mais risque d'algodystrophie et de pseudarthrose.",
+            "Membres inférieurs surtout (tibia, fibula, fémur) et PIEDS +++ ; bassin (branches pubiennes, col du fémur) ; rachis rare.",
+            "MÉTATARSIENS : diaphyses de M2 et M3 +++ (fracture « de marche ») ; bases de M1-M2 ; têtes ; diaphyse de M5 (risque de pseudarthrose).",
+            "Calcaneus (tubérosité postérieure → talalgie), naviculaire (athlètes, TDM, risque de pseudarthrose et de nécrose), sésamoïdes (danseuses, sauts, pied creux, plutôt médial), cuboïde, talus, P1 de l'hallux.",
+            "SITES À RISQUE (décharge stricte) : sésamoïdes, naviculaire, base/stylo ïde du 5e métatarsien, pilon tibial, COL DU FÉMUR (grave chez le sujet âgé)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Douleur d'avant-pied après augmentation brutale de la marche ou de la course, douleur à la pression de la diaphyse de M2/M3, radio normale = fracture de fatigue jusqu'à preuve du contraire."
+          }
+        },
+        {
+          "heading": "Imagerie",
+          "bullets": [
+            "Radio NORMALE au début (mais élimine d'autres pathologies).",
+            "Os CORTICAL : trait fissuraire « cheveu sur la porcelaine » rarement vu ; apposition périostée/cal « en bulbe d'oignon » à 15 j-3 semaines qui signe le diagnostic.",
+            "Os SPONGIEUX (calcaneus, épiphyses) : bande d'ostéosclérose PERPENDICULAIRE aux travées à 15 j-3 semaines.",
+            "Scintigraphie (de plus en plus remplacée par l'IRM) : fixation précoce, montre la multifocalité ; IRM ou TDM si besoin d'un diagnostic rapide ou site à risque.",
+            "Chez le sujet âgé ou peu actif : chercher l'ostéopathie sous-jacente (densitométrie, bilan phosphocalcique)."
+          ]
+        },
+        {
+          "heading": "Traitement et prévention",
+          "bullets": [
+            "Stade pré-fracturaire : décharge partielle (totale si site à risque), antalgiques, reprise progressive selon la RÈGLE DE L'INDOLENCE.",
+            "Stade fracturaire : décharge plus ou moins complète SANS PLÂTRE pendant ~45 jours, reprise selon la règle de l'indolence.",
+            "Complications discutées en chirurgie : pseudarthrose du naviculaire, fracture déplacée de la base du 5e métatarsien, fracture complète d'un sésamoïde, fracture du col fémoral.",
+            "Dépister et traiter l'ostéopathie (ostéoporose, ostéomalacie). PRÉVENTION +++ : progressivité de l'entraînement, reconnaître le stade pré-fracturaire, connaître les sites à risque."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Stress = os normal + effort inhabituel (jeune sportif) ; fatigue = os fragile + effort normal (âgé, femme).",
+        "Pied : diaphyses de M2-M3 les plus fréquentes.",
+        "Sites à risque : sésamoïdes, naviculaire, 5e métatarsien, col fémoral → décharge stricte.",
+        "Radio normale au début, cal en bulbe d'oignon (cortical) ou bande de sclérose (spongieux) à 2-3 semaines.",
+        "Décharge sans plâtre ~45 j, reprise selon la règle de l'indolence."
+      ]
+    },
+    {
+      "id": "zab-2024-rachis",
+      "title": "Pathologies rachidiennes mécaniques : lombalgie, lombosciatique, canal lombaire rétréci",
+      "teacher": "Dr Laurent Zabraniecki (archives 2024)",
+      "durationMin": 15,
+      "priority": "medium",
+      "summary": "Rappels anatomiques (segment mobile de Junghans), examen du rachis (Schöber, Lasègue, Léri, territoires L4/L5/S1), les 3 tableaux selon l'âge (hernie discale du jeune, dégénératif de l'âge moyen, canal lombaire rétréci du sujet âgé), signes de gravité et traitement.",
+      "sections": [
+        {
+          "heading": "Rappels et examen",
+          "bullets": [
+            "Plus de moelle sous L2 (queue de cheval). 3 segments (C7, D12, L5), 3 courbures, mobilité cervicale +++, dorsale −, lombaire +. Les charnières sont les plus exposées à l'arthrose.",
+            "Segment mobile de JUNGHANS = disque + articulaires postérieures + ligaments. 3 âges : jeune = hernie ; âge moyen = arthrose ; âgé = canal rétréci.",
+            "Repères : D4 (épine de l'omoplate), D7 (mamelon), D10 (ombilic), L4-L5 (crêtes iliaques). Attitude antalgique ≠ scoliose (pas de rotation).",
+            "Examen dynamique : indice de SCHÖBER, distance doigts-sol. Neuro : sensibilité, motricité, réflexes, syndrome pyramidal, troubles sphinctériens. LASÈGUE (conflit L5/S1) ; LÉRI (Lasègue inversé, cruralgie L4)."
+          ],
+          "table": {
+            "headers": [
+              "Racine",
+              "Moteur",
+              "Réflexe",
+              "Trajet"
+            ],
+            "rows": [
+              [
+                "L4 (cruralgie)",
+                "Quadriceps (extension de jambe)",
+                "Rotulien",
+                "Face antérieure de cuisse, jambe"
+              ],
+              [
+                "L5",
+                "Moyen fessier, releveurs : marche sur les TALONS",
+                "Aucun",
+                "Face externe de jambe → dos du pied → 1er orteil"
+              ],
+              [
+                "S1",
+                "Grand fessier, triceps : marche sur les POINTES",
+                "Achilléen",
+                "Face postérieure → sous le pied, bord externe"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Les 3 tableaux de lombosciatique commune",
+          "bullets": [
+            "SUJET JEUNE — lumbago puis lombosciatique sur HERNIE DISCALE : début brutal après effort de soulèvement/torsion, douleur lombaire basse « en barre », impulsive à la toux, syndrome rachidien (attitude antalgique, contracture, Schöber asymétrique) + radiculalgie mono-radiculaire avec Lasègue. Pas d'examen complémentaire si typique.",
+            "ÂGE MOYEN — décompensation dégénérative du segment mobile : « casier judiciaire lombaire », début moins brutal ; arthrose articulaire postérieure (hyperlordose, douleur en hyperextension) et/ou discopathies étagées ; Lasègue souvent absent, trajet moins systématisé.",
+            "SUJET ÂGÉ — CANAL LOMBAIRE RÉTRÉCI (disques et ostéophytes qui débordent dans le canal) : douleurs pluri-radiculaires mal systématisées, à bascule, CLAUDICATION RADICULAIRE (périmètre de marche, soulagée penché en avant, « bien avec le caddie »), ROT souvent abolis.",
+            "Imagerie (radio en charge, TDM, IRM) et biologie inflammatoire nécessaires pour les 2 derniers tableaux ou en cas d'atypie, pour éliminer une lombosciatique SECONDAIRE (métastase, tassement, spondylodiscite, spondylarthrite)."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Piège podo",
+            "text": "Une douleur du pied ou du mollet à la marche peut être radiculaire (S1, canal lombaire rétréci) et non podologique : chercher le réflexe achilléen et la marche sur les pointes."
+          }
+        },
+        {
+          "heading": "Gravité et traitement",
+          "bullets": [
+            "3 URGENCES : lombosciatique HYPERALGIQUE, PARALYSANTE (déficit moteur), SYNDROME DE LA QUEUE DE CHEVAL (troubles sphinctériens, anesthésie en selle).",
+            "Non compliquée : pas de repos au lit, pas d'arrêt de travail si possible ; antalgiques (jusqu'à la morphine), myorelaxants, AINS per os ; si échec : hospitalisation, AINS IV, infiltration ; puis discuter la chirurgie. À distance : rééducation pour éviter les récidives.",
+            "Compliquée (paralysie, queue de cheval) : chirurgie."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Segment mobile de Junghans : disque + articulaires postérieures + ligaments.",
+        "L5 : marche sur les talons, pas de réflexe ; S1 : marche sur les pointes, achilléen ; L4 : quadriceps, rotulien.",
+        "Jeune = hernie (Lasègue) ; âge moyen = dégénératif ; âgé = canal rétréci (claudication radiculaire, mieux penché en avant).",
+        "Urgences : hyperalgique, paralysante, queue de cheval.",
+        "Pas de repos au lit ; imagerie si atypie, gravité ou sujet plus âgé."
+      ]
+    },
+    {
+      "id": "dechir-naviculaire-accessoire",
+      "title": "Syndrome de l'os naviculaire accessoire",
+      "teacher": "Dr Yanis Dechir (archives 2024)",
+      "durationMin": 8,
+      "priority": "medium",
+      "summary": "Os surnuméraire en arrière de la tubérosité du naviculaire, dans le tibial postérieur (TP). 3 types, le type II (synchondrose) est le symptomatique ; tendinopathie du TP associée dans 75 % des cas ; traitement médical 4-6 mois d'abord.",
+      "sections": [
+        {
+          "heading": "Définition et classification",
+          "bullets": [
+            "Os surnuméraire du tarse, en arrière de la tubérosité postéro-médiale du naviculaire : ossification d'un fibrocartilage intra-tendineux du TIBIAL POSTÉRIEUR (site d'insertion d'une partie de ses fibres).",
+            "4 à 21 % de la population, BILATÉRAL dans 50-90 %, plus fréquent chez la femme ; symptomatique à l'ADOLESCENCE ou chez la femme de 40-50 ans."
+          ],
+          "table": {
+            "headers": [
+              "Type",
+              "Fréquence",
+              "Aspect",
+              "Clinique"
+            ],
+            "rows": [
+              [
+                "I",
+                "30 %",
+                "« Sésamoïde » du TP, rond 4-6 mm, aucune attache au naviculaire",
+                "Asymptomatique (parfois tendinopathie du TP)"
+              ],
+              [
+                "II",
+                "50 %",
+                "Triangulaire 9-12 mm, relié par une SYNCHONDROSE (fibrocartilage 1-2 mm)",
+                "FRÉQUEMMENT SYMPTOMATIQUE"
+              ],
+              [
+                "III",
+                "20 %",
+                "En continuité : tubérosité proéminente (fusion d'un type II)",
+                "Conflit au chaussage, gêne esthétique"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Clinique, imagerie, traitement",
+          "bullets": [
+            "Type II : douleur du BORD MÉDIAL du pied (microtraumatismes de la synchondrose ou traumatisme vrai type entorse), irritation au chaussage, œdème médial, INVERSION CONTRARIÉE douloureuse, pied plat douloureux, surpoids.",
+            "Y penser toujours : TENDINOPATHIE DU TP dans 75 % (le TP s'insère sur l'os accessoire, perd son expansion plantaire → perte du soutien de l'arche médiale → pied plat valgus).",
+            "Radio standard (évocatrice, piège : ≠ fracture), échographie (TP), TDM (dégénérescence), IRM +++ (inflammation de la synchondrose et du TP).",
+            "MÉDICAL d'abord, toujours : antalgiques, AINS, ORTHÈSES PLANTAIRES, adaptation du chaussage, infiltration écho-guidée, rééducation → 4 à 6 mois.",
+            "Chirurgie (surtout type II) : résection simple, résection + réinsertion du TP (procédure de KIDNER), ostéosynthèse (20-30 % d'échecs)."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Ado ou femme de 40-50 ans, pied plat, bosse médiale douloureuse au chaussage : soutien de l'arche médiale, décharge de la zone saillante et adaptation de la chaussure."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "3 types ; le type II (synchondrose, 50 %) est le symptomatique.",
+        "Tendinopathie du tibial postérieur associée dans 75 % → pied plat valgus.",
+        "Diagnostic sur radio, IRM pour l'inflammation de la synchondrose.",
+        "Traitement médical 4-6 mois (orthèses), chirurgie de Kidner si échec."
+      ]
+    },
+    {
+      "id": "dechir-pied-creux",
+      "title": "Pied creux de l'adulte",
+      "teacher": "Dr Yanis Dechir (archives 2024)",
+      "durationMin": 12,
+      "priority": "medium",
+      "summary": "Exagération de la concavité plantaire par rapprochement des appuis antérieur et postérieur. Causes surtout neurologiques (CMT) ou idiopathiques ; pied creux antérieur, postérieur ou mixte ; métatarsalgies, griffes, instabilité en varus ; test de Coleman ; orthèses en première intention.",
+      "sections": [
+        {
+          "heading": "Étiologies et types",
+          "bullets": [
+            "Causes NEUROLOGIQUES les plus fréquentes : neuropathies héréditaires sensitivo-motrices (CHARCOT-MARIE-TOOTH), myopathies, queue de cheval, Friedreich, encéphalopathies. Aussi traumatiques (séquelles du tarse, brûlures), rhumatologiques (rares).",
+            "Pied creux ESSENTIEL (idiopathique) > 50 % : toujours faire une ENQUÊTE FAMILIALE neurologique.",
+            "ANTÉRIEUR (le plus fréquent) : total/direct (toute la palette verticalisée) ou antéro-médial (M1 très vertical, M5 horizontal). POSTÉRIEUR : verticalisation isolée du calcaneus. MIXTE.",
+            "Cas particulier : PIED TRIPODE (pied creux mixte avec valgus calcanéen, avant-pied en abduction, creusement de l'arche externe) → NE PAS CONFONDRE avec un pied plat."
+          ]
+        },
+        {
+          "heading": "Physiopathologie : le cercle vicieux",
+          "bullets": [
+            "Hypertonie du long fibulaire et du tibial postérieur, déficit du tibial antérieur et du court fibulaire → abaissement de M1 et VARUS de l'arrière-pied.",
+            "Déficit du tibial antérieur suppléé par les extenseurs des orteils + contraction des fléchisseurs → GRIFFES des orteils → appui accru sur les têtes métatarsiennes.",
+            "Le varus translate l'insertion d'Achille en médial (majore le varus) ; rétraction d'Achille et ÉQUINISME aggravent la chute de l'avant-pied → majoration du cavus."
+          ]
+        },
+        {
+          "heading": "Clinique et examen",
+          "bullets": [
+            "Douleurs : MÉTATARSALGIES (++), talalgies postérieures, douleur du dos du pied au sommet, griffes avec durillons dorsaux P1-P2, tardivement arthrose.",
+            "Chaussage : lacets difficiles (bosse dorsale), talon fuyant, talons plats mal tolérés (usure latérale). Crampes du mollet, ENTORSES répétées en varus.",
+            "Examen : bosse dorsale, arche médiale creusée, équinisme (test de SILFVERSKIÖLD), griffes avec défaut d'appui pulpaire, « peek-a-boo heel sign » (bord médial du calcaneus visible de face).",
+            "Test de la PLANCHETTE DE COLEMAN : varus RÉDUCTIBLE (se corrige avec l'avant-pied) vs varus FIXÉ (ostéotomie de valgisation si chirurgie).",
+            "Examen neurologique complet (réflexes, amyotrophie, testing, sensibilité) + enquête familiale. Podoscope : 3 degrés selon la bande isthmique (peu d'intérêt).",
+            "Radio en charge : profil (Djian-Annonier, Meary-Tomeno pour localiser le sommet), face cerclée de Meary (varus). Écho/IRM si lésion des fibulaires."
+          ],
+          "callout": {
+            "type": "key",
+            "title": "Coleman",
+            "text": "Une cale sous le bord latéral laisse tomber M1 : si le talon se remet en valgus, le varus est réductible (causé par l'avant-pied)."
+          }
+        },
+        {
+          "heading": "Traitement",
+          "bullets": [
+            "Toujours en 1re intention : ORTHÈSES PLANTAIRES, surélévation talonnière, proprioception si instabilité, étirement des gastrocnémiens.",
+            "Selon Coleman : varus réductible = orthèse de relèvement du 1er métatarsien ; varus fixé = COIN POSTÉRO-LATÉRAL (pronateur).",
+            "Appui RÉTROCAPITAL (barre si avant-pied creux, appui médian si avant-pied plat/rond), orthèses d'orteils, cuvette talonnière, rehaussement du talon 2-4 cm si équinisme.",
+            "Chirurgie après échec : allongements (aponévrotomie jamais isolée, Achille/gastrocnémiens selon Silfverskiöld), transferts (TP, long → court fibulaire), ostéotomies, arthrodèses ; préférer l'hypercorrection. Avis neurologique systématique : neuropathie évolutive = contre-indication."
+          ]
+        }
+      ],
+      "keyTakeaways": [
+        "Pied creux = rapprochement des appuis ; causes neuro (CMT) ou idiopathiques (> 50 %), enquête familiale.",
+        "Antérieur le plus fréquent ; pied tripode ≠ pied plat.",
+        "Cercle vicieux : déficit du tibial antérieur → griffes → appui sur les têtes, varus, équinisme.",
+        "Coleman : varus réductible (relèvement de M1) vs fixé (coin postéro-latéral).",
+        "Orthèses avec appui rétrocapital en 1re intention ; chirurgie après échec et avis neuro."
+      ]
+    },
+    {
+      "id": "dechir-pied-plat-valgus",
+      "title": "Pied plat valgus de l'adulte",
+      "teacher": "Dr Yanis Dechir (archives 2024)",
+      "durationMin": 10,
+      "priority": "medium",
+      "summary": "Effondrement de l'arche longitudinale médiale avec valgus de l'arrière-pied et abduction de l'avant-pied (déformation 3D). Primitif ou secondaire (synostose, PR, trauma, neuro). Formes : syndrome douloureux médial (tibial postérieur, Myerson), pied plat valgus contracturé de l'ado, décompensation de l'avant-pied.",
+      "sections": [
+        {
+          "heading": "Définition et physiopathologie",
+          "bullets": [
+            "Diminution, effacement ou inversion de l'arche longitudinale médiale. 1-3 % des adultes. PRIMITIF (statique) ou SECONDAIRE : congénital (synostose), rhumatismal (PR), traumatique (calcanéum, luxation péritalienne), neurologique (polio).",
+            "Déformation 3D : sagittal = perte de l'arche ; frontal = VALGUS de l'arrière-pied (> 10°) ; horizontal = ABDUCTION de l'avant-pied (+ supination de l'avant-pied, colonne latérale courte, divergence talo-calcanéenne augmentée, équinisme).",
+            "Structures en cause : aponévrose plantaire, ligaments talo-naviculaire et calcanéo-naviculaire (spring), TIBIAL POSTÉRIEUR, Achille court, frontalisation de l'axe bimalléolaire.",
+            "Synostoses du tarse (calcanéo-naviculaire, talo-calcanéenne) : 1-2 % de la population, 70 % latentes, symptomatiques à l'adolescence à l'ossification."
+          ]
+        },
+        {
+          "heading": "Clinique et imagerie",
+          "bullets": [
+            "En charge, de profil médial : effondrement de l'arche, bord médial au sol, saillie de la tête du talus et de la tubérosité naviculaire (« double/triple malléole »).",
+            "Radio en charge face + profil + cliché cerclé de Méary (valgus) : angle de Djian-Annonier, cassure de l'axe talo-métatarsien, pente calcanéenne, divergence talo-calcanéenne (profil 20-30°, face 15-25°). Scanner si synostose ; écho/IRM pour le TP."
+          ]
+        },
+        {
+          "heading": "Formes cliniques",
+          "bullets": [
+            "ENFANT : pied plat statique asymptomatique (inquiétude des parents) ; dépister troubles de torsion, genu valgum, rachis.",
+            "SYNDROME DOULOUREUX MÉDIAL (adulte) : atteinte du TIBIAL POSTÉRIEUR (tendinopathie, ténosynovite, rupture), tuméfaction sous-malléolaire médiale, montée sur la pointe impossible.",
+            "PIED PLAT VALGUS CONTRACTURÉ : adolescent, crise douloureuse brutale antéro-latérale, valgus FIXÉ, contracture des fibulaires et extenseurs → SYNOSTOSE du tarse.",
+            "Douleurs du couple de torsion (distension talo-naviculaire, arthrose), décompensation de l'avant-pied (métatarsalgies, griffes, hallux valgus)."
+          ],
+          "table": {
+            "headers": [
+              "Myerson",
+              "Tableau"
+            ],
+            "rows": [
+              [
+                "Stade 1",
+                "Douleur, pas de déformation"
+              ],
+              [
+                "Stade 2",
+                "Pied plat valgus, arrière-pied SOUPLE"
+              ],
+              [
+                "Stade 3",
+                "Rupture du TP, arrière-pied ENRAIDI en valgus"
+              ],
+              [
+                "Stade 4",
+                "Valgus de la talo-crurale"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "Traitement",
+          "bullets": [
+            "Médical : ORTHÈSES PLANTAIRES (coin postérieur SUPINATEUR, soutien de l'arche médiale, appui rétrocapital, répartition des pressions), chaussage à contrefort ferme, étirement des chaînes postérieures, auto-rééducation.",
+            "Chirurgie : recreuser l'arche, corriger le valgus et l'abduction, reposer le talus sur le calcaneus, préserver la mobilité, PAS d'hypercorrection ; parties molles (TP, Achille, spring ligament), ostéotomies, arthrorises, arthrodèses."
+          ],
+          "callout": {
+            "type": "trap",
+            "title": "Pied creux vs pied plat",
+            "text": "Pied creux : préférer l'hypercorrection. Pied plat valgus : pas d'hypercorrection. Coin postéro-latéral pronateur dans le creux varus, coin postérieur supinateur dans le plat valgus."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Déformation 3D : arche effondrée, valgus d'arrière-pied, abduction d'avant-pied.",
+        "Adulte douloureux médial = tibial postérieur → classification de Myerson (stade 2 souple, stade 3 rigide).",
+        "Ado + crise douloureuse + valgus fixé + contracture des fibulaires = synostose du tarse.",
+        "Orthèse : coin postérieur supinateur + soutien de l'arche + chaussure à contrefort."
+      ]
+    },
+    {
+      "id": "dechir-tendinopathies-achille",
+      "title": "Tendinopathies de cheville et du pied (Achille)",
+      "teacher": "Dr Yanis Dechir (archives 2024)",
+      "durationMin": 8,
+      "priority": "medium",
+      "summary": "Facteurs de risque (sport, rhumatismes inflammatoires, fluoroquinolones, statines, corticoïdes, surpoids, troubles statiques et dynamiques), tendinopathies de traction (Achille) vs de réflexion ; formes corporéale et d'insertion, test de Silfverskiöld, traitement sans corticoïde.",
+      "sections": [
+        {
+          "heading": "Facteurs de risque et classification",
+          "bullets": [
+            "Sport (course à pied, cyclisme → tibial postérieur, danse, athlétisme, football), PR et SPA (15-20 % dans la PR), médicaments : FLUOROQUINOLONES ++, statines, corticoïdes ; excès pondéral.",
+            "Troubles STATIQUES (genu varum/valgum, varus/valgus calcanéen, pied plat ou creux, inégalité de longueur) et DYNAMIQUES (excès de pronation ou de supination).",
+            "Tendinopathie de TRACTION : tendon d'Achille. De RÉFLEXION (tendon qui se réfléchit sur une poulie) : fibulaires, TP, LFH, LFO, TA, EPH, ECO."
+          ]
+        },
+        {
+          "heading": "Tendon d'Achille",
+          "bullets": [
+            "Forme CORPORÉALE : tendinite/tendinose, ténosynovite/péritendinite. Forme d'INSERTION : enthésopathie, bursite rétro-achilléenne (HAGLUND), bursite pré-tendineuse.",
+            "Examen : point douloureux (jonction myo-tendineuse, corps, insertion, bourse), flexion plantaire active puis contre résistance (douloureuse), flexion plantaire passive indolore, montée sur la pointe.",
+            "Gastrocnémiens courts : test de SILFVERSKIÖLD (flexion dorsale limitée genou tendu, corrigée genou fléchi).",
+            "Imagerie : radio en charge F + P + Méary, ÉCHOGRAPHIE ++, IRM ++."
+          ]
+        },
+        {
+          "heading": "Traitement",
+          "bullets": [
+            "REPOS +++, AINS locaux ou généraux, physiothérapie, étirements des chaînes postérieures (protocole excentrique de STANISH ++).",
+            "Infiltrations : PAS DE CORTICOÏDES (risque de rupture) ; PRP discuté si fissuration.",
+            "ORTHÈSES : correction d'un varus calcanéen, SURÉLÉVATION TALONNIÈRE en phase aiguë puis diminution progressive.",
+            "Chirurgie : corporéale → allongement proximal du gastrocnémien médial (PMGL), peignage, transfert du LFH ; insertion → désinsertion-réinsertion, ostéotomie calcanéenne de ZADEK."
+          ],
+          "callout": {
+            "type": "clinical",
+            "title": "Lien podo",
+            "text": "Talonnette en phase aiguë (on raccourcit le bras de levier), qu'on diminue progressivement ; corriger le varus calcanéen ; chaussure sans contrefort agressif si Haglund."
+          }
+        }
+      ],
+      "keyTakeaways": [
+        "Fluoroquinolones, statines, corticoïdes : facteurs de risque médicamenteux.",
+        "Achille = traction ; fibulaires, TP, fléchisseurs, extenseurs = réflexion.",
+        "Corporéale vs insertion (Haglund).",
+        "Repos, excentrique (Stanish), talonnette dégressive, jamais d'infiltration de corticoïdes."
+      ]
     }
   ],
   "questions": [
@@ -920,6 +1841,810 @@
         0
       ],
       "explanation": "Question-clé du bilan ILMI : si la longueur réelle (EIAS → malléole) est différente → ILMI anatomique (compenser) ; si elle est égale malgré une bascule pelvienne → ILMI posturale (traiter la cause).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-01",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "source": "Dr L. Zabraniecki (S2) — Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+      "isAnnale": false,
+      "question": "Quelles caractéristiques orientent vers une arthrite plutôt qu'une arthrose ?",
+      "options": [
+        "Réveils nocturnes et raideur matinale > 30 min",
+        "Liquide synovial trouble à plus de 2000 éléments/mm³",
+        "Pincement localisé de l'interligne avec ostéophytes",
+        "VS et CRP élevées"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Le pincement LOCALISÉ avec ostéophytes est typique de l'arthrose ; l'arthrite donne un pincement global et des érosions.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-02",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "source": "Dr L. Zabraniecki (S2) — Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+      "isAnnale": false,
+      "question": "Quel est le profil du liquide synovial dans l'arthrose ?",
+      "options": [
+        "Clair, moins de 1000 éléments nucléés/mm³, sans cristaux ni germes",
+        "Trouble, plus de 2000 éléments/mm³",
+        "Purulent à PNN altérés",
+        "Hémorragique"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Liquide mécanique : clair, < 1000 éléments/mm³, pas de cristaux ni de germes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-03",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "source": "Dr L. Zabraniecki (S2) — Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+      "isAnnale": false,
+      "question": "Profil typique de la polyarthrite rhumatoïde selon le cours ?",
+      "options": [
+        "Femme de 40 ans, synovite distale bilatérale et symétrique",
+        "FR et anti-CCP",
+        "Première érosion sur la 5e MTP",
+        "Homme jeune HLA B27 avec sacro-iliite"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "L'homme jeune HLA B27 avec sacro-iliite correspond à la spondylarthrite ankylosante.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-04",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "source": "Dr L. Zabraniecki (S2) — Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+      "isAnnale": false,
+      "question": "Dans l'ordre, quelles sont les 4 étapes de la démarche diagnostique devant un rhumatisme ?",
+      "options": [
+        "Clinique/interrogatoire → radios de base → biologie de débrouillage → liquide articulaire",
+        "Biologie → IRM → clinique → biopsie",
+        "Liquide articulaire → clinique → radio → scintigraphie",
+        "Radio → clinique → traitement d'épreuve → biologie"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "La clinique est la base, puis radios comparatives, biologie (NFS, VS, CRP, immunologie), et le liquide articulaire confirme localement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-05",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "source": "Dr L. Zabraniecki (S2) — Les pieds dans la polyarthrite rhumatoïde et les spondyloarthropathies",
+      "isAnnale": false,
+      "question": "Dans la PR, quelles atteintes expliquent le pied plat valgus ?",
+      "options": [
+        "Atteinte de l'articulation sous-talienne",
+        "Ténosynovite du tibial postérieur",
+        "Ténosynovite du long fléchisseur de l'hallux",
+        "Rupture du tendon calcanéen"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "Le valgus s'explique par l'atteinte sous-talienne et la ténosynovite du tibial postérieur, avec effondrement de la voûte sous la mise en charge.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-06",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "source": "Dr L. Zabraniecki (S2) — Les pieds dans la polyarthrite rhumatoïde et les spondyloarthropathies",
+      "isAnnale": false,
+      "question": "Quelles déformations de l'avant-pied sont décrites dans la PR ?",
+      "options": [
+        "Avant-pied rond",
+        "Avant-pied triangulaire",
+        "Coup de vent fibulaire",
+        "Pied creux interne"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Avant-pied rond, triangulaire et coup de vent fibulaire, avec griffes d'orteils et hallux valgus instable reportant la charge sur le 2e rayon.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-07",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "source": "Dr L. Zabraniecki (S2) — Les pieds dans la polyarthrite rhumatoïde et les spondyloarthropathies",
+      "isAnnale": false,
+      "question": "Signes podologiques évocateurs d'une spondyloarthropathie ?",
+      "options": [
+        "Talalgie plantaire inflammatoire",
+        "Orteil en saucisse (dactylite)",
+        "Atteinte des IPD",
+        "Érosion isolée de la 5e MTP chez une femme de 40 ans"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "L'érosion de la 5e MTP est la première érosion typique de la PR.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-08",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "source": "Dr L. Zabraniecki (S2) — Infections ostéo-articulaires : arthrite septique, spondylodiscite, ostéite",
+      "isAnnale": false,
+      "question": "Devant une suspicion d'arthrite septique, que faut-il faire avant toute antibiothérapie ?",
+      "options": [
+        "Une ponction articulaire avec examen direct et culture",
+        "Des hémocultures",
+        "Une IRM obligatoire",
+        "Une biopsie osseuse systématique"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "La ponction (preuve directe) et les hémocultures (preuve indirecte) se font avant les antibiotiques. L'IRM ne sert qu'en cas de doute.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-09",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "source": "Dr L. Zabraniecki (S2) — Infections ostéo-articulaires : arthrite septique, spondylodiscite, ostéite",
+      "isAnnale": false,
+      "question": "Quel est le premier signe radiographique d'une spondylodiscite ?",
+      "options": [
+        "Pincement discal",
+        "Érosions des plateaux en miroir",
+        "Bloc vertébral",
+        "Syndesmophyte"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Le pincement discal est le 1er signe, en retard de 3-4 semaines sur la clinique ; puis érosions en miroir. L'IRM est l'examen de référence.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-10",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "source": "Dr L. Zabraniecki (S2) — Infections ostéo-articulaires : arthrite septique, spondylodiscite, ostéite",
+      "isAnnale": false,
+      "question": "Quel signe est pathognomonique d'une ostéite chronique ?",
+      "options": [
+        "Une fistule avec écoulement",
+        "Une fièvre élevée",
+        "Une hyperleucocytose majeure",
+        "Une douleur nocturne"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "La clinique est souvent pauvre ; la fistule est pathognomonique. Le germe doit être recherché par prélèvements profonds chirurgicaux.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-11",
+      "sheetId": "zab-s2-algodystrophie",
+      "source": "Dr L. Zabraniecki (S2) — Algodystrophie (syndrome douloureux régional complexe)",
+      "isAnnale": false,
+      "question": "Quelle biologie trouve-t-on en phase chaude d'algodystrophie ?",
+      "options": [
+        "NFS, VS et CRP normales",
+        "Liquide articulaire mécanique et stérile",
+        "Syndrome inflammatoire franc",
+        "Liquide articulaire à PNN altérés"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "La phase chaude est PSEUDO-inflammatoire : la biologie est normale et le liquide mécanique.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-12",
+      "sheetId": "zab-s2-algodystrophie",
+      "source": "Dr L. Zabraniecki (S2) — Algodystrophie (syndrome douloureux régional complexe)",
+      "isAnnale": false,
+      "question": "Quels sont les « 3 réflexes » devant une algodystrophie ?",
+      "options": [
+        "Éliminer une arthrite septique",
+        "Au membre supérieur, éliminer une pathologie de proximité (thoracique, neuro, thyroïde)",
+        "Au membre inférieur, éliminer une ostéoporose si forme spontanée et migrante",
+        "Immobiliser strictement le membre"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "L'immobilisation est contre-indiquée ; au membre inférieur on met en décharge sans immobiliser.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-zs2-13",
+      "sheetId": "zab-s2-algodystrophie",
+      "source": "Dr L. Zabraniecki (S2) — Algodystrophie (syndrome douloureux régional complexe)",
+      "isAnnale": false,
+      "question": "Aspect radiographique typique de l'algodystrophie ?",
+      "options": [
+        "Déminéralisation hétérogène « pommelée » avec interligne normal",
+        "Pincement global et érosions",
+        "Ostéophytes marginaux",
+        "Liseré clair péri-prothétique"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "La déminéralisation pommelée apparaît avec 3-4 semaines de retard, sans atteinte de l'interligne.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-14",
+      "sheetId": "zab-s2-goutte-cca",
+      "source": "Dr L. Zabraniecki (S2) — Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "isAnnale": false,
+      "question": "Quelles caractéristiques sont typiques de la crise de goutte ?",
+      "options": [
+        "Début brutal, nocturne ou au petit matin",
+        "Atteinte de la MTP du gros orteil (podagre)",
+        "Résolution spontanée en 7 à 10 jours",
+        "Atteinte fréquente de la hanche"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Les crises touchent de nouvelles articulations au fil du temps, mais JAMAIS la hanche.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-15",
+      "sheetId": "zab-s2-goutte-cca",
+      "source": "Dr L. Zabraniecki (S2) — Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "isAnnale": false,
+      "question": "Quel est l'objectif d'uricémie du traitement de fond de la goutte ?",
+      "options": [
+        "< 360 µmol/L (60 mg/L)",
+        "< 600 µmol/L",
+        "< 120 µmol/L",
+        "Normaliser seulement pendant les crises"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Cible EULAR < 360 µmol/L (60 mg/L), qui permet la dissolution des dépôts et la guérison.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-16",
+      "sheetId": "zab-s2-goutte-cca",
+      "source": "Dr L. Zabraniecki (S2) — Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "isAnnale": false,
+      "question": "Règles d'initiation d'un hypo-uricémiant (allopurinol) ?",
+      "options": [
+        "Ne pas débuter pendant une crise, mais 2 à 4 semaines après",
+        "Commencer à faible dose et augmenter progressivement",
+        "Prévenir les crises 6 mois par colchicine faible dose ou AINS",
+        "Arrêter l'hypo-uricémiant si une crise survient"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "On ne l'arrête PAS en cas de crise : on traite la crise par colchicine ou AINS.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-17",
+      "sheetId": "zab-s2-goutte-cca",
+      "source": "Dr L. Zabraniecki (S2) — Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "isAnnale": false,
+      "question": "Homme de 70 ans, monoarthrite fébrile du genou, VS 120, CRP 200. Quel liquide articulaire confirme une chondrocalcinose ?",
+      "options": [
+        "Inflammatoire, stérile, cristaux de pyrophosphate intracellulaires",
+        "200 éléments, rares cristaux de pyrophosphate extracellulaires",
+        "Inflammatoire, stérile, cristaux d'urate intracellulaires",
+        "Inflammatoire, stérile, sans cristaux"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Un liquide mécanique avec rares cristaux extracellulaires évoque une CCA asymptomatique sur arthrose ; urate = goutte ; sans cristaux = arthrite inclassée.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-zs2-18",
+      "sheetId": "zab-s2-goutte-cca",
+      "source": "Dr L. Zabraniecki (S2) — Arthrites microcristallines : goutte, chondrocalcinose, apatite",
+      "isAnnale": false,
+      "question": "Quelles causes de chondrocalcinose secondaire faut-il rechercher ?",
+      "options": [
+        "Hémochromatose",
+        "Hyperparathyroïdie primitive",
+        "Hypomagnésémie",
+        "Hypothyroïdie"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hémochromatose (2e-3e MCP, saturation de la transferrine > 45 %), hyperparathyroïdie (calcémie + PTH), plus rarement hypomagnésémie ou hypophosphatasie.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-19",
+      "sheetId": "zab-s2-arthrose",
+      "source": "Dr L. Zabraniecki (S2) — L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+      "isAnnale": false,
+      "question": "Quels sont les 4 signes radiologiques cardinaux de l'arthrose ?",
+      "options": [
+        "Pincement localisé de l'interligne",
+        "Condensation de l'os sous-chondral",
+        "Géodes d'hyperpression sous-chondrales",
+        "Ostéophytes",
+        "Déminéralisation en bande"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "La déminéralisation est un signe d'arthrite, pas d'arthrose.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-20",
+      "sheetId": "zab-s2-arthrose",
+      "source": "Dr L. Zabraniecki (S2) — L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+      "isAnnale": false,
+      "question": "Arthroses du pied : quelle est la localisation la plus fréquente ?",
+      "options": [
+        "1re MTP (hallux rigidus) ~50 %",
+        "Lisfranc ~50 %",
+        "Tibio-talienne ~50 %",
+        "Sous-talienne ~50 %"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "1re MTP 50 %, Lisfranc 20 %, médio-tarse 10 %, puis sous-talienne et cheville.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-zs2-21",
+      "sheetId": "zab-s2-arthrose",
+      "source": "Dr L. Zabraniecki (S2) — L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+      "isAnnale": false,
+      "question": "Concernant l'arthrose tibio-talienne :",
+      "options": [
+        "Elle est toujours secondaire (trauma, hémophilie, arthrite)",
+        "La douleur est mécanique, à la dorsiflexion",
+        "L'arthrodèse augmente la dépense énergétique à la marche",
+        "La prothèse a une durée de vie illimitée"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La prothèse a une durée de vie limitée (~15 ans).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-22",
+      "sheetId": "zab-s2-arthrose",
+      "source": "Dr L. Zabraniecki (S2) — L'arthrose : diagnostic, localisations (dont le pied) et prise en charge",
+      "isAnnale": false,
+      "question": "Selon l'OARSI, de quel côté utiliser une canne dans la gonarthrose ?",
+      "options": [
+        "Du côté controlatéral à l'articulation lésée",
+        "Du même côté que l'articulation lésée",
+        "Des deux côtés systématiquement",
+        "La canne est déconseillée"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "La canne se tient du côté opposé au genou ou à la hanche atteint.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-zs2-23",
+      "sheetId": "zab-s2-metabolisme-osseux",
+      "source": "Dr L. Zabraniecki (S2) — Métabolisme osseux : l'os, un tissu vivant",
+      "isAnnale": false,
+      "question": "Quelles cellules résorbent l'os et quel est leur marqueur ?",
+      "options": [
+        "Ostéoclastes, CTX",
+        "Ostéoblastes, ostéocalcine",
+        "Ostéocytes, PTH",
+        "Chondrocytes, phosphatases alcalines"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Les ostéoclastes résorbent (CTX), les ostéoblastes forment (PAL, ostéocalcine), les ostéocytes régulent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-z24-01",
+      "sheetId": "zab-2024-fausses-entorses",
+      "source": "Dr L. Zabraniecki (archives 2024) — Les fausses entorses de cheville de l'adulte",
+      "isAnnale": false,
+      "question": "Devant une « entorse de cheville », quelles lésions ne faut-il pas laisser passer à la phase aiguë ?",
+      "options": [
+        "Fracture de la base du 5e métatarsien",
+        "Entorse de Lisfranc ou de Chopart",
+        "Lésion de la syndesmose tibio-fibulaire",
+        "Tendinite d'Achille insertionnelle chronique"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Fractures (base M5, talus, Maisonneuve), Chopart/Lisfranc et syndesmose sont les pièges de la phase aiguë.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-02",
+      "sheetId": "zab-2024-fausses-entorses",
+      "source": "Dr L. Zabraniecki (archives 2024) — Les fausses entorses de cheville de l'adulte",
+      "isAnnale": false,
+      "question": "Une ecchymose plantaire après un traumatisme de cheville doit faire évoquer :",
+      "options": [
+        "Une fracture du tarse",
+        "Une simple entorse du LCL",
+        "Un syndrome du sinus du tarse",
+        "Un conflit antéro-latéral"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Ecchymose plantaire = fracture du tarse (ou lésion du Lisfranc) jusqu'à preuve du contraire.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-03",
+      "sheetId": "zab-2024-fausses-entorses",
+      "source": "Dr L. Zabraniecki (archives 2024) — Les fausses entorses de cheville de l'adulte",
+      "isAnnale": false,
+      "question": "Douleur postérieure de cheville réveillée en flexion plantaire chez une danseuse :",
+      "options": [
+        "Syndrome du carrefour postérieur",
+        "Favorisé par un os trigone",
+        "Conflit antéro-latéral",
+        "Peut s'associer à une tendinopathie du long fléchisseur de l'hallux"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Le conflit antéro-latéral est réveillé en FLEXION DORSALE.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-04",
+      "sheetId": "zab-2024-fausses-entorses",
+      "source": "Dr L. Zabraniecki (archives 2024) — Les fausses entorses de cheville de l'adulte",
+      "isAnnale": false,
+      "question": "Quelle structure, en hamac sous la tête du talus, est un soutien majeur de la voûte et peut être lésée avec le tibial postérieur ?",
+      "options": [
+        "Le spring ligament (calcanéo-naviculaire plantaire)",
+        "Le ligament bifurqué",
+        "Le ligament talo-fibulaire antérieur",
+        "Le ligament de Lisfranc"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Sa lésion en éversion, souvent avec le tibial postérieur, donne un pied plat valgus douloureux et instable.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-05",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "source": "Dr L. Zabraniecki (archives 2024) — Douleur osseuse d'effort, fractures de fatigue et de contrainte",
+      "isAnnale": false,
+      "question": "Différence entre fracture de stress (contrainte) et fracture de fatigue (insuffisance) ?",
+      "options": [
+        "Stress : os normal et effort inhabituel",
+        "Fatigue : os fragile et contraintes normales",
+        "Stress : plutôt sujet jeune sportif",
+        "Fatigue : toujours sur un os sain"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La fracture de fatigue survient sur un os fragilisé (ostéoporose, ostéomalacie), plutôt chez le sujet âgé.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-06",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "source": "Dr L. Zabraniecki (archives 2024) — Douleur osseuse d'effort, fractures de fatigue et de contrainte",
+      "isAnnale": false,
+      "question": "Quels sont les sites à risque nécessitant une décharge stricte ?",
+      "options": [
+        "Sésamoïdes",
+        "Os naviculaire",
+        "Base du 5e métatarsien",
+        "Col du fémur",
+        "Diaphyse de M2"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "La diaphyse de M2 est fréquente mais pas à risque : marche en douceur selon l'indolence.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "q-z24-07",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "source": "Dr L. Zabraniecki (archives 2024) — Douleur osseuse d'effort, fractures de fatigue et de contrainte",
+      "isAnnale": false,
+      "question": "Quand la radio standard montre-t-elle une fracture de fatigue ?",
+      "options": [
+        "Souvent normale au début, cal visible vers 15 jours-3 semaines",
+        "Toujours positive dès le premier jour",
+        "Jamais visible",
+        "Seulement après 6 mois"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Cal en bulbe d'oignon (cortical) ou bande d'ostéosclérose perpendiculaire aux travées (spongieux) à 2-3 semaines.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-z24-08",
+      "sheetId": "zab-2024-rachis",
+      "source": "Dr L. Zabraniecki (archives 2024) — Pathologies rachidiennes mécaniques : lombalgie, lombosciatique, canal lombaire rétréci",
+      "isAnnale": false,
+      "question": "Atteinte de la racine S1 :",
+      "options": [
+        "Difficulté à marcher sur la pointe des pieds",
+        "Réflexe achilléen diminué ou aboli",
+        "Douleur jusqu'au 1er orteil par le dos du pied",
+        "Douleur face postérieure jusque sous le pied"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Le trajet vers le dos du pied et le 1er orteil correspond à L5.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-z24-09",
+      "sheetId": "zab-2024-rachis",
+      "source": "Dr L. Zabraniecki (archives 2024) — Pathologies rachidiennes mécaniques : lombalgie, lombosciatique, canal lombaire rétréci",
+      "isAnnale": false,
+      "question": "Quelles situations de lombosciatique sont des urgences ?",
+      "options": [
+        "Lombosciatique hyperalgique",
+        "Lombosciatique paralysante",
+        "Syndrome de la queue de cheval",
+        "Lombosciatique avec Lasègue à 60°"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Les 3 motifs d'urgence/hospitalisation : hyperalgique, paralysante, queue de cheval.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-z24-10",
+      "sheetId": "zab-2024-rachis",
+      "source": "Dr L. Zabraniecki (archives 2024) — Pathologies rachidiennes mécaniques : lombalgie, lombosciatique, canal lombaire rétréci",
+      "isAnnale": false,
+      "question": "Patiente de 70 ans, douleurs des 2 jambes à la marche au bout de 500 m, soulagées penchée en avant sur son caddie :",
+      "options": [
+        "Canal lombaire rétréci",
+        "Hernie discale aiguë du sujet jeune",
+        "Lumbago",
+        "Fracture de fatigue"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Claudication radiculaire pluri-radiculaire du sujet âgé, soulagée par la flexion : canal lombaire rétréci.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-dch-01",
+      "sheetId": "dechir-naviculaire-accessoire",
+      "source": "Dr Y. Dechir (archives 2024) — Syndrome de l'os naviculaire accessoire",
+      "isAnnale": false,
+      "question": "Quel type d'os naviculaire accessoire est le plus souvent symptomatique ?",
+      "options": [
+        "Type II (relié par une synchondrose)",
+        "Type I (sésamoïde du TP)",
+        "Type III (tubérosité proéminente)",
+        "Aucun, il est toujours asymptomatique"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Le type II (50 %) est relié au naviculaire par une synchondrose qui se déstabilise ou dégénère.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-dch-02",
+      "sheetId": "dechir-naviculaire-accessoire",
+      "source": "Dr Y. Dechir (archives 2024) — Syndrome de l'os naviculaire accessoire",
+      "isAnnale": false,
+      "question": "À propos de l'os naviculaire accessoire :",
+      "options": [
+        "Il est situé dans le tendon du tibial postérieur",
+        "Une tendinopathie du TP est associée dans environ 75 % des cas",
+        "Il peut favoriser un pied plat valgus",
+        "Il est le plus souvent unilatéral"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Il est bilatéral dans 50 à 90 % des cas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-dch-03",
+      "sheetId": "dechir-pied-creux",
+      "source": "Dr Y. Dechir (archives 2024) — Pied creux de l'adulte",
+      "isAnnale": false,
+      "question": "Quelles sont les causes les plus fréquentes de pied creux de l'adulte ?",
+      "options": [
+        "Neurologiques (ex. Charcot-Marie-Tooth)",
+        "Idiopathiques (essentiel)",
+        "Rhumatologiques",
+        "Infectieuses"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "Neuro et idiopathique (> 50 %) ; toujours rechercher une maladie neurologique familiale.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-dch-04",
+      "sheetId": "dechir-pied-creux",
+      "source": "Dr Y. Dechir (archives 2024) — Pied creux de l'adulte",
+      "isAnnale": false,
+      "question": "Le test de la planchette de Coleman permet de :",
+      "options": [
+        "Savoir si le varus de l'arrière-pied est réductible ou fixé",
+        "Mesurer la rétraction des gastrocnémiens",
+        "Mettre en évidence une synostose",
+        "Tester la force du tibial antérieur"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Varus réductible = orthèse de relèvement de M1 ; varus fixé = coin postéro-latéral.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-dch-05",
+      "sheetId": "dechir-pied-creux",
+      "source": "Dr Y. Dechir (archives 2024) — Pied creux de l'adulte",
+      "isAnnale": false,
+      "question": "Signes cliniques du pied creux :",
+      "options": [
+        "Métatarsalgies",
+        "Griffes d'orteils avec durillons dorsaux",
+        "Entorses répétées en varus",
+        "Saillie de la tête du talus au bord médial"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "La saillie médiale de la tête du talus est un signe de pied plat valgus.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-dch-06",
+      "sheetId": "dechir-pied-plat-valgus",
+      "source": "Dr Y. Dechir (archives 2024) — Pied plat valgus de l'adulte",
+      "isAnnale": false,
+      "question": "Classification de Myerson : stade 3 ?",
+      "options": [
+        "Rupture du tibial postérieur, arrière-pied enraidi en valgus",
+        "Douleur sans déformation",
+        "Pied plat valgus avec arrière-pied souple",
+        "Valgus de la talo-crurale"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "1 : douleur ; 2 : PPV souple ; 3 : rupture TP + rigide ; 4 : valgus talo-crural.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-dch-07",
+      "sheetId": "dechir-pied-plat-valgus",
+      "source": "Dr Y. Dechir (archives 2024) — Pied plat valgus de l'adulte",
+      "isAnnale": false,
+      "question": "Adolescent, crise douloureuse brutale, valgus fixé de l'arrière-pied et contracture des fibulaires :",
+      "options": [
+        "Pied plat valgus contracturé sur synostose du tarse",
+        "Pied plat statique de l'enfant",
+        "Pied creux essentiel",
+        "Tendinopathie d'Achille"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "Rechercher la synostose (calcanéo-naviculaire ou talo-calcanéenne) au scanner.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "q-dch-08",
+      "sheetId": "dechir-tendinopathies-achille",
+      "source": "Dr Y. Dechir (archives 2024) — Tendinopathies de cheville et du pied (Achille)",
+      "isAnnale": false,
+      "question": "Facteurs de risque médicamenteux de tendinopathie :",
+      "options": [
+        "Fluoroquinolones",
+        "Statines",
+        "Corticoïdes",
+        "Paracétamol"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "FQ ++, statines et corticoïdes fragilisent le tendon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "q-dch-09",
+      "sheetId": "dechir-tendinopathies-achille",
+      "source": "Dr Y. Dechir (archives 2024) — Tendinopathies de cheville et du pied (Achille)",
+      "isAnnale": false,
+      "question": "Traitement d'une tendinopathie d'Achille :",
+      "options": [
+        "Repos et étirements excentriques (Stanish)",
+        "Surélévation talonnière en phase aiguë puis diminution",
+        "Infiltration de corticoïdes dans le tendon",
+        "Correction d'un varus calcanéen par orthèse"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Pas d'infiltration de corticoïdes : risque de rupture.",
       "difficulty": "easy"
     }
   ],
@@ -1473,6 +3198,307 @@
       "front": "Anat palpatoire Q60 : 5e métatarsien — comment le palper ?",
       "back": "Position : Assis\nTrouver : Saillie au milieu du bord latéral du pied.",
       "tag": "Anat palpa"
+    },
+    {
+      "id": "fc-zs2-01",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "front": "Les 3 familles de rhumatismes ?",
+      "back": "Mécaniques (arthroses), inflammatoires (arthrites), métaboliques (microcristallins surtout, diabète, acromégalie, hyperPTH).",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-02",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "front": "Liquide synovial : mécanique vs inflammatoire ?",
+      "back": "Mécanique : clair, < 1000 éléments/mm³. Inflammatoire : trouble, > 2000 éléments/mm³ → chercher cristaux ou germes.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-03",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "front": "Signes radio de l'arthrose ?",
+      "back": "Pincement LOCALISÉ, ostéocondensation sous-chondrale, géodes, ostéophytes marginaux, évolution lente (retard radio-clinique au début).",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-04",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "front": "Signes radio de l'arthrite ?",
+      "back": "Déminéralisation, pincement GLOBAL, érosions, destruction (synovite) ou ankylose (enthésite).",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-05",
+      "sheetId": "zab-s2-rhumato-generalites",
+      "front": "Enthèses touchées dans les spondyloarthrites ?",
+      "back": "Rachis, sternum, sacro-iliaques, talons, IPD. Évolution vers ossification / ankylose.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-06",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "front": "Pied de la PR : avant-pied ?",
+      "back": "Métatarsalgies inflammatoires, griffes, avant-pied rond / triangulaire, coup de vent fibulaire, HV instable (report 2e rayon), bursites intercapitales, 1re érosion 5e MTP.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-07",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "front": "Pied de la PR : arrière-pied ?",
+      "back": "Plat valgus : effondrement de la voûte, atteinte sous-talienne + ténosynovite du tibial postérieur.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-08",
+      "sheetId": "zab-s2-pr-spa-pieds",
+      "front": "Rôle du podologue dans la PR ?",
+      "back": "Soins, chaussage (tenir compte des mains), orthèses thermoformées/PU, orthoplasties, suivi des portes d'entrée. Pas de remboursement ALD.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-09",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "front": "3 modes de contamination ostéo-articulaire ?",
+      "back": "Inoculation directe (infiltration, chirurgie), contiguïté (troubles trophiques), hématogène.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-10",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "front": "Liquide d'arthrite septique ?",
+      "back": "Inflammatoire > 2000, souvent 50 000-100 000 éléments, PNN altérés, sans cristaux. Ponction AVANT antibiotiques.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-11",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "front": "Antibiothérapie de l'arthrite septique ?",
+      "back": "Double, synergique, probabiliste puis adaptée, bonne pénétration osseuse, IV puis per os, 6 à 12 semaines.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-12",
+      "sheetId": "zab-s2-infections-osteo-articulaires",
+      "front": "Ostéomyélite : terrain et localisation ?",
+      "back": "Enfant en croissance, voie hématogène, métaphyse « près du genou, loin du coude ».",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-13",
+      "sheetId": "zab-s2-algodystrophie",
+      "front": "Algodystrophie : les 2 phases ?",
+      "back": "Chaude (15-60 j) : douleur, œdème, peau succulente, hypersudation. Froide (2-12 mois) : raideur, rétractions, peau froide atrophique, radio pommelée.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-14",
+      "sheetId": "zab-s2-algodystrophie",
+      "front": "Algodystrophie : traitement au membre inférieur ?",
+      "back": "Rassurer, prévenir (12-15 mois), antalgiques, décharge SANS immobilisation, kiné (bains écossais) ± infiltration.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-15",
+      "sheetId": "zab-s2-goutte-cca",
+      "front": "Crise de goutte typique ?",
+      "back": "Homme mûr, MTP du gros orteil (podagre), début brutal nocturne, rouge chaud gonflé, cède en 7-10 j, desquamation en peau d'oignon.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-16",
+      "sheetId": "zab-s2-goutte-cca",
+      "front": "Cristaux de la goutte ?",
+      "back": "Urate de sodium : longues aiguilles intracellulaires (10-20 µm), en lumière polarisée.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-17",
+      "sheetId": "zab-s2-goutte-cca",
+      "front": "Goutte : traitement de la crise ?",
+      "back": "Repos, glace, membre surélevé + colchicine ou AINS (corticoïdes si CI). Chercher le facteur déclenchant.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-18",
+      "sheetId": "zab-s2-goutte-cca",
+      "front": "Goutte : traitement de fond ?",
+      "back": "Uricémie < 360 µmol/L ; allopurinol (ou febuxostat), débuté à distance de la crise, dose progressive, colchicine 6 mois, à vie, ne pas arrêter en cas de crise.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-19",
+      "sheetId": "zab-s2-goutte-cca",
+      "front": "Chondrocalcinose : cristaux et terrain ?",
+      "back": "Pyrophosphate de calcium (PPCD) dans cartilage et ménisques ; sujet > 60 ans ; genou, poignet. Chercher hémochromatose, hyperparathyroïdie.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-20",
+      "sheetId": "zab-s2-arthrose",
+      "front": "Heberden vs Bouchard ?",
+      "back": "Heberden = nodules des IPD ; Bouchard = nodules des IPP.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-21",
+      "sheetId": "zab-s2-arthrose",
+      "front": "Hallux rigidus : signes ?",
+      "back": "Arthrose 1re MTP : perte de dorsiflexion, marche en supination, surcharge du 5e rayon, cors sous l'IP, dorsal et sous la 5e tête.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-22",
+      "sheetId": "zab-s2-arthrose",
+      "front": "Arthrose de Lisfranc : 2 profils ?",
+      "back": "Post-traumatique (homme < 40 ans, unilatérale) ou rhizarthrose podale (femme > 60 ans, bilatérale, hypermobilité).",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-23",
+      "sheetId": "zab-s2-arthrose",
+      "front": "Radio de la gonarthrose ?",
+      "back": "2 genoux en charge à 30° de flexion (schuss) + défilé fémoro-patellaire.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-zs2-24",
+      "sheetId": "zab-s2-metabolisme-osseux",
+      "front": "Pic de masse osseuse ?",
+      "back": "Vers 20 ans, puis plateau, puis perte à l'âge adulte, accélérée à la ménopause.",
+      "tag": "Zabraniecki S2"
+    },
+    {
+      "id": "fc-z24-01",
+      "sheetId": "zab-2024-fausses-entorses",
+      "front": "Nouvelle nomenclature : astragale, scaphoïde, péroné ?",
+      "back": "Talus, os naviculaire, fibula. Tibio-astragalienne = talo-crurale ; sous-astragalienne = sub-talienne.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-02",
+      "sheetId": "zab-2024-fausses-entorses",
+      "front": "Que palper en plus des critères d'Ottawa ?",
+      "back": "Fibula haute (Maisonneuve), tubercules postérieur et latéral du talus, sustentaculum tali, Chopart latéral, base M5.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-03",
+      "sheetId": "zab-2024-fausses-entorses",
+      "front": "Carrefour postérieur vs conflit antéro-latéral ?",
+      "back": "Carrefour postérieur : douleur en flexion plantaire (os trigone). Conflit antéro-latéral : douleur en flexion dorsale.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-04",
+      "sheetId": "zab-2024-fausses-entorses",
+      "front": "Lisfranc : comment ne pas le rater ?",
+      "back": "Radio de face et 3/4 EN CHARGE (diastasis), écho ou TDM. Sinon arthrose en 1 an.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-05",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "front": "Fracture de fatigue la plus fréquente au pied ?",
+      "back": "Diaphyses de M2 et M3.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-06",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "front": "Traitement d'une fracture de fatigue ?",
+      "back": "Décharge plus ou moins complète sans plâtre ~45 j (stricte si site à risque), reprise selon la règle de l'indolence, chercher une ostéopathie.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-07",
+      "sheetId": "zab-2024-fractures-fatigue",
+      "front": "Signe radio d'une fracture de fatigue en os spongieux ?",
+      "back": "Bande d'ostéosclérose perpendiculaire aux travées, vers 15 j-3 semaines.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-08",
+      "sheetId": "zab-2024-rachis",
+      "front": "L5 : moteur, réflexe, trajet ?",
+      "back": "Moyen fessier et releveurs (marche sur les talons), pas de réflexe, face externe de jambe → dos du pied → 1er orteil.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-09",
+      "sheetId": "zab-2024-rachis",
+      "front": "Segment mobile de Junghans ?",
+      "back": "Disque + articulaires postérieures + ligaments.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-z24-10",
+      "sheetId": "zab-2024-rachis",
+      "front": "Signes du canal lombaire rétréci ?",
+      "back": "Sujet âgé, douleurs pluri-radiculaires à bascule, claudication radiculaire, soulagées penché en avant, ROT souvent abolis.",
+      "tag": "Zabraniecki 2024"
+    },
+    {
+      "id": "fc-dch-01",
+      "sheetId": "dechir-naviculaire-accessoire",
+      "front": "Os naviculaire accessoire : les 3 types ?",
+      "back": "I (30 %) sésamoïde du TP ; II (50 %) synchondrose, symptomatique ; III (20 %) tubérosité proéminente.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-02",
+      "sheetId": "dechir-naviculaire-accessoire",
+      "front": "Procédure de Kidner ?",
+      "back": "Résection de l'os naviculaire accessoire + réinsertion du tibial postérieur.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-03",
+      "sheetId": "dechir-pied-creux",
+      "front": "Pied tripode ?",
+      "back": "Pied creux mixte avec valgus calcanéen, avant-pied en abduction, arche externe creusée : à ne pas confondre avec un pied plat.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-04",
+      "sheetId": "dechir-pied-creux",
+      "front": "Peek-a-boo heel sign ?",
+      "back": "De face strict, on voit le bord médial du calcaneus : varus de l'arrière-pied (pied creux).",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-05",
+      "sheetId": "dechir-pied-creux",
+      "front": "Orthèse du pied creux selon Coleman ?",
+      "back": "Varus réductible : relèvement du 1er métatarsien. Varus fixé : coin postéro-latéral pronateur. + appui rétrocapital.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-06",
+      "sheetId": "dechir-pied-plat-valgus",
+      "front": "Pied plat valgus : les 3 plans ?",
+      "back": "Sagittal : perte de l'arche. Frontal : valgus de l'arrière-pied. Horizontal : abduction de l'avant-pied.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-07",
+      "sheetId": "dechir-pied-plat-valgus",
+      "front": "Orthèse du pied plat valgus ?",
+      "back": "Coin postérieur supinateur, soutien de l'arche médiale, appui rétrocapital, chaussure à contrefort.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-08",
+      "sheetId": "dechir-tendinopathies-achille",
+      "front": "Tendinopathie de traction vs de réflexion ?",
+      "back": "Traction : Achille. Réflexion (poulie) : fibulaires, TP, LFH, LFO, TA, EPH, ECO.",
+      "tag": "Dechir 2024"
+    },
+    {
+      "id": "fc-dch-09",
+      "sheetId": "dechir-tendinopathies-achille",
+      "front": "Test de Silfverskiöld ?",
+      "back": "Flexion dorsale limitée genou tendu et corrigée genou fléchi : gastrocnémiens courts.",
+      "tag": "Dechir 2024"
     }
   ]
 }

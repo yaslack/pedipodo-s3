@@ -1,0 +1,275 @@
+{
+"sheets": [
+{
+"id": "zab-s2-rhumato-generalites",
+"title": "Généralités en rhumatologie : arthrose ou arthrite ? Démarche diagnostique",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 15,
+"priority": "high",
+"summary": "Rôle du rhumatologue, classification des rhumatismes (mécaniques / inflammatoires / métaboliques), comparaison point par point arthrose vs arthrite (clinique, biologie, liquide synovial, radio), étiologies des arthrites et démarche diagnostique en 4 étapes.",
+"sections": [
+{
+"heading": "Le rhumatologue et la classification des rhumatismes",
+"bullets": [
+"Rhumatologue = spécialiste des atteintes NON chirurgicales de l'appareil locomoteur : articulaires (rhumatismes), péri-articulaires (tendons, bourses, muscles, aponévroses), osseuses (ostéoporose, rachitisme, Paget) et neurologiques périphériques.",
+"3 familles de rhumatismes : MÉCANIQUES = arthroses ; INFLAMMATOIRES = arthrites ; MÉTABOLIQUES = surtout microcristallins (goutte, chondrocalcinose) mais aussi diabète, acromégalie, hyperparathyroïdie.",
+"Articulation mobile : cartilage (glissement + amortissement, chondrocytes, NI innervé NI vascularisé), synoviale (synoviocytes qui fabriquent le liquide synovial qui lubrifie et nourrit le cartilage + cellules immunitaires), capsule/ligaments/tendons (stabilité et mobilité)."
+]
+},
+{
+"heading": "Arthrose vs arthrite : le tableau à connaître",
+"bullets": [
+"Nombre d'articulations : mono (1), oligo (2-3), poly (> 3). Durée : < 1 mois = aiguë, > 3 mois = chronique.",
+"Arthrose : point de départ le cartilage (chondropathie), évolution chronique par poussées, douleur MÉCANIQUE (à l'effort et à la mobilisation), pas de signes locaux ni généraux, perte fonctionnelle lente.",
+"Arthrite : signes locaux (rougeur, chaleur, gonflement, douleur) ± généraux (fièvre), douleur INFLAMMATOIRE (réveils nocturnes, raideur matinale > 30 min), perte fonctionnelle rapide."
+],
+"table": {
+"headers": ["", "Arthrose (mécanique)", "Arthrite (inflammatoire)"],
+"rows": [
+["Douleur", "À l'effort, calmée par le repos", "Nocturne, dérouillage matinal > 30 min"],
+["Sang", "VS, CRP, NFS normales", "VS accélérée, CRP élevée, anémie si chronique"],
+["Liquide synovial", "Clair, < 1000 éléments/mm³, ni cristaux ni germes", "Trouble, > 2000 éléments/mm³, chercher cristaux / germes"],
+["Radio", "Pincement LOCALISÉ, ostéocondensation sous-chondrale, géodes, ostéophytes", "Déminéralisation, pincement GLOBAL, érosions, destruction ou ankylose"],
+["Évolution", "Lente, sur des années", "Parfois en quelques jours"]
+]
+},
+"callout": {"type": "trap", "title": "Piège", "text": "Les deux ont un retard radio-clinique : les radios sont NORMALES au début. Un épanchement (hydarthrose) est possible aussi dans l'arthrose."}
+},
+{
+"heading": "Les étiologies des arthrites",
+"bullets": [
+"INFECTIEUSES : monoarthrite aiguë fébrile le plus souvent ; URGENCE à éliminer en priorité (risque fonctionnel en quelques heures, parfois vital). Chercher terrain, porte d'entrée, germe.",
+"MICROCRISTALLINES : monoarthrite aiguë fébrile au début puis oligo voire polyarthrite. Goutte, chondrocalcinose, apatite. Chercher terrain et facteur déclenchant.",
+"DYSIMMUNITAIRES : polyarthrite rhumatoïde (femme de 40 ans, synovite distale bilatérale symétrique, FR et anti-CCP, érosion de la 5e MTP), spondyloarthrites, connectivites.",
+"Connectivites : lupus (femme, masque lupique, photosensibilité, Raynaud, arthrites distales non destructrices, atteintes viscérales graves, ACAN et anti-ADN natifs), Gougerot-Sjögren (femme ~50 ans, syndrome sec oculo-buccal, BGSA), polymyosites/dermatopolymyosites (parfois paranéoplasiques).",
+"VASCULARITES des gros vaisseaux : pseudo-polyarthrite rhizomélique et Horton (> 60 ans, ceintures scapulaire et pelvienne, AEG, céphalées, risque de cécité → biopsie de l'artère temporale, cortisone), Takayasu (femme « sans pouls »)."
+]
+},
+{
+"heading": "Les spondyloarthrites et le territoire enthésique",
+"bullets": [
+"SPA : homme jeune, enthèses (rachis, sacro-iliaques) + synovites asymétriques, très sensible aux AINS, HLA B27, radio : sacro-iliite et syndesmophytes (ankylose).",
+"Rhumatisme psoriasique : psoriasis cutané ou unguéal (ou familial), enthèses (IPD) + synovites type PR mais ASYMÉTRIQUES, HLA B16-17 ou B27.",
+"Arthrites réactionnelles : sujet jeune, oligoarthrite migratrice, uvéite, infection uro-génitale ou digestive (chlamydiae, mycoplasmes, shigelles, salmonelles, yersinia), HLA B27.",
+"Entérocolopathies (RCH, Crohn) : oligo/monoarthrites + enthésites.",
+"Enthèses touchées : rachis, sternum, sacro-iliaques, TALONS, IPD. L'enthésite évolue vers l'ossification ou l'ankylose."
+]
+},
+{
+"heading": "La démarche diagnostique en 4 étapes",
+"bullets": [
+"1) Clinique et interrogatoire (la base) : mode de survenue, facteurs déclenchants et calmants, antécédents personnels et familiaux, état général, rythme, topographie (enthèses ou synoviale), symétrie, signes extra-articulaires (peau, digestif, yeux, uro-génital…).",
+"2) Radiographies de base, comparatives : souvent 2 mains, 2 pieds, bassin ± rachis.",
+"3) Biologie de débrouillage : NFS, VS, CRP, électrophorèse ; ionogramme, créatinine, bilan hépatique ; TSH ; immunologie (ACAN, FR, anti-CCP, HLA).",
+"4) Liquide articulaire = la confirmation locale (cytologie, cristaux, germes).",
+"Plus on traite tôt, moins il y a de lésions irréversibles ; partenariat médecin traitant / spécialiste. Rhumatismes inclassés = 30 % des cas (dont le rhumatisme palindromique) : seul le suivi permet de conclure."
+],
+"callout": {"type": "key", "title": "Règle d'or", "text": "Tout épanchement doit être ponctionné et tout liquide ponctionné doit être analysé."}
+}
+],
+"keyTakeaways": [
+"Arthrose = mécanique, cartilage, biologie normale, liquide clair < 1000 éléments, pincement localisé + ostéophytes.",
+"Arthrite = inflammatoire, réveils nocturnes + raideur > 30 min, VS/CRP élevées, liquide trouble > 2000 éléments, pincement global + érosions.",
+"Arthrite infectieuse = urgence à éliminer en premier.",
+"PR = femme de 40 ans, synovite distale bilatérale symétrique, FR + anti-CCP, érosion de la 5e MTP.",
+"Démarche : clinique → radios comparatives → biologie → liquide articulaire."
+]
+},
+{
+"id": "zab-s2-pr-spa-pieds",
+"title": "Les pieds dans la polyarthrite rhumatoïde et les spondyloarthropathies",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 15,
+"priority": "high",
+"summary": "Atteintes podologiques de la SPA (talalgies inflammatoires, orteil en saucisse), du rhumatisme psoriasique et de la PR (métatarsalgies inflammatoires, avant-pied rond/triangulaire, hallux valgus instable, plat valgus par ténosynovite du tibial postérieur) et rôle du pédicure-podologue.",
+"sections": [
+{
+"heading": "Rappels : spondyloarthropathies et PR",
+"bullets": [
+"Spondyloarthropathies : SPA, rhumatisme psoriasique, arthrites réactionnelles, entérocolopathies (RCH, Crohn), SAPHO (acné, pustulose).",
+"PR : femme de 40 ans, atteinte synoviale distale bilatérale et symétrique (parfois rhizomélique chez le sujet âgé), syndrome inflammatoire, FR et anti-CCP, érosions (5e MTP).",
+"Unité anatomopathologique de la PR : membrane synoviale (et péritenon) → pannus synovial (synovite rhumatoïde) → destruction articulaire (érosions, pincements)."
+]
+},
+{
+"heading": "Le pied des spondyloarthropathies",
+"bullets": [
+"Atteintes fréquentes, parfois INITIALES, du talon au bout des orteils : ostéo-articulaires, tendineuses, cutanées ou unguéales.",
+"SPA : talalgies plantaires INFLAMMATOIRES (enthésite), pseudo-gouttes, atteinte des IPD, orteils « en saucisse » (dactylite).",
+"Rhumatisme psoriasique : talalgies, 1re MTP, IPD et dactylites, synovites et tarsites, ténosynovites, psoriasis cutané et/ou unguéal ; 30 % de formes destructrices (orteils en lorgnette)."
+],
+"callout": {"type": "clinical", "title": "Réflexe podo", "text": "Talalgie plantaire chez un homme jeune, qui réveille la nuit et se calme sous AINS + ongles psoriasiques ou orteil en saucisse → penser spondyloarthrite et adresser."}
+},
+{
+"heading": "Le pied rhumatoïde",
+"bullets": [
+"Atteinte très fréquente, parfois initiale (30 %). Intrication des atteintes inflammatoires (synoviales, ténosynoviales du tibial postérieur) et mécaniques (marche avec chaussures).",
+"AVANT-PIED : métatarsalgies inflammatoires puis déformations progressives ; griffes d'orteils et conflits pied-chaussure ; avant-pied rond, avant-pied triangulaire, coup de vent fibulaire.",
+"Hallux valgus rhumatoïde très instable avec report de charge sur le 2e rayon ; hallux rigidus possible. Atteinte des MTP et IPP mais aussi du médio-tarse (Lisfranc). Bursites sous- et surtout inter-capitales. 1re érosion sur la 5e MTP.",
+"MÉDIO et ARRIÈRE-PIED : PLAT VALGUS = effondrement de la voûte par atteinte du tarse et des systèmes capsulo-ligamentaires sous la mise en charge ; le valgus s'explique par l'atteinte sous-talienne et la ténosynovite du TIBIAL POSTÉRIEUR.",
+"Plus rares : ténosynovite des fibulaires, talalgie postérieure sur bursite rétro-achilléenne, talalgie plantaire de myo-aponévrosite sur pied plat."
+]
+},
+{
+"heading": "Prise en charge et rôle du podologue",
+"bullets": [
+"Prise en charge pluridisciplinaire : « on traite un patient avec sa maladie ». Information, rééducation, traitements locaux (orthèses, infiltrations), AINS et antalgiques, traitements de fond (salazopyrine, méthotrexate, léflunomide, biothérapies).",
+"Pieds : antalgiques, traitements physiques (kiné, cryothérapie, ondes de choc), chirurgie, soins de pédicurie, conseils de chaussage (ville, CHUP, thérapeutiques sur mesure), orthèses et orthoplasties.",
+"Podologue : soins classiques et conseils de chaussage en tenant compte du handicap des mains, hanches et genoux ; orthèses plantaires thermoformées sur moulage ou PU ; orthoplasties ; suivi régulier.",
+"Surveiller les PORTES D'ENTRÉE infectieuses (plaies) : patients souvent sous immunosuppresseurs.",
+"Problème : pas de remboursement des soins de podologie au titre de l'ALD pour la PR."
+]
+}
+],
+"keyTakeaways": [
+"SPA : talalgies inflammatoires, orteil en saucisse, IPD ; psoriasique : 30 % de formes destructrices.",
+"PR : atteinte du pied dans 30 % des cas au début ; 1re érosion = 5e MTP.",
+"Avant-pied rhumatoïde : rond, triangulaire, coup de vent fibulaire, HV instable avec report sur le 2e rayon.",
+"Plat valgus rhumatoïde = sous-talienne + ténosynovite du tibial postérieur.",
+"Podo : orthèses, orthoplasties, chaussage, surveillance des plaies ; pas de remboursement ALD."
+]
+},
+{
+"id": "zab-s2-infections-osteo-articulaires",
+"title": "Infections ostéo-articulaires : arthrite septique, spondylodiscite, ostéite",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 20,
+"priority": "high",
+"summary": "Définitions, modes de contamination et germes ; arthrite septique (urgence : ponction avant antibiotiques), arthrite sur prothèse, spondylodiscite, ostéite et ostéomyélite aiguës, ostéite chronique.",
+"sections": [
+{
+"heading": "Définitions, contamination, germes",
+"bullets": [
+"Os = ostéite ou ostéomyélite ; articulation = arthrite ; rachis = spondylodiscite. < 3 semaines = aiguë, > 3 semaines = chronique.",
+"3 modes : inoculation directe (infiltration, chirurgie) ; extension par contiguïté (troubles trophiques vasculaires ou neurologiques : mal perforant, ulcère) ; voie hématogène (cutanée, digestive, uro-génitale, endovasculaire).",
+"Germes : post-chirurgie, infiltration, cathéter, diabète, artérite → Staphylocoque doré, streptocoque, staph à coagulase négative ; uro-génital → BGN, gonocoque ; animaux, produits laitiers → brucellose, pasteurellose, Lyme ; immunodéprimés, migrants → BK, champignons ; enfant → Haemophilus influenzae."
+]
+},
+{
+"heading": "Arthrite septique : URGENCE rhumatologique",
+"bullets": [
+"Terrain +++ : immunodépression, diabète, alcoolisme, corticothérapie, rhumatisme inflammatoire, matériel étranger. Incidence 2 à 10/100 000.",
+"Monoarthrite dans 80-90 % (genou > épaule > hanche), polyarticulaire ~10 %, voie hématogène la plus fréquente.",
+"Clinique : douleur articulaire BRUTALE, impotence fonctionnelle majeure, signes inflammatoires locaux marqués, signes généraux inconstants (fièvre, frissons), chercher terrain et porte d'entrée.",
+"Biologie : hyperleucocytose à PNN, VS et CRP élevées. PONCTION AVANT TOUTE ANTIBIOTHÉRAPIE : liquide inflammatoire > 2000 éléments, souvent 50 000 à 100 000, PNN altérés, sans cristaux. Examen direct + culture ; hémocultures, ECBU, prélèvement de la porte d'entrée.",
+"Imagerie : radio normale au début ; 10-15 j déminéralisation épiphysaire ; 3-4 semaines pincement global et érosions. Écho (hanche, guide la ponction), IRM si doute.",
+"Diagnostic différentiel : arthrite inflammatoire (PR, SPA), microcristalline (goutte, chondrocalcinose +++).",
+"Traitement : immobilisation antalgique, antibiothérapie DOUBLE, synergique, probabiliste puis adaptée, IV puis per os, 6 à 12 semaines ; évacuation du liquide (ponctions, lavage) ; kiné passive ; traitement de la porte d'entrée. Complications : ankylose, arthrose secondaire, septicémie, endocardite, choc septique."
+],
+"callout": {"type": "key", "title": "À retenir", "text": "Toute monoarthrite aiguë fébrile = arthrite septique jusqu'à preuve du contraire : ponction AVANT les antibiotiques."}
+},
+{
+"heading": "Arthrite sur prothèse et spondylodiscite",
+"bullets": [
+"Prothèse (hanche >> genou) : précoce (< 3-4 semaines, péri-opératoire) ou tardive (hématogène). Clinique pauvre (douleur, impotence, parfois fistule), syndrome inflammatoire inconstant, liseré clair péri-prothétique sur radios successives ; arthrographie +++ ; traitement médico-chirurgical difficile.",
+"Spondylodiscite : infection du disque et des plateaux adjacents, voie hématogène +++. Staph aureus et epidermidis > 50 %, BGN, strepto, BK (mal de Pott), brucellose. 2 hommes/1 femme, > 50 ans. Lombaire 50 % > dorsal 40 % > cervical 10 %, 1 étage dans 80 %.",
+"Clinique : rachialgie d'allure inflammatoire ± radiculalgie, raideur, percussion des épineuses douloureuse, signes généraux, signes neuro à rechercher, porte d'entrée (peau, endocardite, ORL, dents).",
+"Radio en retard de 3-4 semaines : pincement discal (1er signe) puis érosions des plateaux en miroir. IRM = référence. Preuve : ponction-biopsie disco-vertébrale radioguidée.",
+"Traitement : immobilisation ± corset 1-2 mois, antibiotiques prolongés (3 à 12 mois pour BK), chirurgie si compression neurologique."
+]
+},
+{
+"heading": "Ostéite et ostéomyélite",
+"bullets": [
+"Ostéite = post-traumatique, post-chirurgicale ou par contiguïté ; ostéomyélite = voie hématogène (ostéo-thrombophlébite métaphysaire), surtout chez l'ENFANT (« près du genou, loin du coude »).",
+"Ostéite aiguë (adulte, après chirurgie ou fracture ouverte) : douleur osseuse localisée, inflammation, écoulement ou simple retard de cicatrisation, fièvre vespérale. Biopsie osseuse avant antibiotiques (staph doré +++). Antibiotiques 6 semaines à plusieurs mois + chirurgie (excision des tissus nécrosés).",
+"Ostéomyélite aiguë : douleur métaphysaire intense pseudo-fracturaire, fièvre élevée ; radio normale au début puis appositions périostées, abcès, séquestre après 3 semaines ; IRM précoce.",
+"Ostéite CHRONIQUE : infection aiguë méconnue ou mal traitée ; clinique pauvre, FISTULE avec écoulement = pathognomonique ; géodes, ostéocondensation ; prélèvements profonds chirurgicaux (le germe de surface n'est pas toujours le bon) ; antibiotiques adaptés (jamais probabilistes) ≥ 3 mois + chirurgie."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Mal perforant plantaire du diabétique qui ne cicatrise pas, os au contact du stylet = ostéite par contiguïté : adresser en urgence."}
+}
+],
+"keyTakeaways": [
+"Contamination : directe, contiguïté, hématogène (la plus fréquente pour l'arthrite).",
+"Arthrite septique : monoarthrite brutale (genou), ponction avant antibiotiques, liquide > 50 000 PNN sans cristaux.",
+"Antibiothérapie double, IV puis per os, 6-12 semaines.",
+"Spondylodiscite : pincement discal = 1er signe radio, IRM = référence, biopsie disco-vertébrale.",
+"Ostéite chronique : fistule pathognomonique, prélèvements profonds."
+]
+},
+{
+"id": "zab-s2-algodystrophie",
+"title": "Algodystrophie (syndrome douloureux régional complexe)",
+"teacher": "Dr Laurent Zabraniecki (S2)",
+"durationMin": 15,
+"priority": "high",
+"summary": "Définition, facteurs déclenchants (traumatisme après intervalle libre), phase chaude puis froide, biologie normale, radio « pommelée » retardée, scintigraphie, les 3 réflexes diagnostiques et le traitement (rassurer, décharge sans immobilisation au membre inférieur).",
+"sections": [
+{
+"heading": "Définition et causes",
+"bullets": [
+"Atteinte douloureuse centrée sur une articulation avec phénomènes para-articulaires : cutanés, capsulo-ligamentaires, vasculaires, sympathiques. Physiopathologie mal connue : « orage neurosympathique » avec hypervascularisation, stase et hyper-remodelage osseux (déminéralisation localisée réversible).",
+"Facteurs déclenchants : TRAUMATISME +++ majeur (fracture, chirurgie) ou mineur, après un INTERVALLE LIBRE de plusieurs semaines ; médicaments (barbituriques, isoniazide) ; neuro (AVC côté hémiplégique, zona, neuropathie) ; pathologie intra-thoracique (épaule) ; grossesse (hanche) ; 20 % sans cause.",
+"Terrain favorisant : anxiété, dépression, diabète, dysthyroïdie, dyslipidémie, séquelles de phlébite."
+]
+},
+{
+"heading": "Évolution en phases",
+"bullets": [
+"Phase CHAUDE pseudo-inflammatoire (15-60 j) : douleurs intenses centrées sur une région (main, pied), œdème péri-articulaire, peau « succulente », hypersudation. Biologie : PAS de syndrome inflammatoire, liquide articulaire MÉCANIQUE.",
+"Phase FROIDE (2-12 mois ou plus) : douleurs qui diminuent, RAIDEUR +++ par rétraction capsulo-tendineuse, peau atrophique et froide, chute des poils, cyanose de déclivité ; radio : déminéralisation hétérogène « pommelée ».",
+"Guérison avec risque de séquelles (rétractions). Formes : épaule (rétraction capsulaire), syndrome épaule-main ; genou avec rotule « blindée » ; formes parcellaires ; pied/cheville souvent post-traumatique, douleurs moins intenses."
+]
+},
+{
+"heading": "Examens complémentaires",
+"bullets": [
+"Biologie (NFS, VS, CRP) NORMALE ; liquide articulaire mécanique et stérile (toujours ponctionner un épanchement).",
+"Radio (articulation atteinte et voisines) retardée de 3-4 semaines : déminéralisation hétérogène « pommelée » avec INTERLIGNE NORMAL.",
+"Scintigraphie si doute : positive > 90 % en phase chaude (hyperfixation diffuse, et des articulations sus/sous-jacentes dans > 50 %), peut s'inverser en phase froide.",
+"IRM si doute : œdème intra-osseux étendu aux métaphyses (hypo T1, hyper T2). Arthrographie de l'épaule en phase froide : volume articulaire diminué."
+],
+"callout": {"type": "trap", "title": "Piège", "text": "Pseudo-inflammatoire ne veut pas dire inflammatoire : VS et CRP sont NORMALES dans l'algodystrophie."}
+},
+{
+"heading": "Les 3 réflexes et le traitement",
+"bullets": [
+"Réflexe 1 (toutes articulations) : éliminer une ARTHRITE SEPTIQUE, surtout en post-chirurgical.",
+"Réflexe 2 (membre supérieur) : éliminer une pathologie de proximité : intra-thoracique (coronarienne, cancer du poumon), neurologique (tumeur cérébrale, AVC), thyroïdienne.",
+"Réflexe 3 (membre inférieur) : éliminer une ostéoporose/ostéopénie et ses causes si algodystrophie spontanée et migrante.",
+"Diagnostics différentiels : phase chaude → arthrite septique, autre arthrite ; phase froide → contusion osseuse, fissure de fatigue, ostéonécrose (hanche).",
+"Traitement : RASSURER (guérison constante, jamais de récidive sur la même articulation), PRÉVENIR (12 à 15 mois d'évolution), antalgiques, anxiolytiques. Membre sup : pas d'immobilisation, arthrodistension + infiltration, kiné douce intensive. Membre INF : DÉCHARGE SANS IMMOBILISATION, kiné (bains écossais) ± infiltration. Bisphosphonates dans les formes résistantes (hors AMM)."
+]
+}
+],
+"keyTakeaways": [
+"Traumatisme + intervalle libre de quelques semaines → douleur, œdème, peau succulente.",
+"Biologie normale, liquide mécanique, radio pommelée à interligne conservé (retard 3-4 semaines).",
+"Phase chaude puis froide (raideur, rétractions), 12-15 mois.",
+"3 réflexes : arthrite septique, cause de proximité (MS), ostéoporose (MI).",
+"Membre inférieur : décharge sans immobilisation, bains écossais."
+]
+}
+],
+"questions": [
+{"id":"q-zs2-01","sheetId":"zab-s2-rhumato-generalites","question":"Quelles caractéristiques orientent vers une arthrite plutôt qu'une arthrose ?","options":["Réveils nocturnes et raideur matinale > 30 min","Liquide synovial trouble à plus de 2000 éléments/mm³","Pincement localisé de l'interligne avec ostéophytes","VS et CRP élevées"],"correctIndices":[0,1,3],"explanation":"Le pincement LOCALISÉ avec ostéophytes est typique de l'arthrose ; l'arthrite donne un pincement global et des érosions.","difficulty":"easy"},
+{"id":"q-zs2-02","sheetId":"zab-s2-rhumato-generalites","question":"Quel est le profil du liquide synovial dans l'arthrose ?","options":["Clair, moins de 1000 éléments nucléés/mm³, sans cristaux ni germes","Trouble, plus de 2000 éléments/mm³","Purulent à PNN altérés","Hémorragique"],"correctIndices":[0],"explanation":"Liquide mécanique : clair, < 1000 éléments/mm³, pas de cristaux ni de germes.","difficulty":"easy"},
+{"id":"q-zs2-03","sheetId":"zab-s2-rhumato-generalites","question":"Profil typique de la polyarthrite rhumatoïde selon le cours ?","options":["Femme de 40 ans, synovite distale bilatérale et symétrique","FR et anti-CCP","Première érosion sur la 5e MTP","Homme jeune HLA B27 avec sacro-iliite"],"correctIndices":[0,1,2],"explanation":"L'homme jeune HLA B27 avec sacro-iliite correspond à la spondylarthrite ankylosante.","difficulty":"medium"},
+{"id":"q-zs2-04","sheetId":"zab-s2-rhumato-generalites","question":"Dans l'ordre, quelles sont les 4 étapes de la démarche diagnostique devant un rhumatisme ?","options":["Clinique/interrogatoire → radios de base → biologie de débrouillage → liquide articulaire","Biologie → IRM → clinique → biopsie","Liquide articulaire → clinique → radio → scintigraphie","Radio → clinique → traitement d'épreuve → biologie"],"correctIndices":[0],"explanation":"La clinique est la base, puis radios comparatives, biologie (NFS, VS, CRP, immunologie), et le liquide articulaire confirme localement.","difficulty":"easy"},
+{"id":"q-zs2-05","sheetId":"zab-s2-pr-spa-pieds","question":"Dans la PR, quelles atteintes expliquent le pied plat valgus ?","options":["Atteinte de l'articulation sous-talienne","Ténosynovite du tibial postérieur","Ténosynovite du long fléchisseur de l'hallux","Rupture du tendon calcanéen"],"correctIndices":[0,1],"explanation":"Le valgus s'explique par l'atteinte sous-talienne et la ténosynovite du tibial postérieur, avec effondrement de la voûte sous la mise en charge.","difficulty":"medium"},
+{"id":"q-zs2-06","sheetId":"zab-s2-pr-spa-pieds","question":"Quelles déformations de l'avant-pied sont décrites dans la PR ?","options":["Avant-pied rond","Avant-pied triangulaire","Coup de vent fibulaire","Pied creux interne"],"correctIndices":[0,1,2],"explanation":"Avant-pied rond, triangulaire et coup de vent fibulaire, avec griffes d'orteils et hallux valgus instable reportant la charge sur le 2e rayon.","difficulty":"medium"},
+{"id":"q-zs2-07","sheetId":"zab-s2-pr-spa-pieds","question":"Signes podologiques évocateurs d'une spondyloarthropathie ?","options":["Talalgie plantaire inflammatoire","Orteil en saucisse (dactylite)","Atteinte des IPD","Érosion isolée de la 5e MTP chez une femme de 40 ans"],"correctIndices":[0,1,2],"explanation":"L'érosion de la 5e MTP est la première érosion typique de la PR.","difficulty":"medium"},
+{"id":"q-zs2-08","sheetId":"zab-s2-infections-osteo-articulaires","question":"Devant une suspicion d'arthrite septique, que faut-il faire avant toute antibiothérapie ?","options":["Une ponction articulaire avec examen direct et culture","Des hémocultures","Une IRM obligatoire","Une biopsie osseuse systématique"],"correctIndices":[0,1],"explanation":"La ponction (preuve directe) et les hémocultures (preuve indirecte) se font avant les antibiotiques. L'IRM ne sert qu'en cas de doute.","difficulty":"medium"},
+{"id":"q-zs2-09","sheetId":"zab-s2-infections-osteo-articulaires","question":"Quel est le premier signe radiographique d'une spondylodiscite ?","options":["Pincement discal","Érosions des plateaux en miroir","Bloc vertébral","Syndesmophyte"],"correctIndices":[0],"explanation":"Le pincement discal est le 1er signe, en retard de 3-4 semaines sur la clinique ; puis érosions en miroir. L'IRM est l'examen de référence.","difficulty":"medium"},
+{"id":"q-zs2-10","sheetId":"zab-s2-infections-osteo-articulaires","question":"Quel signe est pathognomonique d'une ostéite chronique ?","options":["Une fistule avec écoulement","Une fièvre élevée","Une hyperleucocytose majeure","Une douleur nocturne"],"correctIndices":[0],"explanation":"La clinique est souvent pauvre ; la fistule est pathognomonique. Le germe doit être recherché par prélèvements profonds chirurgicaux.","difficulty":"easy"},
+{"id":"q-zs2-11","sheetId":"zab-s2-algodystrophie","question":"Quelle biologie trouve-t-on en phase chaude d'algodystrophie ?","options":["NFS, VS et CRP normales","Liquide articulaire mécanique et stérile","Syndrome inflammatoire franc","Liquide articulaire à PNN altérés"],"correctIndices":[0,1],"explanation":"La phase chaude est PSEUDO-inflammatoire : la biologie est normale et le liquide mécanique.","difficulty":"medium"},
+{"id":"q-zs2-12","sheetId":"zab-s2-algodystrophie","question":"Quels sont les « 3 réflexes » devant une algodystrophie ?","options":["Éliminer une arthrite septique","Au membre supérieur, éliminer une pathologie de proximité (thoracique, neuro, thyroïde)","Au membre inférieur, éliminer une ostéoporose si forme spontanée et migrante","Immobiliser strictement le membre"],"correctIndices":[0,1,2],"explanation":"L'immobilisation est contre-indiquée ; au membre inférieur on met en décharge sans immobiliser.","difficulty":"hard"},
+{"id":"q-zs2-13","sheetId":"zab-s2-algodystrophie","question":"Aspect radiographique typique de l'algodystrophie ?","options":["Déminéralisation hétérogène « pommelée » avec interligne normal","Pincement global et érosions","Ostéophytes marginaux","Liseré clair péri-prothétique"],"correctIndices":[0],"explanation":"La déminéralisation pommelée apparaît avec 3-4 semaines de retard, sans atteinte de l'interligne.","difficulty":"easy"}
+],
+"flashcards": [
+{"id":"fc-zs2-01","sheetId":"zab-s2-rhumato-generalites","front":"Les 3 familles de rhumatismes ?","back":"Mécaniques (arthroses), inflammatoires (arthrites), métaboliques (microcristallins surtout, diabète, acromégalie, hyperPTH).","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-02","sheetId":"zab-s2-rhumato-generalites","front":"Liquide synovial : mécanique vs inflammatoire ?","back":"Mécanique : clair, < 1000 éléments/mm³. Inflammatoire : trouble, > 2000 éléments/mm³ → chercher cristaux ou germes.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-03","sheetId":"zab-s2-rhumato-generalites","front":"Signes radio de l'arthrose ?","back":"Pincement LOCALISÉ, ostéocondensation sous-chondrale, géodes, ostéophytes marginaux, évolution lente (retard radio-clinique au début).","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-04","sheetId":"zab-s2-rhumato-generalites","front":"Signes radio de l'arthrite ?","back":"Déminéralisation, pincement GLOBAL, érosions, destruction (synovite) ou ankylose (enthésite).","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-05","sheetId":"zab-s2-rhumato-generalites","front":"Enthèses touchées dans les spondyloarthrites ?","back":"Rachis, sternum, sacro-iliaques, talons, IPD. Évolution vers ossification / ankylose.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-06","sheetId":"zab-s2-pr-spa-pieds","front":"Pied de la PR : avant-pied ?","back":"Métatarsalgies inflammatoires, griffes, avant-pied rond / triangulaire, coup de vent fibulaire, HV instable (report 2e rayon), bursites intercapitales, 1re érosion 5e MTP.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-07","sheetId":"zab-s2-pr-spa-pieds","front":"Pied de la PR : arrière-pied ?","back":"Plat valgus : effondrement de la voûte, atteinte sous-talienne + ténosynovite du tibial postérieur.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-08","sheetId":"zab-s2-pr-spa-pieds","front":"Rôle du podologue dans la PR ?","back":"Soins, chaussage (tenir compte des mains), orthèses thermoformées/PU, orthoplasties, suivi des portes d'entrée. Pas de remboursement ALD.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-09","sheetId":"zab-s2-infections-osteo-articulaires","front":"3 modes de contamination ostéo-articulaire ?","back":"Inoculation directe (infiltration, chirurgie), contiguïté (troubles trophiques), hématogène.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-10","sheetId":"zab-s2-infections-osteo-articulaires","front":"Liquide d'arthrite septique ?","back":"Inflammatoire > 2000, souvent 50 000-100 000 éléments, PNN altérés, sans cristaux. Ponction AVANT antibiotiques.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-11","sheetId":"zab-s2-infections-osteo-articulaires","front":"Antibiothérapie de l'arthrite septique ?","back":"Double, synergique, probabiliste puis adaptée, bonne pénétration osseuse, IV puis per os, 6 à 12 semaines.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-12","sheetId":"zab-s2-infections-osteo-articulaires","front":"Ostéomyélite : terrain et localisation ?","back":"Enfant en croissance, voie hématogène, métaphyse « près du genou, loin du coude ».","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-13","sheetId":"zab-s2-algodystrophie","front":"Algodystrophie : les 2 phases ?","back":"Chaude (15-60 j) : douleur, œdème, peau succulente, hypersudation. Froide (2-12 mois) : raideur, rétractions, peau froide atrophique, radio pommelée.","tag":"Zabraniecki S2"},
+{"id":"fc-zs2-14","sheetId":"zab-s2-algodystrophie","front":"Algodystrophie : traitement au membre inférieur ?","back":"Rassurer, prévenir (12-15 mois), antalgiques, décharge SANS immobilisation, kiné (bains écossais) ± infiltration.","tag":"Zabraniecki S2"}
+]
+}

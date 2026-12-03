@@ -14,7 +14,7 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { UEData, UserProgress } from '../types/revision';
-import { STATUS_LABELS } from '../utils/colors';
+import { STATUS_LABELS, UE_HEX } from '../utils/colors';
 import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
@@ -61,10 +61,6 @@ function greeting(): [string, string] {
   return ['Bonsoir !', 'Quelques QCM avant de souffler'];
 }
 
-const UE_HEX: Record<string, string> = {
-  teal: 'var(--p5)', blue: 'var(--p1)', indigo: '#5B5BD6', violet: 'var(--p3)', rose: 'var(--p7)',
-  amber: 'var(--p4)', emerald: 'var(--p6)', cyan: 'var(--p8)', orange: '#E8743B', red: 'var(--p2)', sky: '#2F8FD8', pink: 'var(--p7)', lime: '#6E9F2A',
-};
 
 export const Dashboard: React.FC<DashboardProps> = ({
   ues,

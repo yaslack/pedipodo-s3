@@ -1,0 +1,224 @@
+{
+"sheets": [
+{
+"id": "dechir-naviculaire-accessoire",
+"title": "Syndrome de l'os naviculaire accessoire",
+"teacher": "Dr Yanis Dechir (archives 2024)",
+"durationMin": 8,
+"priority": "medium",
+"summary": "Os surnuméraire en arrière de la tubérosité du naviculaire, dans le tibial postérieur (TP). 3 types, le type II (synchondrose) est le symptomatique ; tendinopathie du TP associée dans 75 % des cas ; traitement médical 4-6 mois d'abord.",
+"sections": [
+{
+"heading": "Définition et classification",
+"bullets": [
+"Os surnuméraire du tarse, en arrière de la tubérosité postéro-médiale du naviculaire : ossification d'un fibrocartilage intra-tendineux du TIBIAL POSTÉRIEUR (site d'insertion d'une partie de ses fibres).",
+"4 à 21 % de la population, BILATÉRAL dans 50-90 %, plus fréquent chez la femme ; symptomatique à l'ADOLESCENCE ou chez la femme de 40-50 ans."
+],
+"table": {
+"headers": ["Type", "Fréquence", "Aspect", "Clinique"],
+"rows": [
+["I", "30 %", "« Sésamoïde » du TP, rond 4-6 mm, aucune attache au naviculaire", "Asymptomatique (parfois tendinopathie du TP)"],
+["II", "50 %", "Triangulaire 9-12 mm, relié par une SYNCHONDROSE (fibrocartilage 1-2 mm)", "FRÉQUEMMENT SYMPTOMATIQUE"],
+["III", "20 %", "En continuité : tubérosité proéminente (fusion d'un type II)", "Conflit au chaussage, gêne esthétique"]
+]
+}
+},
+{
+"heading": "Clinique, imagerie, traitement",
+"bullets": [
+"Type II : douleur du BORD MÉDIAL du pied (microtraumatismes de la synchondrose ou traumatisme vrai type entorse), irritation au chaussage, œdème médial, INVERSION CONTRARIÉE douloureuse, pied plat douloureux, surpoids.",
+"Y penser toujours : TENDINOPATHIE DU TP dans 75 % (le TP s'insère sur l'os accessoire, perd son expansion plantaire → perte du soutien de l'arche médiale → pied plat valgus).",
+"Radio standard (évocatrice, piège : ≠ fracture), échographie (TP), TDM (dégénérescence), IRM +++ (inflammation de la synchondrose et du TP).",
+"MÉDICAL d'abord, toujours : antalgiques, AINS, ORTHÈSES PLANTAIRES, adaptation du chaussage, infiltration écho-guidée, rééducation → 4 à 6 mois.",
+"Chirurgie (surtout type II) : résection simple, résection + réinsertion du TP (procédure de KIDNER), ostéosynthèse (20-30 % d'échecs)."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Ado ou femme de 40-50 ans, pied plat, bosse médiale douloureuse au chaussage : soutien de l'arche médiale, décharge de la zone saillante et adaptation de la chaussure."}
+}
+],
+"keyTakeaways": [
+"3 types ; le type II (synchondrose, 50 %) est le symptomatique.",
+"Tendinopathie du tibial postérieur associée dans 75 % → pied plat valgus.",
+"Diagnostic sur radio, IRM pour l'inflammation de la synchondrose.",
+"Traitement médical 4-6 mois (orthèses), chirurgie de Kidner si échec."
+]
+},
+{
+"id": "dechir-pied-creux",
+"title": "Pied creux de l'adulte",
+"teacher": "Dr Yanis Dechir (archives 2024)",
+"durationMin": 12,
+"priority": "medium",
+"summary": "Exagération de la concavité plantaire par rapprochement des appuis antérieur et postérieur. Causes surtout neurologiques (CMT) ou idiopathiques ; pied creux antérieur, postérieur ou mixte ; métatarsalgies, griffes, instabilité en varus ; test de Coleman ; orthèses en première intention.",
+"sections": [
+{
+"heading": "Étiologies et types",
+"bullets": [
+"Causes NEUROLOGIQUES les plus fréquentes : neuropathies héréditaires sensitivo-motrices (CHARCOT-MARIE-TOOTH), myopathies, queue de cheval, Friedreich, encéphalopathies. Aussi traumatiques (séquelles du tarse, brûlures), rhumatologiques (rares).",
+"Pied creux ESSENTIEL (idiopathique) > 50 % : toujours faire une ENQUÊTE FAMILIALE neurologique.",
+"ANTÉRIEUR (le plus fréquent) : total/direct (toute la palette verticalisée) ou antéro-médial (M1 très vertical, M5 horizontal). POSTÉRIEUR : verticalisation isolée du calcaneus. MIXTE.",
+"Cas particulier : PIED TRIPODE (pied creux mixte avec valgus calcanéen, avant-pied en abduction, creusement de l'arche externe) → NE PAS CONFONDRE avec un pied plat."
+]
+},
+{
+"heading": "Physiopathologie : le cercle vicieux",
+"bullets": [
+"Hypertonie du long fibulaire et du tibial postérieur, déficit du tibial antérieur et du court fibulaire → abaissement de M1 et VARUS de l'arrière-pied.",
+"Déficit du tibial antérieur suppléé par les extenseurs des orteils + contraction des fléchisseurs → GRIFFES des orteils → appui accru sur les têtes métatarsiennes.",
+"Le varus translate l'insertion d'Achille en médial (majore le varus) ; rétraction d'Achille et ÉQUINISME aggravent la chute de l'avant-pied → majoration du cavus."
+]
+},
+{
+"heading": "Clinique et examen",
+"bullets": [
+"Douleurs : MÉTATARSALGIES (++), talalgies postérieures, douleur du dos du pied au sommet, griffes avec durillons dorsaux P1-P2, tardivement arthrose.",
+"Chaussage : lacets difficiles (bosse dorsale), talon fuyant, talons plats mal tolérés (usure latérale). Crampes du mollet, ENTORSES répétées en varus.",
+"Examen : bosse dorsale, arche médiale creusée, équinisme (test de SILFVERSKIÖLD), griffes avec défaut d'appui pulpaire, « peek-a-boo heel sign » (bord médial du calcaneus visible de face).",
+"Test de la PLANCHETTE DE COLEMAN : varus RÉDUCTIBLE (se corrige avec l'avant-pied) vs varus FIXÉ (ostéotomie de valgisation si chirurgie).",
+"Examen neurologique complet (réflexes, amyotrophie, testing, sensibilité) + enquête familiale. Podoscope : 3 degrés selon la bande isthmique (peu d'intérêt).",
+"Radio en charge : profil (Djian-Annonier, Meary-Tomeno pour localiser le sommet), face cerclée de Meary (varus). Écho/IRM si lésion des fibulaires."
+],
+"callout": {"type": "key", "title": "Coleman", "text": "Une cale sous le bord latéral laisse tomber M1 : si le talon se remet en valgus, le varus est réductible (causé par l'avant-pied)."}
+},
+{
+"heading": "Traitement",
+"bullets": [
+"Toujours en 1re intention : ORTHÈSES PLANTAIRES, surélévation talonnière, proprioception si instabilité, étirement des gastrocnémiens.",
+"Selon Coleman : varus réductible = orthèse de relèvement du 1er métatarsien ; varus fixé = COIN POSTÉRO-LATÉRAL (pronateur).",
+"Appui RÉTROCAPITAL (barre si avant-pied creux, appui médian si avant-pied plat/rond), orthèses d'orteils, cuvette talonnière, rehaussement du talon 2-4 cm si équinisme.",
+"Chirurgie après échec : allongements (aponévrotomie jamais isolée, Achille/gastrocnémiens selon Silfverskiöld), transferts (TP, long → court fibulaire), ostéotomies, arthrodèses ; préférer l'hypercorrection. Avis neurologique systématique : neuropathie évolutive = contre-indication."
+]
+}
+],
+"keyTakeaways": [
+"Pied creux = rapprochement des appuis ; causes neuro (CMT) ou idiopathiques (> 50 %), enquête familiale.",
+"Antérieur le plus fréquent ; pied tripode ≠ pied plat.",
+"Cercle vicieux : déficit du tibial antérieur → griffes → appui sur les têtes, varus, équinisme.",
+"Coleman : varus réductible (relèvement de M1) vs fixé (coin postéro-latéral).",
+"Orthèses avec appui rétrocapital en 1re intention ; chirurgie après échec et avis neuro."
+]
+},
+{
+"id": "dechir-pied-plat-valgus",
+"title": "Pied plat valgus de l'adulte",
+"teacher": "Dr Yanis Dechir (archives 2024)",
+"durationMin": 10,
+"priority": "medium",
+"summary": "Effondrement de l'arche longitudinale médiale avec valgus de l'arrière-pied et abduction de l'avant-pied (déformation 3D). Primitif ou secondaire (synostose, PR, trauma, neuro). Formes : syndrome douloureux médial (tibial postérieur, Myerson), pied plat valgus contracturé de l'ado, décompensation de l'avant-pied.",
+"sections": [
+{
+"heading": "Définition et physiopathologie",
+"bullets": [
+"Diminution, effacement ou inversion de l'arche longitudinale médiale. 1-3 % des adultes. PRIMITIF (statique) ou SECONDAIRE : congénital (synostose), rhumatismal (PR), traumatique (calcanéum, luxation péritalienne), neurologique (polio).",
+"Déformation 3D : sagittal = perte de l'arche ; frontal = VALGUS de l'arrière-pied (> 10°) ; horizontal = ABDUCTION de l'avant-pied (+ supination de l'avant-pied, colonne latérale courte, divergence talo-calcanéenne augmentée, équinisme).",
+"Structures en cause : aponévrose plantaire, ligaments talo-naviculaire et calcanéo-naviculaire (spring), TIBIAL POSTÉRIEUR, Achille court, frontalisation de l'axe bimalléolaire.",
+"Synostoses du tarse (calcanéo-naviculaire, talo-calcanéenne) : 1-2 % de la population, 70 % latentes, symptomatiques à l'adolescence à l'ossification."
+]
+},
+{
+"heading": "Clinique et imagerie",
+"bullets": [
+"En charge, de profil médial : effondrement de l'arche, bord médial au sol, saillie de la tête du talus et de la tubérosité naviculaire (« double/triple malléole »).",
+"Radio en charge face + profil + cliché cerclé de Méary (valgus) : angle de Djian-Annonier, cassure de l'axe talo-métatarsien, pente calcanéenne, divergence talo-calcanéenne (profil 20-30°, face 15-25°). Scanner si synostose ; écho/IRM pour le TP."
+]
+},
+{
+"heading": "Formes cliniques",
+"bullets": [
+"ENFANT : pied plat statique asymptomatique (inquiétude des parents) ; dépister troubles de torsion, genu valgum, rachis.",
+"SYNDROME DOULOUREUX MÉDIAL (adulte) : atteinte du TIBIAL POSTÉRIEUR (tendinopathie, ténosynovite, rupture), tuméfaction sous-malléolaire médiale, montée sur la pointe impossible.",
+"PIED PLAT VALGUS CONTRACTURÉ : adolescent, crise douloureuse brutale antéro-latérale, valgus FIXÉ, contracture des fibulaires et extenseurs → SYNOSTOSE du tarse.",
+"Douleurs du couple de torsion (distension talo-naviculaire, arthrose), décompensation de l'avant-pied (métatarsalgies, griffes, hallux valgus)."
+],
+"table": {
+"headers": ["Myerson", "Tableau"],
+"rows": [
+["Stade 1", "Douleur, pas de déformation"],
+["Stade 2", "Pied plat valgus, arrière-pied SOUPLE"],
+["Stade 3", "Rupture du TP, arrière-pied ENRAIDI en valgus"],
+["Stade 4", "Valgus de la talo-crurale"]
+]
+}
+},
+{
+"heading": "Traitement",
+"bullets": [
+"Médical : ORTHÈSES PLANTAIRES (coin postérieur SUPINATEUR, soutien de l'arche médiale, appui rétrocapital, répartition des pressions), chaussage à contrefort ferme, étirement des chaînes postérieures, auto-rééducation.",
+"Chirurgie : recreuser l'arche, corriger le valgus et l'abduction, reposer le talus sur le calcaneus, préserver la mobilité, PAS d'hypercorrection ; parties molles (TP, Achille, spring ligament), ostéotomies, arthrorises, arthrodèses."
+],
+"callout": {"type": "trap", "title": "Pied creux vs pied plat", "text": "Pied creux : préférer l'hypercorrection. Pied plat valgus : pas d'hypercorrection. Coin postéro-latéral pronateur dans le creux varus, coin postérieur supinateur dans le plat valgus."}
+}
+],
+"keyTakeaways": [
+"Déformation 3D : arche effondrée, valgus d'arrière-pied, abduction d'avant-pied.",
+"Adulte douloureux médial = tibial postérieur → classification de Myerson (stade 2 souple, stade 3 rigide).",
+"Ado + crise douloureuse + valgus fixé + contracture des fibulaires = synostose du tarse.",
+"Orthèse : coin postérieur supinateur + soutien de l'arche + chaussure à contrefort."
+]
+},
+{
+"id": "dechir-tendinopathies-achille",
+"title": "Tendinopathies de cheville et du pied (Achille)",
+"teacher": "Dr Yanis Dechir (archives 2024)",
+"durationMin": 8,
+"priority": "medium",
+"summary": "Facteurs de risque (sport, rhumatismes inflammatoires, fluoroquinolones, statines, corticoïdes, surpoids, troubles statiques et dynamiques), tendinopathies de traction (Achille) vs de réflexion ; formes corporéale et d'insertion, test de Silfverskiöld, traitement sans corticoïde.",
+"sections": [
+{
+"heading": "Facteurs de risque et classification",
+"bullets": [
+"Sport (course à pied, cyclisme → tibial postérieur, danse, athlétisme, football), PR et SPA (15-20 % dans la PR), médicaments : FLUOROQUINOLONES ++, statines, corticoïdes ; excès pondéral.",
+"Troubles STATIQUES (genu varum/valgum, varus/valgus calcanéen, pied plat ou creux, inégalité de longueur) et DYNAMIQUES (excès de pronation ou de supination).",
+"Tendinopathie de TRACTION : tendon d'Achille. De RÉFLEXION (tendon qui se réfléchit sur une poulie) : fibulaires, TP, LFH, LFO, TA, EPH, ECO."
+]
+},
+{
+"heading": "Tendon d'Achille",
+"bullets": [
+"Forme CORPORÉALE : tendinite/tendinose, ténosynovite/péritendinite. Forme d'INSERTION : enthésopathie, bursite rétro-achilléenne (HAGLUND), bursite pré-tendineuse.",
+"Examen : point douloureux (jonction myo-tendineuse, corps, insertion, bourse), flexion plantaire active puis contre résistance (douloureuse), flexion plantaire passive indolore, montée sur la pointe.",
+"Gastrocnémiens courts : test de SILFVERSKIÖLD (flexion dorsale limitée genou tendu, corrigée genou fléchi).",
+"Imagerie : radio en charge F + P + Méary, ÉCHOGRAPHIE ++, IRM ++."
+]
+},
+{
+"heading": "Traitement",
+"bullets": [
+"REPOS +++, AINS locaux ou généraux, physiothérapie, étirements des chaînes postérieures (protocole excentrique de STANISH ++).",
+"Infiltrations : PAS DE CORTICOÏDES (risque de rupture) ; PRP discuté si fissuration.",
+"ORTHÈSES : correction d'un varus calcanéen, SURÉLÉVATION TALONNIÈRE en phase aiguë puis diminution progressive.",
+"Chirurgie : corporéale → allongement proximal du gastrocnémien médial (PMGL), peignage, transfert du LFH ; insertion → désinsertion-réinsertion, ostéotomie calcanéenne de ZADEK."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Talonnette en phase aiguë (on raccourcit le bras de levier), qu'on diminue progressivement ; corriger le varus calcanéen ; chaussure sans contrefort agressif si Haglund."}
+}
+],
+"keyTakeaways": [
+"Fluoroquinolones, statines, corticoïdes : facteurs de risque médicamenteux.",
+"Achille = traction ; fibulaires, TP, fléchisseurs, extenseurs = réflexion.",
+"Corporéale vs insertion (Haglund).",
+"Repos, excentrique (Stanish), talonnette dégressive, jamais d'infiltration de corticoïdes."
+]
+}
+],
+"questions": [
+{"id":"q-dch-01","sheetId":"dechir-naviculaire-accessoire","question":"Quel type d'os naviculaire accessoire est le plus souvent symptomatique ?","options":["Type II (relié par une synchondrose)","Type I (sésamoïde du TP)","Type III (tubérosité proéminente)","Aucun, il est toujours asymptomatique"],"correctIndices":[0],"explanation":"Le type II (50 %) est relié au naviculaire par une synchondrose qui se déstabilise ou dégénère.","difficulty":"easy"},
+{"id":"q-dch-02","sheetId":"dechir-naviculaire-accessoire","question":"À propos de l'os naviculaire accessoire :","options":["Il est situé dans le tendon du tibial postérieur","Une tendinopathie du TP est associée dans environ 75 % des cas","Il peut favoriser un pied plat valgus","Il est le plus souvent unilatéral"],"correctIndices":[0,1,2],"explanation":"Il est bilatéral dans 50 à 90 % des cas.","difficulty":"medium"},
+{"id":"q-dch-03","sheetId":"dechir-pied-creux","question":"Quelles sont les causes les plus fréquentes de pied creux de l'adulte ?","options":["Neurologiques (ex. Charcot-Marie-Tooth)","Idiopathiques (essentiel)","Rhumatologiques","Infectieuses"],"correctIndices":[0,1],"explanation":"Neuro et idiopathique (> 50 %) ; toujours rechercher une maladie neurologique familiale.","difficulty":"easy"},
+{"id":"q-dch-04","sheetId":"dechir-pied-creux","question":"Le test de la planchette de Coleman permet de :","options":["Savoir si le varus de l'arrière-pied est réductible ou fixé","Mesurer la rétraction des gastrocnémiens","Mettre en évidence une synostose","Tester la force du tibial antérieur"],"correctIndices":[0],"explanation":"Varus réductible = orthèse de relèvement de M1 ; varus fixé = coin postéro-latéral.","difficulty":"medium"},
+{"id":"q-dch-05","sheetId":"dechir-pied-creux","question":"Signes cliniques du pied creux :","options":["Métatarsalgies","Griffes d'orteils avec durillons dorsaux","Entorses répétées en varus","Saillie de la tête du talus au bord médial"],"correctIndices":[0,1,2],"explanation":"La saillie médiale de la tête du talus est un signe de pied plat valgus.","difficulty":"medium"},
+{"id":"q-dch-06","sheetId":"dechir-pied-plat-valgus","question":"Classification de Myerson : stade 3 ?","options":["Rupture du tibial postérieur, arrière-pied enraidi en valgus","Douleur sans déformation","Pied plat valgus avec arrière-pied souple","Valgus de la talo-crurale"],"correctIndices":[0],"explanation":"1 : douleur ; 2 : PPV souple ; 3 : rupture TP + rigide ; 4 : valgus talo-crural.","difficulty":"medium"},
+{"id":"q-dch-07","sheetId":"dechir-pied-plat-valgus","question":"Adolescent, crise douloureuse brutale, valgus fixé de l'arrière-pied et contracture des fibulaires :","options":["Pied plat valgus contracturé sur synostose du tarse","Pied plat statique de l'enfant","Pied creux essentiel","Tendinopathie d'Achille"],"correctIndices":[0],"explanation":"Rechercher la synostose (calcanéo-naviculaire ou talo-calcanéenne) au scanner.","difficulty":"medium"},
+{"id":"q-dch-08","sheetId":"dechir-tendinopathies-achille","question":"Facteurs de risque médicamenteux de tendinopathie :","options":["Fluoroquinolones","Statines","Corticoïdes","Paracétamol"],"correctIndices":[0,1,2],"explanation":"FQ ++, statines et corticoïdes fragilisent le tendon.","difficulty":"easy"},
+{"id":"q-dch-09","sheetId":"dechir-tendinopathies-achille","question":"Traitement d'une tendinopathie d'Achille :","options":["Repos et étirements excentriques (Stanish)","Surélévation talonnière en phase aiguë puis diminution","Infiltration de corticoïdes dans le tendon","Correction d'un varus calcanéen par orthèse"],"correctIndices":[0,1,3],"explanation":"Pas d'infiltration de corticoïdes : risque de rupture.","difficulty":"easy"}
+],
+"flashcards": [
+{"id":"fc-dch-01","sheetId":"dechir-naviculaire-accessoire","front":"Os naviculaire accessoire : les 3 types ?","back":"I (30 %) sésamoïde du TP ; II (50 %) synchondrose, symptomatique ; III (20 %) tubérosité proéminente.","tag":"Dechir 2024"},
+{"id":"fc-dch-02","sheetId":"dechir-naviculaire-accessoire","front":"Procédure de Kidner ?","back":"Résection de l'os naviculaire accessoire + réinsertion du tibial postérieur.","tag":"Dechir 2024"},
+{"id":"fc-dch-03","sheetId":"dechir-pied-creux","front":"Pied tripode ?","back":"Pied creux mixte avec valgus calcanéen, avant-pied en abduction, arche externe creusée : à ne pas confondre avec un pied plat.","tag":"Dechir 2024"},
+{"id":"fc-dch-04","sheetId":"dechir-pied-creux","front":"Peek-a-boo heel sign ?","back":"De face strict, on voit le bord médial du calcaneus : varus de l'arrière-pied (pied creux).","tag":"Dechir 2024"},
+{"id":"fc-dch-05","sheetId":"dechir-pied-creux","front":"Orthèse du pied creux selon Coleman ?","back":"Varus réductible : relèvement du 1er métatarsien. Varus fixé : coin postéro-latéral pronateur. + appui rétrocapital.","tag":"Dechir 2024"},
+{"id":"fc-dch-06","sheetId":"dechir-pied-plat-valgus","front":"Pied plat valgus : les 3 plans ?","back":"Sagittal : perte de l'arche. Frontal : valgus de l'arrière-pied. Horizontal : abduction de l'avant-pied.","tag":"Dechir 2024"},
+{"id":"fc-dch-07","sheetId":"dechir-pied-plat-valgus","front":"Orthèse du pied plat valgus ?","back":"Coin postérieur supinateur, soutien de l'arche médiale, appui rétrocapital, chaussure à contrefort.","tag":"Dechir 2024"},
+{"id":"fc-dch-08","sheetId":"dechir-tendinopathies-achille","front":"Tendinopathie de traction vs de réflexion ?","back":"Traction : Achille. Réflexion (poulie) : fibulaires, TP, LFH, LFO, TA, EPH, ECO.","tag":"Dechir 2024"},
+{"id":"fc-dch-09","sheetId":"dechir-tendinopathies-achille","front":"Test de Silfverskiöld ?","back":"Flexion dorsale limitée genou tendu et corrigée genou fléchi : gastrocnémiens courts.","tag":"Dechir 2024"}
+]
+}

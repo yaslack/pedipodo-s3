@@ -1,0 +1,185 @@
+{
+"sheets": [
+{
+"id": "zab-2024-fausses-entorses",
+"title": "Les fausses entorses de cheville de l'adulte",
+"teacher": "Dr Laurent Zabraniecki (archives 2024)",
+"durationMin": 15,
+"priority": "high",
+"summary": "Ce qu'il ne faut pas laisser passer derrière une « entorse » : fractures (critères d'Ottawa), entorses de Chopart et de Lisfranc, syndesmose ; puis les causes de douleur chronique et d'instabilité (carrefour postérieur, conflit antéro-latéral, sinus du tarse, fibulaires, synostoses, os naviculaire accessoire, spring ligament, tibial postérieur).",
+"sections": [
+{
+"heading": "Vocabulaire et enjeux",
+"bullets": [
+"Nouvelle nomenclature : péroné → FIBULA, astragale → TALUS, calcanéum → CALCANEUS, scaphoïde → os NAVICULAIRE, cunéiformes → médial/intermédiaire/latéral ; tibio-astragalienne → TALO-CRURALE, sous-astragalienne → SUB-TALIENNE, ligament en haie → talo-calcanéen.",
+"Entorse : LCL >>> LCM ; 6000 cas/jour en France, 20 % graves. Séquelles dans 20-40 % (douleurs, raideur, jusqu'à 34 % de récidives à 2 ans, instabilité, algodystrophie, arthrose).",
+"La qualité de la prise en charge initiale est déterminante (contexte médico-légal : accident du travail, sportifs)."
+]
+},
+{
+"heading": "Phase aiguë : ne pas laisser passer",
+"bullets": [
+"FRACTURES : parcellaires (talus, tibia), base du 5e métatarsien, dôme du talus (fracture, nécrose, géode). Suspecter par la PALPATION OSSEUSE.",
+"Critères d'OTTAWA → radio si douleur à la palpation des zones clés ou appui impossible ; aussi si < 18 ans ou > 60 ans, ou pas d'amélioration à J5. Palper en plus : fibula haute (fracture de MAISONNEUVE), tubercules postérieur et latéral du talus, sustentaculum tali, Chopart latéral. Ecchymose PLANTAIRE = fracture du tarse.",
+"Entorse de CHOPART (talo-naviculaire + calcanéo-cuboïdienne) : lésion du ligament bifurqué (inversion) ou talo-naviculaire (flexion plantaire) ; radio profil + 3/4 : arrachement du rostre calcanéen.",
+"Entorse de LISFRANC (C1/M1, C2-C3/M2-M3, cuboïde/M4-M5) : rares, souvent méconnues → arthrose en 1 an ; radio de face et 3/4 EN CHARGE (diastasis), écho ou TDM.",
+"Lésion de la SYNDESMOSE (ligament tibio-fibulaire antéro-inférieur + membrane interosseuse) : écho ou IRM. Lésion du LLI (spring ligament)."
+],
+"callout": {"type": "key", "title": "Réflexe", "text": "Une « entorse » qui ne s'améliore pas à J5 = refaire l'examen, palper os par os et faire une radio."}
+},
+{
+"heading": "Douleur chronique et instabilité : les vraies causes",
+"bullets": [
+"Syndrome du CARREFOUR POSTÉRIEUR (impingement) : douleur en FLEXION PLANTAIRE (course, saut, escaliers, danseuses sur pointes, shoot raté). Favorisé par os TRIGONE, longue queue du talus, arthrose sub-talienne, muscles accessoires ; lésions possibles du long fléchisseur de l'hallux.",
+"CONFLIT ANTÉRO-LATÉRAL : lésion du faisceau accessoire entre talo-fibulaire antérieur et calcanéo-fibulaire, douleur réveillée en FLEXION DORSALE, parfois gonflement antérieur ; arthro-TDM ou arthroscopie.",
+"Syndrome du SINUS DU TARSE : laxité sub-talienne post-traumatique, douleur en avant et sous la malléole latérale en terrain irrégulier ; écho/TDM/IRM (perte du signal graisseux, fibrose) ; infiltration, orthèses.",
+"Lésions des FIBULAIRES : douleur à l'éversion contrariée et à la flexion plantaire passive ; chercher un varus calcanéen, l'os peroneum ; tendinose, fissure, rupture, luxation ; échographie.",
+"SYNOSTOSES (talo-calcanéenne, calcanéo-naviculaire, 50 % bilatérales) : pied plat valgus contracturé de l'adolescent, décompensation chez l'adulte ; radio, TDM, IRM.",
+"Os NAVICULAIRE : Köhler (ostéochondrite de l'enfant 4-8 ans), Mueller-Weiss (ostéonécrose, femme, souvent bilatérale), fractures de stress, os naviculaire ACCESSOIRE (4-20 %, type II symptomatique).",
+"SPRING LIGAMENT (calcanéo-naviculaire plantaire) : hamac sous la tête du talus, soutien majeur de la voûte, lésé en éversion avec le tibial postérieur → pied plat valgus douloureux et instable.",
+"Tendinopathie du TIBIAL POSTÉRIEUR : sportif (course, patinage, valgus calcanéen, Achille court) ; ténosynovite, enthésopathie, rupture progressive ou luxation."
+]
+}
+],
+"keyTakeaways": [
+"Ottawa + palpation osseuse (base M5, fibula haute, talus) → radio ; ecchymose plantaire = fracture du tarse.",
+"Lisfranc et Chopart : souvent ratés, radio en charge, arthrose précoce.",
+"Flexion plantaire douloureuse = carrefour postérieur (os trigone) ; flexion dorsale = conflit antéro-latéral.",
+"Instabilité en terrain irrégulier = sinus du tarse.",
+"Pied plat valgus douloureux : spring ligament + tibial postérieur, synostose chez l'ado."
+]
+},
+{
+"id": "zab-2024-fractures-fatigue",
+"title": "Douleur osseuse d'effort, fractures de fatigue et de contrainte",
+"teacher": "Dr Laurent Zabraniecki (archives 2024)",
+"durationMin": 15,
+"priority": "high",
+"summary": "Pathologie d'adaptation de l'os à l'effort : du stade pré-fracturaire à la fracture ; fracture de stress (os normal, effort inhabituel) vs fracture de fatigue/insuffisance (os fragile) ; localisations du pied (dont les sites à risque), imagerie retardée, traitement par décharge et règle de l'indolence.",
+"sections": [
+{
+"heading": "Définitions et terrain",
+"bullets": [
+"Inadéquation entre la résistance de l'os et les contraintes : surmenage localisé avec déséquilibre résorption/reconstruction, de la simple DOULEUR OSSEUSE D'EFFORT (stade pré-fracturaire, fissure) à la fracture.",
+"Fracture de STRESS (contrainte) : os NORMAL soumis à un effort INHABITUEL → sujet jeune, sportif, homme, militaire en début de classes, passage d'un sport en décharge à un sport en charge.",
+"Fracture de FATIGUE (insuffisance) : os FRAGILE (ostéoporose, ostéomalacie) et contraintes « normales » → sujet plus âgé, femme.",
+"Circonstances : augmentation ou modification de la répartition des contraintes → toujours chercher le facteur déclenchant."
+]
+},
+{
+"heading": "Clinique et localisations",
+"bullets": [
+"Début le plus souvent brutal après un effort (parfois progressif) ; douleur LOCALISÉE sur une pièce osseuse, œdème, parfois ecchymose. Évolution : guérison spontanée fréquente, mais risque d'algodystrophie et de pseudarthrose.",
+"Membres inférieurs surtout (tibia, fibula, fémur) et PIEDS +++ ; bassin (branches pubiennes, col du fémur) ; rachis rare.",
+"MÉTATARSIENS : diaphyses de M2 et M3 +++ (fracture « de marche ») ; bases de M1-M2 ; têtes ; diaphyse de M5 (risque de pseudarthrose).",
+"Calcaneus (tubérosité postérieure → talalgie), naviculaire (athlètes, TDM, risque de pseudarthrose et de nécrose), sésamoïdes (danseuses, sauts, pied creux, plutôt médial), cuboïde, talus, P1 de l'hallux.",
+"SITES À RISQUE (décharge stricte) : sésamoïdes, naviculaire, base/stylo ïde du 5e métatarsien, pilon tibial, COL DU FÉMUR (grave chez le sujet âgé)."
+],
+"callout": {"type": "clinical", "title": "Lien podo", "text": "Douleur d'avant-pied après augmentation brutale de la marche ou de la course, douleur à la pression de la diaphyse de M2/M3, radio normale = fracture de fatigue jusqu'à preuve du contraire."}
+},
+{
+"heading": "Imagerie",
+"bullets": [
+"Radio NORMALE au début (mais élimine d'autres pathologies).",
+"Os CORTICAL : trait fissuraire « cheveu sur la porcelaine » rarement vu ; apposition périostée/cal « en bulbe d'oignon » à 15 j-3 semaines qui signe le diagnostic.",
+"Os SPONGIEUX (calcaneus, épiphyses) : bande d'ostéosclérose PERPENDICULAIRE aux travées à 15 j-3 semaines.",
+"Scintigraphie (de plus en plus remplacée par l'IRM) : fixation précoce, montre la multifocalité ; IRM ou TDM si besoin d'un diagnostic rapide ou site à risque.",
+"Chez le sujet âgé ou peu actif : chercher l'ostéopathie sous-jacente (densitométrie, bilan phosphocalcique)."
+]
+},
+{
+"heading": "Traitement et prévention",
+"bullets": [
+"Stade pré-fracturaire : décharge partielle (totale si site à risque), antalgiques, reprise progressive selon la RÈGLE DE L'INDOLENCE.",
+"Stade fracturaire : décharge plus ou moins complète SANS PLÂTRE pendant ~45 jours, reprise selon la règle de l'indolence.",
+"Complications discutées en chirurgie : pseudarthrose du naviculaire, fracture déplacée de la base du 5e métatarsien, fracture complète d'un sésamoïde, fracture du col fémoral.",
+"Dépister et traiter l'ostéopathie (ostéoporose, ostéomalacie). PRÉVENTION +++ : progressivité de l'entraînement, reconnaître le stade pré-fracturaire, connaître les sites à risque."
+]
+}
+],
+"keyTakeaways": [
+"Stress = os normal + effort inhabituel (jeune sportif) ; fatigue = os fragile + effort normal (âgé, femme).",
+"Pied : diaphyses de M2-M3 les plus fréquentes.",
+"Sites à risque : sésamoïdes, naviculaire, 5e métatarsien, col fémoral → décharge stricte.",
+"Radio normale au début, cal en bulbe d'oignon (cortical) ou bande de sclérose (spongieux) à 2-3 semaines.",
+"Décharge sans plâtre ~45 j, reprise selon la règle de l'indolence."
+]
+},
+{
+"id": "zab-2024-rachis",
+"title": "Pathologies rachidiennes mécaniques : lombalgie, lombosciatique, canal lombaire rétréci",
+"teacher": "Dr Laurent Zabraniecki (archives 2024)",
+"durationMin": 15,
+"priority": "medium",
+"summary": "Rappels anatomiques (segment mobile de Junghans), examen du rachis (Schöber, Lasègue, Léri, territoires L4/L5/S1), les 3 tableaux selon l'âge (hernie discale du jeune, dégénératif de l'âge moyen, canal lombaire rétréci du sujet âgé), signes de gravité et traitement.",
+"sections": [
+{
+"heading": "Rappels et examen",
+"bullets": [
+"Plus de moelle sous L2 (queue de cheval). 3 segments (C7, D12, L5), 3 courbures, mobilité cervicale +++, dorsale −, lombaire +. Les charnières sont les plus exposées à l'arthrose.",
+"Segment mobile de JUNGHANS = disque + articulaires postérieures + ligaments. 3 âges : jeune = hernie ; âge moyen = arthrose ; âgé = canal rétréci.",
+"Repères : D4 (épine de l'omoplate), D7 (mamelon), D10 (ombilic), L4-L5 (crêtes iliaques). Attitude antalgique ≠ scoliose (pas de rotation).",
+"Examen dynamique : indice de SCHÖBER, distance doigts-sol. Neuro : sensibilité, motricité, réflexes, syndrome pyramidal, troubles sphinctériens. LASÈGUE (conflit L5/S1) ; LÉRI (Lasègue inversé, cruralgie L4)."
+],
+"table": {
+"headers": ["Racine", "Moteur", "Réflexe", "Trajet"],
+"rows": [
+["L4 (cruralgie)", "Quadriceps (extension de jambe)", "Rotulien", "Face antérieure de cuisse, jambe"],
+["L5", "Moyen fessier, releveurs : marche sur les TALONS", "Aucun", "Face externe de jambe → dos du pied → 1er orteil"],
+["S1", "Grand fessier, triceps : marche sur les POINTES", "Achilléen", "Face postérieure → sous le pied, bord externe"]
+]
+}
+},
+{
+"heading": "Les 3 tableaux de lombosciatique commune",
+"bullets": [
+"SUJET JEUNE — lumbago puis lombosciatique sur HERNIE DISCALE : début brutal après effort de soulèvement/torsion, douleur lombaire basse « en barre », impulsive à la toux, syndrome rachidien (attitude antalgique, contracture, Schöber asymétrique) + radiculalgie mono-radiculaire avec Lasègue. Pas d'examen complémentaire si typique.",
+"ÂGE MOYEN — décompensation dégénérative du segment mobile : « casier judiciaire lombaire », début moins brutal ; arthrose articulaire postérieure (hyperlordose, douleur en hyperextension) et/ou discopathies étagées ; Lasègue souvent absent, trajet moins systématisé.",
+"SUJET ÂGÉ — CANAL LOMBAIRE RÉTRÉCI (disques et ostéophytes qui débordent dans le canal) : douleurs pluri-radiculaires mal systématisées, à bascule, CLAUDICATION RADICULAIRE (périmètre de marche, soulagée penché en avant, « bien avec le caddie »), ROT souvent abolis.",
+"Imagerie (radio en charge, TDM, IRM) et biologie inflammatoire nécessaires pour les 2 derniers tableaux ou en cas d'atypie, pour éliminer une lombosciatique SECONDAIRE (métastase, tassement, spondylodiscite, spondylarthrite)."
+],
+"callout": {"type": "trap", "title": "Piège podo", "text": "Une douleur du pied ou du mollet à la marche peut être radiculaire (S1, canal lombaire rétréci) et non podologique : chercher le réflexe achilléen et la marche sur les pointes."}
+},
+{
+"heading": "Gravité et traitement",
+"bullets": [
+"3 URGENCES : lombosciatique HYPERALGIQUE, PARALYSANTE (déficit moteur), SYNDROME DE LA QUEUE DE CHEVAL (troubles sphinctériens, anesthésie en selle).",
+"Non compliquée : pas de repos au lit, pas d'arrêt de travail si possible ; antalgiques (jusqu'à la morphine), myorelaxants, AINS per os ; si échec : hospitalisation, AINS IV, infiltration ; puis discuter la chirurgie. À distance : rééducation pour éviter les récidives.",
+"Compliquée (paralysie, queue de cheval) : chirurgie."
+]
+}
+],
+"keyTakeaways": [
+"Segment mobile de Junghans : disque + articulaires postérieures + ligaments.",
+"L5 : marche sur les talons, pas de réflexe ; S1 : marche sur les pointes, achilléen ; L4 : quadriceps, rotulien.",
+"Jeune = hernie (Lasègue) ; âge moyen = dégénératif ; âgé = canal rétréci (claudication radiculaire, mieux penché en avant).",
+"Urgences : hyperalgique, paralysante, queue de cheval.",
+"Pas de repos au lit ; imagerie si atypie, gravité ou sujet plus âgé."
+]
+}
+],
+"questions": [
+{"id":"q-z24-01","sheetId":"zab-2024-fausses-entorses","question":"Devant une « entorse de cheville », quelles lésions ne faut-il pas laisser passer à la phase aiguë ?","options":["Fracture de la base du 5e métatarsien","Entorse de Lisfranc ou de Chopart","Lésion de la syndesmose tibio-fibulaire","Tendinite d'Achille insertionnelle chronique"],"correctIndices":[0,1,2],"explanation":"Fractures (base M5, talus, Maisonneuve), Chopart/Lisfranc et syndesmose sont les pièges de la phase aiguë.","difficulty":"medium"},
+{"id":"q-z24-02","sheetId":"zab-2024-fausses-entorses","question":"Une ecchymose plantaire après un traumatisme de cheville doit faire évoquer :","options":["Une fracture du tarse","Une simple entorse du LCL","Un syndrome du sinus du tarse","Un conflit antéro-latéral"],"correctIndices":[0],"explanation":"Ecchymose plantaire = fracture du tarse (ou lésion du Lisfranc) jusqu'à preuve du contraire.","difficulty":"medium"},
+{"id":"q-z24-03","sheetId":"zab-2024-fausses-entorses","question":"Douleur postérieure de cheville réveillée en flexion plantaire chez une danseuse :","options":["Syndrome du carrefour postérieur","Favorisé par un os trigone","Conflit antéro-latéral","Peut s'associer à une tendinopathie du long fléchisseur de l'hallux"],"correctIndices":[0,1,3],"explanation":"Le conflit antéro-latéral est réveillé en FLEXION DORSALE.","difficulty":"medium"},
+{"id":"q-z24-04","sheetId":"zab-2024-fausses-entorses","question":"Quelle structure, en hamac sous la tête du talus, est un soutien majeur de la voûte et peut être lésée avec le tibial postérieur ?","options":["Le spring ligament (calcanéo-naviculaire plantaire)","Le ligament bifurqué","Le ligament talo-fibulaire antérieur","Le ligament de Lisfranc"],"correctIndices":[0],"explanation":"Sa lésion en éversion, souvent avec le tibial postérieur, donne un pied plat valgus douloureux et instable.","difficulty":"medium"},
+{"id":"q-z24-05","sheetId":"zab-2024-fractures-fatigue","question":"Différence entre fracture de stress (contrainte) et fracture de fatigue (insuffisance) ?","options":["Stress : os normal et effort inhabituel","Fatigue : os fragile et contraintes normales","Stress : plutôt sujet jeune sportif","Fatigue : toujours sur un os sain"],"correctIndices":[0,1,2],"explanation":"La fracture de fatigue survient sur un os fragilisé (ostéoporose, ostéomalacie), plutôt chez le sujet âgé.","difficulty":"medium"},
+{"id":"q-z24-06","sheetId":"zab-2024-fractures-fatigue","question":"Quels sont les sites à risque nécessitant une décharge stricte ?","options":["Sésamoïdes","Os naviculaire","Base du 5e métatarsien","Col du fémur","Diaphyse de M2"],"correctIndices":[0,1,2,3],"explanation":"La diaphyse de M2 est fréquente mais pas à risque : marche en douceur selon l'indolence.","difficulty":"hard"},
+{"id":"q-z24-07","sheetId":"zab-2024-fractures-fatigue","question":"Quand la radio standard montre-t-elle une fracture de fatigue ?","options":["Souvent normale au début, cal visible vers 15 jours-3 semaines","Toujours positive dès le premier jour","Jamais visible","Seulement après 6 mois"],"correctIndices":[0],"explanation":"Cal en bulbe d'oignon (cortical) ou bande d'ostéosclérose perpendiculaire aux travées (spongieux) à 2-3 semaines.","difficulty":"easy"},
+{"id":"q-z24-08","sheetId":"zab-2024-rachis","question":"Atteinte de la racine S1 :","options":["Difficulté à marcher sur la pointe des pieds","Réflexe achilléen diminué ou aboli","Douleur jusqu'au 1er orteil par le dos du pied","Douleur face postérieure jusque sous le pied"],"correctIndices":[0,1,3],"explanation":"Le trajet vers le dos du pied et le 1er orteil correspond à L5.","difficulty":"medium"},
+{"id":"q-z24-09","sheetId":"zab-2024-rachis","question":"Quelles situations de lombosciatique sont des urgences ?","options":["Lombosciatique hyperalgique","Lombosciatique paralysante","Syndrome de la queue de cheval","Lombosciatique avec Lasègue à 60°"],"correctIndices":[0,1,2],"explanation":"Les 3 motifs d'urgence/hospitalisation : hyperalgique, paralysante, queue de cheval.","difficulty":"easy"},
+{"id":"q-z24-10","sheetId":"zab-2024-rachis","question":"Patiente de 70 ans, douleurs des 2 jambes à la marche au bout de 500 m, soulagées penchée en avant sur son caddie :","options":["Canal lombaire rétréci","Hernie discale aiguë du sujet jeune","Lumbago","Fracture de fatigue"],"correctIndices":[0],"explanation":"Claudication radiculaire pluri-radiculaire du sujet âgé, soulagée par la flexion : canal lombaire rétréci.","difficulty":"easy"}
+],
+"flashcards": [
+{"id":"fc-z24-01","sheetId":"zab-2024-fausses-entorses","front":"Nouvelle nomenclature : astragale, scaphoïde, péroné ?","back":"Talus, os naviculaire, fibula. Tibio-astragalienne = talo-crurale ; sous-astragalienne = sub-talienne.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-02","sheetId":"zab-2024-fausses-entorses","front":"Que palper en plus des critères d'Ottawa ?","back":"Fibula haute (Maisonneuve), tubercules postérieur et latéral du talus, sustentaculum tali, Chopart latéral, base M5.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-03","sheetId":"zab-2024-fausses-entorses","front":"Carrefour postérieur vs conflit antéro-latéral ?","back":"Carrefour postérieur : douleur en flexion plantaire (os trigone). Conflit antéro-latéral : douleur en flexion dorsale.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-04","sheetId":"zab-2024-fausses-entorses","front":"Lisfranc : comment ne pas le rater ?","back":"Radio de face et 3/4 EN CHARGE (diastasis), écho ou TDM. Sinon arthrose en 1 an.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-05","sheetId":"zab-2024-fractures-fatigue","front":"Fracture de fatigue la plus fréquente au pied ?","back":"Diaphyses de M2 et M3.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-06","sheetId":"zab-2024-fractures-fatigue","front":"Traitement d'une fracture de fatigue ?","back":"Décharge plus ou moins complète sans plâtre ~45 j (stricte si site à risque), reprise selon la règle de l'indolence, chercher une ostéopathie.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-07","sheetId":"zab-2024-fractures-fatigue","front":"Signe radio d'une fracture de fatigue en os spongieux ?","back":"Bande d'ostéosclérose perpendiculaire aux travées, vers 15 j-3 semaines.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-08","sheetId":"zab-2024-rachis","front":"L5 : moteur, réflexe, trajet ?","back":"Moyen fessier et releveurs (marche sur les talons), pas de réflexe, face externe de jambe → dos du pied → 1er orteil.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-09","sheetId":"zab-2024-rachis","front":"Segment mobile de Junghans ?","back":"Disque + articulaires postérieures + ligaments.","tag":"Zabraniecki 2024"},
+{"id":"fc-z24-10","sheetId":"zab-2024-rachis","front":"Signes du canal lombaire rétréci ?","back":"Sujet âgé, douleurs pluri-radiculaires à bascule, claudication radiculaire, soulagées penché en avant, ROT souvent abolis.","tag":"Zabraniecki 2024"}
+]
+}
