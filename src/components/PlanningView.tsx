@@ -10,11 +10,26 @@ export const PlanningView: React.FC = () => {
           <Calendar className="w-3.5 h-3.5" />
           Plan « Je pars de zéro » • 3 déc. 2026 → 7 jan. 2027
         </div>
-        <h1 className="text-2xl font-bold text-white">Feuille de route des révisions</h1>
+        <h1 className="text-2xl font-bold text-ink">Feuille de route des révisions</h1>
         <p className="text-sm text-slate-400 mt-1">
           Calibrée sur l'avancement réel de tes cours (Sem. 50) et tes 3 dates d'examens (4, 5 et 7
           janvier 2027).
         </p>
+      </div>
+
+      {/* Rythme fixe */}
+      <div className="rounded-3xl hero-grad text-white p-5 space-y-3">
+        <div className="text-xs font-black tracking-widest opacity-90">TON RYTHME FIXE</div>
+        <div className="grid sm:grid-cols-2 gap-3">
+          <div className="rounded-2xl bg-white/15 p-3.5">
+            <div className="font-black">Lundi → vendredi (jours de fac)</div>
+            <div className="text-sm opacity-95 mt-1">3 fiches de pédi récitées par cœur (onglet Pédi) : les fiches à revoir d'abord, puis les nouvelles. + le programme de la semaine ci-dessous.</div>
+          </div>
+          <div className="rounded-2xl bg-white/15 p-3.5">
+            <div className="font-black">Samedi & dimanche</div>
+            <div className="text-sm opacity-95 mt-1">Agathe (Dr Glintzbeck) & Zabra (Dr Zabraniecki) pour l'écrit UEM 1-3 du 5 jan. + 10 repères d'anatomie palpatoire.</div>
+          </div>
+        </div>
       </div>
 
       {/* Weekly Roadmap */}
@@ -29,7 +44,7 @@ export const PlanningView: React.FC = () => {
                 <span className="text-xs font-bold uppercase tracking-wider text-teal-400">
                   {week.weekLabel} • {week.dates}
                 </span>
-                <h2 className="text-lg font-bold text-white mt-0.5">{week.phase}</h2>
+                <h2 className="text-lg font-bold text-ink mt-0.5">{week.phase}</h2>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {week.priorityUEs.map((ue) => (

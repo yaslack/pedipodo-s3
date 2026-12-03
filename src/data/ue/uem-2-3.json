@@ -1650,6 +1650,606 @@
       "front": "Quelles sont les 3 différences clés entre cor, durillon et callosité ?",
       "back": "Cor : induration localisée sur surface osseuse réduite avec nucléus central très douloureux. Durillon : plantaire sous têtes métatarsiennes, non nucléé, signe d'un trouble statique. Callosité : plaque large uniforme (talon), souvent indolore sauf rhagades.",
       "tag": "Hyperkératoses"
+    },
+    {
+      "id": "pedi-verrues-1",
+      "front": "Les verrues plantaires — Quels types de HPV, et quelles formes ?",
+      "back": "HPV 1 → myrmécie · HPV 2 → verrues mosaïques",
+      "tag": "Fiche 1"
+    },
+    {
+      "id": "pedi-verrues-2",
+      "front": "Les verrues plantaires — Les 4 phénomènes de la physiopathologie ?",
+      "back": "hyperacanthose · papillomatose · hyperkératose · koïlocytes",
+      "tag": "Fiche 1"
+    },
+    {
+      "id": "pedi-verrues-3",
+      "front": "Les verrues plantaires — Cite 3 diagnostics différentiels.",
+      "back": "cors / durillons / callosités · granulome à corps étranger · kératolyse ponctuée",
+      "tag": "Fiche 1"
+    },
+    {
+      "id": "pedi-verrues-4",
+      "front": "Les verrues plantaires — Combien guérissent seules, et en combien de temps ?",
+      "back": "60 % en moins de 2 ans → on traite si gêne",
+      "tag": "Fiche 1"
+    },
+    {
+      "id": "pedi-onychomycoses-1",
+      "front": "Les onychomycoses — Les 3 agents pathogènes ?",
+      "back": "dermatophytes · levures · moisissures",
+      "tag": "Fiche 2"
+    },
+    {
+      "id": "pedi-onychomycoses-2",
+      "front": "Les onychomycoses — La forme la plus fréquente ?",
+      "back": "la disto-latérale sous-unguéale",
+      "tag": "Fiche 2"
+    },
+    {
+      "id": "pedi-onychomycoses-3",
+      "front": "Les onychomycoses — Quel agent ne réagit pas à la terbinafine ?",
+      "back": "les moisissures (souvent l'hallux, après un choc)",
+      "tag": "Fiche 2"
+    },
+    {
+      "id": "pedi-onychomycoses-4",
+      "front": "Les onychomycoses — Quand passe-t-on au traitement oral ?",
+      "back": "si la matrice est atteinte (sinon : vernis)",
+      "tag": "Fiche 2"
+    },
+    {
+      "id": "pedi-antifongiques-1",
+      "front": "Les antifongiques — Fongistatique ou fongicide : la différence ?",
+      "back": "fongistatique = bloque la croissance · fongicide = tue",
+      "tag": "Fiche 3"
+    },
+    {
+      "id": "pedi-antifongiques-2",
+      "front": "Les antifongiques — Les 4 familles d'antifongiques ?",
+      "back": "azolés · allylamines · morpholine · hydroxypyridones",
+      "tag": "Fiche 3"
+    },
+    {
+      "id": "pedi-antifongiques-3",
+      "front": "Les antifongiques — L'amorolfine : à quel rythme ?",
+      "back": "1 fois par SEMAINE (ciclopirox, bifonazole : 1×/jour)",
+      "tag": "Fiche 3"
+    },
+    {
+      "id": "pedi-antifongiques-4",
+      "front": "Les antifongiques — Traitement local d'un ongle du pied : combien de temps ?",
+      "back": "9 à 12 mois (mains : 4 à 6 mois)",
+      "tag": "Fiche 3"
+    },
+    {
+      "id": "pedi-hematome-1",
+      "front": "L'hématome sous-unguéal — Où se trouve le sang ?",
+      "back": "entre la plaque unguéale et le lit unguéal",
+      "tag": "Fiche 4"
+    },
+    {
+      "id": "pedi-hematome-2",
+      "front": "L'hématome sous-unguéal — Les diagnostics différentiels ?",
+      "back": "mélanome · naevus · onychomycose pigmentée · hématome chronique · paronychie",
+      "tag": "Fiche 4"
+    },
+    {
+      "id": "pedi-hematome-3",
+      "front": "L'hématome sous-unguéal — Hématome important : quel délai ?",
+      "back": "moins de 48 heures",
+      "tag": "Fiche 4"
+    },
+    {
+      "id": "pedi-hematome-4",
+      "front": "L'hématome sous-unguéal — Quel geste soulage immédiatement ?",
+      "back": "le perçage de 2 petits trous",
+      "tag": "Fiche 4"
+    },
+    {
+      "id": "pedi-ains-1",
+      "front": "Les AINS — Les 3 actions des AINS ?",
+      "back": "antalgique · anti-inflammatoire · antipyrétique",
+      "tag": "Fiche 5"
+    },
+    {
+      "id": "pedi-ains-2",
+      "front": "Les AINS — Le pédicure peut-il prescrire des AINS ?",
+      "back": "non, mais il doit les connaître (comprendre, orienter, conseiller, adapter)",
+      "tag": "Fiche 5"
+    },
+    {
+      "id": "pedi-ains-3",
+      "front": "Les AINS — Où ne jamais appliquer un gel d'AINS ?",
+      "back": "sur une peau lésée ou irritée (brûlure, allergie)",
+      "tag": "Fiche 5"
+    },
+    {
+      "id": "pedi-ains-4",
+      "front": "Les AINS — Cite 2 contre-indications.",
+      "back": "allergie · ulcère · insuffisance rénale ou cardiaque · grossesse · asthme",
+      "tag": "Fiche 5"
+    },
+    {
+      "id": "pedi-antiseptiques-1",
+      "front": "Les antiseptiques — Les 3 familles d'antiseptiques ?",
+      "back": "majeurs (large spectre) · intermédiaires · mineurs (spectre étroit)",
+      "tag": "Fiche 6"
+    },
+    {
+      "id": "pedi-antiseptiques-2",
+      "front": "Les antiseptiques — Flacon ouvert : valable combien de temps ?",
+      "back": "28 jours → noter la date d'ouverture",
+      "tag": "Fiche 6"
+    },
+    {
+      "id": "pedi-antiseptiques-3",
+      "front": "Les antiseptiques — Ongle incarné : quel antiseptique ?",
+      "back": "hexamidine (Hexomédine) ou Bétadine dermique",
+      "tag": "Fiche 6"
+    },
+    {
+      "id": "pedi-antiseptiques-4",
+      "front": "Les antiseptiques — Associer deux antiseptiques ?",
+      "back": "non : interférences chimiques",
+      "tag": "Fiche 6"
+    },
+    {
+      "id": "pedi-mycoses-1",
+      "front": "Les mycoses cutanées — Les 3 types de champignons, et où ?",
+      "back": "dermatophytes : peau, cheveux, ongles · levures : muqueuses, plis, ongles · moisissures : peau lésée",
+      "tag": "Fiche 7"
+    },
+    {
+      "id": "pedi-mycoses-2",
+      "front": "Les mycoses cutanées — Levures entre les orteils : comment ça s’appelle ?",
+      "back": "intertrigo candidosique",
+      "tag": "Fiche 7"
+    },
+    {
+      "id": "pedi-mycoses-3",
+      "front": "Les mycoses cutanées — Les 3 diagnostics différentiels ?",
+      "back": "eczéma · psoriasis · infection bactérienne",
+      "tag": "Fiche 7"
+    },
+    {
+      "id": "pedi-mycoses-4",
+      "front": "Les mycoses cutanées — Quand passer au traitement oral ?",
+      "back": "atteinte étendue · sur prescription du médecin",
+      "tag": "Fiche 7"
+    },
+    {
+      "id": "pedi-hyperkeratoses-1",
+      "front": "Les hyperkératoses — Causes prédisposantes vs cause déterminante ?",
+      "back": "prédisposantes : pied, marche, âge, rhumatismes · déterminante : la chaussure",
+      "tag": "Fiche 8"
+    },
+    {
+      "id": "pedi-hyperkeratoses-2",
+      "front": "Les hyperkératoses — Comment reconnaître un cor ?",
+      "back": "induration localisée · petite surface osseuse · nucléus central · très douloureux",
+      "tag": "Fiche 8"
+    },
+    {
+      "id": "pedi-hyperkeratoses-3",
+      "front": "Les hyperkératoses — Le durillon est la signature de… ?",
+      "back": "un trouble statique de l'avant-pied",
+      "tag": "Fiche 8"
+    },
+    {
+      "id": "pedi-hyperkeratoses-4",
+      "front": "Les hyperkératoses — Qu'évite-t-on dans le traitement pédicural ?",
+      "back": "les kératolytiques",
+      "tag": "Fiche 8"
+    },
+    {
+      "id": "pedi-phlyctenes-1",
+      "front": "Les phlyctènes — Les 3 étapes de formation ?",
+      "back": "décollement corne / Malpighi → espace rempli de sérosité → protection temporaire (risque de rupture)",
+      "tag": "Fiche 9"
+    },
+    {
+      "id": "pedi-phlyctenes-2",
+      "front": "Les phlyctènes — Phlyctène fermée, sans risque de rupture ?",
+      "back": "pansement hydrocolloïde · ≈ 5 jours",
+      "tag": "Fiche 9"
+    },
+    {
+      "id": "pedi-phlyctenes-3",
+      "front": "Les phlyctènes — Chez le diabétique, on évite… ?",
+      "back": "la ponction · soins stériles + suivi médical",
+      "tag": "Fiche 9"
+    },
+    {
+      "id": "pedi-phlyctenes-4",
+      "front": "Les phlyctènes — Une phlyctène asséchée peut évoluer vers… ?",
+      "back": "un durillon",
+      "tag": "Fiche 9"
+    },
+    {
+      "id": "pedi-mpp-1",
+      "front": "Le mal perforant plantaire — Les 3 neuropathies et leurs conséquences ?",
+      "back": "sensitive : perte de sensibilité · motrice : déformations · végétative : peau sèche, fissures",
+      "tag": "Fiche 10"
+    },
+    {
+      "id": "pedi-mpp-2",
+      "front": "Le mal perforant plantaire — Le geste de 1re intention ?",
+      "back": "supprimer la cause du conflit · mettre le pied en décharge",
+      "tag": "Fiche 10"
+    },
+    {
+      "id": "pedi-mpp-3",
+      "front": "Le mal perforant plantaire — Quels tests pour la neuropathie ?",
+      "back": "monofilament · diapason · toucher-piquer",
+      "tag": "Fiche 10"
+    },
+    {
+      "id": "pedi-mpp-4",
+      "front": "Le mal perforant plantaire — Fréquence du suivi podologique ?",
+      "back": "1×/an si risque faible · 5 à 8×/an si risque élevé",
+      "tag": "Fiche 10"
+    },
+    {
+      "id": "pedi-aomi-1",
+      "front": "L'AOMI (artérite) — Les 4 stades de Leriche et Fontaine ?",
+      "back": "I asymptomatique · II claudication · III décubitus · IV troubles trophiques",
+      "tag": "Fiche 11"
+    },
+    {
+      "id": "pedi-aomi-2",
+      "front": "L'AOMI (artérite) — Calcul de l'IPS, et seuil de l'AOMI ?",
+      "back": "PAS cheville / PAS bras · AOMI si < 0,9",
+      "tag": "Fiche 11"
+    },
+    {
+      "id": "pedi-aomi-3",
+      "front": "L'AOMI (artérite) — Les 3 médicaments ?",
+      "back": "antiagrégant plaquettaire · statine · IEC ou ARA2",
+      "tag": "Fiche 11"
+    },
+    {
+      "id": "pedi-aomi-4",
+      "front": "L'AOMI (artérite) — Plaie du pied chez un diabétique ?",
+      "back": "centre spécialisé sous 48 h",
+      "tag": "Fiche 11"
+    },
+    {
+      "id": "pedi-phlebite-1",
+      "front": "La phlébite (TVP) — Les 3 familles de facteurs de risque ?",
+      "back": "stase veineuse · atteinte de la paroi · hypercoagulabilité",
+      "tag": "Fiche 12"
+    },
+    {
+      "id": "pedi-phlebite-2",
+      "front": "La phlébite (TVP) — Douleur du mollet à la dorsiflexion = ?",
+      "back": "le signe de Homans",
+      "tag": "Fiche 12"
+    },
+    {
+      "id": "pedi-phlebite-3",
+      "front": "La phlébite (TVP) — Examen de référence de la TVP ?",
+      "back": "l'écho-doppler veineux",
+      "tag": "Fiche 12"
+    },
+    {
+      "id": "pedi-phlebite-4",
+      "front": "La phlébite (TVP) — La base du traitement ?",
+      "back": "l'anticoagulation : héparine → AVK ou AOD",
+      "tag": "Fiche 12"
+    },
+    {
+      "id": "pedi-varices-1",
+      "front": "Varices & œdèmes — Les 4 facteurs de risque veineux ?",
+      "back": "sexe féminin · âge · hérédité · station debout",
+      "tag": "Fiche 13"
+    },
+    {
+      "id": "pedi-varices-2",
+      "front": "Varices & œdèmes — La classification CEAP, de C1 à C5 ?",
+      "back": "C1 télangiectasies · C2 varices > 3 mm · C3 œdème cheville · C4 altérations cutanées · C5 ulcère cicatrisé",
+      "tag": "Fiche 13"
+    },
+    {
+      "id": "pedi-varices-3",
+      "front": "Varices & œdèmes — L'examen de référence ?",
+      "back": "le doppler duplex veineux",
+      "tag": "Fiche 13"
+    },
+    {
+      "id": "pedi-varices-4",
+      "front": "Varices & œdèmes — Quelle classe de bas de contention ?",
+      "back": "classe II ou III",
+      "tag": "Fiche 13"
+    },
+    {
+      "id": "pedi-erysipele-1",
+      "front": "L'érysipèle — La bactérie responsable ?",
+      "back": "streptocoque β · Streptococcus pyogenes",
+      "tag": "Fiche 14"
+    },
+    {
+      "id": "pedi-erysipele-2",
+      "front": "L'érysipèle — La forme typique ?",
+      "back": "la grosse jambe rouge aiguë fébrile",
+      "tag": "Fiche 14"
+    },
+    {
+      "id": "pedi-erysipele-3",
+      "front": "L'érysipèle — Antibiotique de 1re intention, et durée ?",
+      "back": "amoxicilline ou pénicilline G · 2 semaines",
+      "tag": "Fiche 14"
+    },
+    {
+      "id": "pedi-erysipele-4",
+      "front": "L'érysipèle — Le différentiel à écarter absolument ?",
+      "back": "la forme nécrosante : dermo-hypodermite ou fasciite nécrosante",
+      "tag": "Fiche 14"
+    },
+    {
+      "id": "pedi-eczema-1",
+      "front": "L'eczéma — Les 3 formes principales d'eczéma ?",
+      "back": "dermatite atopique · dermite de contact · dyshidrose",
+      "tag": "Fiche 15"
+    },
+    {
+      "id": "pedi-eczema-2",
+      "front": "L'eczéma — Les 3 mécanismes généraux ?",
+      "back": "spongiose · acanthose · parakératose",
+      "tag": "Fiche 15"
+    },
+    {
+      "id": "pedi-eczema-3",
+      "front": "L'eczéma — Le test de l'eczéma de contact ?",
+      "back": "patch tests (chambres de Finn) · lecture 48 / 72 h",
+      "tag": "Fiche 15"
+    },
+    {
+      "id": "pedi-eczema-4",
+      "front": "L'eczéma — Traitement de référence des poussées ?",
+      "back": "dermocorticoïdes · 1×/jour jusqu’à amélioration",
+      "tag": "Fiche 15"
+    },
+    {
+      "id": "pedi-psoriasis-1",
+      "front": "Le psoriasis — Renouvellement de l'épiderme dans le psoriasis ?",
+      "back": "3 jours au lieu de 21 à 25",
+      "tag": "Fiche 16"
+    },
+    {
+      "id": "pedi-psoriasis-2",
+      "front": "Le psoriasis — Psoriasis déclenché par un traumatisme cutané = ?",
+      "back": "le phénomène de Koebner",
+      "tag": "Fiche 16"
+    },
+    {
+      "id": "pedi-psoriasis-3",
+      "front": "Le psoriasis — Les 3 scores de sévérité ?",
+      "back": "PASI · BSA · DLQI",
+      "tag": "Fiche 16"
+    },
+    {
+      "id": "pedi-psoriasis-4",
+      "front": "Le psoriasis — Traitement d’une forme légère ?",
+      "back": "local : émollients · kératolytiques · dermocorticoïdes · analogues vit. D",
+      "tag": "Fiche 16"
+    },
+    {
+      "id": "pedi-dyshidrose-1",
+      "front": "La dyshidrose — À quoi ressemblent les vésicules ?",
+      "back": "grains de sagou / tapioca · ≈ 1 mm · jaune citron",
+      "tag": "Fiche 17"
+    },
+    {
+      "id": "pedi-dyshidrose-2",
+      "front": "La dyshidrose — L'hyperhidrose cause-t-elle la dyshidrose ?",
+      "back": "non : elle l'aggrave, sans la causer",
+      "tag": "Fiche 17"
+    },
+    {
+      "id": "pedi-dyshidrose-3",
+      "front": "La dyshidrose — Évolution en 2–3 semaines ?",
+      "back": "dessèchement + desquamation en collerette, sans rupture",
+      "tag": "Fiche 17"
+    },
+    {
+      "id": "pedi-dyshidrose-4",
+      "front": "La dyshidrose — Traitement des cas sévères ?",
+      "back": "PUVA-thérapie (photothérapie + psoralène)",
+      "tag": "Fiche 17"
+    },
+    {
+      "id": "pedi-sudoraux-1",
+      "front": "Les troubles sudoraux — Hyperhidrose vs bromhidrose ?",
+      "back": "hyperhidrose = trop de sueur · bromhidrose = sueur décomposée → odeur fétide",
+      "tag": "Fiche 18"
+    },
+    {
+      "id": "pedi-sudoraux-2",
+      "front": "Les troubles sudoraux — Critères de l'hyperhidrose localisée primitive ?",
+      "back": "> 6 mois + ≥ 2 : bilatérale · 1×/sem · < 25 ans · arrêt la nuit · ATCD familiaux",
+      "tag": "Fiche 18"
+    },
+    {
+      "id": "pedi-sudoraux-3",
+      "front": "Les troubles sudoraux — Contre-indications de l'ionophorèse ?",
+      "back": "grossesse · pacemaker · prothèses · plaies",
+      "tag": "Fiche 18"
+    },
+    {
+      "id": "pedi-sudoraux-4",
+      "front": "Les troubles sudoraux — % de complications mycosiques ?",
+      "back": "30 %",
+      "tag": "Fiche 18"
+    },
+    {
+      "id": "pedi-raynaud-1",
+      "front": "Le phénomène de Raynaud — Les 3 phases de couleur, dans l’ordre ?",
+      "back": "BLANC (ischémie) → BLEU (désoxygénation) → ROUGE (reperfusion)",
+      "tag": "Fiche 19"
+    },
+    {
+      "id": "pedi-raynaud-2",
+      "front": "Le phénomène de Raynaud — Part du Raynaud primaire ?",
+      "back": "75 à 80 % des cas",
+      "tag": "Fiche 19"
+    },
+    {
+      "id": "pedi-raynaud-3",
+      "front": "Le phénomène de Raynaud — Signes d'un Raynaud secondaire ?",
+      "back": "fréquent · douloureux · asymétrique · ulcérations digitales",
+      "tag": "Fiche 19"
+    },
+    {
+      "id": "pedi-raynaud-4",
+      "front": "Le phénomène de Raynaud — Le traitement principal ?",
+      "back": "éducation thérapeutique · ± inhibiteurs calciques",
+      "tag": "Fiche 19"
+    },
+    {
+      "id": "pedi-gelures-1",
+      "front": "Gelures et engelures — Température : gelure ? engelure ?",
+      "back": "gelure < 0 °C · engelure entre 0 et 10 °C",
+      "tag": "Fiche 20"
+    },
+    {
+      "id": "pedi-gelures-2",
+      "front": "Gelures et engelures — Mécanisme de la gelure ?",
+      "back": "cristaux de glace dans / entre les cellules → tissus gelés, mort cellulaire",
+      "tag": "Fiche 20"
+    },
+    {
+      "id": "pedi-gelures-3",
+      "front": "Gelures et engelures — Gelure du 2e degré profond ?",
+      "back": "anesthésie complète · phlyctènes séro-hématiques · œdème important",
+      "tag": "Fiche 20"
+    },
+    {
+      "id": "pedi-gelures-4",
+      "front": "Gelures et engelures — Réchauffer une gelure : à quelle T° ?",
+      "back": "progressivement, T° de la pièce : 22 °C",
+      "tag": "Fiche 20"
+    },
+    {
+      "id": "pedi-onychodys-1",
+      "front": "Les onychodystrophies — Les 3 incurvations de l'ongle hippocratique ?",
+      "back": "longitudinale = bec d’oiseau · transversale = tête de serpent · 2 plans = verre de montre",
+      "tag": "Fiche 21"
+    },
+    {
+      "id": "pedi-onychodys-2",
+      "front": "Les onychodystrophies — Onycholyse vs onychomadèse ?",
+      "back": "onycholyse : bord DISTO-LATÉRAL · onychomadèse : bord PROXIMAL",
+      "tag": "Fiche 21"
+    },
+    {
+      "id": "pedi-onychodys-3",
+      "front": "Les onychodystrophies — Ongle en dé à coudre → ?",
+      "back": "psoriasis unguéal",
+      "tag": "Fiche 21"
+    },
+    {
+      "id": "pedi-onychodys-4",
+      "front": "Les onychodystrophies — Traiter les modifications de surface ?",
+      "back": "vernis au silicium · orientation dermato · soin de pédicurie",
+      "tag": "Fiche 21"
+    },
+    {
+      "id": "pedi-dyschromies-1",
+      "front": "Les dyschromies — Ongle brun : quoi éliminer en urgence ?",
+      "back": "le MÉLANOME sous-unguéal → urgence dermatologique",
+      "tag": "Fiche 22"
+    },
+    {
+      "id": "pedi-dyschromies-2",
+      "front": "Les dyschromies — Leuconychie totale vs subtotale ?",
+      "back": "totale : tout blanc laiteux · subtotale : arc rosé distal 2–4 mm",
+      "tag": "Fiche 22"
+    },
+    {
+      "id": "pedi-dyschromies-3",
+      "front": "Les dyschromies — Ongle vert : quoi et pourquoi ?",
+      "back": "chloronychie · infectieuse : pseudomonas",
+      "tag": "Fiche 22"
+    },
+    {
+      "id": "pedi-dyschromies-4",
+      "front": "Les dyschromies — Hématome < 48 h : on fait quoi ?",
+      "back": "forage + désinfection · pansement compressif et protecteur",
+      "tag": "Fiche 22"
+    },
+    {
+      "id": "pedi-smp-1",
+      "front": "Le syndrome mains-pieds — C'est quoi, le SMP ?",
+      "back": "réaction inflammatoire à certaines chimiothérapies · micro-vaisseaux des mains et des pieds",
+      "tag": "Fiche 23"
+    },
+    {
+      "id": "pedi-smp-2",
+      "front": "Le syndrome mains-pieds — Les 3 grades OMS ?",
+      "back": "1 : rougeur sans douleur · 2 : érythème + desquamation · 3 : douleur intense → arrêt",
+      "tag": "Fiche 23"
+    },
+    {
+      "id": "pedi-smp-3",
+      "front": "Le syndrome mains-pieds — Pourquoi les mains et les pieds ?",
+      "back": "accumulation des agents dans les extrémités riches en glandes sudoripares",
+      "tag": "Fiche 23"
+    },
+    {
+      "id": "pedi-smp-4",
+      "front": "Le syndrome mains-pieds — Thérapies ciblées : abraser une lésion inflammatoire ?",
+      "back": "NON · abrasion délicate après le dermocorticoïde",
+      "tag": "Fiche 23"
+    },
+    {
+      "id": "pedi-tumeurs-1",
+      "front": "Tumeurs cutanées & unguéales — Bénigne ou maligne : 3 différences ?",
+      "back": "bénigne : limitée, lente, sans métastase · maligne : mal limitée, rapide, invasive, métastases",
+      "tag": "Fiche 24"
+    },
+    {
+      "id": "pedi-tumeurs-2",
+      "front": "Tumeurs cutanées & unguéales — La règle ABCDE ?",
+      "back": "Asymétrie · Bords irréguliers · Couleur non homogène · Diamètre > 6 mm · Évolution",
+      "tag": "Fiche 24"
+    },
+    {
+      "id": "pedi-tumeurs-3",
+      "front": "Tumeurs cutanées & unguéales — Principal critère pronostique du mélanome ?",
+      "back": "l’indice de BRESLOW = épaisseur, mesurée à l’anatomopathologie",
+      "tag": "Fiche 24"
+    },
+    {
+      "id": "pedi-tumeurs-4",
+      "front": "Tumeurs cutanées & unguéales — Pseudokyste mucoïde : on le traite en pédicurie ?",
+      "back": "NON · on n’y touche pas : risque infectieux",
+      "tag": "Fiche 24"
+    },
+    {
+      "id": "pedi-onychogryphose-1",
+      "front": "Onychogryphose et onychosis — Onychosis vs onychogryphose ?",
+      "back": "onychosis = épaississement seul · onychogryphose = épaississement + incurvation",
+      "tag": "Fiche 25"
+    },
+    {
+      "id": "pedi-onychogryphose-2",
+      "front": "Onychogryphose et onychosis — Quels orteils sont le plus touchés par l’onychosis ?",
+      "back": "O1 et O2",
+      "tag": "Fiche 25"
+    },
+    {
+      "id": "pedi-onychogryphose-3",
+      "front": "Onychogryphose et onychosis — Diagnostic différentiel à éliminer ?",
+      "back": "l’onychomycose → prélèvement mycologique",
+      "tag": "Fiche 25"
+    },
+    {
+      "id": "pedi-onychogryphose-4",
+      "front": "Onychogryphose et onychosis — Le soin du pédicure ?",
+      "back": "fraisage pour réduire l’épaisseur + coupe, soins réguliers",
+      "tag": "Fiche 25"
     }
   ]
 }

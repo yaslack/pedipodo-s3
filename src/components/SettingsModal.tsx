@@ -47,10 +47,10 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
       <div className="w-full max-w-lg rounded-2xl bg-slate-900 border border-slate-800 p-5 sm:p-6 space-y-5 max-h-[90vh] overflow-y-auto">
         <div className="flex items-center justify-between">
-          <h2 className="text-lg font-bold text-white">Paramètres & Synchronisation PWA</h2>
+          <h2 className="text-lg font-bold text-ink">Paramètres & Synchronisation PWA</h2>
           <button
             onClick={onClose}
-            className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer"
+            className="p-1.5 rounded-lg text-slate-400 hover:text-ink hover:bg-slate-800 cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -88,14 +88,14 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 exportProgressJSON(progress);
                 setStatusMsg('Fichier de sauvegarde téléchargé.');
               }}
-              className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold cursor-pointer"
+              className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-ink text-xs font-semibold cursor-pointer"
             >
               <Download className="w-4 h-4 text-teal-400" />
               Exporter JSON
             </button>
             <button
               onClick={() => fileRef.current?.click()}
-              className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold cursor-pointer"
+              className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-ink text-xs font-semibold cursor-pointer"
             >
               <Upload className="w-4 h-4 text-sky-400" />
               Importer JSON

@@ -5,7 +5,9 @@ import {
   ChevronRight,
   Clock,
   Flame,
+  Footprints,
   GraduationCap,
+  Hand,
   Layers,
   Mic,
   Play,
@@ -18,6 +20,9 @@ import { STATUS_LABELS, UE_COLORS } from '../utils/colors';
 import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
+import pediIndex from '../data/pedi/index.json';
+import { ANAT_DAILY, PEDI_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import type { PediEntry } from './PediView';
 
 interface DashboardProps {
   ues: UEData[];
@@ -26,6 +31,8 @@ interface DashboardProps {
   onStartQuickAction: (action: 'next-sheet' | 'due-flashcards' | 'mistakes-quiz' | 'oral') => void;
   onOpenSheet: (ueId: string, sheetId: string) => void;
   onOpenAnnales: (ueId: string) => void;
+  onOpenPedi: (entry: PediEntry) => void;
+  onOpenUEM13: () => void;
 }
 
 const DAILY_GOAL = { questions: 30, flashcards: 20, sheets: 2 };
@@ -91,7 +98,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
   onStartQuickAction,
   onOpenSheet,
   onOpenAnnales,
+  onOpenPedi,
+  onOpenUEM13,
 }) => {
+  const pedi = usePedi();
   const [filter, setFilter] = useState<'all' | 'PREFMS' | 'Rangueil' | 'termine'>('all');
 
   const stats = useMemo(() => {
@@ -153,7 +163,38 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const week = useMemo(() => currentWeek(), []);
   const mission = useMemo(() => {
-    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' }[] = [];
+    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' }[] = [];
+    // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
+    const plog = pediStore.todayLog();
+    if (!isWeekend()) {
+      const nextF = pediStore.nextFiches(pediIndex.fiches, PEDI_DAILY);
+      steps.push({
+        label: `Réciter ${PEDI_DAILY} fiches de pédi (${Math.min(plog.fiches, PEDI_DAILY)}/${PEDI_DAILY})`,
+        detail: nextF.length ? nextF.map((f) => `${f.n}. ${f.title}`).join(' • ') : 'Tout est à jour 🎉',
+        done: plog.fiches >= PEDI_DAILY,
+        action: () => onOpenPedi({ mode: 'home', start: 'recite' }),
+        icon: 'pedi',
+      });
+    } else {
+      const uem13 = ues.find((u) => u.id === 'uem-1-3');
+      const nextAZ = uem13?.sheets.find(
+        (s) => /Glintzbeck|Zabraniecki/.test(s.teacher ?? '') && !progress.completedSheets[`uem-1-3:${s.id}`]
+      );
+      steps.push({
+        label: 'Week-end : Agathe & Zabra (UEM 1-3)',
+        detail: nextAZ ? `${nextAZ.title} • ${nextAZ.teacher}` : 'Toutes les fiches lues : refais les QCM UEM 1-3',
+        done: !nextAZ,
+        action: () => (nextAZ ? onOpenSheet('uem-1-3', nextAZ.id) : onOpenUEM13()),
+        icon: 'sheet',
+      });
+      steps.push({
+        label: `Anat palpa : ${ANAT_DAILY} repères (${Math.min(plog.anat, ANAT_DAILY)}/${ANAT_DAILY})`,
+        detail: 'Position, comment le trouver, origine / terminaison / nerf / action',
+        done: plog.anat >= ANAT_DAILY,
+        action: () => onOpenPedi({ mode: 'anat', start: 'anat-quiz' }),
+        icon: 'anat',
+      });
+    }
     const codes = week.priorityUEs.map((c) => c.replace(/^\d+ jan: /, ''));
     const weekUEs = codes.map((code) => ues.find((u) => u.code === code)).filter(Boolean) as UEData[];
     for (const ue of weekUEs) {
@@ -189,7 +230,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       icon: 'cards',
     });
     return steps;
-  }, [week, ues, progress, onOpenSheet, onOpenAnnales, onStartQuickAction]);
+  }, [week, ues, progress, pedi, onOpenSheet, onOpenAnnales, onStartQuickAction, onOpenPedi, onOpenUEM13]);
 
   const goalPct =
     (Math.min(1, stats.today.questions / DAILY_GOAL.questions) +
@@ -213,7 +254,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               <GraduationCap className="w-3.5 h-3.5" />
               LSS 2A S3 • IFPP Toulouse
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">{greeting()}</h1>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-ink">{greeting()}</h1>
             <p className="text-sm text-slate-400 mt-1">
               {stats.totalSheets} fiches • {stats.totalQuestions} QCM dont {ues.reduce((a, u) => a + u.questions.filter((q) => q.isAnnale).length, 0)} d'annales vérifiées • {stats.totalCards} cartes
             </p>
@@ -222,7 +263,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="flex items-center gap-4 self-start sm:self-center">
             <Ring pct={goalPct} className={goalPct >= 1 ? 'text-emerald-400' : 'text-teal-400'}>
               <div className="text-center leading-none">
-                <div className="text-lg font-black text-white">{Math.round(goalPct * 100)}%</div>
+                <div className="text-lg font-black text-ink">{Math.round(goalPct * 100)}%</div>
                 <div className="text-[9px] text-slate-400 mt-0.5">objectif</div>
               </div>
             </Ring>
@@ -253,7 +294,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
           ).map(([date, d, label, color]) => (
             <div key={date} className="rounded-2xl bg-slate-950/60 border border-slate-800/90 p-3">
               <div className={`text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold whitespace-nowrap ${color}`}>{date}</div>
-              <div className="text-2xl sm:text-3xl font-black text-white mt-0.5 tabular-nums">J-{d}</div>
+              <div className="text-2xl sm:text-3xl font-black text-ink mt-0.5 tabular-nums">J-{d}</div>
               <div className="text-[11px] sm:text-xs text-slate-400 leading-tight">{label}</div>
             </div>
           ))}
@@ -264,7 +305,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       <div className="rounded-3xl border border-teal-500/25 bg-teal-500/[0.04] p-5 anim-fade-up">
         <div className="flex items-start justify-between gap-3 mb-3">
           <div>
-            <h2 className="text-lg font-bold text-white flex items-center gap-2">
+            <h2 className="text-lg font-bold text-ink flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-teal-300" />
               Ta mission du jour
             </h2>
@@ -291,13 +332,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
                     ? 'bg-sky-500/15 text-sky-300'
                     : m.icon === 'annale'
                     ? 'bg-amber-500/15 text-amber-300'
+                    : m.icon === 'pedi' || m.icon === 'anat'
+                    ? 'bg-teal-500/15 text-teal-400'
                     : 'bg-violet-500/15 text-violet-300'
                 }`}
               >
-                {m.done ? <CheckCircle2 className="w-5 h-5" /> : m.icon === 'sheet' ? <BookOpen className="w-5 h-5" /> : m.icon === 'annale' ? <Target className="w-5 h-5" /> : <Layers className="w-5 h-5" />}
+                {m.done ? <CheckCircle2 className="w-5 h-5" /> : m.icon === 'pedi' ? <Footprints className="w-5 h-5" /> : m.icon === 'anat' ? <Hand className="w-5 h-5" /> : m.icon === 'sheet' ? <BookOpen className="w-5 h-5" /> : m.icon === 'annale' ? <Target className="w-5 h-5" /> : <Layers className="w-5 h-5" />}
               </span>
               <span className="flex-1 min-w-0">
-                <span className={`block text-sm font-semibold ${m.done ? 'text-slate-400 line-through' : 'text-white'}`}>
+                <span className={`block text-sm font-semibold ${m.done ? 'text-slate-400 line-through' : 'text-ink'}`}>
                   {i + 1}. {m.label}
                 </span>
                 <span className="block text-xs text-slate-400 truncate">{m.detail}</span>
@@ -332,7 +375,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </div>
               <Play className="w-4 h-4 text-slate-500 group-hover:text-teal-400 transition-colors" />
             </div>
-            <div className="font-semibold text-white mt-3">Apprendre une fiche</div>
+            <div className="font-semibold text-ink mt-3">Apprendre une fiche</div>
             <div className="text-xs text-slate-400 mt-0.5">
               {stats.doneSheets}/{stats.totalSheets} fiches validées
             </div>
@@ -350,7 +393,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 {stats.dueCards} dues
               </span>
             </div>
-            <div className="font-semibold text-white mt-3">Flashcards SM-2</div>
+            <div className="font-semibold text-ink mt-3">Flashcards SM-2</div>
             <div className="text-xs text-slate-400 mt-0.5">
               Répétition espacée active
             </div>
@@ -372,7 +415,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <Play className="w-4 h-4 text-slate-500 group-hover:text-amber-400 transition-colors" />
               )}
             </div>
-            <div className="font-semibold text-white mt-3">
+            <div className="font-semibold text-ink mt-3">
               {stats.mistakeQuestions > 0 ? 'Corriger mes erreurs' : 'Lancer des QCM'}
             </div>
             <div className="text-xs text-slate-400 mt-0.5">
@@ -392,9 +435,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 4 jan.
               </span>
             </div>
-            <div className="font-semibold text-white mt-3">Simulateur Oral UEM 2-3</div>
+            <div className="font-semibold text-ink mt-3">Oral blanc pédi (25 fiches)</div>
             <div className="text-xs text-slate-400 mt-0.5">
-              Tirage au sort + chrono + grille
+              Tirage au sort, plan, récitation chronométrée
             </div>
           </button>
         </div>
@@ -403,7 +446,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       {/* 11 UE Cards */}
       <div>
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-          <h2 className="text-lg font-bold text-white">Tes 11 matières d'examen</h2>
+          <h2 className="text-lg font-bold text-ink">Tes 11 matières d'examen</h2>
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
             {(
               [
@@ -419,7 +462,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 className={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
                   filter === key
                     ? 'bg-teal-500 text-slate-950 font-semibold'
-                    : 'bg-slate-900 text-slate-400 hover:text-white border border-slate-800'
+                    : 'bg-slate-900 text-slate-400 hover:text-ink border border-slate-800'
                 }`}
               >
                 {label}
@@ -469,7 +512,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                     </span>
                   </div>
 
-                  <h3 className="text-base font-bold text-white mt-2.5 leading-snug">
+                  <h3 className="text-base font-bold text-ink mt-2.5 leading-snug">
                     {ue.title}
                   </h3>
                   <p className="text-xs text-slate-400 mt-1">
@@ -499,13 +542,13 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
                   <div className="grid grid-cols-3 gap-2 mt-3 text-center">
                     <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-white">
+                      <div className="text-xs font-bold text-ink">
                         {doneSheets}/{ue.sheets.length}
                       </div>
                       <div className="text-[10px] text-slate-400">Fiches</div>
                     </div>
                     <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-white">
+                      <div className="text-xs font-bold text-ink">
                         {doneQ}/{ue.questions.length}
                       </div>
                       <div className="text-[10px] text-slate-400">
@@ -513,7 +556,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       </div>
                     </div>
                     <div className="rounded-lg bg-slate-950/60 py-1.5 px-1">
-                      <div className="text-xs font-bold text-white">{ue.flashcards.length}</div>
+                      <div className="text-xs font-bold text-ink">{ue.flashcards.length}</div>
                       <div className="text-[10px] text-slate-400">Cartes</div>
                     </div>
                   </div>
@@ -523,19 +566,19 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="flex items-center gap-2 mt-4 pt-3 border-t border-slate-800/80">
                   <button
                     onClick={() => onSelectUE(ue.id, 'sheets')}
-                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white transition-colors cursor-pointer"
+                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-ink transition-colors cursor-pointer"
                   >
                     Fiches
                   </button>
                   <button
                     onClick={() => onSelectUE(ue.id, 'quiz')}
-                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white transition-colors cursor-pointer"
+                    className="flex-1 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-ink transition-colors cursor-pointer"
                   >
                     QCM
                   </button>
                   <button
                     onClick={() => onSelectUE(ue.id, 'flashcards')}
-                    className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer"
+                    className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-ink transition-colors cursor-pointer"
                     title="Flashcards"
                   >
                     <ChevronRight className="w-4 h-4" />

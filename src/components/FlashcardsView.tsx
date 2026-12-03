@@ -110,7 +110,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     <div className="max-w-3xl mx-auto space-y-5 pb-10">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-bold text-white flex items-center gap-2">
+          <h1 className="text-2xl font-bold text-ink flex items-center gap-2">
             <Layers className="w-6 h-6 text-violet-400" />
             Flashcards SM-2
           </h1>
@@ -135,7 +135,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               setQueue((q) => [...q].sort(() => Math.random() - 0.5));
               setFlipped(false);
             }}
-            className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white cursor-pointer"
+            className="p-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-ink cursor-pointer"
             title="Mélanger"
           >
             <Shuffle className="w-4 h-4" />
@@ -179,7 +179,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <div className="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center mx-auto">
             <CheckCircle2 className="w-8 h-8 text-emerald-400" />
           </div>
-          <h2 className="text-xl font-bold text-white">
+          <h2 className="text-xl font-bold text-ink">
             {reviewedCount > 0 ? 'Pile terminée pour cette session !' : 'Aucune carte due ici'}
           </h2>
           <p className="text-sm text-slate-400 max-w-md mx-auto">
@@ -232,7 +232,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   <div className="text-[11px] uppercase tracking-widest text-slate-500 mb-3">
                     Question
                   </div>
-                  <p className="text-lg sm:text-xl font-bold text-white leading-relaxed">
+                  <p className="text-lg sm:text-xl font-bold text-ink leading-relaxed">
                     {current.card.front}
                   </p>
                 </div>

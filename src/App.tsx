@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import {
   BookOpen,
   Calendar,
@@ -6,9 +6,12 @@ import {
   Download,
   GraduationCap,
   Home,
+  Flame,
+  Footprints,
   Layers,
-  Mic,
+  Moon,
   Search,
+  Sun,
   Settings,
   Volume2,
   VolumeX,
@@ -20,7 +23,8 @@ import { Dashboard } from './components/Dashboard';
 import { StudySheetsView } from './components/StudySheetsView';
 import { QuizView } from './components/QuizView';
 import { FlashcardsView } from './components/FlashcardsView';
-import { OralView } from './components/OralView';
+import type { PediEntry } from './components/PediView';
+import { usePedi } from './utils/pediStore';
 import { PlanningView } from './components/PlanningView';
 import { SettingsModal } from './components/SettingsModal';
 import { UserProgress } from './types/revision';
@@ -32,7 +36,15 @@ import {
   updateActivity,
 } from './utils/storage';
 
-type Tab = 'dashboard' | 'sheets' | 'quiz' | 'flashcards' | 'oral' | 'planning';
+type Tab = 'dashboard' | 'sheets' | 'quiz' | 'flashcards' | 'pedi' | 'planning';
+
+const PediView = lazy(() => import('./components/PediView'));
+const THEME_KEY = 'pedipodo_theme_v1';
+type Theme = 'light' | 'dark';
+const applyTheme = (t: Theme) => {
+  document.documentElement.dataset.theme = t;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t === 'light' ? '#FFF6EE' : '#16131D');
+};
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -53,6 +65,27 @@ export default function App() {
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [soundOn, setSoundOn] = useState(() => getFxPrefs().sound);
   const [quizNonce, setQuizNonce] = useState(0);
+  const [pediEntry, setPediEntry] = useState<PediEntry>({ mode: 'home' });
+  const [pediNonce, setPediNonce] = useState(0);
+  const [theme, setTheme] = useState<Theme>(() => (localStorage.getItem(THEME_KEY) as Theme) || 'light');
+  usePedi();
+
+  useEffect(() => {
+    applyTheme(theme);
+    localStorage.setItem(THEME_KEY, theme);
+  }, [theme]);
+
+  const toggleTheme = () => {
+    sfx.tap();
+    setTheme((t) => (t === 'light' ? 'dark' : 'light'));
+  };
+
+  const openPedi = (entry: PediEntry) => {
+    setPediEntry(entry);
+    setPediNonce((n) => n + 1);
+    setTab('pedi');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   const toggleSound = () => {
     const next = !soundOn;
@@ -65,6 +98,10 @@ export default function App() {
     sfx.tap();
     setInitialSheetId(null);
     if (t === 'quiz') setQuizNonce((n) => n + 1);
+    if (t === 'pedi') {
+      setPediEntry({ mode: 'home' });
+      setPediNonce((n) => n + 1);
+    }
     setTab(t);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -143,16 +180,6 @@ export default function App() {
     });
   };
 
-  const handleToggleOralDone = (topicId: string) => {
-    setProgress((prev) => ({
-      ...prev,
-      completedOrals: {
-        ...prev.completedOrals,
-        [topicId]: !prev.completedOrals[topicId],
-      },
-    }));
-  };
-
   const handleSelectUE = (ueId: string, targetTab: 'sheets' | 'quiz' | 'flashcards' = 'sheets') => {
     setSelectedUEId(ueId);
     setInitialSheetId(null);
@@ -164,7 +191,7 @@ export default function App() {
 
   const handleQuickAction = (action: 'next-sheet' | 'due-flashcards' | 'mistakes-quiz' | 'oral') => {
     if (action === 'oral') {
-      setTab('oral');
+      openPedi({ mode: 'home' });
       return;
     }
     if (action === 'due-flashcards') {
@@ -226,23 +253,32 @@ export default function App() {
       { id: 'sheets', label: 'Fiches', icon: BookOpen },
       { id: 'quiz', label: 'QCM', icon: ClipboardCheck },
       { id: 'flashcards', label: 'Cartes', icon: Layers },
-      { id: 'oral', label: 'Oral', icon: Mic },
+      { id: 'pedi', label: 'Pédi', icon: Footprints },
       { id: 'planning', label: 'Plan', icon: Calendar },
     ];
 
-  const uem23 = ALL_UES.find((u) => u.id === 'uem-2-3');
+  const openUEM13 = () => {
+    setSelectedUEId('uem-1-3');
+    setInitialSheetId(null);
+    setTab('sheets');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const Logo = ({ size = 'w-9 h-9' }: { size?: string }) => (
+    <div className={`${size} rounded-xl hero-grad flex items-center justify-center text-white shadow-md shadow-rose-500/20`}>
+      <GraduationCap className="w-5 h-5" />
+    </div>
+  );
 
   return (
-    <div className="min-h-screen app-bg text-slate-100 flex flex-col lg:flex-row">
+    <div className="min-h-screen app-bg flex flex-col lg:flex-row">
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 glass border-r border-slate-800/90 p-4 justify-between z-30">
         <div className="space-y-6">
           <div className="flex items-center gap-3 px-2 pt-1">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 flex items-center justify-center text-slate-950 shadow-lg shadow-teal-500/20">
-              <GraduationCap className="w-6 h-6" />
-            </div>
+            <Logo size="w-10 h-10" />
             <div>
-              <div className="font-bold text-white leading-tight">PédiPodo S3</div>
+              <div className="font-black text-lg text-ink leading-tight tracking-tight">PédiPodo S3</div>
               <div className="text-[11px] text-slate-400">LSS 2A • IFPP Toulouse</div>
             </div>
           </div>
@@ -265,8 +301,8 @@ export default function App() {
                   onClick={() => goTab(item.id)}
                   className={`press w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold cursor-pointer ${
                     active
-                      ? 'bg-teal-500/15 text-teal-300 border border-teal-500/30'
-                      : 'text-slate-400 hover:text-white hover:bg-slate-800/60 border border-transparent'
+                      ? 'bg-teal-500/15 text-teal-400 border border-teal-500/30'
+                      : 'text-slate-400 hover:text-ink hover:bg-slate-800/60 border border-transparent'
                   }`}
                 >
                   <Icon className="w-4 h-4" />
@@ -289,14 +325,21 @@ export default function App() {
           )}
           <button
             onClick={toggleSound}
-            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
+            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-ink hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
           >
             {soundOn ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
             <span>{soundOn ? 'Sons activés' : 'Sons coupés'}</span>
           </button>
           <button
+            onClick={toggleTheme}
+            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-ink hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
+          >
+            {theme === 'light' ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
+            <span>{theme === 'light' ? 'Mode sombre' : 'Mode clair'}</span>
+          </button>
+          <button
             onClick={() => setSettingsOpen(true)}
-            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
+            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-ink hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
           >
             <Settings className="w-4 h-4" />
             <span>Sauvegarde & PWA</span>
@@ -305,18 +348,17 @@ export default function App() {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 glass border-b border-slate-800/80 px-4 py-3 flex items-center justify-between">
-        <div className="flex items-center gap-2.5">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-teal-400 to-sky-500 flex items-center justify-center text-slate-950">
-            <GraduationCap className="w-5 h-5" />
-          </div>
-          <div>
-            <div className="font-bold text-sm text-white leading-tight">PédiPodo S3</div>
-            <div className="text-[10px] text-slate-400">LSS 2A • IFPP Toulouse</div>
-          </div>
-        </div>
+      <header className="lg:hidden sticky top-0 z-30 glass border-b border-slate-800/80 px-3 h-14 flex items-center justify-between" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+        <button onClick={() => goTab('dashboard')} className="flex items-center gap-2 cursor-pointer">
+          <Logo size="w-8 h-8" />
+          <div className="font-black text-[17px] text-ink tracking-tight">PédiPodo</div>
+        </button>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-1">
+          <span className={`inline-flex items-center gap-1 h-8 px-2.5 rounded-full border-[1.5px] text-sm font-black ${progress.streakDays > 0 ? 'text-orange-500 border-orange-500/30 bg-orange-500/10' : 'text-slate-400 border-slate-800 bg-slate-900'}`}>
+            <Flame className="w-4 h-4" />
+            {progress.streakDays}
+          </span>
           {installPrompt && (
             <button
               onClick={handleInstallPWA}
@@ -327,22 +369,29 @@ export default function App() {
             </button>
           )}
           <button
+            onClick={toggleTheme}
+            className="p-2 rounded-xl text-ink hover:bg-slate-800"
+            aria-label="Changer de thème"
+          >
+            {theme === 'light' ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
+          </button>
+          <button
             onClick={toggleSound}
-            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800"
+            className="p-2 rounded-xl text-ink hover:bg-slate-800"
             aria-label={soundOn ? 'Couper le son' : 'Activer le son'}
           >
             {soundOn ? <Volume2 className="w-5 h-5" /> : <VolumeX className="w-5 h-5" />}
           </button>
           <button
             onClick={() => setGlobalSearchOpen(true)}
-            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800"
+            className="p-2 rounded-xl text-ink hover:bg-slate-800"
             aria-label="Rechercher"
           >
             <Search className="w-5 h-5" />
           </button>
           <button
             onClick={() => setSettingsOpen(true)}
-            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800"
+            className="p-2 rounded-xl text-ink hover:bg-slate-800"
             aria-label="Paramètres"
           >
             <Settings className="w-5 h-5" />
@@ -361,6 +410,8 @@ export default function App() {
               onStartQuickAction={handleQuickAction}
               onOpenSheet={openSheet}
               onOpenAnnales={openAnnales}
+              onOpenPedi={openPedi}
+              onOpenUEM13={openUEM13}
             />
           )}
           {tab === 'sheets' && (
@@ -399,19 +450,17 @@ export default function App() {
               onRateCard={handleRateCard}
             />
           )}
-          {tab === 'oral' && (
-            <OralView
-              uem23={uem23}
-              progress={progress}
-              onToggleOralDone={handleToggleOralDone}
-            />
+          {tab === 'pedi' && (
+            <Suspense fallback={<div className="py-20 text-center text-slate-400 font-bold">Chargement des fiches…</div>}>
+              <PediView key={pediNonce} entry={pediEntry} onOpenUEM13={openUEM13} />
+            </Suspense>
           )}
           {tab === 'planning' && <PlanningView />}
         </div>
       </main>
 
       {/* Mobile Bottom Tab Bar */}
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 glass border-t border-slate-800 px-1 pt-1.5 pb-safe">
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-900 border-t-[1.5px] border-slate-800 px-1 pt-1.5 pb-safe">
         <div className="grid grid-cols-6 gap-0.5">
           {navItems.map((item) => {
             const Icon = item.icon;
@@ -420,12 +469,14 @@ export default function App() {
               <button
                 key={item.id}
                 onClick={() => goTab(item.id)}
-                className={`press flex flex-col items-center justify-center py-1.5 rounded-xl ${
-                  active ? 'text-teal-300 bg-teal-500/10' : 'text-slate-400'
+                className={`press flex flex-col items-center justify-center pt-0.5 pb-1 cursor-pointer ${
+                  active ? 'text-teal-500' : 'text-slate-400'
                 }`}
               >
-                <Icon className="w-5 h-5" />
-                <span className="text-[10px] font-semibold mt-0.5">{item.label}</span>
+                <span className={`w-11 h-8 rounded-xl flex items-center justify-center transition-colors ${active ? 'bg-teal-500/15' : ''}`}>
+                  <Icon className="w-5 h-5" />
+                </span>
+                <span className="text-[10.5px] font-extrabold mt-0.5">{item.label}</span>
               </button>
             );
           })}
@@ -450,11 +501,11 @@ export default function App() {
                 value={globalQuery}
                 onChange={(e) => setGlobalQuery(e.target.value)}
                 placeholder="Rechercher dans toutes les 11 UE (ex: Parkinson, Raynaud, AINS...)"
-                className="flex-1 bg-transparent text-sm text-white placeholder-slate-500 focus:outline-none"
+                className="flex-1 bg-transparent text-sm text-ink placeholder-slate-500 focus:outline-none"
               />
               <button
                 onClick={() => setGlobalSearchOpen(false)}
-                className="p-1 text-slate-400 hover:text-white cursor-pointer"
+                className="p-1 text-slate-400 hover:text-ink cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -485,7 +536,7 @@ export default function App() {
                       <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-teal-500/15 text-teal-300">
                         {hit.ueCode}
                       </span>
-                      <span className="text-sm font-semibold text-white">{hit.title}</span>
+                      <span className="text-sm font-semibold text-ink">{hit.title}</span>
                     </div>
                     <p className="text-xs text-slate-400 mt-0.5 truncate">{hit.snippet}</p>
                   </button>

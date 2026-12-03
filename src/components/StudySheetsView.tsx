@@ -105,7 +105,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
         <div className="sticky top-0 z-20 -mx-4 px-4 py-3 bg-slate-950/90 backdrop-blur border-b border-slate-800/80 flex items-center justify-between gap-3">
           <button
             onClick={() => setActiveSheetId(null)}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 hover:text-white cursor-pointer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-300 hover:text-ink cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>{currentUE.code}</span>
@@ -143,7 +143,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
             )}
           </div>
 
-          <h1 className="text-xl sm:text-2xl font-bold text-white leading-snug">
+          <h1 className="text-xl sm:text-2xl font-bold text-ink leading-snug">
             {activeSheet.title}
           </h1>
           <p className="text-sm text-slate-300 mt-2 leading-relaxed">{activeSheet.summary}</p>
@@ -160,7 +160,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
                 key={idx}
                 className="rounded-2xl bg-slate-900/80 border border-slate-800/90 p-5 space-y-4"
               >
-                <h2 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+                <h2 className="text-base sm:text-lg font-bold text-ink flex items-center gap-2">
                   <span
                     className={`w-6 h-6 rounded-lg ${color.bgSoft} ${color.text} text-xs font-bold flex items-center justify-center shrink-0`}
                   >
@@ -249,14 +249,14 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
           <div className="flex items-center gap-2">
             <button
               onClick={() => onGoToQuiz(currentUE.id)}
-              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-semibold text-white cursor-pointer"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-semibold text-ink cursor-pointer"
             >
               <ClipboardCheck className="w-4 h-4 text-teal-400" />
               QCM {currentUE.code}
             </button>
             <button
               onClick={() => onGoToFlashcards(currentUE.id)}
-              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-semibold text-white cursor-pointer"
+              className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-semibold text-ink cursor-pointer"
             >
               <Layers className="w-4 h-4 text-violet-400" />
               Flashcards
@@ -331,7 +331,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
                 Examen : {currentUE.examDate.slice(8, 10)} jan. 2027 ({currentUE.examLocation})
               </span>
             </div>
-            <h1 className="text-xl sm:text-2xl font-bold text-white mt-2">{currentUE.title}</h1>
+            <h1 className="text-xl sm:text-2xl font-bold text-ink mt-2">{currentUE.title}</h1>
             <p className="text-xs sm:text-sm text-slate-400 mt-1">
               {doneCount}/{currentUE.sheets.length} fiches apprises • {currentUE.questions.length}{' '}
               QCM • {currentUE.flashcards.length} flashcards
@@ -369,7 +369,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder={`Rechercher une notion dans ${currentUE.code}...`}
-          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-teal-500"
+          className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 text-sm text-ink placeholder-slate-500 focus:outline-none focus:border-teal-500"
         />
       </div>
 
@@ -409,7 +409,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
                   )}
                 </div>
 
-                <h3 className="text-base font-bold text-white mt-2 leading-snug">{sheet.title}</h3>
+                <h3 className="text-base font-bold text-ink mt-2 leading-snug">{sheet.title}</h3>
                 <p className="text-xs text-slate-400 mt-1.5 line-clamp-2">{sheet.summary}</p>
               </div>
 

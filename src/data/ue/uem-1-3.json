@@ -1119,6 +1119,360 @@
       "front": "Test de Galeazzi : comment localiser une ILMI tibiale vs fémorale ?",
       "back": "Décubitus dorsal, hanches et genoux fléchis à 90°, talons alignés : genou plus bas = raccourcissement tibial ; genou plus reculé (postérieur) = raccourcissement fémoral.",
       "tag": "Examen clinique"
+    },
+    {
+      "id": "anat-1",
+      "front": "Anat palpatoire Q1 : Épine iliaque postéro-supérieure (EIPS) — comment le palper ?",
+      "back": "Position : Procubitus ou debout\nTrouver : Sous les fossettes lombaires ; suivre la crête iliaque vers l’arrière jusqu’à la saillie.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-2",
+      "front": "Anat palpatoire Q2 : Crête iliaque — comment le palper ?",
+      "back": "Position : Debout ou en décubitus latéral\nTrouver : Mains à plat sur les flancs, descendre jusqu’au bord osseux, puis suivre la crête d’avant en arrière.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-3",
+      "front": "Anat palpatoire Q3 : Épine iliaque antéro-supérieure (EIAS) — comment le palper ?",
+      "back": "Position : Décubitus dorsal\nTrouver : Suivre la crête iliaque vers l’avant jusqu’à la saillie la plus antérieure, avec la pulpe du pouce.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-4",
+      "front": "Anat palpatoire Q4 : Grand trochanter — comment le palper ?",
+      "back": "Position : Décubitus latéral ou dorsal\nTrouver : Face latérale de la cuisse, une main sous la crête iliaque : paume à plat.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-5",
+      "front": "Anat palpatoire Q5 : Moyen fessier (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Décubitus latéral, jambe du dessus tendue en abduction : entre la crête iliaque et le grand trochanter.\nOrigine : Face latérale (glutéale) de l’aile iliaque, sous la crête\nTerminaison : Face latérale du grand trochanter\nNerf : N. glutéal supérieur (L4–S1)\nAction : Abducteur principal ; stabilise le bassin en appui unipodal. Fibres antérieures : RI · postérieures : RE.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-6",
+      "front": "Anat palpatoire Q6 : Grand fessier (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Procubitus, genou fléchi à 90° : soulever la cuisse de la table → la fesse durcit sous la main.\nOrigine : Face postérieure de l’ilium, sacrum, coccyx, ligament sacro-tubéral\nTerminaison : Tubérosité glutéale du fémur + tractus ilio-tibial\nNerf : N. glutéal inférieur (L5–S2)\nAction : Extension de hanche (monter un escalier, se relever, courir) + rotation externe.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-8",
+      "front": "Anat palpatoire Q8 : Ischio-jambiers (origine, terminaison, innervation, action ?)",
+      "back": "Position : Procubitus, genou légèrement fléchi.\nTrouver : Flexion du genou contrariée : les tendons encadrent le creux poplité. En dehors, le biceps fémoral (vers la tête de la fibula) ; en dedans, le semi-tendineux (fin, saillant) et le semi-membraneux (plus large, plus profond). Remonter les corps musculaires jusqu’à la tubérosité ischiatique.\nOrigine : Tubérosité ischiatique (long chef du biceps, semi-tendineux, semi-membraneux)\nTerminaison : Biceps : tête de la fibula · semi-tendineux : patte d’oie · semi-membraneux : condyle médial du tibia\nNerf : N. sciatique (L4–S3)\nAction : Extension de hanche + flexion du genou (muscles bi-articulaires).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-9",
+      "front": "Anat palpatoire Q9 : Piriforme (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Procubitus : profond, sur la ligne bord latéral du sacrum → sommet du grand trochanter. Le nerf sciatique sort juste dessous.\nOrigine : Face antérieure (pelvienne) du sacrum\nTerminaison : Bord supérieur du grand trochanter\nNerf : Plexus sacral (rameaux directs) (L4–S2) · n. du piriforme (S1–S2)\nAction : Rotation externe hanche tendue ; abduction hanche fléchie ; coapte la tête fémorale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-10",
+      "front": "Anat palpatoire Q10 : Ilio-psoas (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Décubitus dorsal, hanche un peu fléchie : tendon profond sous le ligament inguinal, en dedans du sartorius, pendant une flexion contrariée. Palper doucement (paquet fémoral juste en dedans).\nOrigine : Psoas : corps et processus transverses de T12 à L5 · Iliaque : fosse iliaque\nTerminaison : Petit trochanter du fémur\nNerf : Plexus lombaire (rameaux directs) (L1–L3) · iliaque : n. fémoral\nAction : Fléchisseur principal de la hanche (+ légère rotation externe) ; le psoas stabilise le rachis lombaire.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-11",
+      "front": "Anat palpatoire Q11 : Sartorius (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Décubitus dorsal, talon posé sur le genou opposé : corde oblique de l’EIAS vers le dedans du genou.\nOrigine : EIAS\nTerminaison : Patte d’oie (face médiale du tibia, sous le plateau)\nNerf : N. fémoral (L2–L4)\nAction : Flexion + abduction + rotation externe de hanche, flexion du genou (« position du tailleur »).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-12",
+      "front": "Anat palpatoire Q12 : Droit fémoral (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Décubitus dorsal : corps fusiforme au milieu de la face antérieure de la cuisse ; tendon en V sous l’EIAS, entre sartorius et TFL, en flexion de hanche contrariée.\nOrigine : EIAI + sourcil de l’acétabulum\nTerminaison : Base de la patella → ligament patellaire → tubérosité tibiale\nNerf : N. fémoral (L2–L4)\nAction : Extension du genou + flexion de hanche (bi-articulaire).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-13",
+      "front": "Anat palpatoire Q13 : Long adducteur (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Racine de la cuisse : le tendon le plus saillant près du pubis en adduction contrariée (bord médial du triangle fémoral).\nOrigine : Corps du pubis, sous le tubercule pubien\nTerminaison : Tiers moyen de la ligne âpre\nNerf : N. obturateur (L2–L4)\nAction : Adduction de hanche (+ aide à la flexion).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-14",
+      "front": "Anat palpatoire Q14 : Gracile (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Tendon fin et rond en arrière du long adducteur, suivi jusqu’à la face médiale du genou.\nOrigine : Corps et branche inférieure du pubis\nTerminaison : Patte d’oie\nNerf : N. obturateur (L2–L4)\nAction : Adduction de hanche + flexion et rotation interne du genou.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-15",
+      "front": "Anat palpatoire Q15 : Tenseur du fascia lata (TFL) (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Décubitus dorsal : juste sous et en arrière de l’EIAS, pendant une flexion + rotation interne contrariées.\nOrigine : EIAS et partie antérieure de la crête iliaque\nTerminaison : Tractus ilio-tibial → tubercule de Gerdy (tibia)\nNerf : N. glutéal supérieur (L4–S1)\nAction : Flexion + abduction + rotation interne de hanche ; stabilise le genou en dehors.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-16",
+      "front": "Anat palpatoire Q16 : Patella — comment le palper ?",
+      "back": "Position : Décubitus dorsal, genou tendu et relâché\nTrouver : Prendre la patella entre pouce et index, la mobiliser latéralement, palper base, pointe et bords.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-17",
+      "front": "Anat palpatoire Q17 : Tubérosité tibiale — comment le palper ?",
+      "back": "Position : Assis, genou fléchi à 90°.\nTrouver : Partir de la pointe de la patella et descendre le long du ligament patellaire jusqu’à la saillie osseuse antérieure du tibia.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-18",
+      "front": "Anat palpatoire Q18 : Tête de la fibula — comment le palper ?",
+      "back": "Position : Assis, genou fléchi\nTrouver : Face latérale du genou, en arrière, à peu près au niveau de la tubérosité tibiale ; suivre le tendon du biceps.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-19",
+      "front": "Anat palpatoire Q19 : Tubercule infracondylaire du tibia (tubercule de Gerdy) — comment le palper ?",
+      "back": "Position : Assis, genou fléchi\nTrouver : Face antéro-latérale du tibia, en dehors de la tubérosité tibiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-20",
+      "front": "Anat palpatoire Q20 : Biceps fémoral (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Procubitus, flexion contrariée : gros tendon au bord latéral du creux poplité, jusqu’à la tête de la fibula.\nOrigine : Long chef : tubérosité ischiatique · Court chef : ligne âpre\nTerminaison : Tête de la fibula\nNerf : N. sciatique (contingent tibial) (L4–S3) · court chef : n. fibulaire commun\nAction : Extension de hanche + flexion du genou + rotation externe du genou fléchi.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-21",
+      "front": "Anat palpatoire Q21 : Semi-tendineux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Procubitus, flexion du genou contrariée : tendon fin et très saillant au bord médial du creux poplité.\nOrigine : Tubérosité ischiatique (tendon commun avec le biceps)\nTerminaison : Patte d’oie\nNerf : N. sciatique (contingent tibial) (L4–S3)\nAction : Extension de hanche + flexion du genou + rotation interne du genou fléchi.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-22",
+      "front": "Anat palpatoire Q22 : Semi-membraneux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : De part et d’autre du tendon du semi-tendineux, plus large et plus profond, au bord médial du creux poplité.\nOrigine : Tubérosité ischiatique\nTerminaison : Face postéro-médiale du condyle médial du tibia\nNerf : N. sciatique (contingent tibial) (L4–S3)\nAction : Extension de hanche + flexion du genou + rotation interne.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-23",
+      "front": "Anat palpatoire Q23 : Gastrocnémien (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Debout sur la pointe des pieds : les 2 renflements du mollet (le médial descend plus bas), bords inférieurs en « V ».\nOrigine : Chef médial : au-dessus du condyle médial du fémur · Chef latéral : au-dessus du condyle latéral\nTerminaison : Tendon calcanéen → tubérosité du calcanéus\nNerf : N. tibial (L4–S3)\nAction : Flexion plantaire (propulsion, saut) + flexion du genou (bi-articulaires).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-24",
+      "front": "Anat palpatoire Q24 : Ligament patellaire — comment le palper ?",
+      "back": "Position : Assis genou fléchi à 90°, ou décubitus dorsal genou tendu.\nTrouver : La corde tendue entre la pointe de la patella et la tubérosité tibiale : la pincer entre pouce et index.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-25",
+      "front": "Anat palpatoire Q25 : Vaste médial (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Genou tendu, serrer la cuisse : relief en « goutte d’eau » au-dessus et en dedans de la patella.\nOrigine : Lèvre médiale de la ligne âpre du fémur\nTerminaison : Bord médial de la patella + tendon quadricipital\nNerf : N. fémoral (L2–L4)\nAction : Extension du genou ; ses fibres basses stabilisent la patella en dedans.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-26",
+      "front": "Anat palpatoire Q26 : Vaste latéral (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Face latérale de la cuisse, sous le tractus ilio-tibial, pendant une extension du genou contrariée.\nOrigine : Grand trochanter + lèvre latérale de la ligne âpre\nTerminaison : Bord latéral de la patella + tendon quadricipital\nNerf : N. fémoral (L2–L4)\nAction : Extension du genou.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-27",
+      "front": "Anat palpatoire Q27 : Patte d’oie — comment le palper ?",
+      "back": "Position : Décubitus dorsal ou assis\nTrouver : Face médiale du tibia, 3 doigts sous l’interligne : sartorius, gracile, semi-tendineux.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-28",
+      "front": "Anat palpatoire Q28 : Sinus du tarse — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Creux en avant de la malléole latérale ; relever les orteils.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-29",
+      "front": "Anat palpatoire Q29 : Trochlée du talus — comment le palper ?",
+      "back": "Position : Assis ou décubitus dorsal, pied relâché.\nTrouver : En avant de la mortaise, entre les deux malléoles, sous les tendons extenseurs : mettre le pied en flexion plantaire passive, la poulie du talus vient se découvrir en avant du tibia.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-30",
+      "front": "Anat palpatoire Q30 : Col du talus — comment le palper ?",
+      "back": "Position : Assis, pied en légère flexion plantaire.\nTrouver : En avant de la trochlée : petite dépression entre la trochlée (en arrière) et la tête du talus (en avant). En dehors, il surplombe le sinus du tarse.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-31",
+      "front": "Anat palpatoire Q31 : Articulation métatarso-phalangienne de l’hallux — comment le palper ?",
+      "back": "Position : Décubitus dorsal ou assis, pied relâché.\nTrouver : Suivre le bord médial du 1er métatarsien jusqu’à sa tête : l’interligne est juste en avant, à la base de la phalange proximale de l’hallux.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-32",
+      "front": "Anat palpatoire Q32 : 1er métatarsien — comment le palper ?",
+      "back": "Position : Assis ou décubitus dorsal.\nTrouver : Bord médial du pied : de la base (en avant du cunéiforme médial, arrivée du tibial antérieur) à la tête, en suivant la diaphyse sur sa face dorsale et médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-33",
+      "front": "Anat palpatoire Q33 : Cunéiforme médial — comment le palper ?",
+      "back": "Position : Assis.\nTrouver : En avant du naviculaire, sur le bord médial : suivre le tendon du tibial antérieur jusqu’à son arrivée.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-34",
+      "front": "Anat palpatoire Q34 : Tubérosité de l’os naviculaire — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Saillie la plus médiale du bord médial, 2–3 cm en avant et sous la malléole médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-35",
+      "front": "Anat palpatoire Q35 : Malléole tibiale (médiale) — comment le palper ?",
+      "back": "Position : Assis, pied pendant\nTrouver : Extrémité inférieure du tibia, face médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-36",
+      "front": "Anat palpatoire Q36 : Sustentaculum tali — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Un travers de doigt sous la malléole médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-37",
+      "front": "Anat palpatoire Q37 : Cuboïde — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Juste en arrière de la base du M5, sur le bord latéral.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-38",
+      "front": "Anat palpatoire Q38 : Trochlée fibulaire (tubercule des fibulaires) — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Sous la malléole latérale, sur la face latérale du calcanéus.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-39",
+      "front": "Anat palpatoire Q39 : Malléole fibulaire (latérale) — comment le palper ?",
+      "back": "Position : Assis, pied pendant\nTrouver : Extrémité inférieure de la fibula.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-40",
+      "front": "Anat palpatoire Q40 : Processus médial de la tubérosité du calcanéus — comment le palper ?",
+      "back": "Position : Procubitus, pieds dépassant de la table (ou décubitus dorsal, pied relâché).\nTrouver : Face plantaire du talon, côté médial : appuyer fermement du pouce sous la tubérosité du calcanéus, en avant de l’arrière du talon.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-41",
+      "front": "Anat palpatoire Q41 : Sésamoïdes — comment le palper ?",
+      "back": "Position : Décubitus dorsal\nTrouver : Face plantaire de la tête du M1 ; mobiliser l’hallux en flexion/extension.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-42",
+      "front": "Anat palpatoire Q42 : Tibial antérieur (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Assis, pied relevé et tourné en dedans contre résistance : le tendon le plus médial et le plus gros devant la cheville ; corps charnu le long de la crête tibiale.\nOrigine : Condyle latéral et 2/3 supérieurs de la face latérale du tibia, membrane interosseuse\nTerminaison : Face médiale du cunéiforme médial + base du M1\nNerf : N. fibulaire profond (L4–S1)\nAction : Flexion dorsale + inversion ; freine la retombée du pied après l’attaque du talon.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-43",
+      "front": "Anat palpatoire Q43 : Long extenseur de l’hallux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Relever le gros orteil contre résistance : tendon en dehors du tibial antérieur. Le pouls pédieux est juste en dehors.\nOrigine : Face médiale de la fibula (tiers moyen) + membrane interosseuse\nTerminaison : Base de la phalange distale de l’hallux\nNerf : N. fibulaire profond (L4–S1)\nAction : Extension de l’hallux + flexion dorsale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-44",
+      "front": "Anat palpatoire Q44 : Long extenseur des orteils (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Relever les orteils : 4 tendons en éventail sur le dos du pied, en dehors du long extenseur de l’hallux.\nOrigine : Condyle latéral du tibia, face médiale de la fibula, membrane interosseuse\nTerminaison : Phalanges moyennes et distales des orteils 2 à 5\nNerf : N. fibulaire profond (L4–S1)\nAction : Extension des orteils 2–5 + flexion dorsale + éversion.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-45",
+      "front": "Anat palpatoire Q45 : Court extenseur de l’hallux (origine, terminaison, innervation, action ?)",
+      "back": "Position : Assis, pied relâché.\nTrouver : Sur le dos du pied, en dehors du tendon du long extenseur de l’hallux : c’est le chef médial du pédieux, qui file vers la phalange proximale de l’hallux.\nOrigine : Face dorsale du calcanéus (sinus du tarse), avec le court extenseur des orteils\nTerminaison : Base de la phalange proximale de l’hallux\nNerf : N. fibulaire profond (L4–S1)\nAction : Extension de l’hallux (MTP).",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-46",
+      "front": "Anat palpatoire Q46 : Court extenseur des orteils (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Relever les orteils : petite masse molle en avant de la malléole latérale (sinus du tarse) ; à ne pas confondre avec un œdème.\nOrigine : Face dorsale du calcanéus (sinus du tarse)\nTerminaison : Tendons extenseurs des orteils 2 à 4\nNerf : N. fibulaire profond (L4–S1)\nAction : Extension des orteils 2 à 4.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-47",
+      "front": "Anat palpatoire Q47 : Tibial postérieur (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Inversion contrariée : juste derrière la malléole médiale (le plus antérieur), jusqu’au tubercule du naviculaire.\nOrigine : Membrane interosseuse + faces postérieures du tibia et de la fibula\nTerminaison : Tubérosité du naviculaire (+ cunéiformes, cuboïde, bases M2–M4)\nNerf : N. tibial (L4–S3)\nAction : Inversion + flexion plantaire ; soutient l’arche médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-48",
+      "front": "Anat palpatoire Q48 : Soléaire (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Genou fléchi (à genoux sur une chaise), flexion plantaire : relief de part et d’autre du tendon, sous les gastrocnémiens.\nOrigine : Tête et face postérieure de la fibula + ligne du soléaire du tibia\nTerminaison : Tendon calcanéen → tubérosité du calcanéus\nNerf : N. tibial (L4–S3)\nAction : Flexion plantaire (efficace genou fléchi) ; muscle postural ; pompe veineuse du mollet.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-49",
+      "front": "Anat palpatoire Q49 : Tendon calcanéen — comment le palper ?",
+      "back": "Position : Procubitus, pieds dépassant de la table\nTrouver : Pincer la corde entre pouce et index, du mollet jusqu’au talon.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-50",
+      "front": "Anat palpatoire Q50 : Long fibulaire (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Éversion contrariée : derrière la malléole latérale (le plus postérieur des deux tendons), puis sous le tubercule des fibulaires ; corps charnu sous la tête de la fibula.\nOrigine : Tête et 2/3 supérieurs de la face latérale de la fibula\nTerminaison : Base du M1 + cunéiforme médial (face plantaire), après être passé derrière la malléole latérale et sous le cuboïde\nNerf : N. fibulaire superficiel (L5–S1)\nAction : Éversion + flexion plantaire ; abaisse le M1, soutient l’arche transversale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-51",
+      "front": "Anat palpatoire Q51 : Court fibulaire (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Éversion contrariée : tendon de la malléole latérale (au-dessus du tubercule des fibulaires) jusqu’à la base du M5.\nOrigine : 2/3 inférieurs de la face latérale de la fibula\nTerminaison : Tubérosité de la base du M5\nNerf : N. fibulaire superficiel (L5–S1)\nAction : Éversion (abducteur principal du pied) + flexion plantaire.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-52",
+      "front": "Anat palpatoire Q52 : Long fléchisseur des orteils (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Flexion des orteils contrariée : derrière le tendon du tibial postérieur, en arrière de la malléole médiale.\nOrigine : Face postérieure du tibia\nTerminaison : Bases des phalanges distales des orteils 2 à 5\nNerf : N. tibial (L4–S3)\nAction : Flexion des orteils 2–5 + flexion plantaire + inversion.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-53",
+      "front": "Anat palpatoire Q53 : Long fléchisseur de l’hallux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Le plus postérieur, entre la malléole médiale et le tendon calcanéen, en flexion du gros orteil contrariée ; aussi sous le sustentaculum tali.\nOrigine : Face postérieure de la fibula (2/3 inférieurs)\nTerminaison : Base de la phalange distale de l’hallux (passe sous le sustentaculum tali)\nNerf : N. tibial (L4–S3)\nAction : Flexion de l’hallux ; propulsion du pas ; soutien de l’arche médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-54",
+      "front": "Anat palpatoire Q54 : Court fléchisseur des orteils (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Milieu de la plante, sous l’aponévrose, en fléchissant les orteils.\nOrigine : Tubérosité du calcanéus + aponévrose plantaire\nTerminaison : Phalanges moyennes des orteils 2 à 5\nNerf : N. plantaire médial (L4–L5)\nAction : Flexion des orteils 2–5 ; soutient la voûte.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-55",
+      "front": "Anat palpatoire Q55 : Court fléchisseur de l’hallux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Sous la tête du M1 : sésamoïdes mobiles quand on fléchit et étend le gros orteil.\nOrigine : Cuboïde et cunéiforme latéral (face plantaire)\nTerminaison : Base de la phalange proximale de l’hallux, par les 2 sésamoïdes\nNerf : N. plantaire médial (L4–L5)\nAction : Flexion de la MTP1 ; appui de l’avant-pied médial.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-56",
+      "front": "Anat palpatoire Q56 : Abducteur du 5e orteil (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Bord latéral de la plante, du talon à la base du M5.\nOrigine : Processus latéral de la tubérosité du calcanéus\nTerminaison : Base de la phalange proximale du 5e orteil\nNerf : N. plantaire latéral (S1–S2)\nAction : Abduction et flexion du 5e orteil ; soutien du bord latéral.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-57",
+      "front": "Anat palpatoire Q57 : Court fléchisseur du 5e orteil (origine, terminaison, innervation, action ?)",
+      "back": "Position : Décubitus dorsal ou procubitus, pied relâché.\nTrouver : Bord latéral de la plante, sous la diaphyse du 5e métatarsien, en dedans de l’abducteur du 5e orteil.\nOrigine : Base du 5e métatarsien (et gaine du long fibulaire)\nTerminaison : Base de la phalange proximale du 5e orteil\nNerf : N. plantaire latéral (S1–S2)\nAction : Flexion de la MTP du 5e orteil.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-58",
+      "front": "Anat palpatoire Q58 : Abducteur de l’hallux (origine, terminaison, innervation, action ?)",
+      "back": "Trouver : Bord médial de la plante, entre le talon et la tête du M1, en écartant le gros orteil.\nOrigine : Processus médial de la tubérosité du calcanéus\nTerminaison : Base de la phalange proximale de l’hallux (côté médial)\nNerf : N. plantaire médial (L4–L5)\nAction : Abduction de l’hallux ; soutient l’arche médiale.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-59",
+      "front": "Anat palpatoire Q59 : 2e métatarsien — comment le palper ?",
+      "back": "Position : Assis ou décubitus dorsal.\nTrouver : Sur le dos du pied, le plus long des métatarsiens : sa base est encastrée en retrait, dans la mortaise des cunéiformes ; suivre la diaphyse jusqu’à la tête, palpable aussi sous l’avant-pied.",
+      "tag": "Anat palpa"
+    },
+    {
+      "id": "anat-60",
+      "front": "Anat palpatoire Q60 : 5e métatarsien — comment le palper ?",
+      "back": "Position : Assis\nTrouver : Saillie au milieu du bord latéral du pied.",
+      "tag": "Anat palpa"
     }
   ]
 }

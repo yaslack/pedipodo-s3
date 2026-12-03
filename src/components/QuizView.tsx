@@ -245,7 +245,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
     return (
       <div className="max-w-3xl mx-auto space-y-6 pb-8 anim-fade-up">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-bold text-ink tracking-tight">
             QCM <span className="text-shimmer">& Annales</span>
           </h1>
           <p className="text-sm text-slate-400 mt-1">
@@ -309,7 +309,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 setKind(k);
               }}
               className={`press flex flex-col sm:flex-row items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold cursor-pointer ${
-                kind === k ? 'bg-teal-400 text-slate-950 shadow-lg shadow-teal-500/20' : 'text-slate-400 hover:text-white'
+                kind === k ? 'bg-teal-400 text-slate-950 shadow-lg shadow-teal-500/20' : 'text-slate-400 hover:text-ink'
               }`}
             >
               <Icon className="w-4 h-4" />
@@ -352,7 +352,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
 
             <div className="rounded-2xl glass border border-slate-800 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <div className="text-lg font-bold text-white">{trainPool.length} question(s)</div>
+                <div className="text-lg font-bold text-ink">{trainPool.length} question(s)</div>
                 <div className="text-xs text-slate-400">Correction détaillée après chaque question • ordre aléatoire</div>
               </div>
               <div className="flex gap-2">
@@ -363,7 +363,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                     onClick={() =>
                       start({ kind: 'train', title: `Série de ${Math.min(n, trainPool.length)}`, items: shuffle(trainPool).slice(0, n), deferred: false, seconds: null })
                     }
-                    className="press flex-1 sm:flex-none px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-white font-semibold text-sm cursor-pointer"
+                    className="press flex-1 sm:flex-none px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-ink font-semibold text-sm cursor-pointer"
                   >
                     {n} Q
                   </button>
@@ -439,7 +439,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                           <span className="text-[11px] text-slate-500">pas encore fait</span>
                         )}
                       </div>
-                      <div className="mt-2 font-bold text-white">Session 1 — {p.year}</div>
+                      <div className="mt-2 font-bold text-ink">Session 1 — {p.year}</div>
                       <div className="text-xs text-slate-400 mt-0.5 truncate">{p.ue.shortTitle}</div>
                       <div className="flex items-center justify-between mt-3 text-xs text-slate-400">
                         <span>{p.items.length} questions</span>
@@ -462,7 +462,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 <Timer className="w-5 h-5" />
               </div>
               <div>
-                <div className="font-bold text-white">Examen blanc</div>
+                <div className="font-bold text-ink">Examen blanc</div>
                 <p className="text-xs text-slate-400 mt-0.5">
                   Questions tirées au hasard ({scope === 'ALL' ? 'toutes UE' : scopeUEs[0]?.code}), chronométrées, sans correction
                   avant la fin. Note estimée sur 20 avec le barème par discordances.
@@ -487,7 +487,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                       seconds: min * 60,
                     })
                   }
-                  className="press rounded-xl py-3 bg-slate-800 hover:bg-slate-700 text-white cursor-pointer disabled:opacity-40"
+                  className="press rounded-xl py-3 bg-slate-800 hover:bg-slate-700 text-ink cursor-pointer disabled:opacity-40"
                 >
                   <div className="font-bold">{Math.min(n, examPool.length)} Q</div>
                   <div className="text-[11px] text-slate-400">{min} min</div>
@@ -525,7 +525,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
             <Award className={`w-12 h-12 ${pct >= 0.7 ? 'text-emerald-300' : pct >= 0.5 ? 'text-amber-300' : 'text-rose-300'}`} />
           </div>
           <div className="text-xs uppercase tracking-widest text-slate-400">{session.title}</div>
-          <div className="text-5xl font-black text-white tabular-nums">
+          <div className="text-5xl font-black text-ink tabular-nums">
             {results.note20.toFixed(1).replace('.', ',')}
             <span className="text-2xl text-slate-500"> / 20</span>
           </div>
@@ -550,7 +550,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
               sfx.tap();
               setSession(null);
             }}
-            className="press px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm cursor-pointer"
+            className="press px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-ink font-semibold text-sm cursor-pointer"
           >
             Retour aux modes
           </button>
@@ -559,7 +559,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
               onClick={() =>
                 start({ kind: 'train', title: 'Refaire mes erreurs', items: shuffle(mistakes.map((m) => m.it)), deferred: false, seconds: null })
               }
-              className="press inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-rose-500/90 hover:bg-rose-400 text-white font-bold text-sm cursor-pointer"
+              className="press inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-rose-500/90 hover:bg-rose-400 text-ink font-bold text-sm cursor-pointer"
             >
               <RotateCcw className="w-4 h-4" />
               Refaire mes {mistakes.length} erreur(s)
@@ -704,7 +704,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 setSession(null);
               }
             }}
-            className="press inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-white cursor-pointer"
+            className="press inline-flex items-center gap-1 text-xs font-semibold text-slate-400 hover:text-ink cursor-pointer"
           >
             <X className="w-4 h-4" /> Quitter
           </button>
@@ -773,7 +773,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 <button
                   disabled={idx === 0}
                   onClick={prev}
-                  className="press inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-30 text-white font-semibold text-sm cursor-pointer"
+                  className="press inline-flex items-center gap-1.5 px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-30 text-ink font-semibold text-sm cursor-pointer"
                 >
                   <ArrowLeft className="w-4 h-4" />
                 </button>
@@ -850,7 +850,7 @@ const QuestionBody: React.FC<{
         )}
       </div>
 
-      <h2 className="text-base sm:text-lg font-bold text-white leading-relaxed">{q.question}</h2>
+      <h2 className="text-base sm:text-lg font-bold text-ink leading-relaxed">{q.question}</h2>
 
       {q.image && (
         <button
@@ -858,7 +858,7 @@ const QuestionBody: React.FC<{
           className="group relative block w-full rounded-2xl overflow-hidden border border-slate-700 bg-white cursor-zoom-in"
         >
           <img src={`${import.meta.env.BASE_URL}${q.image}`} alt="Illustration de la question" className="w-full max-h-80 object-contain" loading="lazy" />
-          <span className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 text-white opacity-70 group-hover:opacity-100">
+          <span className="absolute bottom-2 right-2 p-1.5 rounded-lg bg-black/60 text-ink opacity-70 group-hover:opacity-100">
             <Maximize2 className="w-4 h-4" />
           </span>
         </button>
@@ -869,7 +869,7 @@ const QuestionBody: React.FC<{
           const isPicked = picked.includes(o);
           const isRight = q.correctIndices.includes(o);
           let style = 'bg-slate-950/50 border-slate-800 hover:border-slate-600 hover:bg-slate-900/80 text-slate-200';
-          if (!revealed && isPicked) style = 'bg-teal-500/15 border-teal-400 text-white shadow-[0_0_0_1px_rgba(45,212,191,0.35)]';
+          if (!revealed && isPicked) style = 'bg-teal-500/15 border-teal-400 text-ink shadow-[0_0_0_1px_rgba(45,212,191,0.35)]';
           if (revealed) {
             if (isRight && isPicked) style = 'bg-emerald-500/15 border-emerald-400 text-emerald-50';
             else if (isRight && !isPicked) style = 'bg-emerald-500/5 border-emerald-500/60 border-dashed text-emerald-100';
@@ -920,7 +920,7 @@ const QuestionBody: React.FC<{
 const ZoomModal: React.FC<{ src: string; onClose: () => void }> = ({ src, onClose }) => (
   <div className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-3 anim-fade-up" onClick={onClose}>
     <img src={`${import.meta.env.BASE_URL}${src}`} alt="Illustration agrandie" className="max-w-full max-h-full rounded-xl bg-white" />
-    <button className="absolute top-4 right-4 p-2 rounded-full bg-white/10 text-white" aria-label="Fermer">
+    <button className="absolute top-4 right-4 p-2 rounded-full bg-white/10 text-ink" aria-label="Fermer">
       <X className="w-6 h-6" />
     </button>
   </div>
