@@ -47,7 +47,8 @@ export const testsStore = {
 };
 export const useTests = () => useSyncExternalStore(testsStore.subscribe, testsStore.get);
 
-const REG_COLOR: Record<Region, string> = { hanche: 'var(--p1)', genou: 'var(--p5)', rachis: 'var(--p3)' };
+const REG_COLOR: Record<Region, string> = { hanche: 'var(--p1)', genou: 'var(--p5)', pied: 'var(--p4)', rachis: 'var(--p3)' };
+const REG_ORDER = Object.keys(REGIONS) as Region[];
 const top = () => window.scrollTo({ top: 0 });
 
 /* ------------------------------------------------------------------ fiche d'un test */
@@ -271,17 +272,17 @@ export const TestsList: React.FC<{ onQuiz: (items: ClinTest[], title: string) =>
   const [open, setOpen] = useState<string | null>(null);
   const [memo, setMemo] = useState(false);
   const [zoom, setZoom] = useState<string | null>(null);
-  const items = TESTS.filter((t) => reg === 'all' || t.region === reg);
+  const items = TESTS.filter((t) => reg === 'all' || t.region === reg).sort((a, b) => REG_ORDER.indexOf(a.region) - REG_ORDER.indexOf(b.region));
   const known = TESTS.filter((t) => st.t[t.id]?.known).length;
   const done = Math.min(testsStore.todayCount(), TESTS_DAILY);
   const groups = useMemo(() => {
     const m = new Map<string, ClinTest[]>();
     for (const t of items) {
-      const k = `${REGIONS[t.region]} · ${t.group}`;
+      const k = reg === 'all' ? `${REGIONS[t.region]} · ${t.group}` : t.group;
       m.set(k, [...(m.get(k) ?? []), t]);
     }
     return [...m.entries()];
-  }, [items]);
+  }, [items, reg]);
 
   return (
     <div className="home anim-fade-up">

@@ -947,7 +947,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
             </span>
             <span>
               <strong>Tirer 3 tests cliniques</strong>
-              <small>Au hasard parmi les {TESTS.length} (hanche, genou, rachis)</small>
+              <small>Au hasard parmi les {TESTS.length} (hanche, genou, pied, rachis)</small>
             </span>
             <ChevronRight size={20} className="ic" />
           </button>
@@ -1166,7 +1166,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
           <span>
             <strong>Tests cliniques</strong>
             <small>
-              {TESTS.filter((t) => tst.t[t.id]?.known).length}/{TESTS.length} tests · hanche, genou, rachis · oral
+              {TESTS.filter((t) => tst.t[t.id]?.known).length}/{TESTS.length} tests · hanche, genou, pied, rachis
             </small>
           </span>
           <ChevronRight size={20} className="ic" />
