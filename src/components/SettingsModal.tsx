@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { Download, Smartphone, Trash2, Upload, X } from 'lucide-react';
+import { Download, RefreshCw, Smartphone, Trash2, Upload, X } from 'lucide-react';
+import { APP_VERSION, applyUpdate, latestVersion, versionLabel } from '../utils/update';
 import { UserProgress } from '../types/revision';
 import { exportProgressJSON } from '../utils/storage';
 
@@ -20,6 +21,18 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
 }) => {
   const fileRef = useRef<HTMLInputElement>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [upMsg, setUpMsg] = useState<string | null>(null);
+  const [upAvail, setUpAvail] = useState(false);
+
+  const checkUpdate = async () => {
+    setUpMsg('Vérification…');
+    const v = await latestVersion();
+    if (!v) setUpMsg('Pas de réseau : réessaie plus tard.');
+    else if (v !== APP_VERSION) {
+      setUpAvail(true);
+      setUpMsg(`Nouvelle version du ${versionLabel(v)} disponible.`);
+    } else setUpMsg('Tu as la dernière version ✓');
+  };
 
   if (!open) return null;
 
@@ -54,6 +67,36 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
           >
             <X className="w-5 h-5" />
           </button>
+        </div>
+
+        {/* Mise à jour */}
+        <div className="rounded-xl bg-slate-950/50 border border-slate-800 p-4 space-y-2.5">
+          <div className="flex items-center justify-between gap-2">
+            <div className="text-sm font-bold text-ink flex items-center gap-2">
+              <RefreshCw className="w-4 h-4 text-teal-400" />
+              Mise à jour de l'app
+            </div>
+            <span className="text-[11px] text-slate-400">version du {versionLabel()}</span>
+          </div>
+          <p className="text-xs text-slate-400">Récupère la dernière version sans supprimer l'app de ton écran d'accueil. Ta progression est gardée.</p>
+          <div className="flex flex-wrap items-center gap-2">
+            {upAvail ? (
+              <button
+                onClick={() => {
+                  setUpMsg('Mise à jour…');
+                  applyUpdate();
+                }}
+                className="btn-3d px-4 py-2 bg-teal-500 text-white text-sm cursor-pointer"
+              >
+                Mettre à jour maintenant
+              </button>
+            ) : (
+              <button onClick={checkUpdate} className="btn-3d btn-soft px-4 py-2 bg-slate-900 border-2 border-slate-800 text-ink text-sm cursor-pointer">
+                Vérifier les mises à jour
+              </button>
+            )}
+            {upMsg && <span className="text-xs font-semibold text-slate-300">{upMsg}</span>}
+          </div>
         </div>
 
         {/* PWA Install Guide */}

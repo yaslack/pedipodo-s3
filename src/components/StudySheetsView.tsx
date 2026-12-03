@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   Circle,
   Clock,
+  Footprints,
   Info,
   Layers,
   Lightbulb,
@@ -14,6 +15,8 @@ import {
   Stethoscope,
   ClipboardCheck,
 } from 'lucide-react';
+import { pediFichesForSheet } from '../data/pedi/links';
+import pediIndex from '../data/pedi/index.json';
 import { StudySheet, UEData, UserProgress } from '../types/revision';
 import { UE_COLORS } from '../utils/colors';
 
@@ -26,6 +29,7 @@ interface StudySheetsViewProps {
   onGoToQuiz: (ueId: string) => void;
   onGoToFlashcards: (ueId: string) => void;
   initialSheetId?: string | null;
+  onOpenPediFiche?: (ficheId: string) => void;
 }
 
 const CALLOUT_STYLES = {
@@ -64,6 +68,7 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
   onGoToQuiz,
   onGoToFlashcards,
   initialSheetId,
+  onOpenPediFiche,
 }) => {
   const currentUE = ues.find((u) => u.id === selectedUEId) ?? ues[0];
   const [activeSheetId, setActiveSheetId] = useState<string | null>(initialSheetId ?? null);
@@ -147,6 +152,27 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
             {activeSheet.title}
           </h1>
           <p className="text-sm text-slate-300 mt-2 leading-relaxed">{activeSheet.summary}</p>
+          {onOpenPediFiche && pediFichesForSheet(currentUE.id, activeSheet.id).length > 0 && (
+            <div className="mt-4 rounded-2xl border-2 border-dashed border-teal-500/40 bg-teal-500/[0.06] p-3 space-y-2">
+              <div className="text-xs font-black text-teal-400 flex items-center gap-1.5">
+                <Footprints className="w-4 h-4" /> Aussi à l'oral de pédi (4 jan.) : deux examens d'un coup
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {pediFichesForSheet(currentUE.id, activeSheet.id).map((id) => {
+                  const f = pediIndex.fiches.find((x) => x.id === id);
+                  return f ? (
+                    <button
+                      key={id}
+                      onClick={() => onOpenPediFiche(id)}
+                      className="press px-3 py-1.5 rounded-full text-xs font-extrabold bg-slate-900 border-2 border-teal-500/40 text-ink hover:border-teal-500 cursor-pointer"
+                    >
+                      Fiche {f.n} · {f.title} →
+                    </button>
+                  ) : null;
+                })}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Sections */}

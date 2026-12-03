@@ -10,6 +10,7 @@ import {
   Footprints,
   Layers,
   Moon,
+  RefreshCw,
   Search,
   Sun,
   Settings,
@@ -25,6 +26,7 @@ import { QuizView } from './components/QuizView';
 import { FlashcardsView } from './components/FlashcardsView';
 import type { PediEntry } from './components/PediView';
 import { usePedi } from './utils/pediStore';
+import { applyUpdate, justUpdated, updateAvailable } from './utils/update';
 import { PlanningView } from './components/PlanningView';
 import { SettingsModal } from './components/SettingsModal';
 import { UserProgress } from './types/revision';
@@ -69,6 +71,31 @@ export default function App() {
   const [pediNonce, setPediNonce] = useState(0);
   const [theme, setTheme] = useState<Theme>(() => (localStorage.getItem(THEME_KEY) as Theme) || 'light');
   usePedi();
+  const [updateReady, setUpdateReady] = useState(false);
+  const [updating, setUpdating] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
+
+  // Mise à jour : on vérifie au lancement et à chaque retour sur l'app
+  useEffect(() => {
+    if (justUpdated()) {
+      setToast('App mise à jour ✓');
+      setTimeout(() => setToast(null), 3500);
+    }
+    const check = () => updateAvailable().then((ok) => ok && setUpdateReady(true));
+    const t = setTimeout(check, 2500);
+    const onVis = () => document.visibilityState === 'visible' && check();
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      clearTimeout(t);
+      document.removeEventListener('visibilitychange', onVis);
+    };
+  }, []);
+
+  const doUpdate = () => {
+    sfx.select();
+    setUpdating(true);
+    applyUpdate();
+  };
 
   useEffect(() => {
     applyTheme(theme);
@@ -428,6 +455,7 @@ export default function App() {
               onGoToQuiz={(id) => handleSelectUE(id, 'quiz')}
               onGoToFlashcards={(id) => handleSelectUE(id, 'flashcards')}
               initialSheetId={initialSheetId}
+              onOpenPediFiche={(ficheId) => openPedi({ mode: 'fiches', ficheId })}
             />
           )}
           {tab === 'quiz' && (
@@ -452,7 +480,7 @@ export default function App() {
           )}
           {tab === 'pedi' && (
             <Suspense fallback={<div className="py-20 text-center text-slate-400 font-bold">Chargement des fiches…</div>}>
-              <PediView key={pediNonce} entry={pediEntry} onOpenUEM13={openUEM13} />
+              <PediView key={pediNonce} entry={pediEntry} onOpenUEM13={openUEM13} onOpenSheet={openSheet} />
             </Suspense>
           )}
           {tab === 'planning' && <PlanningView />}
@@ -482,6 +510,33 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      {/* Barre « mise à jour disponible » */}
+      {updateReady && (
+        <div className="fixed z-40 inset-x-3 bottom-[calc(76px+env(safe-area-inset-bottom))] lg:bottom-6 lg:left-auto lg:right-6 lg:w-96 anim-pop">
+          <div className="rounded-2xl hero-grad text-white shadow-xl p-3 flex items-center gap-3">
+            <RefreshCw className={`w-5 h-5 shrink-0 ${updating ? 'animate-spin' : ''}`} />
+            <div className="flex-1 text-sm font-bold leading-tight">
+              {updating ? 'Mise à jour…' : 'Une nouvelle version est disponible'}
+            </div>
+            {!updating && (
+              <>
+                <button onClick={doUpdate} className="btn-3d px-3 py-2 bg-white text-teal-600 text-sm [--btn-shadow:rgba(0,0,0,0.2)] cursor-pointer">
+                  Mettre à jour
+                </button>
+                <button onClick={() => setUpdateReady(false)} className="p-1 opacity-80 cursor-pointer" aria-label="Plus tard">
+                  <X className="w-4 h-4" />
+                </button>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+      {toast && (
+        <div className="fixed z-50 left-1/2 -translate-x-1/2 bottom-[calc(84px+env(safe-area-inset-bottom))] lg:bottom-8 px-4 py-2.5 rounded-2xl bg-ink text-[color:var(--app-bg)] text-sm font-extrabold shadow-xl anim-pop">
+          {toast}
+        </div>
+      )}
 
       {/* Global Search Modal */}
       {globalSearchOpen && (

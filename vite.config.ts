@@ -3,10 +3,23 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+// Numéro de version = date du build ; publié dans version.json pour le bouton « Mettre à jour »
+const BUILD_VERSION = new Date().toISOString()
+
 export default defineConfig({
   base: '/pedipodo-s3/',
+  define: {
+    __APP_VERSION__: JSON.stringify(BUILD_VERSION),
+  },
   plugins: [
     react(),
+    {
+      name: 'version-json',
+      apply: 'build',
+      generateBundle() {
+        this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ v: BUILD_VERSION }) })
+      },
+    },
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
@@ -39,6 +52,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,jpg,jpeg,svg,json,woff2}'],
+        globIgnores: ['**/version.json'],
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         // Dessins des fiches et planches d'anatomie (≈ 20 Mo) : mis en cache à la première ouverture
         runtimeCaching: [

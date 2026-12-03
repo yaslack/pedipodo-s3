@@ -6,7 +6,9 @@ import {
   ChevronDown,
   Dices,
   Eye,
+  ExternalLink,
   Footprints,
+  GraduationCap,
   Hand,
   Heart,
   Mic,
@@ -18,6 +20,7 @@ import {
 } from 'lucide-react';
 import fichesData from '../data/pedi/fiches.json';
 import anatData from '../data/pedi/anat.json';
+import { PEDI_LINKS } from '../data/pedi/links';
 import { ANAT_DAILY, FICHE_LEVELS, PEDI_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import { confetti, sfx } from '../utils/fx';
 
@@ -156,6 +159,44 @@ function partIllus(f: Fiche, i: number): string[] {
 }
 const cover = (f: Fiche) => f.illus.find((s) => s.endsWith('cover.webp'));
 
+/* ------------------------------------------------------------------ liens avec la fac */
+type OpenSheet = (ueId: string, sheetId: string) => void;
+
+const FacLinks: React.FC<{ ficheId: string; onOpenSheet: OpenSheet; compact?: boolean }> = ({ ficheId, onOpenSheet, compact }) => {
+  const links = PEDI_LINKS[ficheId];
+  if (!links?.length) return null;
+  const codes = [...new Set(links.map((l) => l.ueCode))].join(' + ');
+  return (
+    <div className="rounded-3xl border-2 border-dashed border-sky-500/40 bg-sky-500/[0.06] p-4 space-y-2.5">
+      <div className="flex items-center gap-2">
+        <GraduationCap className="w-5 h-5 text-sky-400" />
+        <div className="font-black text-ink">Deux examens d'un coup</div>
+        <span className="ml-auto px-2 py-0.5 rounded-md text-[11px] font-black bg-sky-500/15 text-sky-300">{codes} · 7 jan.</span>
+      </div>
+      {!compact && <p className="text-xs text-slate-400">Ce que tu récites ici sert aussi à Rangueil. Un tour sur le cours de la fac et c'est fait :</p>}
+      <div className="space-y-1.5">
+        {links.map((l) => (
+          <button
+            key={l.sheetId}
+            onClick={() => {
+              sfx.select();
+              onOpenSheet(l.ueId, l.sheetId);
+            }}
+            className="press w-full flex items-center gap-2.5 rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/50 p-2.5 text-left cursor-pointer"
+          >
+            <span className="px-2 py-0.5 rounded-md text-[10px] font-black bg-sky-500/15 text-sky-300 shrink-0">{l.ueCode}</span>
+            <span className="flex-1 min-w-0">
+              <span className="block text-sm font-bold text-ink">{l.label}</span>
+              <span className="block text-xs text-slate-400">{l.why}</span>
+            </span>
+            <ExternalLink className="w-4 h-4 text-slate-500 shrink-0" />
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 /* ------------------------------------------------------------------ rendu des blocs */
 const Blocks: React.FC<{ blocks: Block[]; color: string }> = ({ blocks, color }) => (
   <div className="space-y-1.5 text-sm text-slate-300">
@@ -214,7 +255,8 @@ const FicheReader: React.FC<{
   fiche: Fiche;
   onBack: () => void;
   onRecite: (jury: boolean) => void;
-}> = ({ fiche, onBack, onRecite }) => {
+  onOpenSheet: OpenSheet;
+}> = ({ fiche, onBack, onRecite, onOpenSheet }) => {
   const st = usePedi();
   const fp = st.fiches[fiche.id];
   const [zoom, setZoom] = useState<string | null>(null);
@@ -255,6 +297,8 @@ const FicheReader: React.FC<{
           </Btn3D>
         </div>
       </div>
+
+      <FacLinks ficheId={fiche.id} onOpenSheet={onOpenSheet} />
 
       {/* Barre du plan */}
       <div className="sticky top-14 lg:top-2 z-20 -mx-1 px-1 py-1.5 glass rounded-2xl">
@@ -418,7 +462,13 @@ const FicheReader: React.FC<{
 };
 
 /* ------------------------------------------------------------------ récitation / oral blanc */
-const Recite: React.FC<{ fiche: Fiche; jury: boolean; onExit: () => void; onNext?: () => void }> = ({ fiche, jury, onExit, onNext }) => {
+const Recite: React.FC<{ fiche: Fiche; jury: boolean; onExit: () => void; onNext?: () => void; onOpenSheet: OpenSheet }> = ({
+  fiche,
+  jury,
+  onExit,
+  onNext,
+  onOpenSheet,
+}) => {
   const [step, setStep] = useState(jury ? -1 : 0); // -1 = annoncer le plan
   const [revealed, setRevealed] = useState(false);
   const [planShown, setPlanShown] = useState(false);
@@ -484,6 +534,7 @@ const Recite: React.FC<{ fiche: Fiche; jury: boolean; onExit: () => void; onNext
           ))}
           <div className="text-xs text-slate-400 pt-1">Niveau : {FICHE_LEVELS[result.level]} — elle reviendra au bon moment.</div>
         </div>
+        <FacLinks ficheId={fiche.id} onOpenSheet={onOpenSheet} compact />
         <div className="grid grid-cols-2 gap-2.5">
           <Btn3D tone="soft" onClick={onExit}>
             Revenir
@@ -904,7 +955,11 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[]) => void }> = ({ onQuiz })
 };
 
 /* ------------------------------------------------------------------ vue principale */
-export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void }> = ({ entry, onOpenUEM13 }) => {
+export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; onOpenSheet: OpenSheet }> = ({
+  entry,
+  onOpenUEM13,
+  onOpenSheet,
+}) => {
   const st = usePedi();
   const [mode, setMode] = useState<PediEntry['mode']>(entry?.mode ?? 'home');
   const [fiche, setFiche] = useState<Fiche | null>(() => FICHES.find((f) => f.id === entry?.ficheId) ?? null);
@@ -937,6 +992,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void }> 
         key={recite.fiche.id + recite.jury}
         fiche={recite.fiche}
         jury={recite.jury}
+        onOpenSheet={onOpenSheet}
         onExit={() => {
           setRecite(null);
           scrollTop();
@@ -966,6 +1022,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void }> 
     return (
       <FicheReader
         fiche={fiche}
+        onOpenSheet={onOpenSheet}
         onBack={() => {
           setFiche(null);
           setMode('fiches');
@@ -1171,6 +1228,11 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void }> 
                   </div>
                   <div className="flex items-center gap-2 mt-1.5">
                     <span className={`px-2 py-0.5 rounded-md text-[10px] font-extrabold border ${CAT_STYLE[f.cat] ?? ''}`}>{f.catName}</span>
+                    {PEDI_LINKS[f.id] && (
+                      <span className="px-2 py-0.5 rounded-md text-[10px] font-black bg-sky-500/15 text-sky-300 whitespace-nowrap">
+                        + {[...new Set(PEDI_LINKS[f.id].map((l) => l.ueCode))].join(' + ')}
+                      </span>
+                    )}
                     <div className="flex-1">
                       <LevelBar level={fp?.level ?? 0} />
                     </div>
