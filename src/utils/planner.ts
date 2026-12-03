@@ -11,8 +11,8 @@ export const REVISION_PLAN: WeeklyPlan[] = [
   {
     weekLabel: 'Semaine 1 (Démarrage)',
     dates: '3 – 9 déc. 2026',
-    phase: 'Socle : UE déjà terminées',
-    goal: 'Lancer la machine sans stress avec les 3 matières déjà bouclées + commencer UEM 2-3',
+    phase: 'Socle : les UE dont tous les cours ont été donnés',
+    goal: 'Lancer la machine sans stress avec les 3 matières dont les cours sont finis + commencer UEM 2-3',
     priorityUEs: ['UEC 4', 'UECP 10', 'UEC 24', 'UEM 2-3'],
     actions: [
       'Apprendre les fiches UEC 4 (Pharmaco) + faire toutes les annales 2024-2026 intégrées',

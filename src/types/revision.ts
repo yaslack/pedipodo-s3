@@ -37,6 +37,9 @@ export interface MCQQuestion {
   correctIndices: number[];
   explanation: string;
   difficulty?: 'easy' | 'medium' | 'hard';
+  image?: string;
+  annaleYear?: string;
+  annaleNum?: number;
 }
 
 export interface Flashcard {

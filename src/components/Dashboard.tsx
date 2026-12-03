@@ -15,7 +15,8 @@ import {
 } from 'lucide-react';
 import { UEData, UserProgress } from '../types/revision';
 import { STATUS_LABELS, UE_COLORS } from '../utils/colors';
-import { daysUntil } from '../utils/planner';
+import { daysUntil, REVISION_PLAN } from '../utils/planner';
+import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 
 interface DashboardProps {
@@ -23,13 +24,73 @@ interface DashboardProps {
   progress: UserProgress;
   onSelectUE: (ueId: string, tab?: 'sheets' | 'quiz' | 'flashcards') => void;
   onStartQuickAction: (action: 'next-sheet' | 'due-flashcards' | 'mistakes-quiz' | 'oral') => void;
+  onOpenSheet: (ueId: string, sheetId: string) => void;
+  onOpenAnnales: (ueId: string) => void;
 }
+
+const DAILY_GOAL = { questions: 30, flashcards: 20, sheets: 2 };
+
+function currentWeek() {
+  const today = new Date();
+  const months: Record<string, number> = { 'déc.': 11, 'jan.': 0 };
+  for (const w of REVISION_PLAN) {
+    const m = w.dates.match(/(\d+)\s*(?:([a-zéû.]+)\s*(\d{4})?)?\s*[–-]\s*(\d+)\s*([a-zéû.]+)\s*(\d{4})/i);
+    if (!m) continue;
+    const endMonth = months[m[5]] ?? 11;
+    const endYear = +m[6];
+    const startMonth = m[2] ? months[m[2]] ?? endMonth : endMonth;
+    const startYear = m[3] ? +m[3] : startMonth > endMonth ? endYear - 1 : endYear;
+    const startD = new Date(startYear, startMonth, +m[1]);
+    const endD = new Date(endYear, endMonth, +m[4], 23, 59);
+    if (today >= startD && today <= endD) return w;
+  }
+  return today < new Date(2026, 11, 3) ? REVISION_PLAN[0] : REVISION_PLAN[REVISION_PLAN.length - 1];
+}
+
+function greeting() {
+  const h = new Date().getHours();
+  if (h < 6) return 'Encore debout ? Une petite série et au lit 🌙';
+  if (h < 12) return 'Bonjour ! On attaque en douceur ☀️';
+  if (h < 18) return 'Bon après-midi ! Une session et ça avance 💪';
+  return 'Bonsoir ! Quelques QCM avant de souffler ✨';
+}
+
+const Ring: React.FC<{ pct: number; size?: number; stroke?: number; className?: string; children?: React.ReactNode }> = ({
+  pct,
+  size = 76,
+  stroke = 8,
+  className = 'text-teal-400',
+  children,
+}) => {
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
+  return (
+    <div className="relative shrink-0" style={{ width: size, height: size }}>
+      <svg width={size} height={size} className="-rotate-90">
+        <circle cx={size / 2} cy={size / 2} r={r} strokeWidth={stroke} className="stroke-slate-800 fill-none" />
+        <circle
+          cx={size / 2}
+          cy={size / 2}
+          r={r}
+          strokeWidth={stroke}
+          strokeLinecap="round"
+          className={`fill-none stroke-current transition-[stroke-dashoffset] duration-700 ${className}`}
+          strokeDasharray={c}
+          strokeDashoffset={c * (1 - Math.min(1, pct))}
+        />
+      </svg>
+      <div className="absolute inset-0 flex items-center justify-center">{children}</div>
+    </div>
+  );
+};
 
 export const Dashboard: React.FC<DashboardProps> = ({
   ues,
   progress,
   onSelectUE,
   onStartQuickAction,
+  onOpenSheet,
+  onOpenAnnales,
 }) => {
   const [filter, setFilter] = useState<'all' | 'PREFMS' | 'Rangueil' | 'termine'>('all');
 
@@ -90,74 +151,160 @@ export const Dashboard: React.FC<DashboardProps> = ({
     });
   }, [ues, filter]);
 
+  const week = useMemo(() => currentWeek(), []);
+  const mission = useMemo(() => {
+    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' }[] = [];
+    const codes = week.priorityUEs.map((c) => c.replace(/^\d+ jan: /, ''));
+    const weekUEs = codes.map((code) => ues.find((u) => u.code === code)).filter(Boolean) as UEData[];
+    for (const ue of weekUEs) {
+      const next = ue.sheets.find((s) => !progress.completedSheets[`${ue.id}:${s.id}`]);
+      if (next) {
+        steps.push({
+          label: `Lire la fiche ${ue.code}`,
+          detail: `${next.title} • ~${next.durationMin} min`,
+          done: false,
+          action: () => onOpenSheet(ue.id, next.id),
+          icon: 'sheet',
+        });
+        break;
+      }
+    }
+    const annaleUE = weekUEs.find((ue) =>
+      ue.questions.some((q) => q.isAnnale && !progress.questions[`${ue.id}:${q.id}`])
+    );
+    if (annaleUE) {
+      steps.push({
+        label: `Faire une annale ${annaleUE.code}`,
+        detail: 'Sujet officiel en conditions réelles, puis lis les corrections',
+        done: false,
+        action: () => onOpenAnnales(annaleUE.id),
+        icon: 'annale',
+      });
+    }
+    steps.push({
+      label: `${DAILY_GOAL.flashcards} flashcards`,
+      detail: 'La répétition espacée fixe ce que tu as lu',
+      done: (progress.dailyLog[getTodayStr()]?.flashcards ?? 0) >= DAILY_GOAL.flashcards,
+      action: () => onStartQuickAction('due-flashcards'),
+      icon: 'cards',
+    });
+    return steps;
+  }, [week, ues, progress, onOpenSheet, onOpenAnnales, onStartQuickAction]);
+
+  const goalPct =
+    (Math.min(1, stats.today.questions / DAILY_GOAL.questions) +
+      Math.min(1, stats.today.flashcards / DAILY_GOAL.flashcards) +
+      Math.min(1, stats.today.sheets / DAILY_GOAL.sheets)) /
+    3;
+
   const dPrefms1 = daysUntil('2027-01-04');
   const dPrefms2 = daysUntil('2027-01-05');
   const dRangueil = daysUntil('2027-01-07');
 
   return (
     <div className="space-y-6 pb-8">
-      {/* Hero & Countdowns */}
-      <div className="rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-teal-950/50 border border-slate-800 p-5 sm:p-6">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      {/* Hero */}
+      <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-900/90 via-slate-900/80 to-teal-950/60 p-5 sm:p-6 anim-fade-up">
+        <div className="pointer-events-none absolute -top-24 -right-16 w-72 h-72 rounded-full bg-teal-500/10 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 -left-10 w-72 h-72 rounded-full bg-violet-500/10 blur-3xl" />
+        <div className="relative flex flex-col sm:flex-row sm:items-center sm:justify-between gap-5">
           <div>
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-teal-500/15 border border-teal-500/30 text-teal-300 text-xs font-medium mb-2">
               <GraduationCap className="w-3.5 h-3.5" />
               LSS 2A S3 • IFPP Toulouse
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">
-              Tableau de bord S3
-            </h1>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">{greeting()}</h1>
             <p className="text-sm text-slate-400 mt-1">
-              11 matières, {stats.totalSheets} fiches, {stats.totalQuestions} QCM & annales,{' '}
-              {stats.totalCards} flashcards
+              {stats.totalSheets} fiches • {stats.totalQuestions} QCM dont {ues.reduce((a, u) => a + u.questions.filter((q) => q.isAnnale).length, 0)} d'annales vérifiées • {stats.totalCards} cartes
             </p>
           </div>
 
-          <div className="flex items-center gap-3 self-start sm:self-center">
-            <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-amber-500/10 border border-amber-500/25">
-              <Flame className="w-5 h-5 text-amber-400" />
-              <div>
-                <div className="text-lg font-bold text-amber-300 leading-none">
-                  {progress.streakDays}j
-                </div>
-                <div className="text-[11px] text-amber-200/70">Série</div>
+          <div className="flex items-center gap-4 self-start sm:self-center">
+            <Ring pct={goalPct} className={goalPct >= 1 ? 'text-emerald-400' : 'text-teal-400'}>
+              <div className="text-center leading-none">
+                <div className="text-lg font-black text-white">{Math.round(goalPct * 100)}%</div>
+                <div className="text-[9px] text-slate-400 mt-0.5">objectif</div>
               </div>
-            </div>
-            <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-teal-500/10 border border-teal-500/25">
-              <Target className="w-5 h-5 text-teal-400" />
-              <div>
-                <div className="text-lg font-bold text-teal-300 leading-none">
-                  {stats.globalPct}%
-                </div>
-                <div className="text-[11px] text-teal-200/70">Maîtrise</div>
+            </Ring>
+            <div className="space-y-1.5 text-xs">
+              <div className="flex items-center gap-1.5 text-amber-300">
+                <Flame className="w-4 h-4" />
+                <b>{progress.streakDays}</b> jour{progress.streakDays > 1 ? 's' : ''} de suite
+              </div>
+              <div className="flex items-center gap-1.5 text-teal-300">
+                <Target className="w-4 h-4" />
+                <b>{stats.globalPct}%</b> maîtrisé
+              </div>
+              <div className="text-slate-400">
+                Aujourd'hui : {stats.today.questions}/{DAILY_GOAL.questions} QCM • {stats.today.flashcards}/{DAILY_GOAL.flashcards} cartes
               </div>
             </div>
           </div>
         </div>
 
-        {/* Exam Countdown Cards */}
-        <div className="grid grid-cols-3 gap-2.5 sm:gap-3 mt-5">
-          <div className="rounded-xl bg-slate-950/70 border border-slate-800/90 p-3">
-            <div className="text-[11px] uppercase tracking-wider text-teal-400 font-semibold">
-              Lun. 4 jan.
+        {/* Comptes à rebours */}
+        <div className="relative grid grid-cols-3 gap-2.5 sm:gap-3 mt-5">
+          {(
+            [
+              ['Lun. 4 jan.', dPrefms1, 'UEM 2-3 Oral', 'text-teal-400'],
+              ['Mar. 5 jan.', dPrefms2, 'UEM 1-3 Écrit', 'text-sky-400'],
+              ['Jeu. 7 jan.', dRangueil, '9 UE à Rangueil', 'text-violet-400'],
+            ] as const
+          ).map(([date, d, label, color]) => (
+            <div key={date} className="rounded-2xl bg-slate-950/60 border border-slate-800/90 p-3">
+              <div className={`text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold whitespace-nowrap ${color}`}>{date}</div>
+              <div className="text-2xl sm:text-3xl font-black text-white mt-0.5 tabular-nums">J-{d}</div>
+              <div className="text-[11px] sm:text-xs text-slate-400 leading-tight">{label}</div>
             </div>
-            <div className="text-xl sm:text-2xl font-bold text-white mt-0.5">J-{dPrefms1}</div>
-            <div className="text-xs text-slate-400 truncate">UEM 2-3 Oral (PREFMS)</div>
+          ))}
+        </div>
+      </div>
+
+      {/* Mission du jour */}
+      <div className="rounded-3xl border border-teal-500/25 bg-teal-500/[0.04] p-5 anim-fade-up">
+        <div className="flex items-start justify-between gap-3 mb-3">
+          <div>
+            <h2 className="text-lg font-bold text-white flex items-center gap-2">
+              <Sparkles className="w-5 h-5 text-teal-300" />
+              Ta mission du jour
+            </h2>
+            <p className="text-xs text-slate-400 mt-0.5">
+              {week.weekLabel} ({week.dates}) — {week.phase}
+            </p>
           </div>
-          <div className="rounded-xl bg-slate-950/70 border border-slate-800/90 p-3">
-            <div className="text-[11px] uppercase tracking-wider text-blue-400 font-semibold">
-              Mar. 5 jan.
-            </div>
-            <div className="text-xl sm:text-2xl font-bold text-white mt-0.5">J-{dPrefms2}</div>
-            <div className="text-xs text-slate-400 truncate">UEM 1-3 Écrit (PREFMS)</div>
-          </div>
-          <div className="rounded-xl bg-slate-950/70 border border-slate-800/90 p-3">
-            <div className="text-[11px] uppercase tracking-wider text-indigo-400 font-semibold">
-              Jeu. 7 jan.
-            </div>
-            <div className="text-xl sm:text-2xl font-bold text-white mt-0.5">J-{dRangueil}</div>
-            <div className="text-xs text-slate-400 truncate">9 UE Fac (Rangueil)</div>
-          </div>
+        </div>
+        <div className="space-y-2 stagger">
+          {mission.map((m, i) => (
+            <button
+              key={i}
+              onClick={() => {
+                sfx.select();
+                m.action();
+              }}
+              className="press group w-full flex items-center gap-3 rounded-2xl bg-slate-900/80 hover:bg-slate-800/80 border border-slate-800 hover:border-teal-500/40 p-3.5 text-left cursor-pointer"
+            >
+              <span
+                className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
+                  m.done
+                    ? 'bg-emerald-500/20 text-emerald-300'
+                    : m.icon === 'sheet'
+                    ? 'bg-sky-500/15 text-sky-300'
+                    : m.icon === 'annale'
+                    ? 'bg-amber-500/15 text-amber-300'
+                    : 'bg-violet-500/15 text-violet-300'
+                }`}
+              >
+                {m.done ? <CheckCircle2 className="w-5 h-5" /> : m.icon === 'sheet' ? <BookOpen className="w-5 h-5" /> : m.icon === 'annale' ? <Target className="w-5 h-5" /> : <Layers className="w-5 h-5" />}
+              </span>
+              <span className="flex-1 min-w-0">
+                <span className={`block text-sm font-semibold ${m.done ? 'text-slate-400 line-through' : 'text-white'}`}>
+                  {i + 1}. {m.label}
+                </span>
+                <span className="block text-xs text-slate-400 truncate">{m.detail}</span>
+              </span>
+              <ChevronRight className="w-5 h-5 text-slate-500 group-hover:text-teal-300 group-hover:translate-x-0.5 transition-all" />
+            </button>
+          ))}
         </div>
       </div>
 
@@ -263,7 +410,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 ['all', 'Toutes (11)'],
                 ['PREFMS', 'PREFMS (2)'],
                 ['Rangueil', 'Rangueil (9)'],
-                ['termine', 'Cours finis'],
+                ['termine', 'Cours tous donnés'],
               ] as const
             ).map(([key, label]) => (
               <button
@@ -281,7 +428,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 stagger">
           {filteredUEs.map((ue) => {
             const c = UE_COLORS[ue.color] ?? UE_COLORS.teal;
             const st = STATUS_LABELS[ue.status];
@@ -302,7 +449,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             return (
               <div
                 key={ue.id}
-                className={`rounded-2xl bg-slate-900/90 border ${c.border} p-4 flex flex-col justify-between transition-all`}
+                className={`rounded-3xl bg-slate-900/80 border ${c.border} p-4 flex flex-col justify-between transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-black/30`}
               >
                 <div>
                   <div className="flex items-start justify-between gap-2">

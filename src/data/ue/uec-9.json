@@ -662,7 +662,9 @@
         4
       ],
       "explanation": "Le pédiatre est le spécialiste de l'enfant de 0 à 18 ans (6 ans d'études + 5 ans d'internat de pédiatrie). En France, l'exercice pédiatrique est majoritairement hospitalier et le suivi des enfants est partagé avec les médecins généralistes et la PMI.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 1
     },
     {
       "id": "uec9-q2",
@@ -683,7 +685,9 @@
         4
       ],
       "explanation": "Le nouveau-né correspond à 0–28 jours (pas 0–3 mois), le nourrisson à 1 mois–2 ans. L'adolescence (10–19 ans selon l'OMS) chevauche l'enfant (<18 ans) et le jeune adulte. La puberté débute plus tôt chez les filles (8–13 ans vs 9,5–14 ans).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 2
     },
     {
       "id": "uec9-q3",
@@ -704,7 +708,9 @@
         4
       ],
       "explanation": "Correction officielle : C, D, E. La prématurité = naissance avant 37 SA (A faux, ce n'est pas 38 SA). Elle n'est pas toujours associée à un RCIU (B faux). Le corrigé officiel compte D comme juste : retiens le chiffre « environ 10 % / 1 naissance sur 10 » tel qu'il est donné en cours (les chiffres INSERM récents tournent autour de 7-8 %). Facteur de risque de TND (C) et plus fréquente en milieu socio-économique défavorisé (E).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 3
     },
     {
       "id": "uec9-q4",
@@ -725,7 +731,9 @@
         2
       ],
       "explanation": "Le nouveau-né normal à terme a un PC moyen de 35 cm, des fontanelles ouvertes et des réflexes archaïques présents. En revanche, il présente une HYPOTONIE axiale et une HYPERTONIE périphérique en FLEXION.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 4
     },
     {
       "id": "uec9-q5",
@@ -748,7 +756,9 @@
         4
       ],
       "explanation": "Toutes ces propositions sont vraies : sommeil (sécrétion de GH), alimentation, maltraitance (facteurs psycho-affectifs / nanisme psycho-social), puberté (pic de croissance puis soudure des cartilages) et fonction rénale (pathologies rénales chroniques).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 5
     },
     {
       "id": "uec9-q6",
@@ -770,7 +780,9 @@
         4
       ],
       "explanation": "Chez la fille, la puberté débute par la thélarche (seins) entre 8 et 13 ans. Elle est précoce avant 8 ans (et non 10 ans !), retardée après 13 ans. La puberté précoce est 6 fois plus fréquente chez les filles que chez les garçons.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 6
     },
     {
       "id": "uec9-q7",
@@ -792,7 +804,9 @@
         4
       ],
       "explanation": "La tenue de tête est acquise vers 3 mois (ne pas tenir sa tête à 4 mois est un signal d'alerte). La motricité débute dès la vie intra-utérine, la marche s'acquiert vers 12-15 mois, la course à 24 mois et le saut à cloche-pied entre 4 et 5 ans.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 7
     },
     {
       "id": "uec9-q8",
@@ -813,7 +827,9 @@
         3
       ],
       "explanation": "La compréhension précède la production : les premiers mots sont compris vers 8-10 mois (à 15 mois l'enfant comprend déjà ~50 mots). Les premiers mots produits apparaissent vers 12-15 mois. Le niveau socio-économique a un impact net sur le développement langagier.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 8
     },
     {
       "id": "uec9-q9",
@@ -834,7 +850,9 @@
         4
       ],
       "explanation": "La MSN est multifactorielle (théorie du triple risque) et touche les nourrissons de moins d'1 an (MIN < 2 ans). Le couchage ventral AUGMENTE le risque (il faut coucher sur le dos jusqu'à 1 an). L'allaitement maternel est protecteur et le tabagisme parental augmente le risque.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 9
     },
     {
       "id": "uec9-q10",
@@ -855,7 +873,9 @@
         4
       ],
       "explanation": "Les oreillons sont dus à un Paramyxovirus (origine virale) et donnent une fièvre NON éruptive (parotidite). Très contagieux, ils peuvent se compliquer d'orchite (risque de stérilité) et font partie du vaccin ROR obligatoire.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 10
     },
     {
       "id": "uec9-q11",

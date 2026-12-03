@@ -102,7 +102,7 @@ export const UE_COLORS: Record<
 };
 
 export const STATUS_LABELS = {
-  termine: { label: 'Cours terminé', className: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' },
-  'finit-sem-50': { label: 'Finit Sem. 50', className: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
-  'reste-2h': { label: 'Reste 2h après Sem. 50', className: 'bg-slate-700/60 text-slate-300 border-slate-600' },
+  termine: { label: 'Tous les cours donnés', className: 'bg-sky-500/10 text-sky-300 border-sky-500/25' },
+  'finit-sem-50': { label: 'Derniers cours sem. 50', className: 'bg-amber-500/10 text-amber-300 border-amber-500/25' },
+  'reste-2h': { label: '2 h de cours à venir', className: 'bg-slate-700/50 text-slate-300 border-slate-600' },
 } as const;

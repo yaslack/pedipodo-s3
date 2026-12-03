@@ -734,7 +734,9 @@
         4
       ],
       "explanation": "Réponses officielles : A, C, D, E. Piège sur B : le dépôt d'urate de sodium dans les articulations donne des crises de goutte ; ce sont les dépôts dans le tissu sous-cutané qui forment des tophus (et dans le rein : lithiases / néphropathie interstitielle).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
     },
     {
       "id": "q-annale-2026-02",
@@ -756,7 +758,9 @@
         4
       ],
       "explanation": "Réponses officielles : A, C, D, E. B est faux : l'hyperparathyroïdie primitive (adénome 85-90 %) entraîne une sécrétion inappropriée et donc une AUGMENTATION de la PTH (avec hypercalcémie et hypophosphorémie), et non une PTH effondrée.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
     },
     {
       "id": "q-annale-2026-03",
@@ -778,7 +782,9 @@
         4
       ],
       "explanation": "Réponses officielles : B, C, D, E. A est faux : une tumeur osseuse maligne présente typiquement des limites FLOUES en radiographie (les limites nettes et l'évolution lente orientent vers une lésion bénigne).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
     },
     {
       "id": "q-annale-2026-04",
@@ -798,7 +804,9 @@
         3
       ],
       "explanation": "Réponses officielles : A, D. Les AINS constituent le traitement de 1re intention et le travail respiratoire (ampliation thoracique) est utile à tous les stades. B et C sont faux car les traitements de fond synthétiques (csDMARD) ont une place en 2e intention dans les formes avec atteinte périphérique (les biomédicaments venant après échec). E est faux car au stade ankylosé tardif, la correction posturale n'est plus possible.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
     },
     {
       "id": "q-annale-2026-05",
@@ -820,7 +828,9 @@
         4
       ],
       "explanation": "Réponses officielles : B, C, D, E. A est faux : la PR se manifeste typiquement par une polyarthrite bilatérale et symétrique des petites articulations des mains (poignets, MCP, IPP en épargnant les IPD) et des pieds, avec synovites/gonflements et risque de destruction articulaire.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
     },
     {
       "id": "q-annale-2026-06",
@@ -839,7 +849,9 @@
         0
       ],
       "explanation": "Réponse officielle : A. Le polytraumatisme associe au moins deux lésions traumatiques dont au moins une met en jeu le pronostic vital (immédiatement ou de façon différée). Il se distingue du polyfracturé (plusieurs fractures sans menace vitale).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
     },
     {
       "id": "q-annale-2026-07",
@@ -860,7 +872,9 @@
         3
       ],
       "explanation": "Réponses officielles : A, C, D. B est faux car il existe une forte prédominance MASCULINE. Les AVP représentent 80 % des cas, le polytraumatisme est la 1re cause de décès du jeune adulte, et les chocs hémorragiques + TC sévères dominent la mortalité précoce.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
     },
     {
       "id": "q-annale-2026-08",
@@ -881,7 +895,9 @@
         3
       ],
       "explanation": "Réponses officielles : A, C, D. L'état de choc s'accompagne d'une TACHYCARDIE (pouls rapide et filant), d'une pâleur, de marbrures, d'un TRC allongé (> 3 s) et d'une hypotension artérielle — jamais d'une bradycardie typique.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
     },
     {
       "id": "q-annale-2026-09",
@@ -902,7 +918,9 @@
         3
       ],
       "explanation": "Réponses officielles : A, B, D. C est faux : le contrôle des hémorragies externes se fait par compression directe ; le garrot doit être utilisé le moins possible (uniquement si compression impossible ou inefficace).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
     },
     {
       "id": "q-annale-2026-10",
@@ -923,7 +941,9 @@
         2
       ],
       "explanation": "Réponses officielles : A, B, C. Le bilan minimal au déchocage comprend : radiographie de thorax, radiographie de bassin et FAST écho abdominale. D est faux : le scanner corps entier (Body-TDM) se fait uniquement si le patient est STABLE ou stabilisable.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     },
     {
       "id": "q-annale-2025-01",
@@ -942,7 +962,9 @@
         3
       ],
       "explanation": "Seule D est vraie : l'intoxication alcoolique ou toxique est un facteur aggravant majeur (relâchement musculaire, énergie cinétique maximale). A faux (traumatisme grave), B faux (au moins 2 lésions), C faux (par définition au moins 1 lésion menace le pronostic vital), E faux (il faut d'abord PROTÉGER pour éviter le sur-accident, puis Alerter, puis Secourir).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 1
     },
     {
       "id": "q-annale-2025-02",
@@ -962,7 +984,9 @@
         1
       ],
       "explanation": "A est vrai : le polytraumatisme est la 1re cause de décès du sujet jeune (< 45 ans, pic 25-35 ans). B est vrai : l'hémorragie représente 80 % des détresses circulatoires et la cause majeure de décès précoce évitable (avec les TC sévères). Les lésions respiratoires et le SDMV (20 % tardifs) ne sont pas la première cause.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2024-2025",
+      "annaleNum": 2
     },
     {
       "id": "q-annale-2025-03",
@@ -982,7 +1006,9 @@
         3
       ],
       "explanation": "Correction officielle : B, D. A compté faux : dans un déplacement en valgus, c'est le segment DISTAL qui part en dehors (le sommet de l'angle est en dedans) ; la formulation « le segment de membre se déplace vers l'extérieur par rapport à l'axe du corps » n'a pas été retenue. B vrai : chevauchement → raccourcissement. C faux : recurvatum = déformation en extension. D vrai : syndrome des loges après fracture de jambe. E faux : les fractures sur os sain sont les plus fréquentes.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 3
     },
     {
       "id": "q-annale-2025-04",
@@ -1003,7 +1029,9 @@
         2
       ],
       "explanation": "A, B et C sont vrais : les fractures de l'extrémité supérieure du fémur touchent préférentiellement la femme âgée ostéoporotique (> 75-80 ans, donc D est faux), grèvent le pronostic vital (~25-30 % de mortalité à 1 an) et requièrent quasi systématiquement une chirurgie (ostéosynthèse ou prothèse) pour un lever précoce. E est faux : les fractures du massif trochantérien sont au moins aussi fréquentes voire plus fréquentes chez le sujet très âgé.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 4
     },
     {
       "id": "q-annale-2025-05",
@@ -1024,7 +1052,9 @@
         4
       ],
       "explanation": "C, D, E sont vrais : l'encoche de Malgaigne (Hill-Sachs) est postérieure sur la tête humérale ; la rupture du LCA donne un arrêt mou au test de Lachman et un tiroir antérieur. A est faux (95 % des luxations GH sont antérieures). B est faux (réduction aux urgences par manœuvre externe le plus souvent).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 5
     },
     {
       "id": "q-annale-2025-06",
@@ -1043,7 +1073,9 @@
         4
       ],
       "explanation": "Correction officielle : E uniquement. La kinésithérapie est au centre de la prise en charge (E). A est compté faux par le corrigé : la douleur est surtout mécanique, réveillée par le décubitus sur l'épaule atteinte plutôt que « spontanément » la nuit (un réveil nocturne spontané évoque plutôt une cause inflammatoire). B faux : pas de chirurgie en 1re intention. C faux : le repos seul ne suffit pas. D faux : pas de gonflement ni de rougeur (pathologie abarticulaire mécanique).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 6
     },
     {
       "id": "q-annale-2025-07",
@@ -1063,7 +1095,9 @@
         2
       ],
       "explanation": "B et C sont vrais : tous les critères décrits sont ceux d'une douleur INFLAMMATOIRE pure : dérouillage matinal prolongé (> 30 min, ici 45 min), amélioration à l'activité/mouvement et aggravation nocturne/au repos.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 7
     },
     {
       "id": "q-annale-2025-08",
@@ -1084,7 +1118,9 @@
         2
       ],
       "explanation": "A, B et C sont des facteurs de risque classiques d'ostéoporose. L'HTA n'est pas un facteur de risque d'ostéoporose, et l'activité physique modérée est au contraire un facteur PROTECTEUR (recommandé dans la prévention).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 8
     },
     {
       "id": "q-annale-2025-09",
@@ -1105,7 +1141,9 @@
         4
       ],
       "explanation": "C, D, E sont vrais : l'arthrose peut présenter des poussées congestives avec épanchement/gonflement (ex. choc rotulien), l'arthrite caractérise les rhumatismes inflammatoires et survient à tout âge. A est inversé (arthrose = mécanique, arthrite = inflammatoire). B est faux : pas de syndrome inflammatoire biologique (CRP/VS normales) dans l'arthrose.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 9
     },
     {
       "id": "q-annale-2025-10",
@@ -1126,7 +1164,9 @@
         4
       ],
       "explanation": "C, D, E sont vrais : le signe de Lasègue explore les racines L5/S1 ; un déficit moteur ≤ 3/5 définit une sciatique paralysante (urgence chirurgicale) ; les troubles sphinctériens font rechercher un syndrome de la queue de cheval (urgence absolue). A est faux : face postérieure + 5e orteil = trajet S1. B est faux : face latérale jusqu'au gros orteil = sciatique L5 (la cruralgie L3/L4 irradie à la face antérieure de la cuisse).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 10
     },
     {
       "id": "q-cours-01",

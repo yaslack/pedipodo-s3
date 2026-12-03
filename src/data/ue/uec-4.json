@@ -5,7 +5,7 @@
   "shortTitle": "Pharmaco",
   "examDate": "2027-01-07",
   "examLocation": "Rangueil",
-  "examFormat": "QCM",
+  "examFormat": "QCM — sujet 2025-2026 en 50 vrai/faux (−50 % par erreur : ne réponds pas au hasard)",
   "status": "termine",
   "color": "indigo",
   "coverageNote": "Couvre l'intégralité des 5 cours 2026-2027 (Intro PK/PD, Galénique & voies d'administration, Développement & règles de prescription actualisées 2026, Pharmacovigilance, Addictovigilance), les Annales 2025-2026 et 2024-2025 ainsi que les QCM d'entraînement corrigés.",
@@ -521,7 +521,9 @@
         2
       ],
       "explanation": "Selon l'Art. L.5111-1 du CSP, un médicament possède des propriétés curatives ou préventives (C), ou permet d'établir un diagnostic médical (B) ou de restaurer, corriger ou modifier des fonctions organiques (A). Toute substance vendue en pharmacie (cosmétiques, DM...) ou inhalée n'est pas un médicament (D et E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
     },
     {
       "id": "uec4-q02",
@@ -542,7 +544,9 @@
         3
       ],
       "explanation": "Le Vd est un volume fictif/apparent (A faux) qui estime le pouvoir de diffusion extravasculaire : plus il est élevé, plus le PA diffuse dans les tissus, notamment s'il est très lipophile (B et D vrais). Il dépend des propriétés physico-chimiques du PA (C vrai) et est indépendant de la voie d'administration (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
     },
     {
       "id": "uec4-q03",
@@ -563,7 +567,9 @@
         3
       ],
       "explanation": "Les CYP450 sont des enzymes clés de phase I (oxydation) présentant une variabilité inter-individuelle (A et D vrais). Certains médicaments ne sont pas métabolisés (pénicilline G, lithium -> B faux), d'autres donnent des métabolites plus actifs ou sont des pro-médicaments (codéine, clopidogrel -> C vrai). La phase II correspond à des réactions de conjugaison, pas d'oxydation (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
     },
     {
       "id": "uec4-q04",
@@ -583,7 +589,9 @@
         3
       ],
       "explanation": "Ni la BHE ni le placenta ne sont imperméables aux médicaments (A et C faux). La perméabilité de la BHE augmente en cas de fièvre ou d'inflammation méningée (B vrai). La surface d'échange et la perméabilité placentaire augmentent au fil de la grossesse (D vrai), et TOUS les PA (hydrosolubles comme liposolubles) traversent le placenta (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
     },
     {
       "id": "uec4-q05",
@@ -604,7 +612,9 @@
         3
       ],
       "explanation": "Les cibles spécifiques incluent les récepteurs membranaires, notamment les RCPG très fréquents (A et D vrais), ainsi que des cibles exogènes comme les bactéries/champignons (C vrai). Certains médicaments ont une cible partiellement inconnue comme le paracétamol (B faux). C'est la pharmacocinétique (et non la PD) qui étudie le devenir du PA dans l'organisme (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
     },
     {
       "id": "uec4-q06",
@@ -625,7 +635,9 @@
         4
       ],
       "explanation": "La phase I évalue la sécurité/tolérance et la PK chez le volontaire sain, souvent contre placebo (A faux, E vrai). Les phases II et III sont réalisées chez des sujets malades (D faux) : la phase II étudie l'activité et la relation dose-effet (B vrai), et la phase III établit la 1ère estimation du rapport bénéfice/risque (C vrai).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
     },
     {
       "id": "uec4-q07",
@@ -647,7 +659,9 @@
         4
       ],
       "explanation": "Toutes les propositions sont vraies sauf C : la pharmacovigilance concerne TOUS les médicaments à usage humain, qu'ils soient prescrits par un médecin ou pris en automédication (PMF).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
     },
     {
       "id": "uec4-q08",
@@ -668,7 +682,9 @@
         2
       ],
       "explanation": "A, B et C sont exactes. D est faux : la déclaration peut se faire via le portail officiel internet, par mail, courrier, téléphone, etc. E est inversé et donc faux : c'est la pharmacovigilance qui détecte le signal et la pharmaco-épidémiologie qui permet de confirmer/quantifier le risque.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
     },
     {
       "id": "uec4-q09",
@@ -687,7 +703,9 @@
         3
       ],
       "explanation": "Mentionné dans le RCP = effet indésirable ATTENDU (D vrai). Il y a hospitalisation = effet indésirable GRAVE (E faux). On déclare au CRPV, pas à la HAS (A faux). La chronologie, la sémiologie et le mécanisme d'action interviennent dans l'imputabilité (B et C faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
     },
     {
       "id": "uec4-q10",
@@ -706,7 +724,9 @@
         3
       ],
       "explanation": "La falsification d'ordonnance (comme le nomadisme médical) est un signal d'alerte de mésusage/abus (D vrai). Les stupéfiants font bien l'objet de signalements (A faux), une dépendance primaire peut survenir après un usage thérapeutique (C faux), tous les professionnels de santé et les patients peuvent déclarer (E faux), et selon la correction officielle B est faux.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     },
     {
       "id": "uec4-q11",
@@ -725,7 +745,9 @@
         1
       ],
       "explanation": "La DCI est le nom générique/scientifique reconnu mondialement (B vrai, A faux). Une spécialité pharmaceutique industrielle nécessite une AMM (C faux) et contient des principes actifs + des excipients (D faux). L'étude des EI se poursuit et se fait massivement après l'AMM en vie réelle via la pharmacovigilance (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 1
     },
     {
       "id": "uec4-q12",
@@ -746,7 +768,9 @@
         4
       ],
       "explanation": "Sont des médicaments selon le CSP : l'ibuprofène (curatif), le produit de contraste (diagnostique) et le vaccin (préventif, médicament immunologique). Le beurre enrichi est un aliment et le défibrillateur implantable est un Dispositif Médical de classe III.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 2
     },
     {
       "id": "uec4-q13",
@@ -766,7 +790,9 @@
         3
       ],
       "explanation": "L'absorption est la quantité de PA atteignant la circulation systémique (A vrai). Plus le Vd est GRAND, plus le médicament diffuse hors du secteur vasculaire (B faux). Certains médicaments ne sont pas métabolisés comme la pénicilline G ou le lithium (C faux). Certains ont des métabolites plus actifs comme la codéine ou le clopidogrel (D vrai). Les CYP450 sont principalement hépatiques, pas sanguins (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 3
     },
     {
       "id": "uec4-q14",
@@ -786,7 +812,9 @@
         1
       ],
       "explanation": "La demi-vie (t½) quantifie l'élimination et 7 t½ éliminent 99% de la dose absorbée (A et B vrais). La biodisponibilité orale varie de 0 à 100% (ex : morphine ≈ 30% -> C faux). Le Tmax estime la vitesse d'absorption et le délai d'action, pas l'élimination (D faux). Tous les PA traversent le placenta (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 4
     },
     {
       "id": "uec4-q15",
@@ -807,7 +835,9 @@
         4
       ],
       "explanation": "Réponse retenue : C, D, E. ⚠️ Attention : la grille officielle 2024-2025 indique B, D, E, mais elle est contredite par le corrigé officiel 2025-2026 du même module (« Tous les médicaments nécessitent une métabolisation pour être actifs » = FAUX ; « un médicament peut agir sur une cible exogène » = VRAI). C'est très probablement une erreur de saisie de la grille 2024. Retiens : pas de métabolisation obligatoire (B faux), cible exogène possible (antibiotiques, antiparasitaires : C vrai), RCPG = cibles fréquentes (D vrai), relation PK/PD (E vrai). A faux : tous les mécanismes ne sont pas connus.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 5
     },
     {
       "id": "uec4-q16",
@@ -826,7 +856,9 @@
         1
       ],
       "explanation": "La phase II détermine la relation dose-effet et la posologie (B vrai). La phase I est réalisée chez des volontaires sains (A faux), la phase III inclut plusieurs milliers de sujets (C faux). En raison des « 5 trop » (trop petit nombre, trop étroits...), les essais cliniques ne détectent pas les EI très rares et n'évaluent pas l'usage en population réelle (rôle de la phase IV / pharmacovigilance -> D et E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 6
     },
     {
       "id": "uec4-q17",
@@ -846,7 +878,9 @@
         3
       ],
       "explanation": "A et D sont exactes (5 fois plus de décès que les accidents de la route). Les médicaments non prescrits relèvent bien de la pharmacovigilance (B faux), les déclarations sont recueillies par les CRPV (C faux), et la pharmacovigilance s'exerce justement APRÈS l'AMM (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 7
     },
     {
       "id": "uec4-q18",
@@ -867,7 +901,9 @@
         4
       ],
       "explanation": "C, D et E sont exactes (notez le sens correct de E : la pharmaco-épidémiologie confirme/quantifie le risque détecté par la pharmacovigilance). La suspension provisoire ou le retrait d'AMM sont possibles (A faux) et la déclaration se fait par portail web, mail, téléphone, etc. (B faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 8
     },
     {
       "id": "uec4-q19",
@@ -888,13 +924,15 @@
         3
       ],
       "explanation": "Déjà mentionné dans le RCP -> attendu (A vrai). Entraîne une hospitalisation (et met en jeu le pronostic vital) -> grave (B vrai). La chronologie ET la sémiologie interviennent dans l'imputabilité (D vrai, E faux). La déclaration se fait au CRPV, pas à l'ARS (C faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 9
     },
     {
       "id": "uec4-q20",
       "sheetId": "uec4-intro-pk",
       "source": "QCM Moodle",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Parmi les propositions suivantes concernant les médicaments, laquelle ou lesquelles sont exactes ?",
       "options": [
         "Le Résumé des Caractéristiques du Produit (RCP) d'un médicament peut être consulté sur la Base de Données Publique des Médicaments",
@@ -914,7 +952,7 @@
       "id": "uec4-q21",
       "sheetId": "uec4-intro-pk",
       "source": "QCM Moodle",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Concernant la pharmacocinétique des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "L'absorption se définit comme la quantité de principe actif qui atteint la circulation systémique",
@@ -935,7 +973,7 @@
       "id": "uec4-q22",
       "sheetId": "uec4-pk-avancee-pd",
       "source": "QCM Moodle",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Concernant la pharmacocinétique et la pharmacodynamie des médicaments, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Pour qu'un médicament produise des effets pharmacologiques, il est nécessaire qu'il soit présent au site d'action",
@@ -956,7 +994,7 @@
       "id": "uec4-q23",
       "sheetId": "uec4-addictovigilance",
       "source": "QCM Moodle",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "À propos de l'addictovigilance, parmi les propositions suivantes, laquelle ou lesquelles sont exactes ?",
       "options": [
         "Un signal d'abus pour un médicament psychoactif peut être identifié par l'existence d'un nomadisme médical et/ou d'ordonnances falsifiées",
@@ -975,7 +1013,7 @@
       "id": "uec4-q24",
       "sheetId": "uec4-pharmacovigilance",
       "source": "QCM Moodle",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Si vous suspectez qu'un de vos patients présente un effet indésirable médicamenteux :",
       "options": [
         "Il faut déclarer l'effet indésirable médicamenteux à votre Centre Régional de Pharmacovigilance (portail du Ministère, téléphone, mail...)",
@@ -1181,7 +1219,9 @@
         4
       ],
       "explanation": "Correction officielle : E. A faux : tous les médicaments du SNC n'ont pas de potentiel d'abus. B faux : l'addictovigilance surveille AUSSI les médicaments (et les substances licites). C faux : l'inscription n'est pas systématique (mesures graduées : durée de prescription limitée, ordonnance sécurisée…). D faux : c'est l'inverse, une ½ vie courte et un effet rapide AUGMENTENT le risque d'abus. E vrai : nomadisme médical et ordonnances falsifiées sont des signaux classiques.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 10
     }
   ],
   "flashcards": [

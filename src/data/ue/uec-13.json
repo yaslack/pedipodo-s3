@@ -87,12 +87,32 @@
             "Prévention communautaire (essor années 1990 avec les patients experts du SIDA) : participation accrue des populations à la définition des actions de prévention qui les concernent."
           ],
           "table": {
-            "headers": ["Type de prévention", "Objectif", "Exemples du cours"],
+            "headers": [
+              "Type de prévention",
+              "Objectif",
+              "Exemples du cours"
+            ],
             "rows": [
-              ["Prévention primaire", "Éviter l'apparition d'un problème de santé", "Vaccination, activité physique"],
-              ["Prévention secondaire", "Détecter/traiter à un stade précoce pour réduire durée/progression", "Dépistage d'un cancer"],
-              ["Prévention tertiaire", "Réduire les effets et minimiser le handicap d'une maladie chronique", "Prévention des complications du diabète"],
-              ["Prévention quaternaire", "Identifier le risque de surmédicalisation ou de iatrogénie, éviter les actes invasifs inutiles", "Lutte contre les surdiagnostics et la iatrogénie médicamenteuse"]
+              [
+                "Prévention primaire",
+                "Éviter l'apparition d'un problème de santé",
+                "Vaccination, activité physique"
+              ],
+              [
+                "Prévention secondaire",
+                "Détecter/traiter à un stade précoce pour réduire durée/progression",
+                "Dépistage d'un cancer"
+              ],
+              [
+                "Prévention tertiaire",
+                "Réduire les effets et minimiser le handicap d'une maladie chronique",
+                "Prévention des complications du diabète"
+              ],
+              [
+                "Prévention quaternaire",
+                "Identifier le risque de surmédicalisation ou de iatrogénie, éviter les actes invasifs inutiles",
+                "Lutte contre les surdiagnostics et la iatrogénie médicamenteuse"
+              ]
             ]
           }
         },
@@ -235,11 +255,23 @@
             "Frontière floue avec la sociologie, mais ancrage historique dans l'observation participante et le terrain ethnographique prolongé."
           ],
           "table": {
-            "headers": ["Niveau", "Définition"],
+            "headers": [
+              "Niveau",
+              "Définition"
+            ],
             "rows": [
-              ["Ethnographie", "Premiers stades de la recherche : observer, décrire et analyser des phénomènes culturels particuliers sur le terrain."],
-              ["Ethnologie", "Premier effort de synthèse et de comparaison à partir des données ethnographiques (généralisations régionales, historiques ou thématiques)."],
-              ["Anthropologie", "Connaissance globale de l'humain proposant des principes d'intelligibilité de sa diversité."]
+              [
+                "Ethnographie",
+                "Premiers stades de la recherche : observer, décrire et analyser des phénomènes culturels particuliers sur le terrain."
+              ],
+              [
+                "Ethnologie",
+                "Premier effort de synthèse et de comparaison à partir des données ethnographiques (généralisations régionales, historiques ou thématiques)."
+              ],
+              [
+                "Anthropologie",
+                "Connaissance globale de l'humain proposant des principes d'intelligibilité de sa diversité."
+              ]
             ]
           }
         },
@@ -285,11 +317,27 @@
             "Modèle ternaire fondamental en anthropologie médicale (Eisenberg & Kleinman 1977 ; complété par Allan Young) :"
           ],
           "table": {
-            "headers": ["Dimension", "Auteur(s)", "Perspective et signification"],
+            "headers": [
+              "Dimension",
+              "Auteur(s)",
+              "Perspective et signification"
+            ],
             "rows": [
-              ["Disease", "Eisenberg & Kleinman (1977)", "Perspective professionnelle, objective et biologique : l'état pathologique identifié par le soignant."],
-              ["Illness", "Eisenberg & Kleinman (1977)", "Perspective subjective : l'affection, l'expérience vécue et le sens de la maladie pour le patient."],
-              ["Sickness", "Allan Young", "Perspective sociale et intersubjective : ce qu'une personne malade est censée faire ou ne pas faire dans son contexte culturel."]
+              [
+                "Disease",
+                "Eisenberg & Kleinman (1977)",
+                "Perspective professionnelle, objective et biologique : l'état pathologique identifié par le soignant."
+              ],
+              [
+                "Illness",
+                "Eisenberg & Kleinman (1977)",
+                "Perspective subjective : l'affection, l'expérience vécue et le sens de la maladie pour le patient."
+              ],
+              [
+                "Sickness",
+                "Allan Young",
+                "Perspective sociale et intersubjective : ce qu'une personne malade est censée faire ou ne pas faire dans son contexte culturel."
+              ]
             ]
           }
         },
@@ -336,12 +384,32 @@
             "Laïcité à l'hôpital (circulaire 2005, loi 4 mars 2002) : liberté de culte et non-discrimination du patient, neutralité de l'agent public ; refus de soins possible sauf si vie immédiatement en péril, sans alternative, après tentative de conviction (pour l'enfant en danger, le médecin soigne quoi qu'en dise la famille)."
           ],
           "table": {
-            "headers": ["Axe (F. Laplantine, 1992 — 8 modèles étiologiques)", "Pôle 1", "Pôle 2"],
+            "headers": [
+              "Axe (F. Laplantine, 1992 — 8 modèles étiologiques)",
+              "Pôle 1",
+              "Pôle 2"
+            ],
             "rows": [
-              ["Nature de la maladie", "Ontologique (être en soi indépendant)", "Relationnel (déséquilibre avec soi/entourage/esprits)"],
-              ["Origine spatiale", "Exogène (agent extérieur : virus, mauvais esprit)", "Endogène (cause intérieure : hérédité, terrain)"],
-              ["Quantité", "Additif (excès : surcharge, possession)", "Soustractif (perte/manque : anémie, perte d'âme)"],
-              ["Valeur", "Maléfique (nuisible, nocive)", "Bénéfique (purification, épreuve spirituelle)"]
+              [
+                "Nature de la maladie",
+                "Ontologique (être en soi indépendant)",
+                "Relationnel (déséquilibre avec soi/entourage/esprits)"
+              ],
+              [
+                "Origine spatiale",
+                "Exogène (agent extérieur : virus, mauvais esprit)",
+                "Endogène (cause intérieure : hérédité, terrain)"
+              ],
+              [
+                "Quantité",
+                "Additif (excès : surcharge, possession)",
+                "Soustractif (perte/manque : anémie, perte d'âme)"
+              ],
+              [
+                "Valeur",
+                "Maléfique (nuisible, nocive)",
+                "Bénéfique (purification, épreuve spirituelle)"
+              ]
             ]
           }
         }
@@ -381,12 +449,32 @@
             "Identité étendue et stigmate (Erving Goffman) : attribut discréditant altérant l'identité sociale du malade."
           ],
           "table": {
-            "headers": ["Modèle de relation soignant-soigné", "Auteur / Type", "Principe"],
+            "headers": [
+              "Modèle de relation soignant-soigné",
+              "Auteur / Type",
+              "Principe"
+            ],
             "rows": [
-              ["Modèle asymétrique et consensuel", "Talcott Parsons", "Paternalisme bienveillant : médecin détient le savoir, patient coopère pour guérir"],
-              ["Modèle du conflit / asymétrique", "Eliot Freidson", "Dominance médicale, divergences de perspectives entre profanes et professionnels"],
-              ["Modèle de la négociation", "Anselm Strauss", "Coopération négociée au fil de la trajectoire de maladie chronique"],
-              ["Modèles informatif, interprétatif, délibératif", "Emanuel & Emanuel", "Informatif (médecin fournit faits techniques), interprétatif (aide à clarifier valeurs), délibératif (décision partagée)"]
+              [
+                "Modèle asymétrique et consensuel",
+                "Talcott Parsons",
+                "Paternalisme bienveillant : médecin détient le savoir, patient coopère pour guérir"
+              ],
+              [
+                "Modèle du conflit / asymétrique",
+                "Eliot Freidson",
+                "Dominance médicale, divergences de perspectives entre profanes et professionnels"
+              ],
+              [
+                "Modèle de la négociation",
+                "Anselm Strauss",
+                "Coopération négociée au fil de la trajectoire de maladie chronique"
+              ],
+              [
+                "Modèles informatif, interprétatif, délibératif",
+                "Emanuel & Emanuel",
+                "Informatif (médecin fournit faits techniques), interprétatif (aide à clarifier valeurs), délibératif (décision partagée)"
+              ]
             ]
           }
         },
@@ -417,7 +505,7 @@
       "id": "uec13-ent1-q1",
       "sheetId": "grille-concepts-cles-uec13",
       "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 1",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "La mobilité sociale peut être :",
       "options": [
         "Ascendante",
@@ -426,7 +514,11 @@
         "Descendante",
         "Le fait d'occuper le même statut que ses parents"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "La mobilité sociale mesure les différences de capitaux entre enfants et parents : elle est intergénérationnelle (C) et peut être ascendante (A) ou descendante (D). Elle s'oppose à la reproduction sociale (B, E faux) qui correspond à un statut similaire à celui des parents.",
       "difficulty": "easy"
     },
@@ -434,7 +526,7 @@
       "id": "uec13-ent1-q2",
       "sheetId": "cm6-inegalites-sociales-sante",
       "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 2",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Ce sont des déterminants sociaux de santé :",
       "options": [
         "Facteurs environnementaux physiques et sociaux",
@@ -443,7 +535,11 @@
         "Le modèle Lifecourse Epidemiology",
         "Le genre"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "A, B et E sont des déterminants sociaux de santé. Le gradient social de santé n'est pas un déterminant en soi mais le résultat statistique des déterminants (C faux), et le modèle Lifecourse Epidemiology est un modèle explicatif des ISS (D faux).",
       "difficulty": "medium"
     },
@@ -451,7 +547,7 @@
       "id": "uec13-ent1-q3",
       "sheetId": "cm6-inegalites-sociales-sante",
       "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 3",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "L'accessibilité aux soins dépend :",
       "options": [
         "De l'offre territoriale de soins",
@@ -460,7 +556,12 @@
         "De facteurs financiers à travers le coût de certains soins",
         "De logiques sélectives auprès des patients"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Il faut différencier accès aux soins (offre territoriale, coûts, compétences d'accès à l'info, logiques sélectives : A, C, D, E vrais) et recours aux soins (fait d'y recourir effectivement, lié à l'adhésion ou la crainte de stigmatisation : B faux).",
       "difficulty": "medium"
     },
@@ -468,7 +569,7 @@
       "id": "uec13-ent1-q4",
       "sheetId": "cm1-2-intro-sociologie-sante",
       "source": "QCM d'entraînement n°1 (officiel UEC 13) — QCM 4",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Le sociologue à l'origine du concept de fait social est :",
       "options": [
         "Pierre Bourdieu",
@@ -477,7 +578,9 @@
         "Émile Durkheim",
         "George Mead"
       ],
-      "correctIndices": [3],
+      "correctIndices": [
+        3
+      ],
       "explanation": "Émile Durkheim (Les Règles de la méthode sociologique, 1895) est l'auteur du concept de « fait social ».",
       "difficulty": "easy"
     },
@@ -485,7 +588,7 @@
       "id": "uec13-ent2-q1",
       "sheetId": "grille-concepts-cles-uec13",
       "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 1",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Les propositions ci-dessous correspondent à des modèles de la relation soignant-soigné :",
       "options": [
         "Le modèle du parcours de santé",
@@ -494,7 +597,11 @@
         "Le modèle informatif",
         "Le modèle ambulatoire"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Les modèles de la relation soignant-soigné incluent le modèle asymétrique et consensuel (Parsons, B), le modèle de la négociation (Strauss, C) et le modèle informatif (D), ainsi que les modèles interprétatif et délibératif. A et E sont des modalités d'organisation des soins, pas des modèles relationnels.",
       "difficulty": "medium"
     },
@@ -502,7 +609,7 @@
       "id": "uec13-ent2-q2",
       "sheetId": "grille-concepts-cles-uec13",
       "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 2",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "En sociologie, on parle du nouveau rôle social du patient pour évoquer :",
       "options": [
         "La manière avec laquelle les politiques publiques de santé construisent un idéal-type de patient",
@@ -511,7 +618,11 @@
         "Un patient-expert",
         "Un patient construit sur l'idéal-type d'autonomie"
       ],
-      "correctIndices": [0, 1, 4],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
       "explanation": "Corrigé officiel : A, B et E vrais. Le nouveau rôle social du patient renvoie à l'idéal-type d'autonomie construit par les politiques publiques (patient informé, responsable, acteur de prévention), distinct du parcours coordonné (C faux) et du statut spécifique de patient-expert (D faux).",
       "difficulty": "hard"
     },
@@ -519,7 +630,7 @@
       "id": "uec13-ent2-q3",
       "sheetId": "cm4-5-socialisations-corps-parcours",
       "source": "QCM d'entraînement n°2 (officiel UEC 13) — QCM 3",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "La trajectoire de maladie :",
       "options": [
         "Se focalise sur la dimension sociale de la maladie",
@@ -528,7 +639,11 @@
         "Dépend en partie des connaissances et interprétations par le malade et ses proches",
         "Est une notion médicale"
       ],
-      "correctIndices": [0, 2, 3],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
       "explanation": "Corrigé officiel : A, C, D vrais. La trajectoire de maladie (Anselm Strauss) est une notion sociologique (E faux) et ne se confond pas avec l'anamnèse médicale (B faux).",
       "difficulty": "easy"
     },
@@ -536,7 +651,7 @@
       "id": "uec13-ent3-q1",
       "sheetId": "grille-concepts-cles-uec13",
       "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 1",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "En sociologie, le concept de déviance :",
       "options": [
         "Désigne une conduite, un comportement ou une attitude qui s'écarte des normes sociales en vigueur",
@@ -545,7 +660,10 @@
         "S'oppose aux règles",
         "Est fixe selon les époques et les lieux, la déviance ne varie pas"
       ],
-      "correctIndices": [0, 2],
+      "correctIndices": [
+        0,
+        2
+      ],
       "explanation": "Corrigé officiel : 1 et 3 vrais (A, C). La déviance s'écarte des normes (ce n'est pas une norme) et peut entraîner des sanctions sociales ; elle varie fortement selon les époques et les sociétés (E faux).",
       "difficulty": "medium"
     },
@@ -553,7 +671,7 @@
       "id": "uec13-ent3-q2",
       "sheetId": "grille-concepts-cles-uec13",
       "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 2",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Les représentations sociales :",
       "options": [
         "Sont des identités sociales",
@@ -562,7 +680,11 @@
         "Peuvent interagir avec la communication des informations entre soignants et soignés",
         "Peuvent être attribuées à un certain nombre de maladies"
       ],
-      "correctIndices": [2, 3, 4],
+      "correctIndices": [
+        2,
+        3,
+        4
+      ],
       "explanation": "Corrigé officiel : 3, 4 et 5 vrais (C, D, E). Les représentations sociales ne se réduisent ni à des identités sociales ni à de simples croyances (A, B faux).",
       "difficulty": "medium"
     },
@@ -570,7 +692,7 @@
       "id": "uec13-ent3-q3",
       "sheetId": "anthropo-3-pluralisme-interculturalite",
       "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 3",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "Quelles sont les différentes identités produites par la migration ?",
       "options": [
         "L'intégration",
@@ -579,7 +701,11 @@
         "La déculturation",
         "Le culturalisme"
       ],
-      "correctIndices": [0, 1, 3],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
       "explanation": "Corrigé officiel : 1, 2 et 4 vrais (A, B, D). Les 5 identités construites par la migration sont : assimilation, intégration, séparation, marginalisation et déculturation. L'acculturation est un processus de contact culturel et le culturalisme est un biais (C, E faux).",
       "difficulty": "medium"
     },
@@ -587,7 +713,7 @@
       "id": "uec13-ent3-q4",
       "sheetId": "anthropo-3-pluralisme-interculturalite",
       "source": "QCM d'entraînement n°3 (officiel UEC 13) — QCM 4",
-      "isAnnale": true,
+      "isAnnale": false,
       "question": "En anthropologie, à quoi renvoie précisément un « idiome de détresse » ?",
       "options": [
         "À un diagnostic psychiatrique",
@@ -596,7 +722,9 @@
         "À une étiologie",
         "À une représentation sociale"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Corrigé officiel : 3 vrai (C). Un idiome de détresse est une manière culturellement codifiée d'exprimer sa plainte ou sa souffrance.",
       "difficulty": "easy"
     },
@@ -613,7 +741,12 @@
         "Pour Lennart Nordenfelt (1987), la santé est « la capacité à atteindre ses objectifs par soi-même »",
         "En sociologie, la maladie et la bonne santé sont considérées comme des construits sociaux"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "L'OMS (1946) définit au contraire la santé comme un état de complet bien-être physique, mental et social qui NE consiste PAS seulement en une absence de maladie ou d'infirmité (C faux). A, B, D et E sont exacts.",
       "difficulty": "easy"
     },
@@ -630,7 +763,12 @@
         "La violence symbolique est toujours perçue comme arbitraire et ouvertement contestée par les dominés",
         "L'ethos désigne l'ensemble des dispositions morales faisant partie de l'habitus"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "La violence symbolique s'exerce précisément lorsque la domination est perçue comme naturelle et non arbitraire, donc non discutée (D faux). A, B, C et E sont exacts.",
       "difficulty": "medium"
     },
@@ -647,7 +785,12 @@
         "Le suicide fataliste est lié à une régulation sociale excessive et oppressive",
         "Durkheim considère le suicide comme un phénomène exclusivement psychologique et individuel"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Durkheim démontre précisément que le suicide n'est pas qu'un phénomène psychologique individuel mais un fait social sui generis analysable par les statistiques (E faux). A, B, C et D sont exacts.",
       "difficulty": "medium"
     },
@@ -664,7 +807,12 @@
         "La prévention quaternaire vise à protéger les patients de la surmédicalisation et de la iatrogénie",
         "La prévention tertiaire vise à empêcher l'apparition initiale d'une maladie chez un sujet sain"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Empêcher l'apparition initiale d'une maladie relève de la prévention primaire (E faux). A, B, C et D correspondent exactement aux 4 niveaux de prévention.",
       "difficulty": "easy"
     },
@@ -681,7 +829,12 @@
         "La sociologie de l'action publique privilégie une démarche « bottom-up » centrée sur la co-construction entre acteurs étatiques et non étatiques",
         "La mise à l'agenda consiste à transformer un problème public en problème strictement privé"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "La mise à l'agenda consiste à l'inverse à transformer un problème privé ou latent en problème public nécessitant une intervention de l'État (E faux). A, B, C et D sont exacts.",
       "difficulty": "medium"
     },
@@ -698,7 +851,12 @@
         "En sciences sociales, le genre sert d'outil de dénaturalisation des différences entre sexes",
         "L'« effet Montesquieu » (Bourdieu) désigne la critique féministe des stéréotypes de genre"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "L'effet Montesquieu (Bourdieu, 1980) désigne la rhétorique de la scientificité par laquelle des discours pseudo-scientifiques ou biologistes tendent à confirmer et naturaliser des stéréotypes sociaux (E faux). A, B, C et D sont exacts.",
       "difficulty": "hard"
     },
@@ -715,7 +873,12 @@
         "Dans les catégories sociales plus élevées, on observe davantage une logique hédoniste et préventive valorisant la forme physique",
         "Selon Boltanski, toutes les classes sociales partagent exactement la même compétence médicale et le même rapport aux symptômes"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Boltanski met justement en évidence des différences marquées de cultures somatiques et de compétence médicale selon les classes sociales (E faux). A, B, C et D sont exacts.",
       "difficulty": "easy"
     },
@@ -732,7 +895,12 @@
         "Michael Bury (1982) analyse la maladie chronique comme une « rupture biographique » imposant un travail de coping",
         "L'HAD et les SSIAD relèvent des soins domiciliaires"
       ],
-      "correctIndices": [0, 2, 3, 4],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
       "explanation": "Les soins ambulatoires durent quelques heures (ex. hôpital de jour) SANS nuitée, contrairement à l'hospitalisation complète qui signifie au moins une nuitée (B faux). A, C, D et E sont exacts.",
       "difficulty": "easy"
     },
@@ -749,7 +917,12 @@
         "La démocratisation de l'information médicale profite prioritairement aux populations les moins diplômées",
         "L'approche intersectionnelle (Kimberlé Crenshaw) analyse l'interaction simultanée de plusieurs axes d'inégalité (genre, classe, origine, âge)"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "La démocratisation de l'information médicale atteint en priorité les plus éduqués et les plus informés, ce qui peut creuser les inégalités épistémiques (D faux). A, B, C et E sont exacts.",
       "difficulty": "medium"
     },
@@ -766,7 +939,12 @@
         "L'équité en santé se définit comme l'absence de différences évitables ou modifiables en matière de santé considérées comme injustes",
         "Ne pas prendre en compte les ISS dans les parcours de soins conduit inéluctablement à les renforcer"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "La moralisation sanitaire et le « victim blaming » stigmatisent les populations défavorisées et aggravent les inégalités (C faux). A, B, D et E sont exacts.",
       "difficulty": "easy"
     },
@@ -783,7 +961,12 @@
         "Dépasser l'ethnocentrisme signifie considérer que toutes les pratiques culturelles sont bonnes et abandonner toute possibilité de jugement",
         "Edward B. Tylor (1871) définit la culture comme un ensemble complexe acquis par l'homme en société"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Dépasser l'ethnocentrisme est une précaution méthodologique qui consiste à comprendre la logique d'un système avant de l'évaluer, et NON à juger que toutes les pratiques sont acceptables (D faux). A, B, C et E sont exacts.",
       "difficulty": "medium"
     },
@@ -800,7 +983,12 @@
         "Le « cure » renvoie à la dimension relationnelle, au soutien et à l'attention portée à l'autre",
         "Le « care » renvoie à la relation, au soutien, à l'attention et à la dimension humaine du soin"
       ],
-      "correctIndices": [0, 1, 2, 4],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
       "explanation": "Le « cure » renvoie au traitement technique appliqué au corps (biomédecine), tandis que le « care » renvoie à la relation, au soutien et à l'attention à l'autre (D faux, E vrai). A, B et C sont exacts.",
       "difficulty": "easy"
     },
@@ -817,7 +1005,12 @@
         "L'interculturalité vise un dialogue respectueux et horizontal et invite le soignant à interroger ses propres évidences",
         "Le biais culturaliste consiste à réduire un individu à sa seule ethno-culture en négligeant ses autres déterminants sociaux"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "L'interculturalité consiste moins à apprendre « les cultures des autres » qu'à développer la capacité d'interroger ses propres évidences dans la rencontre avec l'autre (C faux). A, B, D et E sont exacts.",
       "difficulty": "medium"
     },
@@ -834,7 +1027,12 @@
         "Dans le modèle soustractif, la maladie est due à une insuffisance ou une perte (ex. anémie, perte de l'âme)",
         "Dans le modèle additif, la maladie est due à un excès (ex. surcharge pondérale, possession)"
       ],
-      "correctIndices": [0, 1, 3, 4],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
       "explanation": "Dans le modèle exogène, la maladie est due à un élément EXTÉRIEUR (virus, mauvais esprit) ; une cause intérieure comme l'hérédité relève du modèle ENDOGÈNE (C faux). A, B, D et E sont exacts.",
       "difficulty": "medium"
     },
@@ -851,7 +1049,12 @@
         "Le syncrétisme désigne le résultat d'un processus d'adaptation et d'hybridation culturelle au contact de deux cultures",
         "Talcott Parsons est l'auteur du concept de « trajectoire de maladie »"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "C'est Anselm Strauss (1985) qui est l'auteur du concept de « trajectoire de maladie », tandis que Talcott Parsons est l'auteur du « rôle de malade » (E faux). A, B, C et D sont exacts.",
       "difficulty": "medium"
     }

@@ -10,8 +10,11 @@ import {
   Mic,
   Search,
   Settings,
+  Volume2,
+  VolumeX,
   X,
 } from 'lucide-react';
+import { getFxPrefs, setFxPrefs, sfx } from './utils/fx';
 import { ALL_UES } from './data';
 import { Dashboard } from './components/Dashboard';
 import { StudySheetsView } from './components/StudySheetsView';
@@ -48,6 +51,38 @@ export default function App() {
   const [globalSearchOpen, setGlobalSearchOpen] = useState(false);
   const [globalQuery, setGlobalQuery] = useState('');
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+  const [soundOn, setSoundOn] = useState(() => getFxPrefs().sound);
+  const [quizNonce, setQuizNonce] = useState(0);
+
+  const toggleSound = () => {
+    const next = !soundOn;
+    setFxPrefs({ sound: next });
+    setSoundOn(next);
+    if (next) sfx.select();
+  };
+
+  const goTab = (t: Tab) => {
+    sfx.tap();
+    setInitialSheetId(null);
+    if (t === 'quiz') setQuizNonce((n) => n + 1);
+    setTab(t);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const openSheet = (ueId: string, sheetId: string) => {
+    setSelectedUEId(ueId);
+    setInitialSheetId(sheetId);
+    setTab('sheets');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const openAnnales = (ueId: string) => {
+    setSelectedUEId(ueId);
+    setQuizInitialMode('annales');
+    setQuizNonce((n) => n + 1);
+    setTab('quiz');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   useEffect(() => {
     saveProgress(progress);
@@ -122,6 +157,7 @@ export default function App() {
     setSelectedUEId(ueId);
     setInitialSheetId(null);
     setQuizInitialMode('all');
+    setQuizNonce((n) => n + 1);
     setTab(targetTab);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -138,6 +174,7 @@ export default function App() {
     if (action === 'mistakes-quiz') {
       const hasMistakes = Object.values(progress.questions).some((q) => !q.lastCorrect);
       setQuizInitialMode(hasMistakes ? 'mistakes' : 'all');
+      setQuizNonce((n) => n + 1);
       setTab('quiz');
       return;
     }
@@ -196,9 +233,9 @@ export default function App() {
   const uem23 = ALL_UES.find((u) => u.id === 'uem-2-3');
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col lg:flex-row">
+    <div className="min-h-screen app-bg text-slate-100 flex flex-col lg:flex-row">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 bg-slate-900/90 border-r border-slate-800/90 p-4 justify-between z-30">
+      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 glass border-r border-slate-800/90 p-4 justify-between z-30">
         <div className="space-y-6">
           <div className="flex items-center gap-3 px-2 pt-1">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 flex items-center justify-center text-slate-950 shadow-lg shadow-teal-500/20">
@@ -225,12 +262,8 @@ export default function App() {
               return (
                 <button
                   key={item.id}
-                  onClick={() => {
-                    setInitialSheetId(null);
-                    setTab(item.id);
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
-                  className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all cursor-pointer ${
+                  onClick={() => goTab(item.id)}
+                  className={`press w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold cursor-pointer ${
                     active
                       ? 'bg-teal-500/15 text-teal-300 border border-teal-500/30'
                       : 'text-slate-400 hover:text-white hover:bg-slate-800/60 border border-transparent'
@@ -255,6 +288,13 @@ export default function App() {
             </button>
           )}
           <button
+            onClick={toggleSound}
+            className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
+          >
+            {soundOn ? <Volume2 className="w-4 h-4" /> : <VolumeX className="w-4 h-4" />}
+            <span>{soundOn ? 'Sons activés' : 'Sons coupés'}</span>
+          </button>
+          <button
             onClick={() => setSettingsOpen(true)}
             className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/60 text-xs font-semibold cursor-pointer"
           >
@@ -265,7 +305,7 @@ export default function App() {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 bg-slate-950/90 backdrop-blur border-b border-slate-800/80 px-4 py-3 flex items-center justify-between">
+      <header className="lg:hidden sticky top-0 z-30 glass border-b border-slate-800/80 px-4 py-3 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-teal-400 to-sky-500 flex items-center justify-center text-slate-950">
             <GraduationCap className="w-5 h-5" />
@@ -287,6 +327,13 @@ export default function App() {
             </button>
           )}
           <button
+            onClick={toggleSound}
+            className="p-2 rounded-lg text-slate-300 hover:bg-slate-800"
+            aria-label={soundOn ? 'Couper le son' : 'Activer le son'}
+          >
+            {soundOn ? <Volume2 className="w-5 h-5" /> : <VolumeX className="w-5 h-5" />}
+          </button>
+          <button
             onClick={() => setGlobalSearchOpen(true)}
             className="p-2 rounded-lg text-slate-300 hover:bg-slate-800"
             aria-label="Rechercher"
@@ -305,13 +352,15 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 lg:pl-64 pb-20 lg:pb-6">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
+        <div key={tab} className="max-w-6xl mx-auto px-4 sm:px-6 pt-5 sm:pt-7 anim-fade-up">
           {tab === 'dashboard' && (
             <Dashboard
               ues={ALL_UES}
               progress={progress}
               onSelectUE={handleSelectUE}
               onStartQuickAction={handleQuickAction}
+              onOpenSheet={openSheet}
+              onOpenAnnales={openAnnales}
             />
           )}
           {tab === 'sheets' && (
@@ -332,6 +381,7 @@ export default function App() {
           )}
           {tab === 'quiz' && (
             <QuizView
+              key={quizNonce}
               ues={ALL_UES}
               selectedUEId={selectedUEId}
               onChangeUE={setSelectedUEId}
@@ -361,7 +411,7 @@ export default function App() {
       </main>
 
       {/* Mobile Bottom Tab Bar */}
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-900/95 backdrop-blur border-t border-slate-800 px-1 pt-1.5 pb-safe">
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 glass border-t border-slate-800 px-1 pt-1.5 pb-safe">
         <div className="grid grid-cols-6 gap-0.5">
           {navItems.map((item) => {
             const Icon = item.icon;
@@ -369,13 +419,9 @@ export default function App() {
             return (
               <button
                 key={item.id}
-                onClick={() => {
-                  setInitialSheetId(null);
-                  setTab(item.id);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
-                className={`flex flex-col items-center justify-center py-1.5 rounded-xl transition-colors ${
-                  active ? 'text-teal-400' : 'text-slate-400'
+                onClick={() => goTab(item.id)}
+                className={`press flex flex-col items-center justify-center py-1.5 rounded-xl ${
+                  active ? 'text-teal-300 bg-teal-500/10' : 'text-slate-400'
                 }`}
               >
                 <Icon className="w-5 h-5" />

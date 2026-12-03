@@ -42,12 +42,32 @@
             "Antiseptiques : majeurs (chlorhexidine, dérivés iodés, alcools), intermédiaires (ammoniums quaternaires), mineurs (hexamidine, acide borique). Règle des 5 temps : nettoyage → rinçage → séchage → application → laisser sécher. Ne jamais associer deux antiseptiques. Validité après ouverture : noter la date (souvent 15 j à 4 semaines selon le produit)."
           ],
           "table": {
-            "headers": ["Famille / Médicament", "Exemples du livret", "Points clés podologiques"],
+            "headers": [
+              "Famille / Médicament",
+              "Exemples du livret",
+              "Points clés podologiques"
+            ],
             "rows": [
-              ["Antifongiques locaux", "Ciclopirox (Mycoster/Onytec 1x/j), Amorolfine (Loceryl/Curanail 1x/sem), Bifonazole (Amycor 1x/j)", "Vernis 9-12 mois aux pieds ; crèmes + poudres pour intertrigo"],
-              ["Antifongiques oraux", "Terbinafine (Lamisil 1x/j), Griséofulvine", "Sur avis médical si > 1 ongle, atteinte matricielle ou échec (3-6 mois aux pieds)"],
-              ["AINS (non prescrits par PP)", "Voie orale (ibuprofène, kétoprofène) ; topiques (kétoprofène gel, diclofénac gel)", "Jamais sur peau lésée/plaie (retard de cicatrisation, vigilance diabétique), photosensibilisation avec kétoprofène gel"],
-              ["Antiseptiques", "Bétadine 10 % (15 j sans bouchon réducteur / 6 mois avec), Chlorhexidine alc. 2 % (4 sem), Hexomédine transcutanée (15 j / 5 j en bains), Dakin (1 mois)", "Chlorhexidine incompatible avec les savons ; dérivés iodés contre-indiqués au 2e-3e T grossesse et nouveau-né < 1 mois"]
+              [
+                "Antifongiques locaux",
+                "Ciclopirox (Mycoster/Onytec 1x/j), Amorolfine (Loceryl/Curanail 1x/sem), Bifonazole (Amycor 1x/j)",
+                "Vernis 9-12 mois aux pieds ; crèmes + poudres pour intertrigo"
+              ],
+              [
+                "Antifongiques oraux",
+                "Terbinafine (Lamisil 1x/j), Griséofulvine",
+                "Sur avis médical si > 1 ongle, atteinte matricielle ou échec (3-6 mois aux pieds)"
+              ],
+              [
+                "AINS (non prescrits par PP)",
+                "Voie orale (ibuprofène, kétoprofène) ; topiques (kétoprofène gel, diclofénac gel)",
+                "Jamais sur peau lésée/plaie (retard de cicatrisation, vigilance diabétique), photosensibilisation avec kétoprofène gel"
+              ],
+              [
+                "Antiseptiques",
+                "Bétadine 10 % (15 j sans bouchon réducteur / 6 mois avec), Chlorhexidine alc. 2 % (4 sem), Hexomédine transcutanée (15 j / 5 j en bains), Dakin (1 mois)",
+                "Chlorhexidine incompatible avec les savons ; dérivés iodés contre-indiqués au 2e-3e T grossesse et nouveau-né < 1 mois"
+              ]
             ]
           }
         }
@@ -76,11 +96,27 @@
             "L'air comprimé met en rotation le rotor qui entraîne directement la fraise."
           ],
           "table": {
-            "headers": ["Appareil rotatif", "Vitesse de rotation", "Usage principal"],
+            "headers": [
+              "Appareil rotatif",
+              "Vitesse de rotation",
+              "Usage principal"
+            ],
             "rows": [
-              ["Micromoteur classique", "0 à 35 000 tr/min", "Soins généraux de la peau et des ongles (fraises céramique plutôt sur micromoteur)"],
-              ["Contre-angle", "Souvent 100 000 tr/min", "Soins intermédiaires"],
-              ["Turbine", "300 000 à 450 000 tr/min", "Gestes très précis (cors profonds, ongles épais/mycosiques, sillons, orthonyxies, orthoplasties)"]
+              [
+                "Micromoteur classique",
+                "0 à 35 000 tr/min",
+                "Soins généraux de la peau et des ongles (fraises céramique plutôt sur micromoteur)"
+              ],
+              [
+                "Contre-angle",
+                "Souvent 100 000 tr/min",
+                "Soins intermédiaires"
+              ],
+              [
+                "Turbine",
+                "300 000 à 450 000 tr/min",
+                "Gestes très précis (cors profonds, ongles épais/mycosiques, sillons, orthonyxies, orthoplasties)"
+              ]
             ]
           }
         },
@@ -93,14 +129,35 @@
             "Critères de choix de la fraise : objectif du soin, zone anatomique, épaisseur de la lésion, sensibilité du patient, besoin de finition ou de dégrossissage."
           ],
           "table": {
-            "headers": ["Matériau / Forme", "Action / Indications"],
+            "headers": [
+              "Matériau / Forme",
+              "Action / Indications"
+            ],
             "rows": [
-              ["Diamantée (boule, cylindre, olive)", "Abrasion et finition : ongles, sillons, hyperkératoses"],
-              ["Carbure de tungstène", "Coupe efficace et très utilisée : cors, kératoses épaisses, réduction importante"],
-              ["Céramique", "Réduction importante (plutôt fraise à micromoteur)"],
-              ["Forme Boule", "Accès localisé, cavités, zones précises (sillons ou cors)"],
-              ["Forme Flamme", "Ongles"],
-              ["Forme Cylindre", "Réduction (hyperkératose)"]
+              [
+                "Diamantée (boule, cylindre, olive)",
+                "Abrasion et finition : ongles, sillons, hyperkératoses"
+              ],
+              [
+                "Carbure de tungstène",
+                "Coupe efficace et très utilisée : cors, kératoses épaisses, réduction importante"
+              ],
+              [
+                "Céramique",
+                "Réduction importante (plutôt fraise à micromoteur)"
+              ],
+              [
+                "Forme Boule",
+                "Accès localisé, cavités, zones précises (sillons ou cors)"
+              ],
+              [
+                "Forme Flamme",
+                "Ongles"
+              ],
+              [
+                "Forme Cylindre",
+                "Réduction (hyperkératose)"
+              ]
             ]
           }
         },
@@ -208,11 +265,27 @@
             "Signaux d'alerte imposant un écho-Doppler artériel : apparition > 40 ans, sexe masculin."
           ],
           "table": {
-            "headers": ["Critère", "Raynaud Primaire (75-80 %)", "Raynaud Secondaire"],
+            "headers": [
+              "Critère",
+              "Raynaud Primaire (75-80 %)",
+              "Raynaud Secondaire"
+            ],
             "rows": [
-              ["Terrain / Étiologies", "Jeune femme (15-30 ans), idiopathique, familial, évolution > 2 ans", "Professionnel (engins vibrants/percutants), médicaments (bêtabloquants, antimigraineux), toxiques (tabac, cocaïne, cannabis), connectivites"],
-              ["Crises", "Symétriques, épisodiques (< 1h), au froid/émotions", "Fréquentes, douloureuses, asymétriques"],
-              ["Lésions tissulaires", "Aucune (pas d'ulcération, pas de gangrène, marqueurs inflammatoires normaux)", "Ulcérations digitales, cicatrices/piqûres digitales, nécrose, gangrène, auto-amputation, infection → ostéomyélite → chirurgie"]
+              [
+                "Terrain / Étiologies",
+                "Jeune femme (15-30 ans), idiopathique, familial, évolution > 2 ans",
+                "Professionnel (engins vibrants/percutants), médicaments (bêtabloquants, antimigraineux), toxiques (tabac, cocaïne, cannabis), connectivites"
+              ],
+              [
+                "Crises",
+                "Symétriques, épisodiques (< 1h), au froid/émotions",
+                "Fréquentes, douloureuses, asymétriques"
+              ],
+              [
+                "Lésions tissulaires",
+                "Aucune (pas d'ulcération, pas de gangrène, marqueurs inflammatoires normaux)",
+                "Ulcérations digitales, cicatrices/piqûres digitales, nécrose, gangrène, auto-amputation, infection → ostéomyélite → chirurgie"
+              ]
             ]
           }
         },
@@ -316,11 +389,23 @@
             "Hématome important vu à PLUS de 48 heures : le sang a coagulé (évacuation inefficace), risque de chute de l'ongle. Conserver l'ongle le plus longtemps possible pour guider la pousse du suivant (attention au risque d'infection s'il est trop décollé). Si besoin : découpe de l'ongle → désinfection → cicatrisation → onychoplastie."
           ],
           "table": {
-            "headers": ["Situation", "Conduite à tenir"],
+            "headers": [
+              "Situation",
+              "Conduite à tenir"
+            ],
             "rows": [
-              ["Petit hématome non douloureux", "Abstention symptomatique, élimination spontanée, correction chaussage & laçage"],
-              ["Hématome > 20 % vu < 48 h", "Hexomédine transcutanée → perçage de 2 trous → pansement compressif + antiseptique 3-5 j → radio si doute fracture"],
-              ["Hématome > 20 % vu > 48 h", "Sang coagulé → ne pas percer ; conserver l'ongle en guide de repousse (surveiller infection) ; découpe + onychoplastie si trop décollé"]
+              [
+                "Petit hématome non douloureux",
+                "Abstention symptomatique, élimination spontanée, correction chaussage & laçage"
+              ],
+              [
+                "Hématome > 20 % vu < 48 h",
+                "Hexomédine transcutanée → perçage de 2 trous → pansement compressif + antiseptique 3-5 j → radio si doute fracture"
+              ],
+              [
+                "Hématome > 20 % vu > 48 h",
+                "Sang coagulé → ne pas percer ; conserver l'ongle en guide de repousse (surveiller infection) ; découpe + onychoplastie si trop décollé"
+              ]
             ]
           }
         }
@@ -347,12 +432,32 @@
             "Traitement principal : chirurgie ++."
           ],
           "table": {
-            "headers": ["Critère", "Tumeur bénigne", "Tumeur maligne"],
+            "headers": [
+              "Critère",
+              "Tumeur bénigne",
+              "Tumeur maligne"
+            ],
             "rows": [
-              ["Limites / Capsule", "Bien limitée, encapsulée", "Mal limitée, non encapsulée"],
-              ["Cellules / Croissance", "Bien différenciée, cellules régulières, croissance lente", "Cellules irrégulières (cancéreuses), croissance rapide"],
-              ["Évolution locale", "Refoule sans détruire, pas de récidive après exérèse complète", "Envahissement des tissus voisins, récidive possible"],
-              ["Extension à distance", "Jamais de métastase", "Métastases possibles"]
+              [
+                "Limites / Capsule",
+                "Bien limitée, encapsulée",
+                "Mal limitée, non encapsulée"
+              ],
+              [
+                "Cellules / Croissance",
+                "Bien différenciée, cellules régulières, croissance lente",
+                "Cellules irrégulières (cancéreuses), croissance rapide"
+              ],
+              [
+                "Évolution locale",
+                "Refoule sans détruire, pas de récidive après exérèse complète",
+                "Envahissement des tissus voisins, récidive possible"
+              ],
+              [
+                "Extension à distance",
+                "Jamais de métastase",
+                "Métastases possibles"
+              ]
             ]
           }
         },
@@ -431,13 +536,37 @@
             "Amputation : attendre la démarcation complète (1 à 3 mois) ; amputation précoce uniquement en cas de sepsis. Sympathectomie non recommandée."
           ],
           "table": {
-            "headers": ["Stade / Degré", "Aspect clinique", "Profondeur (Terrain)"],
+            "headers": [
+              "Stade / Degré",
+              "Aspect clinique",
+              "Profondeur (Terrain)"
+            ],
             "rows": [
-              ["Frostnip (superficielle)", "Atteinte non gelante (joues, nez, oreilles), sans lésion durable", "Épiderme"],
-              ["1er degré", "Engourdissement, érythème, œdème, plaque blanche/jaune surélevée", "Superficielle"],
-              ["2e degré", "Érythème, œdème, phlyctènes claires superficielles", "Superficielle"],
-              ["3e degré", "Phlyctènes hémorragiques, anesthésie", "Derme réticulaire (Profonde)"],
-              ["4e degré", "Atteinte toute épaisseur, nécrose jusqu'au muscle et à l'os", "Sous-cutané, muscle, os (Profonde)"]
+              [
+                "Frostnip (superficielle)",
+                "Atteinte non gelante (joues, nez, oreilles), sans lésion durable",
+                "Épiderme"
+              ],
+              [
+                "1er degré",
+                "Engourdissement, érythème, œdème, plaque blanche/jaune surélevée",
+                "Superficielle"
+              ],
+              [
+                "2e degré",
+                "Érythème, œdème, phlyctènes claires superficielles",
+                "Superficielle"
+              ],
+              [
+                "3e degré",
+                "Phlyctènes hémorragiques, anesthésie",
+                "Derme réticulaire (Profonde)"
+              ],
+              [
+                "4e degré",
+                "Atteinte toute épaisseur, nécrose jusqu'au muscle et à l'os",
+                "Sous-cutané, muscle, os (Profonde)"
+              ]
             ]
           }
         },
@@ -499,12 +628,27 @@
             "Prise en charge globale : Thérapie Décongestive Complexe (soins de peau, compression, activité physique adaptée, drainage lymphatique manuel selon indication) en 2 phases : réduction du volume puis maintien."
           ],
           "table": {
-            "headers": ["Stade ISL", "Description clinique"],
+            "headers": [
+              "Stade ISL",
+              "Description clinique"
+            ],
             "rows": [
-              ["Stade 0", "Transport lymphatique altéré, gonflement absent ou très discret"],
-              ["Stade I", "Accumulation liquidienne précoce, œdème prenant le godet, régressant à l'élévation"],
-              ["Stade II", "L'élévation seule ne suffit plus ; fibrose et remaniements tissulaires progressifs"],
-              ["Stade III", "Éléphantiasis lymphostatique avec modifications cutanées/tissulaires marquées"]
+              [
+                "Stade 0",
+                "Transport lymphatique altéré, gonflement absent ou très discret"
+              ],
+              [
+                "Stade I",
+                "Accumulation liquidienne précoce, œdème prenant le godet, régressant à l'élévation"
+              ],
+              [
+                "Stade II",
+                "L'élévation seule ne suffit plus ; fibrose et remaniements tissulaires progressifs"
+              ],
+              [
+                "Stade III",
+                "Éléphantiasis lymphostatique avec modifications cutanées/tissulaires marquées"
+              ]
             ]
           }
         },
@@ -550,15 +694,39 @@
             "Diagnostic : 1) Examen clinique (inspection, palpation, signes cutanés) ; 2) Doppler Duplex veineux = examen de référence pour confirmer l'incompétence valvulaire, visualiser le reflux et planifier le traitement."
           ],
           "table": {
-            "headers": ["Classe CEAP", "Signification clinique"],
+            "headers": [
+              "Classe CEAP",
+              "Signification clinique"
+            ],
             "rows": [
-              ["C0", "Aucun signe visible ou palpable de maladie veineuse"],
-              ["C1", "Télangiectasies ou veines réticulaires"],
-              ["C2", "Varices visibles (≥ 3 mm en position debout)"],
-              ["C3", "Œdème permanent (localisé cheville)"],
-              ["C4", "Altérations cutanées / sous-cutanées (dermite ocre, eczéma de stase, hypodermite)"],
-              ["C5", "Ulcère veineux cicatrisé"],
-              ["C6", "Ulcère veineux actif"]
+              [
+                "C0",
+                "Aucun signe visible ou palpable de maladie veineuse"
+              ],
+              [
+                "C1",
+                "Télangiectasies ou veines réticulaires"
+              ],
+              [
+                "C2",
+                "Varices visibles (≥ 3 mm en position debout)"
+              ],
+              [
+                "C3",
+                "Œdème permanent (localisé cheville)"
+              ],
+              [
+                "C4",
+                "Altérations cutanées / sous-cutanées (dermite ocre, eczéma de stase, hypodermite)"
+              ],
+              [
+                "C5",
+                "Ulcère veineux cicatrisé"
+              ],
+              [
+                "C6",
+                "Ulcère veineux actif"
+              ]
             ]
           }
         },
@@ -606,12 +774,32 @@
             "Des préparations magistrales peuvent être réalisées dans un cadre bien précis."
           ],
           "table": {
-            "headers": ["Forme galénique", "Caractéristiques", "Indications / Application"],
+            "headers": [
+              "Forme galénique",
+              "Caractéristiques",
+              "Indications / Application"
+            ],
             "rows": [
-              ["Formes liquides (lotions)", "Fluides, pénétration rapide", "Zones pileuses, lésions suintantes ou étendues"],
-              ["Crèmes", "Moins grasses, émulsion huile dans eau, non lavables à l'eau", "Plus facilement absorbées par la peau"],
-              ["Pommades", "Corps gras ++", "Lésions squameuses, sèches ou kératosiques"],
-              ["Onguents", "Très gras / occlusifs", "Application en couche épaisse, possible sous pansement"]
+              [
+                "Formes liquides (lotions)",
+                "Fluides, pénétration rapide",
+                "Zones pileuses, lésions suintantes ou étendues"
+              ],
+              [
+                "Crèmes",
+                "Moins grasses, émulsion huile dans eau, non lavables à l'eau",
+                "Plus facilement absorbées par la peau"
+              ],
+              [
+                "Pommades",
+                "Corps gras ++",
+                "Lésions squameuses, sèches ou kératosiques"
+              ],
+              [
+                "Onguents",
+                "Très gras / occlusifs",
+                "Application en couche épaisse, possible sous pansement"
+              ]
             ]
           },
           "callout": {
@@ -950,7 +1138,9 @@
         "300 000 à 450 000 tr/min",
         "Plus d'un million de tr/min"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "La turbine fonctionne à l'air comprimé entre 300 000 et 450 000 tr/min (contre 0-35 000 tr/min pour un micromoteur classique et ~100 000 tr/min pour un contre-angle).",
       "difficulty": "easy"
     },
@@ -966,7 +1156,9 @@
         "Vitesse trop faible → brûlure",
         "Pression excessive → inefficacité sans risque thermique"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Les 4 erreurs du cours sont : pression excessive → brûlure ; vitesse trop faible → accrochage ; vitesse trop élevée → échauffement ; mauvaise fraise → inefficacité.",
       "difficulty": "medium"
     },
@@ -982,7 +1174,9 @@
         "Pustules purulentes unilatérales avec fièvre à 39 °C",
         "Ulcérations profondes indolores à halo hyperkératosique"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "La dyshidrose classique associe des petites vésicules enchâssées (≤ 1 mm) à liquide jaune citron évoquant des grains de sagou ou perles de tapioca, précédées d'un prurit intense.",
       "difficulty": "easy"
     },
@@ -998,7 +1192,9 @@
         "Spongiose, Atopie, Prurit, Hyperhidrose, Œdème",
         "Sclérose, Angiokératome, Psoriasis, Hypodermite, Onycholyse"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "SAPHO = Synovite, Acné (formes sévères), Pustulose (notamment palmo-plantaire), Hyperostose, Ostéite (souvent sterno-claviculaire).",
       "difficulty": "medium"
     },
@@ -1014,7 +1210,9 @@
         "Bleu → Blanc → Rouge (phase blanche inconstante)",
         "Blanc → Rouge → Bleu (phase bleue inconstante)"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "L'évolution triphasique est : phase syncopale blanche (ischémie) → phase asphyxique bleue (cyanose, inconstante) → phase hyperémique rouge (reperfusion).",
       "difficulty": "easy"
     },
@@ -1030,7 +1228,9 @@
         "Antécédents familiaux de maladie de Raynaud",
         "Crises déclenchées par le froid et les émotions depuis plus de 2 ans"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "L'apparition après 40 ans et le sexe masculin (ainsi que l'asymétrie ou les ulcérations digitales) sont des signaux d'alerte imposant un écho-Doppler artériel.",
       "difficulty": "medium"
     },
@@ -1046,7 +1246,9 @@
         "Faire un soin de pédicurie 3 semaines avant, tanner les pieds (Tano/citron + Nok) puis arrêter le tannage quelques jours avant en gardant l'hydratation",
         "Percer toute rougeur avant qu'elle ne devienne une bulle"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Le protocole sportif comprend : soin de pédicurie 3 semaines avant, tannage (acide citrique/Tano) + crème Nok, arrêt du tannage quelques jours avant en maintenant l'hydratation, et PAS de pansement préventif.",
       "difficulty": "easy"
     },
@@ -1062,7 +1264,9 @@
         "Avulsion chirurgicale immédiate de la tablette unguéale",
         "Application de vernis antifongique pendant 9 mois"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Avant 48 h, le sang n'est pas encore coagulé : après désinfection/trempage à l'Hexomédine transcutanée, le perçage de 2 petits trous procure un soulagement immédiat, suivi d'un pansement compressif antiseptique 3-5 jours.",
       "difficulty": "easy"
     },
@@ -1078,7 +1282,9 @@
         "L'onychogryphose",
         "La leuconychie ponctuée"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le mélanome sous-unguéal est le diagnostic différentiel vital devant toute pigmentation noire sous-unguéale : tout retard diagnostique expose à une propagation cutanée et ganglionnaire.",
       "difficulty": "easy"
     },
@@ -1094,7 +1300,9 @@
         "L'histiocytofibrome",
         "Le naevus acquis"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le cours précise expressément pour le pseudokyste mucoïde (dégénérescence du collagène en face dorsale P2-P3) : « En pédicurie on n'y touche pas : risque infectieux ++ ».",
       "difficulty": "easy"
     },
@@ -1110,7 +1318,9 @@
         "Le nombre total de naevus du patient",
         "La présence d'un halo achromique"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "L'examen anatomopathologique évalue le pronostic par l'indice de Breslow (épaisseur en mm = principal critère pronostique), le niveau de Clark (invasion dermique) et la présence d'une ulcération.",
       "difficulty": "medium"
     },
@@ -1126,7 +1336,10 @@
         "Ongles en dés à coudre bilatéraux",
         "Double bande blanche transversale symétrique (Muehrcke)"
       ],
-      "correctIndices": [0, 1],
+      "correctIndices": [
+        0,
+        1
+      ],
       "explanation": "Le mélanome unguéal se manifeste par une mélanonychie longitudinale large (> 4 mm), foncée, polychrome, d'évolution rapide, associée à une pigmentation péri-unguéale (signe de Hutchinson).",
       "difficulty": "medium"
     },
@@ -1142,7 +1355,9 @@
         "Bain d'eau très chaude à 45-50 °C pendant 10 minutes",
         "Application préalable d'un émollient gras pour protéger la peau du froid"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Recommandation forte WMS 2024 : bain à 37-39 °C au thermomètre ~30 min jusqu'à assouplissement, seulement si le regel est évité. Ne pas frotter, ne pas utiliser d'émollient en prévention.",
       "difficulty": "medium"
     },
@@ -1158,7 +1373,9 @@
         "Laisser intactes les phlyctènes claires et exciser les phlyctènes hémorragiques",
         "Instaurer une antibioprophylaxie systématique par voie orale"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Les phlyctènes claires peuvent être drainées/ponctionnées, mais les phlyctènes hémorragiques doivent être laissées intactes. Pas d'antibioprophylaxie systématique (mais prévention antitétanique).",
       "difficulty": "hard"
     },
@@ -1174,7 +1391,9 @@
         "Ne pas masser ni compresser et orienter vers une évaluation médicale urgente le jour même (suspicion de TVP)",
         "Rassurer le patient et lui conseiller de surélever la jambe 48 heures"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Un œdème unilatéral récent avec douleur, chaleur ou rougeur fait suspecter une thrombose veineuse profonde (TVP) : évaluation médicale urgente le jour même, interdiction de masser ou de compresser avant bilan.",
       "difficulty": "easy"
     },
@@ -1190,7 +1409,11 @@
         "Au stade I (ISL), l'œdème prend souvent le godet et peut régresser avec l'élévation",
         "Un bilan artériel (IPS) est important avant d'instaurer une compression soutenue"
       ],
-      "correctIndices": [1, 2, 3],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
       "explanation": "Le signe de Stemmer n'est pas un test parfait : sa négativité n'exclut pas un lymphœdème. En revanche, les pieds sont épargnés dans le lipœdème, le stade I ISL régresse à l'élévation, et l'état artériel doit être évalué avant compression soutenue.",
       "difficulty": "medium"
     },
@@ -1206,7 +1429,9 @@
         "C2 = œdème ; C3 = dermite ocre ; C6 = thrombophlébite",
         "C2 = varices ; C3 = ulcère cicatrisé ; C6 = éléphantiasis"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "CEAP : C0 aucun signe, C1 télangiectasies, C2 varices ≥ 3 mm, C3 œdème, C4 altérations cutanées, C5 ulcère cicatrisé, C6 ulcère actif.",
       "difficulty": "easy"
     },
@@ -1222,7 +1447,9 @@
         "Parce que la peau plantaire ne possède pas de couche cornée",
         "Parce que les crèmes ne pénètrent jamais la peau"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Un topique est formulé pour une zone précise : baume pour pied adapté à une épaisseur cutanée d'environ 5 mm, contre 0,6 mm pour une crème corps.",
       "difficulty": "easy"
     }

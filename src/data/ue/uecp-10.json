@@ -440,7 +440,9 @@
         4
       ],
       "explanation": "Les fibres musculaires sont des cellules géantes multinucléées contenant de nombreuses myofibrilles (A, B, E vrais). C'est l'ENDOMYSIUM qui entoure chaque fibre (le périmysium entoure le faisceau -> C faux), et une fibre comporte de très nombreux sarcomères en série au sein de ses myofibrilles (D faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
     },
     {
       "id": "uecp10-q02",
@@ -460,7 +462,9 @@
         4
       ],
       "explanation": "La tête de myosine possède une activité ATPase (B vrai) et le Ca²⁺ en se fixant sur la troponine C déplace le complexe troponine-tropomyosine pour démasquer les sites de liaison sur l'actine (E vrai). Troponine et tropomyosine appartiennent aux filaments fins (actine), et la myosine forme les filaments épais dans les bandes sombres (A, C, D faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
     },
     {
       "id": "uecp10-q03",
@@ -481,7 +485,9 @@
         4
       ],
       "explanation": "La propagation du PA dans les tubules T déclenche la libération du Ca²⁺ stocké dans le réticulum sarcoplasmique (A et D vrais, C faux). Le Ca²⁺ est essentiel pour la contraction (libération) et la relaxation (repompage actif -> E vrai). Il se lie à la troponine C et non directement à l'actine (B faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
     },
     {
       "id": "uecp10-q04",
@@ -501,7 +507,9 @@
         4
       ],
       "explanation": "A et E définissent correctement les sommations spatiale et temporelle. B est faux (la relation force-longueur est en cloche avec une longueur optimale ; au-delà, la force active diminue). C est faux (la calcémie plasmatique n'influence pas la force). D est faux (angle de pennation physiologique entre 0° et 30°, < 45°).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
     },
     {
       "id": "uecp10-q05",
@@ -521,7 +529,9 @@
         3
       ],
       "explanation": "En concentrique le muscle se raccourcit en produisant de la force (D vrai) ; en excentrique il s'allonge tout en développant une tension active des sarcomères (C vrai, E faux). En isométrique, la longueur reste constante et le muscle génère une force égale à la charge (A et B faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
     },
     {
       "id": "uecp10-q06",
@@ -541,7 +551,9 @@
         2
       ],
       "explanation": "B et C sont exactes. Le stock d'ATP ne permet que 1 à 2 s d'effort (5 à 10 s pour la créatine phosphate -> A faux). La voie la plus rapide est la voie anaérobie alactique/PCr, la voie aérobie étant la plus lente à mettre en œuvre (D faux). C'est la glycolyse ANAÉROBIE qui produit l'acide lactique (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
     },
     {
       "id": "uecp10-q07",
@@ -564,7 +576,9 @@
         4
       ],
       "explanation": "Toutes les propositions (A, B, C, D, E) sont exactes et directement issues du cours du Dr Cormier sur la fatigue centrale (en amont de la JNM, ↓ excitabilité cortex moteur, ↑ inhibitions réflexes), la dette en O₂ post-effort et le surentraînement.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
     },
     {
       "id": "uecp10-q08",
@@ -584,7 +598,9 @@
         3
       ],
       "explanation": "B et D sont exactes. A est un piège : c'est le TISSU CONJONCTIF (tendons/aponévroses) qui s'épaissit et se rigidifie, tandis que la fibre musculaire s'atrophie. Après lésion, la cicatrisation (fibrose) prédomine sur la régénération (C faux). L'hypertrophie est due à l'↑ de la synthèse protéique stimulée par la charge mécanique et non aux microlésions/DOMS (E faux).",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
     },
     {
       "id": "uecp10-q09",
@@ -604,7 +620,9 @@
         3
       ],
       "explanation": "Question également présente dans le QCM corrigé V2 (Q30) : réponses officielles C et D. La fibre musculaire lisse est mononucléée (A faux) et dépourvue/pauvre en tubules T (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
     },
     {
       "id": "uecp10-q10",
@@ -626,7 +644,9 @@
         4
       ],
       "explanation": "A, B, D et E sont exactes. C est faux : on retrouve également des cellules pacemaker au niveau du nœud atrio-ventriculaire et du faisceau de His (confirmé par QCM V2 Q35).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     },
     {
       "id": "uecp10-q11",
@@ -648,7 +668,9 @@
         4
       ],
       "explanation": "A, B, D et E (ex : myasthénie) sont exactes. Les récepteurs nicotiniques de l'ACh (nAChR) sont des canaux cationiques permettant principalement l'entrée de Na⁺ pour dépolariser la plaque motrice (C faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 2
     },
     {
       "id": "uecp10-q12",
@@ -668,7 +690,9 @@
         3
       ],
       "explanation": "A et D respectent la chronologie exacte : PPM -> PA musculaire -> libération Ca²⁺ -> liaison Ca²⁺-troponine -> liaison actine-myosine -> coup de rame -> contraction. La libération de Ca²⁺ et l'hydrolyse d'ATP précèdent la contraction (B, C, E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 3
     },
     {
       "id": "uecp10-q13",
@@ -689,7 +713,9 @@
         3
       ],
       "explanation": "B, C et D sont exactes. La voie de la créatine phosphate est ANAÉROBIE (alactique, sans O₂ -> A faux). La glycolyse anaérobie utilise le glycogène/glucose et non les lipides (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 5
     },
     {
       "id": "uecp10-q14",
@@ -708,7 +734,9 @@
         2
       ],
       "explanation": "Seule C est exacte : à la longueur optimale du sarcomère, le recouvrement permet un nombre maximal de ponts actine-myosine. Au-delà de la longueur optimale, la baisse de force active est due à l'écartement (désengagement) des filaments (A et B faux), et la courbe est en cloche, non linéaire ni exponentielle (D et E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 7
     },
     {
       "id": "uecp10-q15",
@@ -729,7 +757,9 @@
         4
       ],
       "explanation": "Correction officielle : A, C, E. Selon le cours, l'immobilisation affecte préférentiellement les fibres de type II (A vrai) ; l'hypertrophie de la fibre explique l'essentiel du gain de masse (C vrai, D faux : l'hyperplasie est marginale) ; une semaine d'immobilisation fait perdre environ 40 % de force (E vrai). La réparation passe surtout par la cicatrisation/fibrose et les cellules satellites, pas par une « régénération cellulaire » principale (B faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 8
     },
     {
       "id": "uecp10-q16",
@@ -750,13 +780,15 @@
         4
       ],
       "explanation": "A, C et E sont exactes (confirmé par QCM V2 Q29). Les cellules du muscle lisse unitaire forment un syncytium couplé électriquement par des jonctions communicantes (B faux) et présentent un tonus myogène marqué (D faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 9
     },
     {
       "id": "uecp10-q17",
       "sheetId": "uecp10-structure-sarcomere",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos de la structure du sarcomère, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Il est constitué seulement de filaments épais",
@@ -776,8 +808,8 @@
     {
       "id": "uecp10-q18",
       "sheetId": "uecp10-structure-sarcomere",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Lequel des éléments suivants diminue de longueur au cours de la contraction d'une fibre musculaire squelettique ?",
       "options": [
         "Actine",
@@ -795,8 +827,8 @@
     {
       "id": "uecp10-q19",
       "sheetId": "uecp10-structure-sarcomere",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "En ce qui concerne le modèle de la tête pivotante, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Dans les contractions concentriques, la tête de la myosine tire le filament d'actine vers le centre du sarcomère, provoquant un raccourcissement de l'actine",
@@ -815,8 +847,8 @@
     {
       "id": "uecp10-q20",
       "sheetId": "uecp10-biomecanique-force",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À mesure que la vitesse de raccourcissement augmente, la force diminue car :",
       "options": [
         "Il y a une diminution progressive du nombre de ponts transversaux attachés",
@@ -834,8 +866,8 @@
     {
       "id": "uecp10-q21",
       "sheetId": "uecp10-biomecanique-force",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Concernant la contraction musculaire isotonique et isométrique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Il y a un changement de longueur musculaire dans la contraction musculaire concentrique et excentrique",
@@ -856,8 +888,8 @@
     {
       "id": "uecp10-q22",
       "sheetId": "uecp10-energetique-fatigue",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos des différents types de fibres musculaires, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Plus l'activité myosine ATPase est élevée, plus la vitesse de contraction est rapide",
@@ -878,8 +910,8 @@
     {
       "id": "uecp10-q23",
       "sheetId": "uecp10-energetique-fatigue",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos des fibres glycolytiques rapides (type IIb), quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Elles contiennent beaucoup de capillaires sanguins",
@@ -898,8 +930,8 @@
     {
       "id": "uecp10-q24",
       "sheetId": "uecp10-biomecanique-force",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Lesquels des facteurs suivants influencent la vitesse de contraction du muscle squelettique ?",
       "options": [
         "La fréquence de contraction musculaire",
@@ -918,8 +950,8 @@
     {
       "id": "uecp10-q25",
       "sheetId": "uecp10-biomecanique-force",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos de l'élasticité musculaire, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "C'est une propriété des structures tendineuses",
@@ -939,8 +971,8 @@
     {
       "id": "uecp10-q26",
       "sheetId": "uecp10-biomecanique-force",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Concernant la forme d'insertion (angle de pennation) d'un muscle squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "À volume équivalent, si l'angle de pennation est plus élevé, la surface de section transversale physiologique est plus élevée",
@@ -960,8 +992,8 @@
     {
       "id": "uecp10-q27",
       "sheetId": "uecp10-jnm-couplage",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Concernant le potentiel d'action dans une cellule musculaire striée squelettique, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Le potentiel de plaque motrice apparaît après le potentiel d'action musculaire",
@@ -979,8 +1011,8 @@
     {
       "id": "uecp10-q28",
       "sheetId": "uecp10-jnm-couplage",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Quels muscles possèdent de grandes unités motrices ?",
       "options": [
         "Muscles des doigts",
@@ -1000,8 +1032,8 @@
     {
       "id": "uecp10-q29",
       "sheetId": "uecp10-jnm-couplage",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Quel est le mécanisme principalement déterminant dans l'interruption d'une contraction musculaire (muscle squelettique) ?",
       "options": [
         "Fermeture du récepteur de l'acétylcholine postsynaptique",
@@ -1019,8 +1051,8 @@
     {
       "id": "uecp10-q30",
       "sheetId": "uecp10-jnm-couplage",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "Concernant les événements se produisant lors de la transmission neuromusculaire, choisissez ceux qui sont dans le bon ordre :",
       "options": [
         "Les vésicules synaptiques fusionnent avec la membrane de l'axone terminal -> L'acétylcholine est libérée dans la fente synaptique",
@@ -1040,8 +1072,8 @@
     {
       "id": "uecp10-q31",
       "sheetId": "uecp10-plasticite-autres-muscles",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos de la contraction du muscle cardiaque, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "La dépolarisation est sous la dépendance de canaux sodiques rapides et de canaux calciques lents",
@@ -1062,8 +1094,8 @@
     {
       "id": "uecp10-q32",
       "sheetId": "uecp10-plasticite-autres-muscles",
-      "source": "QCM Corrigé V2",
-      "isAnnale": true,
+      "source": "QCM Corrigé V2 (officiel)",
+      "isAnnale": false,
       "question": "À propos de la contraction musculaire lisse, quelle(s) est (sont) la (les) proposition(s) exacte(s) ?",
       "options": [
         "Il existe deux voies permettant l'augmentation de la concentration en calcium cytosolique",
@@ -1099,7 +1131,9 @@
         4
       ],
       "explanation": "Correction officielle : C, D, E. A faux : troponine et tropomyosine sont des protéines RÉGULATRICES (les contractiles sont actine et myosine). B faux : c'est la tête de MYOSINE qui porte l'activité ATPase. C vrai : filaments épais = myosine. D compté vrai (la formulation exacte serait troponine-tropomyosine : c'est ce complexe qui masque les sites de liaison sur l'actine au repos). E vrai : la tête de myosine possède un site de liaison à l'actine (et un site ATPase).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 1
     },
     {
       "id": "uecp10-a25-q4",
@@ -1120,7 +1154,9 @@
         4
       ],
       "explanation": "Correction officielle : A, B, E. Fibre = cellule musculaire squelettique (A), contenant de nombreuses myofibrilles (B), multinucléée (E). C faux : l'épimysium entoure le MUSCLE entier ; le périmysium entoure le faisceau et l'endomysium entoure chaque fibre. D faux : chaque myofibrille contient des milliers de sarcomères en série.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 4
     },
     {
       "id": "uecp10-a25-q6",
@@ -1141,7 +1177,9 @@
         3
       ],
       "explanation": "Correction officielle : A, C, D. La pennation permet de loger plus de fibres → section transversale physiologique (PCSA) plus grande (A) → plus de force (D). Le corrigé retient 45° comme angle théorique optimal de transmission de force au tendon (C). B faux : un angle élevé est associé à des fibres plus COURTES. E faux : les fessiers ne sont pas des muscles fusiformes/longitudinaux.",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2024-2025",
+      "annaleNum": 6
     },
     {
       "id": "uecp10-a25-q10",
@@ -1162,7 +1200,9 @@
         4
       ],
       "explanation": "Correction officielle : C, D, E. A faux : le cardiomyocyte est mono- (ou bi-) nucléé, pas multinucléé comme la fibre squelettique. B faux : il est TRÈS riche en mitochondries (métabolisme aérobie permanent). C vrai : pas de cellules satellites → pas de régénération (cicatrice fibreuse après infarctus). D vrai : muscle strié. E vrai : les cardiomyocytes contractiles représentent ~99 % des cellules musculaires cardiaques (les cellules nodales sont minoritaires).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 10
     },
     {
       "id": "uecp10-v2-q1",

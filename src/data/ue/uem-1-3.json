@@ -42,10 +42,22 @@
             "Ressauts de hanche (latéral ou antérieur) : défaut de glissement d'un tendon/muscle sur un relief osseux → diagnostiquer et rassurer !"
           ],
           "table": {
-            "headers": ["Type de CFA", "Anomalie anatomique", "Terrain & Mécanisme lésionnel"],
+            "headers": [
+              "Type de CFA",
+              "Anomalie anatomique",
+              "Terrain & Mécanisme lésionnel"
+            ],
             "rows": [
-              ["Effet Cam", "Anomalie fémorale : perte de sphéricité de la tête fémorale (« bump »)", "Sujet jeune sportif ; conflit en flexion + RI ; lésion cartilagineuse antéro-supérieure / antérolatérale ++"],
-              ["Effet Pince (tenaille)", "Anomalie acétabulaire : excès de couverture de l'acétabulum", "Plutôt femme, parfois moins sportive ; conflit plus précoce surtout labral ; mécanisme postéro-inférieur"]
+              [
+                "Effet Cam",
+                "Anomalie fémorale : perte de sphéricité de la tête fémorale (« bump »)",
+                "Sujet jeune sportif ; conflit en flexion + RI ; lésion cartilagineuse antéro-supérieure / antérolatérale ++"
+              ],
+              [
+                "Effet Pince (tenaille)",
+                "Anomalie acétabulaire : excès de couverture de l'acétabulum",
+                "Plutôt femme, parfois moins sportive ; conflit plus précoce surtout labral ; mécanisme postéro-inférieur"
+              ]
             ]
           }
         },
@@ -116,12 +128,27 @@
             "Os naviculaire accessoire : présent dans 10-14 % des pieds (bilatéral 50-90 %), souvent asymptomatique. Syndrome symptomatique (ado et femme 40-50 ans) par microtraumatismes de la synchondrose : douleur médiale, tendinopathie du tibial postérieur, valgus. TTT : 1) AINS, 2) infiltration corticoïdes, 3) exérèse chirurgicale."
           ],
           "table": {
-            "headers": ["Ostéochondrose du pied", "Localisation osseuse"],
+            "headers": [
+              "Ostéochondrose du pied",
+              "Localisation osseuse"
+            ],
             "rows": [
-              ["Maladie de Sever", "Calcanéus (apophyse postérieure)"],
-              ["Maladie de Freiberg", "Tête métatarsienne (2e ++)"],
-              ["Maladie de Köhler-Mouchet", "Os naviculaire (scaphoïde tarsien)"],
-              ["Maladie d'Iselin", "Base du 5e métatarsien"]
+              [
+                "Maladie de Sever",
+                "Calcanéus (apophyse postérieure)"
+              ],
+              [
+                "Maladie de Freiberg",
+                "Tête métatarsienne (2e ++)"
+              ],
+              [
+                "Maladie de Köhler-Mouchet",
+                "Os naviculaire (scaphoïde tarsien)"
+              ],
+              [
+                "Maladie d'Iselin",
+                "Base du 5e métatarsien"
+              ]
             ]
           }
         }
@@ -149,12 +176,32 @@
             "Artère poplitée piégée (1 % pop.) : piège artériel anatomique ou fonctionnel → ischémie VRAIE. Loges POSTÉRIEURES uniquement (triceps sural), musculation/rugby/crossfit/course. Crampes/paresthésies ne forçant pas toujours l'arrêt. Diagnostic clinique : course sur tapis → abolition des pouls périphériques + IPS post-effort < 0,9. Paraclinique : écho-Doppler / angio-scanner / angio-IRM DYNAMIQUE (flexion dorsale contrariée). Référence : chirurgie (désinsertion musculaire, artériolyse, pontage) ; alternative : toxine botulique + orthèses."
           ],
           "table": {
-            "headers": ["Critère", "Syndrome de loge chronique", "Artère poplitée piégée"],
+            "headers": [
+              "Critère",
+              "Syndrome de loge chronique",
+              "Artère poplitée piégée"
+            ],
             "rows": [
-              ["Loges atteintes", "Antéro-latérales >> postérieures", "Postérieures uniquement (triceps sural)"],
-              ["Mécanisme", "Ischémie fonctionnelle par hyperpression", "Ischémie vraie par compression artérielle"],
-              ["Examen clé", "Mesure des pressions de loges repos/post-effort", "IPS post-effort < 0,9 + écho-Doppler/angio-IRM dynamique (FD contrariée)"],
-              ["Traitement de référence", "Aponévrotomie / aponévrectomie", "Chirurgie vasculaire/musculaire (désinsertion, artériolyse)"]
+              [
+                "Loges atteintes",
+                "Antéro-latérales >> postérieures",
+                "Postérieures uniquement (triceps sural)"
+              ],
+              [
+                "Mécanisme",
+                "Ischémie fonctionnelle par hyperpression",
+                "Ischémie vraie par compression artérielle"
+              ],
+              [
+                "Examen clé",
+                "Mesure des pressions de loges repos/post-effort",
+                "IPS post-effort < 0,9 + écho-Doppler/angio-IRM dynamique (FD contrariée)"
+              ],
+              [
+                "Traitement de référence",
+                "Aponévrotomie / aponévrectomie",
+                "Chirurgie vasculaire/musculaire (désinsertion, artériolyse)"
+              ]
             ]
           }
         },
@@ -220,12 +267,37 @@
             "4) Syndrome du nerf sural (saphène externe) : innervation face dorsale/externe des 4e-5e rayons. Tinel face latérale du calcanéum, douleur en FLEXION PLANTAIRE + ÉVERSION. Conflit : tubercule des péroniers (contrefort rigide), cal vicieux, ténosynovite fibulaire."
           ],
           "table": {
-            "headers": ["Syndrome canalaire", "Nerf impliqué", "Territoire sensitif", "Manœuvre provocatrice (Phalen / mise en tension)"],
+            "headers": [
+              "Syndrome canalaire",
+              "Nerf impliqué",
+              "Territoire sensitif",
+              "Manœuvre provocatrice (Phalen / mise en tension)"
+            ],
             "rows": [
-              ["Canal tarsien", "Tibial postérieur (+ Baxter / Henry)", "Plante du pied / talon", "Éversion + Flexion dorsale"],
-              ["Podalgie paresthésique", "Fibulaire superficiel", "Dos du pied et 3-4 premiers orteils", "Flexion plantaire + Inversion"],
-              ["Tunnel tarsien antérieur", "Fibulaire profond", "1re commissure (+ déficit CEO)", "Compression sous rétinaculum extenseurs"],
-              ["Nerf sural", "Sural (saphène externe)", "Bord latéral du pied, 4e-5e rayons", "Flexion plantaire + Éversion"]
+              [
+                "Canal tarsien",
+                "Tibial postérieur (+ Baxter / Henry)",
+                "Plante du pied / talon",
+                "Éversion + Flexion dorsale"
+              ],
+              [
+                "Podalgie paresthésique",
+                "Fibulaire superficiel",
+                "Dos du pied et 3-4 premiers orteils",
+                "Flexion plantaire + Inversion"
+              ],
+              [
+                "Tunnel tarsien antérieur",
+                "Fibulaire profond",
+                "1re commissure (+ déficit CEO)",
+                "Compression sous rétinaculum extenseurs"
+              ],
+              [
+                "Nerf sural",
+                "Sural (saphène externe)",
+                "Bord latéral du pied, 4e-5e rayons",
+                "Flexion plantaire + Éversion"
+              ]
             ]
           }
         },
@@ -425,7 +497,9 @@
         "Tendinopathie du psoas, fracture de contrainte du sacrum, arthrose sacro-iliaque",
         "Hernie crurale, rupture du droit fémoral, luxation de hanche"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "La pubalgie regroupe 3 formes pouvant s'associer : l'ostéo-arthropathie pubienne, l'enthésopathie proximale des adducteurs (souvent le grand adducteur) et l'insuffisance pariétale (pathologie inguinale / hernie).",
       "difficulty": "easy"
     },
@@ -441,7 +515,9 @@
         "Défaut de glissement tendineux latéral bénin nécessitant uniquement de rassurer le patient",
         "Compression du nerf sciatique entre le piriforme et l'oblique interne"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "L'effet Cam est une anomalie fémorale (« bump » = perte de sphéricité) touchant surtout le jeune sportif en flexion + RI (lésion cartilagineuse antéro-supérieure), tandis que l'effet Pince est un excès de couverture acétabulaire touchant plutôt le labrum.",
       "difficulty": "easy"
     },
@@ -457,7 +533,9 @@
         "Test de Trendelenburg + Scintigraphie osseuse",
         "Test de Lasègue + EMG"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le test de FADIR est le test provocateur le plus sensible du CFA (typique effet Cam), et l'ArthroTDM est l'examen d'imagerie de référence +++ (après Rx standard + incidence de Dunn).",
       "difficulty": "medium"
     },
@@ -473,7 +551,9 @@
         "1 par mois pendant 6 mois",
         "Aucune limite si réalisées sous échographie"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Dans le cours du Dr Glintzbeck sur les tendinopathies, les infiltrations corticoïdes (bursites, ténosynovites) sont limitées à « pas plus de 2 par an sur le même site » en raison du risque de fragilisation/rupture.",
       "difficulty": "medium"
     },
@@ -489,7 +569,11 @@
         "Âge < 18 ans ou > 60 ans",
         "Présence d'une ecchymose isolée sans douleur osseuse chez un adulte de 30 ans qui marche"
       ],
-      "correctIndices": [0, 1, 2],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
       "explanation": "Les critères d'Ottawa cités dans le cours sont : douleur palpation malléoles/naviculaire/base M5, marche de 4 pas impossible, âge < 18 ans ou > 60 ans.",
       "difficulty": "easy"
     },
@@ -505,7 +589,9 @@
         "Signe de Thompson positif → luxation des tendons fibulaires",
         "Manœuvre de Sobel positive → rupture du ligament talo-fibulaire antérieur"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Squeeze test + Stress test (RE + FD) explorent la syndesmose. Tiroir antérieur = TAFA ; varus tibio-talien = CF ; signe de Thompson = rupture tendon d'Achille ; manœuvre de Sobel = luxation des fibulaires.",
       "difficulty": "medium"
     },
@@ -521,7 +607,9 @@
         "Réaliser une infiltration de corticoïdes à J1",
         "Prescrire des fluoroquinolones en prévention"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "La prise en charge initiale comprend : repos, glace, immobilisation, surélévation, antalgiques, et « éviter les AINS les premiers jours !! ».",
       "difficulty": "easy"
     },
@@ -537,7 +625,9 @@
         "Fibrose, Ossification, Gonflement",
         "Flexion, Ouverture, Gravité"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "FOG : F = Fracture (versant latéral du talus), O = Ostéonécrose/ostéochondrite en œuf dans son nid (versant médial), G = Géode (image kystique intra-osseuse).",
       "difficulty": "medium"
     },
@@ -553,7 +643,9 @@
         "Apparition d'un signe de Thompson",
         "Subluxation antérieure des tendons fibulaires"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Une synostose tarsienne (calcanéo-naviculaire ou talo-calcanéenne) entraîne un pied plat avec fort valgus rigide et absence de varisation de l'arrière-pied lors de la mise sur la pointe des pieds.",
       "difficulty": "medium"
     },
@@ -569,7 +661,9 @@
         "Syndrome de loge : IPS toujours < 0,5 ; Artère poplitée : mesure des pressions de loges élevée",
         "Aucune différence clinique, le traitement est uniquement médical dans les deux cas"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Le syndrome de loge chronique prédomine aux loges antéro-latérales (diagnostiqué par mesure des pressions), alors que l'artère poplitée piégée touche uniquement la loge postérieure (IPS post-effort < 0,9 et écho-Doppler/angio-IRM dynamique en FD contrariée).",
       "difficulty": "medium"
     },
@@ -585,7 +679,9 @@
         "L'électromyogramme (EMG)",
         "La mesure de pression des loges"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Les radiographies sont normales dans 50 % des cas au début (retard diagnostique de 3 semaines). L'IRM est l'examen de référence (sensibilité ≈ 100 %).",
       "difficulty": "easy"
     },
@@ -601,7 +697,9 @@
         "Le renforcement des stabilisateurs de cheville",
         "L'adaptation du chaussage"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Dans le syndrome du nerf sural (nerf sensitif pur), le cours indique en première ligne de traitement : « STOP étirements !! ».",
       "difficulty": "medium"
     },
@@ -617,7 +715,9 @@
         "Le test de Copenhague",
         "Le Side Hop Test"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le travail excentrique de référence cité pour les ischio-jambiers est le « Nordic Hamstring ++ » (le protocole de Stanish est cité pour l'Achille et le test de Copenhague pour les adducteurs).",
       "difficulty": "medium"
     },
@@ -633,7 +733,9 @@
         "Compression du nerf plantaire médial au nœud de Henry",
         "Compression du nerf sural sur le tubercule des péroniers"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le syndrome de Baxter (classique chez les marathoniens) est la compression du nerf plantaire latéral ou de sa branche le nerf calcanéen inférieur entre le muscle abducteur de l'hallux et le carré plantaire.",
       "difficulty": "medium"
     },
@@ -649,7 +751,9 @@
         "Flexion plantaire et éversion",
         "Compression latérale des têtes métatarsiennes"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Canal tarsien (tibial postérieur) : Phalen en éversion + flexion dorsale. (Fibulaire superficiel = flexion plantaire + inversion ; sural = flexion plantaire + éversion).",
       "difficulty": "hard"
     },
@@ -665,7 +769,9 @@
         "Syndrome du tunnel tarsien antérieur (nerf fibulaire profond)",
         "Pseudo-névrome de Morton"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Le syndrome du tunnel tarsien antérieur correspond à la compression du nerf fibulaire profond (entre talo-naviculaire et rétinaculum des extenseurs) : troubles sensitifs de la 1re commissure et déficit du court extenseur des orteils.",
       "difficulty": "medium"
     },
@@ -681,7 +787,12 @@
         "L'échographie et l'IRM ont des faux négatifs pour les névromes < 5 mm",
         "Le principal diagnostic différentiel est la bursite inter-métatarsienne"
       ],
-      "correctIndices": [0, 1, 2, 3],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
       "explanation": "Toutes ces propositions sont exactes et directement issues du cours du Dr Zabraniecki (aspect échographique en « queue de radis », faux négatifs < 5 mm, DD = bursite).",
       "difficulty": "medium"
     },
@@ -697,7 +808,9 @@
         "Elle impose une exérèse chirurgicale systématique en première intention",
         "Elle correspond à une laxité sous-talienne douloureuse sous la malléole latérale"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "La maladie de Ledderhose est une fibromatose nodulaire de l'aponévrose plantaire, dure, peu douloureuse, non inflammatoire, associée au diabète et à la maladie de Dupuytren (main). TTT conservateur en 1re intention (abstention ou orthèse).",
       "difficulty": "easy"
     },
@@ -713,7 +826,9 @@
         "L'infiltration locale de corticoïdes",
         "Les AINS par voie orale"
       ],
-      "correctIndices": [2],
+      "correctIndices": [
+        2
+      ],
       "explanation": "Les deux enseignants (Dr Zabraniecki et Dr Glintzbeck) insistent : toute infiltration locale est formellement contre-indiquée dans le syndrome du 2e rayon (risque de rupture/aggravation de la plaque plantaire).",
       "difficulty": "easy"
     },
@@ -729,7 +844,9 @@
         "Parce que le 2e métatarsien est toujours le plus court",
         "Parce que le ligament en haie tire le 2e orteil en dedans"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Spécificité anatomique du 2e rayon (d'après H. Cohen) : absence d'interosseux plantaire et de lombrical latéral, présence d'un seul lombrical médial ayant un effet adducteur sans opposition → déviation médiale précoce.",
       "difficulty": "hard"
     },
@@ -745,7 +862,9 @@
         "Sever = 2e tête métatarsienne ; Iselin = sésamoïdes",
         "Haglund = 3e tête métatarsienne ; Köhler-Mouchet = calcanéus"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Avant-pied : Renander = sésamoïdes (adolescente 9-17 ans) ; Freiberg-Köhler = 2e tête métatarsienne ; Panner = 3e tête métatarsienne. (Arrière/médio-pied : Sever = calcanéus, Köhler-Mouchet = naviculaire, Iselin = base M5).",
       "difficulty": "medium"
     },
@@ -761,7 +880,9 @@
         "Parce que seules les fluoroquinolones peuvent l'atteindre",
         "Parce qu'il est intra-articulaire"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le Dr Zabraniecki précise bien pour les talalgies postérieures : « enthésite et péritendinite du tendon achilléen (pas de ténosynovite) ».",
       "difficulty": "medium"
     },
@@ -777,7 +898,9 @@
         "Tiroir antérieur, signe de Mulder et signe de Tinel",
         "Œdème bilatéral, perte du ballottement et signe de Homans"
       ],
-      "correctIndices": [1],
+      "correctIndices": [
+        1
+      ],
       "explanation": "Le diagnostic de tendinopathie est clinique : douleur à la palpation (corporéale ou enthèse), reproduite à la contraction contrariée et à l'étirement passif.",
       "difficulty": "easy"
     },
@@ -793,7 +916,9 @@
         "Le test de Schöber permet de différencier les deux",
         "Seul le signe de Smillie permet de conclure"
       ],
-      "correctIndices": [0],
+      "correctIndices": [
+        0
+      ],
       "explanation": "Question-clé du bilan ILMI : si la longueur réelle (EIAS → malléole) est différente → ILMI anatomique (compenser) ; si elle est égale malgré une bascule pelvienne → ILMI posturale (traiter la cause).",
       "difficulty": "easy"
     }

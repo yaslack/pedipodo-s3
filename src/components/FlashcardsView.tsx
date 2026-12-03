@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { CheckCircle2, Layers, RotateCcw, Shuffle, Sparkles } from 'lucide-react';
 import { Flashcard, UEData, UserProgress } from '../types/revision';
 import { previewIntervalLabel } from '../utils/storage';
+import { confetti, sfx } from '../utils/fx';
 
 interface FlashcardsViewProps {
   ues: UEData[];
@@ -60,6 +61,15 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     onRateCard(current.ueId, current.card.id, rating);
     setFlipped(false);
     setReviewedCount((c) => c + 1);
+    if (rating === 0) sfx.wrong();
+    else if (rating === 1) sfx.partial();
+    else sfx.correct();
+    if (rating !== 0 && queue.length === 1) {
+      setTimeout(() => {
+        sfx.complete();
+        confetti();
+      }, 250);
+    }
 
     setQueue((prev) => {
       const [first, ...rest] = prev;
@@ -79,6 +89,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       if (!current) return;
       if (e.code === 'Space') {
         e.preventDefault();
+        sfx.flip();
         setFlipped((f) => !f);
       } else if (flipped) {
         if (e.key === '1') handleRate(0);
@@ -197,7 +208,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
           {/* 3D Flip Card */}
           <div
-            onClick={() => setFlipped((f) => !f)}
+            onClick={() => {
+              sfx.flip();
+              setFlipped((f) => !f);
+            }}
             className="perspective-1000 cursor-pointer select-none"
           >
             <div
@@ -292,7 +306,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             </div>
           ) : (
             <button
-              onClick={() => setFlipped(true)}
+              onClick={() => {
+                sfx.flip();
+                setFlipped(true);
+              }}
               className="w-full py-3.5 rounded-2xl bg-violet-500 hover:bg-violet-400 text-white font-bold text-sm cursor-pointer transition-colors"
             >
               Afficher la réponse

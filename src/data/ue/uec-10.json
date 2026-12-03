@@ -640,7 +640,9 @@
         3
       ],
       "explanation": "La fragilité traduit une diminution des réserves physiologiques/fonctionnelles (A), est potentiellement réversible (C) et se définit par les 5 critères phénotypiques de Fried dont la vitesse de marche lente (D vrai, E faux). Les personnes âgées sont majoritairement robustes (60-70 %), seulement 20-30 % sont fragiles (B faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 1
     },
     {
       "id": "uec10-annale24-q2",
@@ -662,7 +664,9 @@
         4
       ],
       "explanation": "L'EGS évalue la cognition (MMSE), la marche (vitesse de marche sur 4 m, fortement prédictive de morbi-mortalité), la polymédication/iatrogénie et le fardeau de l'aidant (Zarit). L'ADL et l'IADL sont au contraire très largement utilisées en pratique courante (B faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 2
     },
     {
       "id": "uec10-annale24-q3",
@@ -685,7 +689,9 @@
         4
       ],
       "explanation": "Toutes les propositions sont exactes : la dépendance iatrogène hospitalière est en grande partie évitable en limitant l'alitement prolongé, les sondages urinaires injustifiés, les protections inadaptées et les psychotropes.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 3
     },
     {
       "id": "uec10-annale24-q4",
@@ -706,7 +712,9 @@
         3
       ],
       "explanation": "A, B et D sont exacts. En service de gériatrie, l'âge moyen est de 85 ans sans seuil rigide à 65 ans (C faux). L'espérance de vie continue de progresser sur le long terme (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 4
     },
     {
       "id": "uec10-annale24-q5",
@@ -727,7 +735,9 @@
         4
       ],
       "explanation": "Un évènement iatrogène MÉDICAMENTEUX concerne uniquement le médicament (A faux : un pansement relève de l'iatrogénie liée aux soins). Toutes les erreurs médicamenteuses ne conduisent pas à un EIM (C faux). B, D et E sont conformes au cours de M. Strumia.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 5
     },
     {
       "id": "uec10-annale24-q6",
@@ -748,7 +758,9 @@
         4
       ],
       "explanation": "Les 3 classes médicamenteuses conduisant le plus aux urgences sont les anticoagulants (17,6 %), les antibiotiques (16,1 %) et les antidiabétiques (13,3 %).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 6
     },
     {
       "id": "uec10-annale24-q7",
@@ -768,7 +780,9 @@
         1
       ],
       "explanation": "L'imputabilité intrinsèque en pharmacovigilance repose sur deux critères : la chronologie (délai d'apparition, évolution à l'arrêt/réintroduction) et la sémiologie (signes cliniques/biologiques évocateurs, élimination d'autres causes).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 7
     },
     {
       "id": "uec10-annale24-q9",
@@ -789,7 +803,9 @@
         4
       ],
       "explanation": "Les objectifs incluent le respect du sommeil (A), la limitation des pics/accès douloureux à < 4/j (B faux), les stratégies non médicamenteuses (C) dont le positionnement/ergothérapie (E). Le langage non verbal et la posture du soignant ont un impact majeur sur le vécu douloureux (D faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 9
     },
     {
       "id": "uec10-annale24-q10",
@@ -810,7 +826,9 @@
         4
       ],
       "explanation": "Le TNC mineur est une entité syndromique (E) avec déficit cognitif objectif (A), hors confusion (C), mais SANS interférence avec l'autonomie (B faux). Il peut tout à fait constituer un stade précoce de maladie d'Alzheimer (D faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 10
     },
     {
       "id": "uec10-annale24-q11",
@@ -830,7 +848,9 @@
         3
       ],
       "explanation": "Encodage, stockage, récupération sont les 3 étapes (A), et le trouble mnésique est le motif de consultation n°1 dans la MA (87,3 %, D). L'atteinte hippocampique entraîne un trouble du STOCKAGE (B faux) ; le MMSE évalue la cognition globale (C faux) ; le TNC mineur préserve l'autonomie (E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 11
     },
     {
       "id": "uec10-annale24-q12",
@@ -852,7 +872,9 @@
         4
       ],
       "explanation": "Le bilan de base systématique inclut imagerie cérébrale (IRM ou scanner), prise de sang (dont bilan thyroïdien), bilan neuropsychologique complet et évaluation de l'autonomie (ADL/IADL). Les biomarqueurs du LCR sont réalisés au cas par cas, jamais systématiquement (C faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 12
     },
     {
       "id": "uec10-annale24-q13",
@@ -873,7 +895,9 @@
         4
       ],
       "explanation": "Après 85 ans, 1/2 personne chute par an (A) ; un antécédent de chute multiplie par 20 le risque de rechuter (B) ; le vieillissement physiologique (sarcopénie, baisse visuelle, vestibulaire et cutanée) expose aux chutes (E). 40 % des chuteurs sont institutionnalisés (C faux) et une vitesse de marche lente prédit la chute (D faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 13
     },
     {
       "id": "uec10-annale24-q14",
@@ -893,7 +917,9 @@
         2
       ],
       "explanation": "L'ataxie vestibulaire associe un grand vertige rotatoire et une manœuvre de Romberg positive avec déviation unilatérale (A, C). Tremblement de repos, marche à petits pas et posture antéfléchie caractérisent la maladie de Parkinson (B, D, E faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 14
     },
     {
       "id": "uec10-annale24-q15",
@@ -916,7 +942,9 @@
         4
       ],
       "explanation": "La prise en charge post-chute est globale et multifactorielle : supplémentation en vitamine D, évaluation nutritionnelle (lutte contre la sarcopénie), bilan cognitif (EGS), kinésithérapie motrice et aménagement du domicile.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 15
     },
     {
       "id": "uec10-annale24-q16",
@@ -938,7 +966,9 @@
         4
       ],
       "explanation": "Selon Clément et Drulhe (1988), la déprise vise justement à conserver une prise sur soi et le monde en réaménageant ses activités (A faux). B, C, D et E définissent exactement la déprise.",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 16
     },
     {
       "id": "uec10-annale24-q18",
@@ -961,7 +991,9 @@
         4
       ],
       "explanation": "Toutes ces propositions sont directement issues du cours sur les enjeux nutritionnels spécifiques du sujet âgé.",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 18
     },
     {
       "id": "uec10-annale24-q19",
@@ -982,7 +1014,9 @@
         3
       ],
       "explanation": "Diagnostic = ≥ 1 critère phénotypique (exclusivement NON biologique, B faux) + ≥ 1 critère étiologique (A vrai). La sévérité repose sur IMC, % perte de poids ou albuminémie ≤ 30 g/L (C, D vrais). Un IMC < 22 kg/m² correspond à une dénutrition modérée ; le seuil sévère est < 20 kg/m² (E faux).",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "annaleYear": "2024-2025",
+      "annaleNum": 19
     },
     {
       "id": "uec10-annale24-q20",
@@ -1003,7 +1037,9 @@
         3
       ],
       "explanation": "B, C et D sont exacts. L'alimentation est un facteur majeur de maladies chroniques (A faux) et le Nutri-Score recommande de privilégier les aliments A et B et de limiter D et E (E faux).",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "annaleYear": "2024-2025",
+      "annaleNum": 20
     },
     {
       "id": "uec10-strumia-q1",
@@ -1348,7 +1384,9 @@
       ],
       "explanation": "Correction officielle : B uniquement. Les 4 étapes : TRANSDUCTION (C : nocicepteur / neurone afférent primaire, fibres Aδ et C), TRANSMISSION (D : moelle et voie spinothalamique), PERCEPTION (A : cortex, thalamus), MODULATION (B : voies descendantes inhibitrices 5-HT, enképhaline, noradrénaline). A faux (cortex = perception), C faux (afférent primaire = transduction), D faux (moelle = transmission). E faux : la douleur évolue dans le temps (sensibilisation, chronicisation, vieillissement).",
       "difficulty": "medium",
-      "image": "annales/uec10-2025-q8.jpg"
+      "image": "annales/uec10-2025-q8.jpg",
+      "annaleYear": "2024-2025",
+      "annaleNum": 8
     },
     {
       "id": "uec10-annale24-q17",
@@ -1370,7 +1408,9 @@
         4
       ],
       "explanation": "Correction officielle : A, B, C, E. Modèle bismarckien (assurantiel, financé par les cotisations sur le travail — Allemagne), beveridgien (universel/assistanciel, financé par l'impôt — Royaume-Uni), mixte (France), et libéral (protection minimale, place du privé — États-Unis). « Projectif » n'est pas un modèle de protection sociale (D faux).",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "annaleYear": "2024-2025",
+      "annaleNum": 17
     }
   ],
   "flashcards": [
