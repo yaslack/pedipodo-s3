@@ -19,6 +19,7 @@ import {
   Mic,
   Play,
   Sparkles,
+  Stethoscope,
   Volume2,
   X,
 } from 'lucide-react';
@@ -29,9 +30,11 @@ import { FICHES, Fiche, coverOf, getFiche, markSegments, partInfo, pc, TTS, BASE
 import { confetti, sfx } from '../utils/fx';
 import { Learn, Session, dailySession, ficheSession, jurySession, partSession, reciteAllSession } from './pedi/Learn';
 import { GoalRing, Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
+import { TESTS_DAILY, TestsList, TestsQuiz, testsStore, useTests } from './pedi/Tests';
+import { TESTS, type ClinTest } from '../data/pedi/tests';
 
 export type { Fiche };
-export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury'; ficheId?: string; start?: 'recite' | 'anat-quiz' };
+export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury' | 'tests'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' };
 type OpenSheet = (ueId: string, sheetId: string) => void;
 
 interface AnatItem {
@@ -694,7 +697,7 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[], title: string) => void; o
 };
 
 /* ------------------------------------------------------------------ vue principale */
-type View = { v: 'home' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' };
+type View = { v: 'home' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' };
 
 export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; onOpenSheet: OpenSheet }> = ({ entry, onOpenUEM13, onOpenSheet }) => {
   const st = usePedi();
@@ -704,11 +707,14 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
   const [session, setSession] = useState<Session | null>(null);
   const [sessionKey, setSessionKey] = useState(0);
   const [anatQuiz, setAnatQuiz] = useState<{ items: AnatItem[]; title: string } | null>(null);
+  const [testsQuiz, setTestsQuiz] = useState<{ items: ClinTest[]; title: string } | null>(null);
+  const tst = useTests();
   const [cat, setCat] = useState('all');
   const [drawn, setDrawn] = useState<Fiche | null>(null);
 
   useEffect(() => {
     if (entry?.start === 'recite') start(dailySession(NEW_PER_SESSION));
+    else if (entry?.start === 'tests-quiz') setTestsQuiz({ items: testsStore.next(TESTS, TESTS_DAILY), title: `${TESTS_DAILY} tests du jour` });
     else if (entry?.start === 'anat-quiz') setAnatQuiz({ items: pediStore.nextAnat(ANAT.items, ANAT_DAILY), title: `${ANAT_DAILY} repères du jour` });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -778,6 +784,28 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
         </div>
       );
   }
+
+  if (testsQuiz)
+    return (
+      <div className="max-w-2xl mx-auto">
+        <TestsQuiz
+          key={testsQuiz.title + testsQuiz.items.map((t) => t.id).join()}
+          items={testsQuiz.items}
+          title={testsQuiz.title}
+          onExit={() => {
+            setTestsQuiz(null);
+            top();
+          }}
+        />
+      </div>
+    );
+
+  if (view.v === 'tests')
+    return (
+      <div className="max-w-2xl mx-auto pb-10">
+        <TestsList onBack={() => go({ v: 'home' })} onQuiz={(items, title) => (sfx.select(), setTestsQuiz({ items, title }))} />
+      </div>
+    );
 
   if (view.v === 'anat')
     return (
@@ -906,6 +934,20 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
             <span>
               <strong>Tirer 5 repères</strong>
               <small>Au hasard parmi les 59</small>
+            </span>
+            <ChevronRight size={20} className="ic" />
+          </button>
+          <button
+            type="button"
+            className="more-row"
+            onClick={() => (sfx.select(), setTestsQuiz({ items: [...TESTS].sort(() => Math.random() - 0.5).slice(0, 3), title: "3 tests cliniques tirés au sort" }))}
+          >
+            <span className="more-ic c6">
+              <Stethoscope size={22} />
+            </span>
+            <span>
+              <strong>Tirer 3 tests cliniques</strong>
+              <small>Au hasard parmi les {TESTS.length} (hanche, genou, rachis)</small>
             </span>
             <ChevronRight size={20} className="ic" />
           </button>
@@ -1113,6 +1155,18 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
             <strong>Anat palpatoire</strong>
             <small>
               {anatKnown}/{ANAT.items.length} repères · UEM 1-3
+            </small>
+          </span>
+          <ChevronRight size={20} className="ic" />
+        </button>
+        <button type="button" className="more-row" onClick={() => go({ v: 'tests' })}>
+          <span className="more-ic c6">
+            <Stethoscope size={22} />
+          </span>
+          <span>
+            <strong>Tests cliniques</strong>
+            <small>
+              {TESTS.filter((t) => tst.t[t.id]?.known).length}/{TESTS.length} tests · hanche, genou, rachis · oral
             </small>
           </span>
           <ChevronRight size={20} className="ic" />

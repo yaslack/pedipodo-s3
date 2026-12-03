@@ -711,3 +711,16 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 @keyframes sheetUp { from { transform: translateY(105%); } to { transform: none; } }
 .chip-tab { white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; }
 .chip-tab small { margin-left: 0; }
+
+/* ---- Tests cliniques */
+.test-ul { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: 3px; }
+.test-ul li { list-style: disc; }
+.test-angle { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-weight: 900; font-size: 14px; }
+.test-photo { display: block; width: 100%; border-radius: 16px; overflow: hidden; border: 2px solid var(--border); background: #fff; padding: 0; text-align: left; cursor: zoom-in; }
+.test-photo img { display: block; width: 100%; max-height: 300px; object-fit: contain; background: #fff; }
+.test-photo span { display: flex; align-items: center; gap: 5px; padding: 7px 10px; font-size: 12px; font-weight: 700; color: var(--muted); background: var(--surface); border-top: 2px solid var(--border); }
+.test-src { font-size: 12.5px; font-weight: 700; color: var(--muted); margin: 6px 4px 0; }
+.test-thumb { display: grid; place-items: center; color: var(--pc); background: color-mix(in srgb, var(--pc) 12%, var(--surface)); }
+.test-thumb:has(svg[class*="check"]) { background: var(--good); color: #fff; }
+.test-alias { display: block; font-weight: 700; color: var(--muted); font-size: .8em; }
+.cbtn.full { width: 100%; }

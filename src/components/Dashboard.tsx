@@ -8,6 +8,7 @@ import {
   Footprints,
   Hand,
   Layers,
+  Stethoscope,
   Mic,
   Play,
   Target,
@@ -22,6 +23,7 @@ import pediIndex from '../data/pedi/index.json';
 import { ANAT_DAILY, DAILY_RECITES, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import type { PediEntry } from './PediView';
 import { GoalRing } from './pedi/ui';
+import { TESTS_DAILY, testsStore, useTests } from './pedi/Tests';
 
 interface DashboardProps {
   ues: UEData[];
@@ -73,6 +75,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   onOpenUEM13,
 }) => {
   const pedi = usePedi();
+  const tst = useTests();
   const [filter, setFilter] = useState<'all' | 'PREFMS' | 'Rangueil' | 'termine'>('all');
 
   const stats = useMemo(() => {
@@ -134,7 +137,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const week = useMemo(() => currentWeek(), []);
   const mission = useMemo(() => {
-    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' }[] = [];
+    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' | 'tests' }[] = [];
     // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
     const plog = pediStore.todayLog();
     if (!isWeekend()) {
@@ -165,6 +168,14 @@ export const Dashboard: React.FC<DashboardProps> = ({
         done: plog.anat >= ANAT_DAILY,
         action: () => onOpenPedi({ mode: 'anat', start: 'anat-quiz' }),
         icon: 'anat',
+      });
+      const tdone = testsStore.todayCount();
+      steps.push({
+        label: `Tests cliniques : ${TESTS_DAILY} tests (${Math.min(tdone, TESTS_DAILY)}/${TESTS_DAILY})`,
+        detail: 'Explique le test : position, manœuvre, angle, positif si…',
+        done: tdone >= TESTS_DAILY,
+        action: () => onOpenPedi({ mode: 'tests', start: 'tests-quiz' }),
+        icon: 'tests',
       });
     }
     const codes = week.priorityUEs.map((c) => c.replace(/^\d+ jan: /, ''));
@@ -202,7 +213,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       icon: 'cards',
     });
     return steps;
-  }, [week, ues, progress, pedi, onOpenSheet, onOpenAnnales, onStartQuickAction, onOpenPedi, onOpenUEM13]);
+  }, [week, ues, progress, pedi, tst, onOpenSheet, onOpenAnnales, onStartQuickAction, onOpenPedi, onOpenUEM13]);
 
   const goalPct =
     (Math.min(1, stats.today.questions / DAILY_GOAL.questions) +
@@ -217,9 +228,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const missionLeft = mission.filter((m) => !m.done);
   const missionIcon = (m: (typeof mission)[number]) =>
-    m.done ? <Check size={22} strokeWidth={3} /> : m.icon === 'pedi' ? <Footprints size={22} /> : m.icon === 'anat' ? <Hand size={22} /> : m.icon === 'sheet' ? <BookOpen size={22} /> : m.icon === 'annale' ? <Target size={22} /> : <Layers size={22} />;
+    m.done ? <Check size={22} strokeWidth={3} /> : m.icon === 'pedi' ? <Footprints size={22} /> : m.icon === 'anat' ? <Hand size={22} /> : m.icon === 'tests' ? <Stethoscope size={22} /> : m.icon === 'sheet' ? <BookOpen size={22} /> : m.icon === 'annale' ? <Target size={22} /> : <Layers size={22} />;
   const missionBg = (m: (typeof mission)[number]) =>
-    m.done ? 'var(--good)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
+    m.done ? 'var(--good)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'tests' ? 'var(--p2)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
   const [hi, sub] = greeting();
 
   return (
