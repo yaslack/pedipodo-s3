@@ -21,7 +21,7 @@ import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 import pediIndex from '../data/pedi/index.json';
-import { ANAT_DAILY, PEDI_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { ANAT_DAILY, DAILY_RECITES, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import type { PediEntry } from './PediView';
 
 interface DashboardProps {
@@ -167,11 +167,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
     // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
     const plog = pediStore.todayLog();
     if (!isWeekend()) {
-      const nextF = pediStore.nextFiches(pediIndex.fiches, PEDI_DAILY);
+      const cur = pediStore.currentFiche(pediIndex.fiches);
+      const due = pediStore.dueParts(pediIndex.fiches).length;
       steps.push({
-        label: `Réciter ${PEDI_DAILY} fiches de pédi (${Math.min(plog.fiches, PEDI_DAILY)}/${PEDI_DAILY})`,
-        detail: nextF.length ? nextF.map((f) => `${f.n}. ${f.title}`).join(' • ') : 'Tout est à jour 🎉',
-        done: plog.fiches >= PEDI_DAILY,
+        label: `Pédi par cœur : ${Math.min(plog.recites, DAILY_RECITES)}/${DAILY_RECITES} récitations`,
+        detail: [due ? `${due} partie${due > 1 ? 's' : ''} à réviser` : '', cur ? `Fiche ${cur.n} · ${cur.title}` : 'Les 25 fiches sont sues'].filter(Boolean).join(' • '),
+        done: plog.recites >= DAILY_RECITES,
         action: () => onOpenPedi({ mode: 'home', start: 'recite' }),
         icon: 'pedi',
       });

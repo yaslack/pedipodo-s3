@@ -18,7 +18,7 @@ export const REVISION_PLAN: WeeklyPlan[] = [
       'Apprendre les fiches UEC 4 (Pharmaco) + faire toutes les annales 2024-2026 intégrées',
       'Apprendre les fiches UECP 10 (Physio musculaire) + QCM V2 & annales',
       'Lire 2 fiches/jour d’UEC 24 (Santé mentale) + 15 flashcards SM-2/jour',
-      'Pédi : 3 fiches récitées par jour de semaine (onglet Pédi) — les 25 y passent en 2 semaines',
+      'Pédi : une séance par cœur chaque jour de semaine (onglet Pédi) — révisions + 4 nouvelles parties',
     ],
   },
   {

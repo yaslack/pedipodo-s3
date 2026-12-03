@@ -143,7 +143,7 @@ console.log(`fiches: ${fiches.length}, anat: ${anat.items.length}, plates: ${Obj
 fs.writeFileSync(
   path.join(outDir, 'index.json'),
   JSON.stringify({
-    fiches: fiches.map((f) => ({ n: f.n, id: f.id, title: f.title, cat: f.cat })),
+    fiches: fiches.map((f) => ({ n: f.n, id: f.id, title: f.title, cat: f.cat, parts: f.parts.length })),
     anat: anat.items.map((a) => ({ q: a.q, name: a.name, reg: a.reg, kind: a.kind })),
   })
 );

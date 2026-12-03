@@ -23,7 +23,7 @@ export const PlanningView: React.FC = () => {
         <div className="grid sm:grid-cols-2 gap-3">
           <div className="rounded-2xl bg-white/15 p-3.5">
             <div className="font-black">Lundi → vendredi (jours de fac)</div>
-            <div className="text-sm opacity-95 mt-1">3 fiches de pédi récitées par cœur (onglet Pédi) : les fiches à revoir d'abord, puis les nouvelles. + le programme de la semaine ci-dessous.</div>
+            <div className="text-sm opacity-95 mt-1">Pédi par cœur (onglet Pédi) : les parties à réviser d'abord, puis 4 nouvelles parties (Découvre → Complète → Initiales → Récite). + le programme de la semaine ci-dessous.</div>
           </div>
           <div className="rounded-2xl bg-white/15 p-3.5">
             <div className="font-black">Samedi & dimanche</div>

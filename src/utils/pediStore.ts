@@ -1,20 +1,22 @@
 import { useSyncExternalStore } from 'react';
 
-// Progression des 25 fiches de pédicurie et des 59 repères d'anatomie palpatoire.
-// Stockée à part (localStorage) pour ne pas toucher au format de sauvegarde existant.
+// Progression des 25 fiches de pédicurie (modèle RemPodo : chaque partie monte 4 marches —
+// Découvre, Complète, Initiales, Récite — puis revient en révision espacée) et des 59 repères d'anat.
 
-const KEY = 'pedipodo_pedi_v1';
+const KEY = 'pedipodo_pedi_v2';
 const DAY = 86_400_000;
-/** Intervalles de révision (jours) par niveau : 0 = nouvelle. */
-const INTERVALS = [0, 1, 2, 4, 7, 12];
+export const KNOWN = 4;
+export const PASS = 0.8;
+export const NEW_PER_SESSION = 4;
+export const DAILY_RECITES = 12;
+export const ANAT_DAILY = 10;
 
-export interface FicheProgress {
-  level: number; // 0..5
-  due: number; // timestamp
-  parts: number[]; // dernière note par partie (0 raté, 1 moitié, 2 su)
-  reviews: number;
-  best: number; // meilleure note /20 en oral blanc
-  last: number;
+export interface PartLearn {
+  step: number; // 0..4 (4 = sue)
+  best: number; // meilleur % récité
+  t: number; // dernière fois
+  due: number; // prochaine révision (parties sues)
+  ivl: number; // intervalle en jours
 }
 export interface AnatProgress {
   ok: number;
@@ -22,32 +24,62 @@ export interface AnatProgress {
   last: number;
   known: boolean;
 }
+export interface DayLog {
+  recites: number;
+  anat: number;
+  xp: number;
+}
 export interface PediState {
-  fiches: Record<string, FicheProgress>;
+  learn: Record<string, PartLearn>;
+  jury: Record<string, { best: number; last: number }>;
   anat: Record<string, AnatProgress>;
-  log: Record<string, { fiches: number; anat: number }>;
+  log: Record<string, DayLog>;
+  xp: number;
+  current?: string;
 }
 
+export const lkey = (fid: string, i: number) => `${fid}_${i}`;
 const today = () => {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
+const empty = (): PediState => ({ learn: {}, jury: {}, anat: {}, log: {}, xp: 0 });
 
-let state: PediState = load();
-const listeners = new Set<() => void>();
+function normalize(s: Partial<PediState> | null | undefined): PediState {
+  const e = empty();
+  if (!s || typeof s !== 'object') return e;
+  return {
+    learn: s.learn ?? {},
+    jury: s.jury ?? {},
+    anat: s.anat ?? {},
+    log: s.log ?? {},
+    xp: s.xp ?? 0,
+    current: s.current,
+  };
+}
 
 function load(): PediState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) {
-      const s = JSON.parse(raw);
-      return { fiches: s.fiches ?? {}, anat: s.anat ?? {}, log: s.log ?? {} };
+    if (raw) return normalize(JSON.parse(raw));
+    // ancienne version (v1) : on garde l'anat et les notes d'oral blanc
+    const old = localStorage.getItem('pedipodo_pedi_v1');
+    if (old) {
+      const o = JSON.parse(old);
+      const jury: PediState['jury'] = {};
+      for (const [id, f] of Object.entries<{ best?: number; last?: number }>(o.fiches ?? {})) {
+        if (f.best) jury[id] = { best: f.best, last: f.last ?? 0 };
+      }
+      return { ...empty(), anat: o.anat ?? {}, jury };
     }
   } catch {
     /* ignore */
   }
-  return { fiches: {}, anat: {}, log: {} };
+  return empty();
 }
+
+let state: PediState = load();
+const listeners = new Set<() => void>();
 
 function commit(next: PediState) {
   state = next;
@@ -59,6 +91,26 @@ function commit(next: PediState) {
   listeners.forEach((l) => l());
 }
 
+function bumpLog(patch: Partial<DayLog>): PediState['log'] {
+  const t = today();
+  const lg = state.log[t] ?? { recites: 0, anat: 0, xp: 0 };
+  return {
+    ...state.log,
+    [t]: {
+      recites: lg.recites + (patch.recites ?? 0),
+      anat: lg.anat + (patch.anat ?? 0),
+      xp: lg.xp + (patch.xp ?? 0),
+    },
+  };
+}
+
+export interface FicheLite {
+  id: string;
+  n: number;
+  parts: unknown[] | number;
+}
+const nParts = (f: FicheLite) => (typeof f.parts === 'number' ? f.parts : f.parts.length);
+
 export const pediStore = {
   get: () => state,
   subscribe(fn: () => void) {
@@ -67,64 +119,120 @@ export const pediStore = {
       listeners.delete(fn);
     };
   },
-  todayLog: () => state.log[today()] ?? { fiches: 0, anat: 0 },
+  todayLog: (): DayLog => state.log[today()] ?? { recites: 0, anat: 0, xp: 0 },
 
-  /** Enregistre une récitation complète d'une fiche. scores : 0/1/2 par partie. */
-  recordRecitation(id: string, scores: number[], juryNote?: number) {
-    const prev = state.fiches[id];
-    const pct = scores.reduce((a, b) => a + b, 0) / (scores.length * 2);
-    let level = prev?.level ?? 0;
-    if (pct >= 0.8) level = Math.min(INTERVALS.length - 1, level + 1);
-    else if (pct < 0.5) level = Math.max(1, level - 1);
-    else level = Math.max(1, level);
+  level: (fid: string, i: number) => state.learn[lkey(fid, i)]?.step ?? 0,
+  isKnown: (fid: string, i: number) => (state.learn[lkey(fid, i)]?.step ?? 0) >= KNOWN,
+
+  ficheProgress(f: FicheLite) {
+    const n = nParts(f);
+    const levels = Array.from({ length: n }, (_, i) => pediStore.level(f.id, i));
+    return { known: levels.filter((l) => l >= KNOWN).length, total: n, levels, started: levels.some((l) => l > 0) };
+  },
+  ficheKnown(f: FicheLite) {
+    const p = pediStore.ficheProgress(f);
+    return p.total > 0 && p.known === p.total;
+  },
+  global(all: FicheLite[]) {
+    let parts = 0;
+    let known = 0;
+    let fichesKnown = 0;
+    for (const f of all) {
+      const p = pediStore.ficheProgress(f);
+      parts += p.total;
+      known += p.known;
+      if (p.known === p.total) fichesKnown++;
+    }
+    return { parts, known, fichesKnown, fiches: all.length };
+  },
+
+  currentFiche<T extends FicheLite>(all: T[]): T | undefined {
+    const c = all.find((f) => f.id === state.current);
+    if (c && !pediStore.ficheKnown(c)) return c;
+    return [...all].sort((a, b) => a.n - b.n).find((f) => !pediStore.ficheKnown(f));
+  },
+  setCurrent(fid: string) {
+    if (state.current !== fid) commit({ ...state, current: fid });
+  },
+
+  dueParts(all: FicheLite[], fid?: string) {
     const now = Date.now();
-    const t = today();
-    const lg = state.log[t] ?? { fiches: 0, anat: 0 };
+    const out: { fid: string; i: number; due: number }[] = [];
+    for (const f of all) {
+      if (fid && f.id !== fid) continue;
+      for (let i = 0; i < nParts(f); i++) {
+        const L = state.learn[lkey(f.id, i)];
+        if (L && L.step >= KNOWN && L.due <= now) out.push({ fid: f.id, i, due: L.due });
+      }
+    }
+    return out.sort((a, b) => a.due - b.due);
+  },
+  nextNewParts(f: FicheLite, n: number) {
+    return Array.from({ length: nParts(f) }, (_, i) => i)
+      .filter((i) => !pediStore.isKnown(f.id, i))
+      .slice(0, n);
+  },
+  lastSeen(f: FicheLite) {
+    return Math.max(0, ...Array.from({ length: nParts(f) }, (_, i) => state.learn[lkey(f.id, i)]?.t ?? 0));
+  },
+
+  /** Marche Découvre / Complète / Initiales franchie. */
+  bump(fid: string, i: number, step: number, xp = 5) {
+    const k = lkey(fid, i);
+    const L = state.learn[k] ?? { step: 0, best: 0, t: 0, due: 0, ivl: 0 };
     commit({
       ...state,
-      fiches: {
-        ...state.fiches,
-        [id]: {
-          level,
-          due: now + INTERVALS[level] * DAY - 3 * 3600_000,
-          parts: scores,
-          reviews: (prev?.reviews ?? 0) + 1,
-          best: Math.max(prev?.best ?? 0, juryNote ?? 0),
-          last: now,
-        },
-      },
-      log: { ...state.log, [t]: { ...lg, fiches: lg.fiches + 1 } },
+      xp: state.xp + xp,
+      learn: { ...state.learn, [k]: { ...L, step: Math.max(L.step, step), t: Date.now() } },
+      log: bumpLog({ xp }),
     });
-    return { pct, level };
+  },
+
+  /** Récitation d'une partie : pct = idées dites / total. */
+  recite(fid: string, i: number, pct: number, hint: boolean) {
+    const k = lkey(fid, i);
+    const L = state.learn[k] ?? { step: 0, best: 0, t: 0, due: 0, ivl: 0 };
+    const wasKnown = L.step >= KNOWN;
+    const passed = pct >= PASS;
+    const xp = Math.max(2, Math.round(20 * pct) + (pct === 1 ? 10 : 0) - (hint ? 5 : 0));
+    const now = Date.now();
+    let next: PartLearn;
+    if (passed) {
+      const ivl = wasKnown ? Math.max(1, Math.round((L.ivl || 1) * (pct === 1 && !hint ? 2.5 : 1.8))) : 1;
+      next = { step: KNOWN, best: Math.max(L.best, Math.round(pct * 100)), t: now, ivl, due: now + ivl * DAY - 3 * 3600_000 };
+    } else {
+      const back = wasKnown ? (pct < 0.5 ? 2 : KNOWN) : 3;
+      next = { ...L, step: back, t: now, ivl: 1, due: now + DAY - 3 * 3600_000 };
+    }
+    commit({
+      ...state,
+      xp: state.xp + xp,
+      learn: { ...state.learn, [k]: next },
+      log: bumpLog({ recites: 1, xp }),
+    });
+    return { passed, xp, wasKnown };
+  },
+
+  recordJury(fid: string, note: number) {
+    const prev = state.jury[fid];
+    commit({ ...state, jury: { ...state.jury, [fid]: { best: Math.max(prev?.best ?? 0, note), last: Date.now() } } });
   },
 
   recordAnat(q: number, ok: boolean) {
     const k = String(q);
     const prev = state.anat[k];
-    const t = today();
-    const lg = state.log[t] ?? { fiches: 0, anat: 0 };
     const okN = (prev?.ok ?? 0) + (ok ? 1 : 0);
     commit({
       ...state,
       anat: {
         ...state.anat,
-        [k]: { ok: okN, ko: (prev?.ko ?? 0) + (ok ? 0 : 1), last: Date.now(), known: ok && (prev?.known || okN >= 2) },
+        [k]: { ok: okN, ko: (prev?.ko ?? 0) + (ok ? 0 : 1), last: Date.now(), known: ok && (!!prev?.known || okN >= 2) },
       },
-      log: { ...state.log, [t]: { ...lg, anat: lg.anat + 1 } },
+      log: bumpLog({ anat: 1, xp: ok ? 3 : 1 }),
+      xp: state.xp + (ok ? 3 : 1),
     });
   },
 
-  /** Fiches à faire maintenant : d'abord celles dues (les plus en retard), puis les nouvelles dans l'ordre. */
-  nextFiches<T extends { id: string; n: number }>(all: T[], k: number): T[] {
-    const now = Date.now();
-    const due = all
-      .filter((f) => state.fiches[f.id] && state.fiches[f.id].due <= now)
-      .sort((a, b) => state.fiches[a.id].due - state.fiches[b.id].due);
-    const fresh = all.filter((f) => !state.fiches[f.id]).sort((a, b) => a.n - b.n);
-    return [...due, ...fresh].slice(0, k);
-  },
-
-  /** Repères pas encore sus, les plus ratés d'abord. */
   nextAnat<T extends { q: number }>(all: T[], k: number): T[] {
     const unknown = all.filter((a) => !state.anat[String(a.q)]?.known);
     unknown.sort((a, b) => (state.anat[String(b.q)]?.ko ?? 0) - (state.anat[String(a.q)]?.ko ?? 0) || Math.random() - 0.5);
@@ -132,14 +240,16 @@ export const pediStore = {
   },
 
   /** Restaure une sauvegarde (champ « pedi » du fichier JSON). */
-  replace(data: Partial<PediState> | null | undefined) {
+  replace(data: unknown) {
     if (!data || typeof data !== 'object') return false;
-    commit({ fiches: data.fiches ?? {}, anat: data.anat ?? {}, log: data.log ?? {} });
+    const d = data as Partial<PediState>;
+    if (!('learn' in d) && !('anat' in d)) return false;
+    commit(normalize(d));
     return true;
   },
 
   reset() {
-    commit({ fiches: {}, anat: {}, log: {} });
+    commit(empty());
   },
 };
 
@@ -147,7 +257,4 @@ export function usePedi(): PediState {
   return useSyncExternalStore(pediStore.subscribe, pediStore.get, pediStore.get);
 }
 
-export const FICHE_LEVELS = ['Nouvelle', 'Vue', 'En cours', 'En cours', 'Presque sue', 'Sue'];
 export const isWeekend = (d = new Date()) => d.getDay() === 0 || d.getDay() === 6;
-export const PEDI_DAILY = 3;
-export const ANAT_DAILY = 10;

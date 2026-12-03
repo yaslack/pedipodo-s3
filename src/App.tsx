@@ -7,6 +7,7 @@ import {
   GraduationCap,
   Home,
   Flame,
+  Star,
   Footprints,
   Layers,
   Moon,
@@ -70,7 +71,7 @@ export default function App() {
   const [pediEntry, setPediEntry] = useState<PediEntry>({ mode: 'home' });
   const [pediNonce, setPediNonce] = useState(0);
   const [theme, setTheme] = useState<Theme>(() => (localStorage.getItem(THEME_KEY) as Theme) || 'light');
-  usePedi();
+  const pediXp = usePedi().xp;
   const [updateReady, setUpdateReady] = useState(false);
   const [updating, setUpdating] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
@@ -300,7 +301,7 @@ export default function App() {
   return (
     <div className="min-h-screen app-bg flex flex-col lg:flex-row">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 glass border-r border-slate-800/90 p-4 justify-between z-30">
+      <aside className="app-sidebar hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 glass border-r border-slate-800/90 p-4 justify-between z-30">
         <div className="space-y-6">
           <div className="flex items-center gap-3 px-2 pt-1">
             <Logo size="w-10 h-10" />
@@ -375,16 +376,20 @@ export default function App() {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 glass border-b border-slate-800/80 px-3 h-14 flex items-center justify-between" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+      <header className="app-topbar lg:hidden sticky top-0 z-30 glass px-3 h-14 flex items-center justify-between" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
         <button onClick={() => goTab('dashboard')} className="flex items-center gap-2 cursor-pointer">
           <Logo size="w-8 h-8" />
-          <div className="font-black text-[17px] text-ink tracking-tight">PédiPodo</div>
+          <div className="hidden min-[420px]:block font-black text-[17px] text-ink tracking-tight">PédiPodo</div>
         </button>
 
-        <div className="flex items-center gap-1">
-          <span className={`inline-flex items-center gap-1 h-8 px-2.5 rounded-full border-[1.5px] text-sm font-black ${progress.streakDays > 0 ? 'text-orange-500 border-orange-500/30 bg-orange-500/10' : 'text-slate-400 border-slate-800 bg-slate-900'}`}>
+        <div className="flex items-center gap-0.5">
+          <span className={`stat-chip flame ${progress.streakDays > 0 ? 'on' : ''}`}>
             <Flame className="w-4 h-4" />
             {progress.streakDays}
+          </span>
+          <span className="stat-chip star mr-1">
+            <Star className="w-4 h-4" fill="currentColor" />
+            {pediXp}
           </span>
           {installPrompt && (
             <button
@@ -397,28 +402,28 @@ export default function App() {
           )}
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-xl text-ink hover:bg-slate-800"
+            className="p-1.5 rounded-xl text-ink hover:bg-slate-800"
             aria-label="Changer de thème"
           >
             {theme === 'light' ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
           </button>
           <button
             onClick={toggleSound}
-            className="p-2 rounded-xl text-ink hover:bg-slate-800"
+            className="p-1.5 rounded-xl text-ink hover:bg-slate-800"
             aria-label={soundOn ? 'Couper le son' : 'Activer le son'}
           >
             {soundOn ? <Volume2 className="w-5 h-5" /> : <VolumeX className="w-5 h-5" />}
           </button>
           <button
             onClick={() => setGlobalSearchOpen(true)}
-            className="p-2 rounded-xl text-ink hover:bg-slate-800"
+            className="p-1.5 rounded-xl text-ink hover:bg-slate-800"
             aria-label="Rechercher"
           >
             <Search className="w-5 h-5" />
           </button>
           <button
             onClick={() => setSettingsOpen(true)}
-            className="p-2 rounded-xl text-ink hover:bg-slate-800"
+            className="p-1.5 rounded-xl text-ink hover:bg-slate-800"
             aria-label="Paramètres"
           >
             <Settings className="w-5 h-5" />
@@ -427,7 +432,7 @@ export default function App() {
       </header>
 
       {/* Main Content */}
-      <main className="flex-1 lg:pl-64 pb-20 lg:pb-6">
+      <main className="app-main flex-1 lg:pl-64 pb-20 lg:pb-6">
         <div key={tab} className="max-w-6xl mx-auto px-4 sm:px-6 pt-5 sm:pt-7 anim-fade-up">
           {tab === 'dashboard' && (
             <Dashboard
@@ -488,7 +493,7 @@ export default function App() {
       </main>
 
       {/* Mobile Bottom Tab Bar */}
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-900 border-t-[1.5px] border-slate-800 px-1 pt-1.5 pb-safe">
+      <nav className="app-tabbar lg:hidden fixed bottom-0 inset-x-0 z-30 px-1 pt-1.5 pb-safe">
         <div className="grid grid-cols-6 gap-0.5">
           {navItems.map((item) => {
             const Icon = item.icon;
@@ -497,14 +502,12 @@ export default function App() {
               <button
                 key={item.id}
                 onClick={() => goTab(item.id)}
-                className={`press flex flex-col items-center justify-center pt-0.5 pb-1 cursor-pointer ${
-                  active ? 'text-teal-500' : 'text-slate-400'
-                }`}
+                className={`tab-item press flex flex-col items-center justify-center pt-0.5 pb-1 cursor-pointer ${active ? 'on' : ''}`}
               >
-                <span className={`w-11 h-8 rounded-xl flex items-center justify-center transition-colors ${active ? 'bg-teal-500/15' : ''}`}>
+                <span className="tab-ic">
                   <Icon className="w-5 h-5" />
                 </span>
-                <span className="text-[10.5px] font-extrabold mt-0.5">{item.label}</span>
+                <span className="tab-lbl">{item.label}</span>
               </button>
             );
           })}
