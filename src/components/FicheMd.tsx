@@ -23,7 +23,7 @@ const inline = (text: string, key = 0): React.ReactNode[] => {
 const CALLOUT: { re: RegExp; cls: string; icon: React.ComponentType<{ size?: number }> }[] = [
   { re: /^en bref/i, cls: 'key', icon: Sparkles },
   { re: /^(piège|attention|ne pas confondre)/i, cls: 'trap', icon: AlertCircle },
-  { re: /^(le prof demande|annales?|à l'examen|tombe)/i, cls: 'exam', icon: GraduationCap },
+  { re: /^(le prof demande|annales?|à l'examen|tombe|le jury|à l'oral|pour l'oral)/i, cls: 'exam', icon: GraduationCap },
   { re: /^(astuce|mnémo|moyen mnémo|pour retenir|retiens)/i, cls: 'mnemonic', icon: Lightbulb },
   { re: /^(exemple|concrètement|en pratique|au cabinet|cas)/i, cls: 'clinical', icon: Stethoscope },
 ];
