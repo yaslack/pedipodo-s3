@@ -149,7 +149,12 @@ const Blocks: React.FC<{ src: string; compact?: boolean }> = ({ src, compact }) 
       );
       continue;
     }
-    // paragraphe
+    // paragraphe (dans un encadré : une ligne = un paragraphe, plus aéré)
+    if (compact) {
+      out.push(<p key={k++}>{inline(line.trim())}</p>);
+      i++;
+      continue;
+    }
     const buf: string[] = [];
     while (i < lines.length && lines[i].trim() && !/^(#{3,4}\s|>|\||[-*]\s|\d+[.)]\s)/.test(lines[i])) buf.push(lines[i++].trim());
     out.push(<p key={k++}>{inline(buf.join(' '))}</p>);

@@ -4,7 +4,7 @@ L'examen, ce sont des **QCM** sur les 5 cours. Les annales 2025 et 2026 se resse
 
 > **Pour retenir** La pharmacocinétique, c'est **ce que le corps fait au médicament** (il l'absorbe, le transporte, le transforme, le jette). La pharmacodynamie, c'est **ce que le médicament fait au corps** (ses effets).
 
-## Le médicament, la pharmacocinétique et la pharmacodynamie {#pk-pd}
+## Le médicament, la pharmacocinétique et la pharmacodynamie {#uec4-intro-pk}
 @ Pr Fabien Despas · 15 min · prioritaire
 
 > **En bref** Un médicament se définit par sa **visée** (soigner, prévenir, diagnostiquer, corriger une fonction). Une fois avalé ou injecté, il suit 4 étapes : **A**bsorption, **D**istribution, **M**étabolisation, **E**xcrétion. Ensuite il agit sur une **cible** (souvent un récepteur).
@@ -70,7 +70,7 @@ Sur un récepteur : un **agoniste** l'active (plein ou partiel), un **antagonist
 
 > **Piège** « Plus le Vd est petit, plus le médicament diffuse » = FAUX (c'est l'inverse). « Le Vd dépend de la voie d'administration » = FAUX. « Le Tmax estime la durée d'élimination » = FAUX. « Tous les médicaments ont une cible connue » = FAUX. « La pharmacodynamie étudie le devenir du médicament dans l'organisme » = FAUX (ça, c'est la pharmacocinétique).
 
-## Voies d'administration et formes galéniques {#galenique}
+## Voies d'administration et formes galéniques {#uec4-galenique}
 @ Pr Fabien Despas · 10 min
 
 > **En bref** Deux questions pour chaque voie : **entérale ou parentérale ?** (passe-t-on par le tube digestif et donc par le foie ?) et **visée locale ou systémique ?** (soigne-t-on une zone ou tout l'organisme ?). La **forme galénique** décide où et quand le médicament se dissout.
@@ -113,7 +113,7 @@ Un comprimé classique se délite en moins de 15 minutes (**libération immédia
 
 > **Piège** On **n'écrase jamais** un comprimé LP ou gastro-résistant sans vérifier : on détruit le système (liste OMéDIT des médicaments écrasables, RCP).
 
-## Développement du médicament et règles de prescription {#dev-prescription}
+## Développement du médicament et règles de prescription {#uec4-dev-prescription}
 @ Pr Fabien Despas · 15 min · prioritaire
 
 > **En bref** Avant d'arriver en pharmacie, un médicament passe par l'animal (préclinique) puis par **4 phases** chez l'homme : I sécurité (volontaire sain), II activité et dose (premiers malades), III bénéfice/risque (milliers de malades), IV après l'AMM. Ensuite, il est prescrit sur une **ordonnance** qui obéit à des règles précises.
@@ -162,7 +162,7 @@ Elle doit être **datée, lisible et signée**, avec : l'identité du prescripte
 
 Le **pharmacien** vérifie que l'ordonnance est authentique, valide et conforme, et doit **refuser** de délivrer si la santé du patient l'exige (dose excessive, association dangereuse, contre-indication).
 
-## Pharmacovigilance {#pharmacovigilance}
+## Pharmacovigilance {#uec4-pharmacovigilance}
 @ Pr François Montastruc · 10 min · prioritaire
 
 > **En bref** La pharmacovigilance surveille les **effets indésirables** des médicaments **après l'AMM**, en vie réelle. Tout professionnel de santé déclare au **CRPV** (centre régional de pharmacovigilance). Un effet est analysé selon qu'il est **attendu ou non**, **grave ou non**, et son **imputabilité**.
@@ -200,7 +200,7 @@ Les CRPV transmettent à l'**ANSM**, qui travaille avec l'Europe (EMA, comité P
 
 > **Piège** Les effets des **dispositifs médicaux** ne vont pas au CRPV : c'est la **matériovigilance**. Les abus et dépendances vont au **CEIP-A** (addictovigilance).
 
-## Addictovigilance {#addictovigilance}
+## Addictovigilance {#uec4-addictovigilance}
 @ Dr Maryse Lapeyre-Mestre · 8 min
 
 > **En bref** L'addictovigilance surveille l'**abus**, la **dépendance** et l'**usage détourné** de toutes les substances psychoactives (médicaments, drogues, produits industriels). Elle repose sur **13 CEIP-A** en France, qui remontent les informations à l'ANSM.
