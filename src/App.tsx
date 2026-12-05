@@ -254,7 +254,7 @@ export default function App() {
     for (const ue of ALL_UES) {
       for (const s of ue.sheets) {
         const matchTitle = s.title.toLowerCase().includes(q);
-        const matchSummary = s.summary.toLowerCase().includes(q);
+        const matchSummary = s.summary.toLowerCase().includes(q) || (s.md?.toLowerCase().includes(q) ?? false);
         const matchSection = s.sections.find(
           (sec) =>
             sec.heading.toLowerCase().includes(q) ||

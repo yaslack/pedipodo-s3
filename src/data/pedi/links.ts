@@ -25,14 +25,14 @@ export const PEDI_LINKS: Record<string, PediLink[]> = {
   ],
   antifongiques: [
     { ...DERMATO, sheetId: 'dermato-dermatophytes', label: 'Dermatophytes', why: 'Le traitement des dermatophytoses et onychomycoses' },
-    { ...PHARMA, sheetId: 'uec4-galenique', label: 'Formes galéniques', why: 'Topique antifongique : action locale, absorption ↑ sous occlusion' },
-    { ...PHARMA, sheetId: 'uec4-dev-prescription', label: 'Règles de prescription', why: 'Le pédicure peut prescrire les antifongiques à usage externe' },
+    { ...PHARMA, sheetId: 'galenique', label: 'Formes galéniques', why: 'Topique antifongique : action locale, absorption ↑ sous occlusion' },
+    { ...PHARMA, sheetId: 'dev-prescription', label: 'Règles de prescription', why: 'Le pédicure peut prescrire les antifongiques à usage externe' },
   ],
   antiseptiques: [
-    { ...PHARMA, sheetId: 'uec4-dev-prescription', label: 'Règles de prescription', why: 'Droit de prescription du pédicure : antiseptiques à usage externe' },
+    { ...PHARMA, sheetId: 'dev-prescription', label: 'Règles de prescription', why: 'Droit de prescription du pédicure : antiseptiques à usage externe' },
   ],
   ains: [
-    { ...PHARMA, sheetId: 'uec4-galenique', label: 'Formes galéniques', why: 'AINS en gel : voie locale mais passage systémique possible' },
+    { ...PHARMA, sheetId: 'galenique', label: 'Formes galéniques', why: 'AINS en gel : voie locale mais passage systémique possible' },
   ],
   eczema: [
     { ...DERMATO, sheetId: 'dermato-psoriasis-da', label: 'Psoriasis & dermatite atopique', why: 'Même pathologie, même cours' },

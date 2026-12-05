@@ -25,6 +25,8 @@ export interface StudySheet {
   summary: string;
   sections: SheetSection[];
   keyTakeaways: string[];
+  /** Nouvelles fiches « une par matière » : le chapitre est écrit en Markdown. */
+  md?: string;
 }
 
 export interface MCQQuestion {
@@ -85,6 +87,8 @@ export interface UEData {
   status: 'termine' | 'finit-sem-50' | 'reste-2h';
   color: UEColor;
   coverageNote?: string;
+  /** Intro de la fiche matière (nouveau format). */
+  ficheIntro?: string;
   sheets: StudySheet[];
   questions: MCQQuestion[];
   flashcards: Flashcard[];

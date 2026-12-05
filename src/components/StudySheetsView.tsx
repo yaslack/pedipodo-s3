@@ -21,6 +21,7 @@ import pediIndex from '../data/pedi/index.json';
 import { StudySheet, UEData, UserProgress } from '../types/revision';
 import { ueHex, ueShortCode } from '../utils/colors';
 import { pc } from '../utils/pediText';
+import { UEFicheView } from './UEFicheView';
 
 interface StudySheetsViewProps {
   ues: UEData[];
@@ -82,6 +83,23 @@ export const StudySheetsView: React.FC<StudySheetsViewProps> = ({
   }, [filteredSheets]);
 
   if (!currentUE) return null;
+  if (currentUE.sheets.some((s) => s.md))
+    return (
+      <UEFicheView
+        ues={ues}
+        ue={currentUE}
+        onChangeUE={(id) => {
+          onChangeUE(id);
+          setActiveSheetId(null);
+          top();
+        }}
+        progress={progress}
+        onToggleSheetDone={onToggleSheetDone}
+        onGoToQuiz={onGoToQuiz}
+        onGoToFlashcards={onGoToFlashcards}
+        initialSheetId={initialSheetId}
+      />
+    );
   const hex = ueHex(currentUE.color);
   const isDoneId = (id: string) => !!progress.completedSheets[`${currentUE.id}:${id}`];
   const activeSheet = currentUE.sheets.find((s) => s.id === activeSheetId);
