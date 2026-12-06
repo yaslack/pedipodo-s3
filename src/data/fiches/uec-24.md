@@ -1,6 +1,6 @@
 # UEC 24 · Santé mentale et addictologie
 
-L'examen 2025 comptait **10 QCM** : 5 sur la psychiatrie (secteur de l'enfant, psychothérapies, psychotropes chez l'enfant, offre de soins, critères d'un trouble mental) et 5 sur l'addictologie (définition, craving, tolérance, évaluation, cannabis). Deux idées reviennent sans cesse : **le soin psychiatrique se fait surtout en ambulatoire, près de chez soi (le secteur)**, et **l'addiction, c'est la perte de contrôle, avec ou sans produit**.
+L'examen 2025 comptait **10 QCM** : 5 sur la psychiatrie (secteur de l'enfant, psychothérapies, psychotropes chez l'enfant, offre de soins, critères d'un trouble mental) et 5 sur l'addictologie (définition, craving, tolérance, évaluation, cannabis). L'examen 2026 était en **50 Vrai/Faux** (10 QCM dans l'app) : secteur et soins de l'enfant, définition de la psychiatrie, Pinel et la loi de 1838, puis repérage, CJC, alcool et cannabis. Deux idées reviennent sans cesse : **le soin psychiatrique se fait surtout en ambulatoire, près de chez soi (le secteur)**, et **l'addiction, c'est la perte de contrôle, avec ou sans produit**.
 
 > **Pour retenir** En psychiatrie, **pas de prise de sang, pas d'IRM** pour faire le diagnostic : il est **uniquement clinique**. Et en addictologie, le soignant n'est **ni un policier ni un juge** : il évalue, accompagne, respecte le **secret médical** et l'objectif du patient (arrêter **ou réduire**).
 
@@ -40,6 +40,8 @@ L'offre est **graduée**, du plus léger au plus lourd :
 
 Dans l'équipe, **seul le médecin prescrit** ; le psychologue fait des bilans et des psychothérapies mais ne prescrit pas.
 
+> **Le prof demande** (2026) Le **secteur** = un **territoire géographique**, organisé en **parcours gradué**, et le **CMP** ne demande **aucune avance de frais** = VRAI ; « un tarif », « que des psychologues et des médecins » = FAUX (équipes **pluriprofessionnelles**).
+
 ## Soigner l'enfant : psychothérapies et médicaments {#uec24-s2}
 @ Pr Jean-Philippe Raynaud · 8 min · prioritaire
 
@@ -65,6 +67,8 @@ Dans l'équipe, **seul le médecin prescrit** ; le psychologue fait des bilans e
 - Classes utilisées : antidépresseurs, antipsychotiques, anxiolytiques, régulateurs de l'humeur, **méthylphénidate** (un **psychostimulant**, dans le **TDAH**), mélatonine (sommeil).
 
 > **Le prof demande** (2025) Éviter la prescription en 1re intention, accord des deux parents, méthylphénidate = psychostimulant = VRAI. « Une AMM adulte est valable pour l'enfant » = FAUX ; « tous les enfants réagissent de la même manière » = FAUX.
+
+> **Le prof demande** (2026) Soins de l'enfant : approche **multidimensionnelle**, équipes **pluriprofessionnelles**, **psychotropes** possibles, **rééducations** (orthophonie, psychomotricité, ergothérapie) importantes = VRAI ; « la psychothérapie est la seule modalité » = FAUX.
 
 ## La psychiatrie adulte : histoire, secteur, loi, classifications {#uec24-s3}
 @ Pr Christophe Arbus · 11 min · prioritaire
@@ -114,6 +118,8 @@ Exemple : l'**épisode dépressif caractérisé** = tristesse et/ou perte du pla
 
 Plus d'un Français sur 3 aura un trouble mental au cours de sa vie ; les plus fréquents sont les **troubles anxieux**, puis les troubles de l'humeur.
 
+> **Le prof demande** (2026) La **psychiatrie** = branche de la **médecine** qui prévient, diagnostique et traite les maladies mentales, en s'intéressant aussi à la **biologie du cerveau** = VRAI ; « que les troubles neurologiques », « fondée sur l'imagerie », « branche de la psychologie » = FAUX. **Pinel** a **libéré les aliénés de leurs chaînes à Bicêtre** = VRAI ; il n'a inventé ni l'électrochoc, ni le DSM, ni la loi de 1838 (c'est son élève **Esquirol**). Loi du **30 juin 1838** : **un asile par département** = VRAI ; « uniquement le placement d'office », « à l'origine du DSM », « interdit aux familles de demander le placement » = FAUX. Attention : « elle réglemente l'internement » est compté **FAUX** par le corrigé officiel, alors que la loi encadrait bien les placements.
+
 ## Santé mentale : épidémiologie, stigmatisation, prévention {#uec24-s4}
 @ Dr Tudi Gozé · 8 min
 
@@ -139,6 +145,8 @@ Elle a 3 composantes : les **stéréotypes** (« les malades psychiques sont dan
 - Le **handicap psychique** est reconnu par la **loi de 2005** (MDPH, SAMSAH, GEM).
 - Les **Premiers secours en santé mentale** (PSSM) forment des citoyens à repérer, approcher, écouter sans juger, encourager à consulter, et ne jamais rester seul face à un risque suicidaire (**3114** ou urgences).
 
+> **Le prof demande** (2026) La maladie mentale est une « **pathologie de la liberté et de la relation** » qui peut **priver du libre arbitre** = VRAI ; « toujours visible au scanner », « fait rarement peur », « toujours liée à la criminalité » = FAUX.
+
 ## Addictologie : réseaux et parcours de soins {#uec24-s5}
 @ Pr Nicolas Franchitto · 7 min
 
@@ -153,6 +161,8 @@ Elle a 3 composantes : les **stéréotypes** (« les malades psychiques sont dan
 | **SCMR** (salle de consommation à moindre risque) | Pour les usagers très précaires, consommation supervisée |
 
 À l'hôpital : les **ELSA** (équipes de liaison en addictologie) voient les patients hospitalisés pour autre chose, et des filières dédiées existent (cœur et cocaïne, foie, douleur et opioïdes). La région Occitanie a créé le **1er Addictopôle de France** (2021).
+
+> **Le prof demande** (2026) **CJC** : repérage précoce des usages nocifs, accueil et suivi des **familles**, secteur **médico-social** = VRAI ; « que les usagers », « payantes » = FAUX (**gratuites et anonymes**).
 
 ## Les principes communs à toutes les addictions {#uec24-s6}
 @ Pr Nicolas Franchitto · 10 min · prioritaire
@@ -204,6 +214,8 @@ Toutes les drogues agissent sur le **circuit de la récompense** en libérant de
 - Les questionnaires de repérage (ex. **DETA** pour l'alcool) sont rapides mais **ne posent pas le diagnostic**.
 
 > **Piège** (2025) « Il faut **signaler à la justice** les patients qui consomment des produits illicites » = FAUX. « Les patients alcooliques doivent être **signalés à leur employeur** » = FAUX. **Secret médical absolu.** Rechercher les complications psychiatriques, somatiques et sociales = VRAI.
+
+> **Le prof demande** (2026) Repérage : **toujours**, même si on consulte pour autre chose, et le **refaire chaque année** s'il est négatif = VRAI ; « peu utile chez un mineur », « questionnaires longs », « le repérage pose le diagnostic » = FAUX. Alcool : **1 verre standard = 10 g d'alcool pur**, trouble plus fréquent chez l'**homme** = VRAI ; « 1 unité = 10 cL » = FAUX (25 cL de bière, 10 cL de vin ou 3 cL d'alcool fort contiennent chacun 10 g) ; « plus facile à soigner qu'une drogue illicite », « arrêt obligatoire en 6 mois » = FAUX. Cannabis : **THC** principal, plus le rapport **THC/CBD** est élevé plus il est fort, **réduire** peut être un objectif, **irritabilité et perte d'appétit** au sevrage = VRAI ; « mêmes effets chez tout le monde » = FAUX.
 
 ## Pharmacologie des substances psychoactives et réduction des risques {#uec24-s7}
 @ Dr Romain Hacquet · 9 min

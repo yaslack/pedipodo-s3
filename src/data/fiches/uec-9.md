@@ -1,6 +1,6 @@
 # UEC 9 · Pédiatrie
 
-L'examen 2025 comptait **10 QCM**, un ou deux par cours : le pédiatre et les âges de la pédiatrie, la prématurité, le nouveau-né normal, la croissance, la puberté, la motricité, le langage, la mort subite du nourrisson et une maladie infectieuse (les oreillons). Ce sont surtout des **repères d'âge** : la fiche t'explique la logique derrière chaque repère pour que tu n'aies pas à les apprendre par cœur un par un.
+L'examen 2025 comptait **10 QCM**, un ou deux par cours : le pédiatre et les âges de la pédiatrie, la prématurité, le nouveau-né normal, la croissance, la puberté, la motricité, le langage, la mort subite du nourrisson et une maladie infectieuse (les oreillons). L'examen 2026 était en **50 Vrai/Faux** (10 QCM dans l'app) sur les mêmes cours : les 1000 jours et la PMI, l'Apgar, le nouveau-né, la croissance, la puberté, la motricité, le langage, le couchage du bébé et la fièvre. Ce sont surtout des **repères d'âge** : la fiche t'explique la logique derrière chaque repère pour que tu n'aies pas à les apprendre par cœur un par un.
 
 > **Pour retenir** L'enfant n'est **pas un adulte en miniature** : c'est un être **en développement** (physique, psychique, moteur, affectif). La pédiatrie est une spécialité **d'âge** (comme la gériatrie), pas une spécialité d'organe. Tout le cours tourne autour de cette idée : savoir ce qui est **normal à chaque âge** pour repérer ce qui ne l'est pas.
 
@@ -56,6 +56,8 @@ Le **dépistage néonatal** (test de **Guthrie**, quelques gouttes de sang sur p
 - **Médecine scolaire** : bilan à 6 ans, repérage des troubles des apprentissages, **PAI** (projet d'accueil individualisé) pour l'enfant malade chronique.
 - **Carnet de santé** : gratuit, gardé par les parents, couvert par le **secret médical**, il vaut certificat de vaccination.
 - **Droits** : ce sont les parents (autorité parentale) qui décident, mais l'enfant doit être **informé et associé** selon sa maturité. Si des parents refusent un soin et que l'enfant est en danger, le médecin saisit le **procureur** ; en extrême urgence, il soigne immédiatement.
+
+> **Le prof demande** (2026) Les **1000 jours** vont de la **grossesse aux 2 ans** (pas « les 3 premières années après la naissance ») et relient la santé du tout-petit aux maladies de l'adulte = VRAI. Le pédiatre exerce **à l'hôpital et en libéral**, jusqu'aux **18 ans** de l'enfant (pas 15) ; aucun enfant n'est **obligé** d'être suivi par un pédiatre. La PMI reçoit **sans rendez-vous** et repère l'**enfance en danger** = VRAI ; « à l'hôpital », « en CM1-CM2 », « créée après le COVID » = FAUX (centres du département, école **maternelle**, **1945**).
 
 ## Le nouveau-né normal, la prématurité et le RCIU {#uec9-s2}
 @ Dr Laurine Blache · 12 min · prioritaire
@@ -117,6 +119,8 @@ Plus le bébé naît tôt, plus ses organes sont **immatures** : cerveau (hémor
 
 > **Piège** (2025) « La prématurité est une naissance avant **38** SA » = FAUX (37 SA). « Elle est **toujours** associée à un RCIU » = FAUX : un prématuré peut avoir un poids tout à fait normal pour son terme.
 
+> **Le prof demande** (2026) Apgar : fréquence cardiaque, respiration, tonus, réactivité, coloration : **les 5 sont vrais**. Prématurité = **avant 37 SA** et réflexes archaïques présents chez le nouveau-né normal = VRAI. « Hyperextension des 4 membres » = FAUX (il est en **flexion**) ; « PAG = RCIU » = FAUX ; « le périmètre crânien ne sert qu'après 6 mois » = FAUX (on le mesure **dès la naissance**).
+
 ## La croissance staturo-pondérale {#uec9-s3}
 @ Dr Laurine Blache · 10 min · prioritaire
 
@@ -164,6 +168,8 @@ La plupart des enfants finissent à ± 6 cm de cette taille cible. On mesure et 
 
 > **Au cabinet** Le cas d'alerte du cours : un enfant dont la **taille casse brutalement**, qui **grossit**, a **mal à la tête** et **urine beaucoup** → il faut penser à une **tumeur cérébrale** (craniopharyngiome, près de l'hypophyse).
 
+> **Le prof demande** (2026) **50 cm** à la naissance, **100 cm à 4 ans**, **5 cm/an** entre 4 et 12 ans, **accélération** à la puberté = VRAI. « La taille finale ne dépend pas de celle des parents » = FAUX (taille **cible parentale**).
+
 ## La puberté normale et pathologique {#uec9-s4}
 @ Dr Laurine Blache · 9 min · prioritaire
 
@@ -202,6 +208,8 @@ C'est l'**absence de seins après 13 ans** chez la fille, ou l'**absence de dév
 - **retard simple** (fréquent chez le garçon, tout est normal, il démarre juste plus tard).
 
 > **Le prof demande** (2025) Puberté de la fille : commence par les **seins**, accélère la croissance, retard si rien **après 13 ans**, la puberté précoce est plus fréquente chez les filles = VRAI. « Puberté précoce si elle débute avant **10 ans** » = FAUX (**8 ans**).
+
+> **Le prof demande** (2026) Précoce chez la fille **avant 8 ans**, influencée par le **sport** = VRAI. « Plus précoce chez les garçons » = FAUX ; « 1er signe chez la fille = pilosité axillaire » = FAUX (ce sont les **seins**) ; « retardée chez le garçon si rien à 12 ans » = FAUX (**14 ans**).
 
 ## Le développement psychomoteur de 0 à 6 ans {#uec9-s5}
 @ Pr Yves Chaix · 14 min · prioritaire
@@ -268,6 +276,8 @@ Le développement du langage varie beaucoup d'un enfant à l'autre et dépend du
 - **Ne tient pas sa tête à 4 mois**, réflexes archaïques encore là à 6 mois, **pas assis à 9 mois**, **ne marche pas à 18 mois**.
 - Pas de babillage la 1re année, **ne pointe pas du doigt à 12 mois**, **aucun mot à 18 mois**, pas d'association de 2 mots à 24 mois.
 - À la maternelle : ne pédale pas à 3 ans, pas de phrases à 3 ans, ne joue pas à faire semblant à 4 ans, ne saute pas sur un pied ou n'écrit pas son prénom à 6 ans.
+
+> **Le prof demande** (2026) Motricité : assis **avant 9 mois**, marche en moyenne vers **12-15 mois**, l'environnement familial compte = VRAI ; « le 4 pattes précède toujours la marche » = FAUX (certains n'y passent jamais) ; « pas de course avant 3 ans » = FAUX. Langage : gazouillis **avant** babillage, premiers mots vers **12-15 mois**, la **compréhension précède l'expression**, l'environnement compte = VRAI ; « phrase sujet-verbe-complément à 2 ans » = FAUX (à 2 ans, **2 mots associés**).
 
 ## Les principales pathologies de l'enfant {#uec9-s6}
 @ Pr Yves Chaix · 14 min · prioritaire
@@ -343,6 +353,8 @@ Ce sont des troubles qui apparaissent **tôt** (retard avant l'école, difficult
 - **autisme (TSA)** : 1 %.
 
 Certains ont une cause connue (génétique comme l'X fragile, ou acquise comme l'**alcoolisation fœtale**), la plupart non.
+
+> **Le prof demande** (2026) Couchage : partager la **chambre** (pas le lit) jusqu'à **6 mois** = VRAI ; « chambre à 22-24 °C » = FAUX (pièce **pas trop chauffée**, vers **18-20 °C**) ; « couette contre le froid » = FAUX (**turbulette**) ; « sur le ventre » = FAUX ; « tétine interdite » = FAUX (elle est **protectrice**). Fièvre : **> 38 °C**, 1er signe d'infection, risque de **convulsion fébrile** = VRAI ; « plus souvent bactérienne » = FAUX (surtout **virale**) ; « toujours à traiter » = FAUX (on traite l'**inconfort**, pas le chiffre).
 
 ## La paralysie cérébrale {#uec9-s7}
 @ Dr Jeanne Montastruc · 14 min · prioritaire

@@ -8,7 +8,7 @@
   "examFormat": "QCM",
   "status": "finit-sem-50",
   "color": "amber",
-  "coverageNote": "Dernière séance le 9 déc. 2026 (9,5/9,5 h). L'annale 2025-2026 est un quiz Moodle interactif en ligne ; l'annale 2024-2025 et les 5 QCM d'entraînement sont intégrés ici.",
+  "coverageNote": "Dernière séance le 9 déc. 2026 (9,5/9,5 h). Annales 2024-2025 et 2025-2026 (quiz Moodle, corrigé officiel) intégrées, avec les 5 QCM d'entraînement.",
   "sheets": [
     {
       "id": "uec9-s1",
@@ -1377,6 +1377,234 @@
       ],
       "explanation": "La prise en charge rééducative précoce peut et DOIT démarrer avant même de connaître le diagnostic définitif afin de miser sur la plasticité cérébrale. Toxine botulique/baclofène, HABIT-ILE, projet triple et vigilance pubertaire sont exacts.",
       "difficulty": "medium"
+    },
+    {
+      "id": "uec9-m26-q01",
+      "sheetId": "uec9-s1",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le pédiatre et les 1000 premiers jours :",
+      "options": [
+        "La notion des 1000 premiers jours correspond aux trois premières années de vie après la naissance",
+        "Les pédiatres sont les médecins des enfants jusqu'à 15 ans",
+        "Le concept des 1000 premiers jours établit un lien entre des problèmes médicaux à cet âge et des pathologies apparaissant à l'âge adulte",
+        "Les deux lieux principaux d'exercice du pédiatre sont l'intra-hospitalier et le libéral",
+        "En France, les enfants doivent être obligatoirement suivis par un pédiatre"
+      ],
+      "correctIndices": [
+        2,
+        3
+      ],
+      "explanation": "Les 1000 jours vont du début de la grossesse aux 2 ans de l'enfant, pas des 3 ans qui suivent la naissance (A faux), et cette période conditionne la santé d'adulte (C vrai). Le pédiatre suit l'enfant jusqu'à 18 ans (B faux), à l'hôpital ou en libéral (D vrai), mais un généraliste ou la PMI peuvent aussi le suivre : rien n'oblige à voir un pédiatre (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
+    },
+    {
+      "id": "uec9-m26-q02",
+      "sheetId": "uec9-s1",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des services de PMI :",
+      "options": [
+        "Ils reçoivent les enfants sans rendez-vous",
+        "Ils jouent un rôle important dans le dépistage de l'enfance en danger",
+        "Ils sont localisés en intra-hospitalier",
+        "Ils interviennent à l'école primaire en classe de CM1-CM2",
+        "Ils ont été créés après l'épidémie de COVID"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "La PMI dépend du département et reçoit dans des centres de quartier, gratuitement et souvent sans rendez-vous (A vrai), pas à l'hôpital (C faux). Elle repère l'enfance en danger (B vrai). À l'école, elle fait le bilan de 3-4 ans en maternelle, pas en CM1-CM2 (D faux). Elle existe depuis 1945 (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
+    },
+    {
+      "id": "uec9-m26-q03",
+      "sheetId": "uec9-s2",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des domaines évalués par le score d'Apgar :",
+      "options": [
+        "La fréquence respiratoire",
+        "La réactivité",
+        "Le rythme cardiaque",
+        "La coloration cutanée",
+        "Le tonus"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Tout est vrai : le score d'Apgar note de 0 à 2 cinq critères, à 1, 5 et 10 minutes de vie : fréquence cardiaque, respiration, tonus, réactivité et coloration de la peau.",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
+    },
+    {
+      "id": "uec9-m26-q04",
+      "sheetId": "uec9-s2",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant les nouveau-nés :",
+      "options": [
+        "Chez les nouveau-nés normaux, on retrouve une attitude en hyperextension aux membres supérieurs et inférieurs",
+        "La prématurité est définie par une naissance en dessous de 37 semaines d'aménorrhée",
+        "La notion de petit poids pour l'âge gestationnel est la même chose que le retard de croissance intra-utérin",
+        "La mesure du périmètre crânien n'a d'intérêt qu'à partir de l'âge de 6 mois",
+        "Les réflexes archaïques doivent être retrouvés lors de l'examen d'un nouveau-né normal"
+      ],
+      "correctIndices": [
+        1,
+        4
+      ],
+      "explanation": "Le nouveau-né normal a les 4 membres en flexion, pas en hyperextension (A faux). Prématuré = né avant 37 SA (B vrai). Le PAG est un constat de poids à la naissance ; le RCIU est un ralentissement de la croissance pendant la grossesse : ce n'est pas la même chose (C faux). Le périmètre crânien se mesure dès la naissance (35 cm en moyenne) (D faux). Les réflexes archaïques sont présents chez le nouveau-né normal (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
+    },
+    {
+      "id": "uec9-m26-q05",
+      "sheetId": "uec9-s3",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la croissance normale des enfants :",
+      "options": [
+        "À la naissance, la taille des enfants est en moyenne de 50 cm",
+        "La taille moyenne d'un enfant de 4 ans est de 100 cm",
+        "La croissance moyenne entre 4 ans et 12 ans est de 5 cm/an",
+        "À la puberté, on note une accélération de la vitesse de croissance",
+        "La taille définitive des enfants est indépendante de la taille parentale"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "50 cm à la naissance, 100 cm à 4 ans, puis environ 5 cm par an jusqu'à la puberté, qui accélère la croissance (A à D vrais). La taille finale dépend de celle des parents : c'est la taille cible parentale (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
+    },
+    {
+      "id": "uec9-m26-q06",
+      "sheetId": "uec9-s4",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la puberté :",
+      "options": [
+        "Elle débute plus précocement chez les garçons",
+        "Le premier signe chez les filles est l'apparition d'une pilosité axillaire",
+        "Elle est précoce chez les filles lorsqu'elle débute avant 8 ans",
+        "Elle est retardée chez les garçons lorsqu'elle n'a pas débuté à 12 ans",
+        "Elle peut être influencée par la pratique sportive"
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "La puberté commence plus tôt chez les filles (A faux), par le développement des seins (B faux). Elle est précoce avant 8 ans chez la fille (C vrai) et retardée chez le garçon si rien n'a commencé à 14 ans, pas 12 (D faux). Le poids, le stress et le sport intensif peuvent l'influencer (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
+    },
+    {
+      "id": "uec9-m26-q07",
+      "sheetId": "uec9-s5",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le développement moteur des enfants :",
+      "options": [
+        "La station assise doit être acquise avant 9 mois",
+        "La marche est acquise en moyenne entre 12 et 15 mois",
+        "L'acquisition de la marche est systématiquement précédée du déplacement à 4 pattes",
+        "Les enfants ne courent pas avant 3 ans",
+        "L'environnement familial influence les étapes du développement moteur"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Assis avant 9 mois (sinon c'est un signe d'alerte) et marche vers 12-15 mois (A et B vrais). Certains enfants ne passent jamais par le 4 pattes (C faux). Un enfant court bien avant 3 ans (D faux). Le développement dépend des gènes, de l'environnement et du temps (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
+    },
+    {
+      "id": "uec9-m26-q08",
+      "sheetId": "uec9-s5",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le développement du langage des enfants :",
+      "options": [
+        "Le gazouillis précède le babillage",
+        "Les premiers mots sont émis en moyenne entre 12 et 15 mois",
+        "À 2 ans, les enfants doivent faire des phrases comprenant un sujet, un verbe et un complément",
+        "Le développement de la compréhension précède celui de l'expression",
+        "L'environnement familial influence les étapes du développement langagier"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Gazouillis (2-3 mois) puis babillage (6-10 mois), premiers mots vers 12-15 mois (A et B vrais). À 2 ans, l'enfant associe 2 mots ; les petites phrases viennent vers 2-3 ans (C faux). L'enfant comprend avant de savoir dire (D vrai), et l'environnement compte (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
+    },
+    {
+      "id": "uec9-m26-q09",
+      "sheetId": "uec9-s6",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant les recommandations pour le couchage des enfants :",
+      "options": [
+        "La température ambiante de la chambre doit être comprise entre 22 et 24 °C",
+        "Il est recommandé d'utiliser une couette pour éviter l'hypothermie nocturne",
+        "Le couchage sur le ventre est recommandé",
+        "L'utilisation de la tétine est interdite",
+        "Le partage de la chambre avec le nourrisson est encouragé jusqu'à 6 mois"
+      ],
+      "correctIndices": [
+        4
+      ],
+      "explanation": "Pour prévenir la mort subite du nourrisson : chambre pas trop chauffée, autour de 18-20 °C (A faux), pas de couette ni d'oreiller mais une turbulette (B faux), couchage sur le dos (C faux). La tétine est protectrice, pas interdite (D faux). Le bébé dort dans la chambre des parents jusqu'à 6 mois, mais pas dans leur lit (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
+    },
+    {
+      "id": "uec9-m26-q10",
+      "sheetId": "uec9-s6",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la fièvre chez l'enfant :",
+      "options": [
+        "Elle est définie par une température corporelle supérieure à 38 °C",
+        "Elle est le principal signe des infections",
+        "Elle est le plus souvent liée à une infection bactérienne que virale",
+        "Elle nécessite systématiquement un traitement",
+        "Elle expose au risque de crise épileptique hyperthermique"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Fièvre = plus de 38 °C, c'est le principal signe d'infection (A et B vrais). Elle est surtout virale (C faux). On ne traite pas systématiquement le chiffre : on traite l'inconfort de l'enfant (D faux). Elle peut donner une convulsion fébrile (E vrai).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     }
   ],
   "flashcards": [

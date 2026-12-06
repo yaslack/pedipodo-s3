@@ -8,7 +8,7 @@
   "examFormat": "QCM",
   "status": "termine",
   "color": "violet",
-  "coverageNote": "Cours terminés. L'annale 2025-2026 est un quiz Moodle interactif en ligne ; l'annale 2024-2025 et les QCM d'entraînement sont intégrés ici.",
+  "coverageNote": "Cours terminés. Annales 2024-2025 et 2025-2026 (quiz Moodle, corrigé officiel) intégrées, avec les QCM d'entraînement.",
   "sheets": [
     {
       "id": "uec24-s1",
@@ -975,6 +975,230 @@
       ],
       "explanation": "Le déficit induit par le N2O étant FONCTIONNEL, le dosage quantitatif sérique de la vitamine B12 peut paraître normal ! Il faut donc doser l'homocystéine. Les atteintes neurologiques, thromboemboliques et le traitement (arrêt + vitamine B12) sont exacts.",
       "difficulty": "hard"
+    },
+    {
+      "id": "uec24-m26-q01",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la définition de la psychiatrie :",
+      "options": [
+        "Elle s'occupe exclusivement des troubles neurologiques",
+        "Elle a pour objet la prévention, le diagnostic et le traitement des maladies mentales",
+        "Elle se base essentiellement sur les résultats d'imagerie cérébrale",
+        "Elle s'intéresse aussi à la biologie du cerveau",
+        "C'est une branche de la psychologie clinique"
+      ],
+      "correctIndices": [
+        1,
+        3
+      ],
+      "explanation": "La psychiatrie est la branche de la médecine (pas de la psychologie, E faux) qui prévient, diagnostique et traite les maladies mentales (B vrai), en s'intéressant aussi à la biologie du cerveau (D vrai). Elle ne s'occupe pas des troubles neurologiques (A faux) et son diagnostic est clinique, pas fondé sur l'imagerie (C faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
+    },
+    {
+      "id": "uec24-m26-q02",
+      "sheetId": "uec24-s4",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la maladie mentale :",
+      "options": [
+        "C'est une pathologie de la liberté et de la relation",
+        "Elle peut priver le malade de son libre arbitre",
+        "Elle est toujours visible au scanner cérébral",
+        "Elle fait rarement peur à la société",
+        "Elle est systématiquement liée à un comportement criminel"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "La maladie mentale touche la liberté et la relation aux autres, et peut priver du libre arbitre (A et B vrais). Le scanner est le plus souvent normal (C faux). Elle fait peur et elle est stigmatisée (D faux), alors que les malades sont plus souvent victimes qu'auteurs de violence (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
+    },
+    {
+      "id": "uec24-m26-q03",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant Philippe Pinel :",
+      "options": [
+        "Il a inventé l'électroconvulsivothérapie",
+        "Il a brisé les chaînes des aliénés à Bicêtre",
+        "Il a rédigé le DSM-1 (classification des maladies mentales)",
+        "Il a été le premier à parler de neuropsychiatrie",
+        "Il a instauré la loi Esquirol de 1838"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Pinel est connu pour avoir libéré les aliénés de leurs chaînes à Bicêtre en 1793 (B vrai). L'électroconvulsivothérapie date de 1938 (Cerletti et Bini), le DSM-1 de 1952 (Association américaine de psychiatrie), et la loi de 1838 porte le nom de son élève Esquirol (A, C, D, E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
+    },
+    {
+      "id": "uec24-m26-q04",
+      "sheetId": "uec24-s3",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la loi du 30 juin 1838 (Esquirol) :",
+      "options": [
+        "Elle autorise la création d'un asile par département",
+        "Elle réglemente l'internement des malades mentaux",
+        "Elle institue uniquement le placement d'office",
+        "Elle est à l'origine du DSM (classification des maladies mentales)",
+        "Elle interdit l'intervention des familles dans le placement"
+      ],
+      "correctIndices": [
+        0
+      ],
+      "explanation": "La loi Esquirol crée un asile par département (A vrai). Elle prévoit deux placements : d'office (par le préfet) et volontaire (à la demande de la famille), donc pas uniquement d'office (C faux) et pas sans les familles (E faux). Elle n'a rien à voir avec le DSM (D faux). Attention : B est compté FAUX par le corrigé officiel, alors que la loi encadrait bien ces placements. Retiens la réponse du corrigé.",
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
+    },
+    {
+      "id": "uec24-m26-q05",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le repérage ou dépistage en addictologie :",
+      "options": [
+        "Le repérage chez un mineur est peu contributif",
+        "Il faut toujours repérer lors d'une consultation, même pour un motif autre que l'addiction",
+        "Le repérage repose sur des questionnaires longs qui freinent sa qualité",
+        "Si le repérage est négatif, on doit le proposer de nouveau au moins une fois par an",
+        "Grâce au repérage, le diagnostic d'addiction est posé"
+      ],
+      "correctIndices": [
+        1,
+        3
+      ],
+      "explanation": "On repère à chaque consultation, quel que soit le motif (B vrai), et on recommence au moins une fois par an si c'est négatif (D vrai). Le repérage est utile dès l'adolescence (A faux), il repose sur des questionnaires courts comme le DETA (C faux) et il ne pose pas le diagnostic : il oriente vers une évaluation (E faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
+    },
+    {
+      "id": "uec24-m26-q06",
+      "sheetId": "uec24-s5",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant les consultations jeunes consommateurs (CJC) :",
+      "options": [
+        "Elles assurent le repérage précoce des usages nocifs",
+        "Elles accueillent uniquement les usagers",
+        "Elles proposent un suivi aux familles d'usagers",
+        "Elles font partie du secteur médico-social",
+        "Elles sont payantes selon un forfait annuel"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Les CJC repèrent tôt les usages nocifs (A vrai), reçoivent aussi les familles (B faux, C vrai) et font partie du médico-social (D vrai). Elles sont gratuites et anonymes (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
+    },
+    {
+      "id": "uec24-m26-q07",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant l'alcool :",
+      "options": [
+        "Une unité standard d'alcool comprend 10 g d'alcool pur",
+        "Une unité standard d'alcool se mesure par verre de 10 centilitres",
+        "Le trouble de l'usage d'alcool est plus fréquent chez l'homme",
+        "La prise en charge du patient dépendant à l'alcool est plus facile comparée à une addiction à une substance illicite",
+        "Le patient doit arrêter la consommation d'alcool en six mois maximum pour être sûr de ne pas rechuter"
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "explanation": "1 verre standard = 10 g d'alcool pur (A vrai), quel que soit le volume : 25 cL de bière, 10 cL de vin ou 3 cL d'alcool fort (B faux). Le trouble est plus fréquent chez l'homme (C vrai). L'alcool n'est pas plus facile à soigner qu'une drogue illicite (D faux), et il n'y a pas de délai imposé : on avance au rythme du patient (E faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
+    },
+    {
+      "id": "uec24-m26-q08",
+      "sheetId": "uec24-s6",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le cannabis :",
+      "options": [
+        "Le cannabis comprend du tétrahydrocannabinol (THC), qui est la principale substance psychoactive",
+        "Le cannabis est responsable des mêmes effets aigus chez tous les individus",
+        "Plus le rapport THC/CBD (cannabidiol) est élevé, plus le cannabis est puissant",
+        "La réduction de la consommation peut être un objectif du suivi",
+        "L'irritabilité et l'anorexie sont fréquentes en cas de sevrage"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Proche de l'annale 2025. Le THC est la substance psychoactive principale, et plus il domine le CBD, plus le cannabis est fort (A et C vrais). Réduire peut être un objectif (D vrai) ; irritabilité et perte d'appétit sont fréquentes au sevrage (E vrai). Les effets varient d'une personne à l'autre (B faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
+    },
+    {
+      "id": "uec24-m26-q09",
+      "sheetId": "uec24-s1",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le secteur de psychiatrie infanto-juvénile :",
+      "options": [
+        "Le terme secteur désigne un territoire géographique",
+        "Le terme secteur désigne un tarif dont les familles devront s'acquitter pour les soins",
+        "Les familles accèdent aux soins en CMP (centre médico-psychologique) sans avancer de paiement",
+        "Le secteur de psychiatrie infanto-juvénile est organisé selon un parcours gradué de soins",
+        "Les équipes qui composent le secteur comprennent uniquement des psychologues et des médecins"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Le secteur est un territoire géographique, pas un tarif (A vrai, B faux). Au CMP, les soins sont sans avance de frais (C vrai), dans un parcours gradué (D vrai). Les équipes sont pluriprofessionnelles : infirmiers, orthophonistes, psychomotriciens, éducateurs, assistants sociaux… (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
+    },
+    {
+      "id": "uec24-m26-q10",
+      "sheetId": "uec24-s2",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des modalités de soins en psychiatrie de l'enfant et de l'adolescent :",
+      "options": [
+        "L'approche est multidimensionnelle",
+        "Les équipes sont pluriprofessionnelles",
+        "La psychothérapie est la seule modalité de soins proposée",
+        "Les médicaments psychotropes font partie de l'arsenal thérapeutique",
+        "Les rééducations (orthophonie, psychomotricité, ergothérapie) occupent une place importante dans les soins proposés"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Le soin de l'enfant est multidimensionnel et pluriprofessionnel (A et B vrais) : psychothérapies, mais aussi psychotropes et rééducations (D et E vrais). La psychothérapie n'est donc pas la seule modalité (C faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     }
   ],
   "flashcards": [

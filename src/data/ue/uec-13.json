@@ -8,7 +8,7 @@
   "examFormat": "QCM",
   "status": "reste-2h",
   "color": "pink",
-  "coverageNote": "Il restera 2 h de cours après la sem. 50 (8/10 h). Annale 2025-2026 en quiz Moodle interactif (les 3 QCM d'entraînement et la grille des concepts sont intégrés ici).",
+  "coverageNote": "Il restera 2 h de cours après la sem. 50 (8/10 h). Annale 2025-2026 (quiz Moodle, corrigé officiel) intégrée, avec les 3 QCM d'entraînement et la grille des concepts. Pas d'annale 2024-2025.",
   "sheets": [
     {
       "id": "cm1-2-intro-sociologie-sante",
@@ -1057,6 +1057,234 @@
       ],
       "explanation": "C'est Anselm Strauss (1985) qui est l'auteur du concept de « trajectoire de maladie », tandis que Talcott Parsons est l'auteur du « rôle de malade » (E faux). A, B, C et D sont exacts.",
       "difficulty": "medium"
+    },
+    {
+      "id": "uec13-m26-q01",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des critères de définition d'un fait social :",
+      "options": [
+        "Le critère d'extériorité",
+        "Le critère de coercition",
+        "Le critère de régulation",
+        "Le critère de généralité",
+        "Le critère d'historicité"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Pour Durkheim, un fait social est extérieur à l'individu, s'impose à lui (coercition), est général dans le groupe et historique (il a une histoire). La « régulation » n'en fait pas partie (C faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
+    },
+    {
+      "id": "uec13-m26-q02",
+      "sheetId": "cm1-2-intro-sociologie-sante",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Selon Pierre Bourdieu, des capitaux désignent des différenciations entre les groupes sociaux. Lesquels ?",
+      "options": [
+        "Le capital symbolique",
+        "Le capital social",
+        "Le capital biologique",
+        "Le capital culturel",
+        "Le capital économique"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "Les 4 capitaux de Bourdieu : économique (argent, patrimoine), culturel (diplômes, savoirs), social (réseau) et symbolique (prestige, reconnaissance). Il n'y a pas de capital « biologique » (C faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
+    },
+    {
+      "id": "uec13-m26-q03",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos du concept de genre en sociologie, il s'agit :",
+      "options": [
+        "D'un déterminant social de santé",
+        "D'une catégorie sociale",
+        "D'une différenciation sociale par l'apprentissage des rôles sociaux",
+        "D'un titre",
+        "D'une situation matrimoniale"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Le genre est une catégorie sociale, construite par l'apprentissage des rôles masculins et féminins, et c'est un déterminant social de santé (A, B, C vrais). Ce n'est ni un titre (Monsieur/Madame) ni une situation matrimoniale (D et E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
+    },
+    {
+      "id": "uec13-m26-q04",
+      "sheetId": "cm4-5-socialisations-corps-parcours",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "L'hexis corporelle est une manifestation incorporée de l'habitus. Elle permet d'identifier :",
+      "options": [
+        "Des normes corporelles",
+        "Des cultures somatiques",
+        "Des manières différenciées de verbaliser des symptômes",
+        "Un idéal-type",
+        "Des appartenances de classe"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "L'hexis corporelle, c'est l'habitus inscrit dans le corps : elle révèle des normes corporelles, des cultures somatiques, des façons de dire ses symptômes et l'appartenance de classe (A, B, C, E vrais). L'idéal-type est un outil de méthode de Max Weber, sans rapport (D faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
+    },
+    {
+      "id": "uec13-m26-q05",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos du gradient social de santé :",
+      "options": [
+        "C'est une norme",
+        "C'est un comportement à risque",
+        "C'est l'association entre la position dans la hiérarchie sociale et l'état de santé",
+        "C'est le locus de contrôle",
+        "Il est différent selon le genre"
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "Le gradient social de santé décrit le fait que la santé s'améliore à chaque marche de l'échelle sociale (C vrai), et il n'est pas le même chez les hommes et les femmes (E vrai). Ce n'est ni une norme, ni un comportement, ni le locus de contrôle (A, B, D faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
+    },
+    {
+      "id": "uec13-m26-q06",
+      "sheetId": "grille-concepts-cles-uec13",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos du concept de déviance en sociologie :",
+      "options": [
+        "Il peut engendrer des sanctions sociales",
+        "Il désigne une conduite, un comportement ou une attitude qui s'écarte des normes sociales en vigueur",
+        "Il s'oppose aux règles",
+        "Il est fixe selon les époques et les lieux, la déviance ne varie pas",
+        "C'est une norme"
+      ],
+      "correctIndices": [
+        0,
+        1
+      ],
+      "explanation": "La déviance est un comportement qui s'écarte des normes en vigueur et qui peut être sanctionné (A et B vrais). Elle se définit par rapport aux normes, elle n'est pas « contre les règles » en soi (C faux), elle varie selon les époques et les lieux (D faux) et ce n'est pas une norme (E faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
+    },
+    {
+      "id": "uec13-m26-q07",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos du pluralisme thérapeutique :",
+      "options": [
+        "C'est une pratique répandue dans une société très sanitarisée",
+        "C'est une obligation",
+        "C'est une spécialité médicale",
+        "C'est un modèle scientifique médical",
+        "C'est le recours à plusieurs types de modèles thérapeutiques (biomédical, tradipraticiens, soins non conventionnels)"
+      ],
+      "correctIndices": [
+        0,
+        4
+      ],
+      "explanation": "Le pluralisme thérapeutique, c'est le fait de circuler entre plusieurs recours (biomédecine, tradipraticiens, soins non conventionnels), et c'est courant même dans une société très médicalisée comme la nôtre (A et E vrais). Ce n'est ni une obligation, ni une spécialité, ni un modèle scientifique (B, C, D faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
+    },
+    {
+      "id": "uec13-m26-q08",
+      "sheetId": "cm6-inegalites-sociales-sante",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des déterminants sociaux de santé :",
+      "options": [
+        "La socialisation",
+        "La catégorie socioprofessionnelle",
+        "La résilience",
+        "L'hygiène",
+        "Le genre"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Socialisation, catégorie socioprofessionnelle et genre sont des déterminants sociaux de santé (A, B, E vrais). La résilience (capacité individuelle à rebondir) et l'hygiène ne sont pas des déterminants sociaux (C et D faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
+    },
+    {
+      "id": "uec13-m26-q09",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Parmi ces modèles, lesquels sont des modèles étiologiques définis par l'anthropologue François Laplantine ?",
+      "options": [
+        "Le modèle ontologique",
+        "Le modèle prophylactique",
+        "Le modèle réflexif",
+        "Le modèle additif",
+        "Le modèle endogène"
+      ],
+      "correctIndices": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Laplantine range ses modèles étiologiques en couples : ontologique / relationnel, exogène / endogène, additif / soustractif, maléfique / bénéfique. « Prophylactique » et « réflexif » n'en font pas partie (B et C faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
+    },
+    {
+      "id": "uec13-m26-q10",
+      "sheetId": "anthropo-3-pluralisme-interculturalite",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "En anthropologie, un « idiome de détresse » renvoie :",
+      "options": [
+        "À un diagnostic psychiatrique",
+        "À un genre",
+        "À une manière culturelle d'exprimer sa plainte",
+        "À une étiologie",
+        "À une représentation sociale"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Un idiome de détresse est une façon, codée par la culture, d'exprimer sa souffrance (C vrai), par exemple « j'ai mal partout ». Ce n'est ni un diagnostic, ni un genre, ni une cause de maladie, ni une représentation sociale (A, B, D, E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
     }
   ],
   "flashcards": [

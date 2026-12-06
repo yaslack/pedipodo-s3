@@ -1,6 +1,6 @@
 # UEC 10 · Gérontologie
 
-L'examen 2025 comptait **20 QCM** sur les 8 cours : fragilité, évaluation gériatrique, dépendance iatrogène, iatrogénie médicamenteuse, troubles cognitifs et mémoire, douleur, chutes, dénutrition, déprise et protection sociale. Le prof aime les QCM où **presque tout est vrai** : il teste surtout si tu as compris les définitions et le bon sens gériatrique.
+L'examen 2025 comptait **20 QCM** sur les 8 cours : fragilité, évaluation gériatrique, dépendance iatrogène, iatrogénie médicamenteuse, troubles cognitifs et mémoire, douleur, chutes, dénutrition, déprise et protection sociale. L'examen 2026 était plus long : **100 Vrai/Faux** (20 QCM dans l'app), et la **prise en charge sociale** (APA, GIR, protection juridique, Via Trajectoire) y pesait lourd, avec 20 propositions. Le prof aime les QCM où **presque tout est vrai** : il teste surtout si tu as compris les définitions et le bon sens gériatrique.
 
 > **Pour retenir** Trois idées traversent toute l'UE. 1) Les personnes âgées sont **très différentes entre elles** : la plupart sont **robustes**, pas fragiles. 2) La **fragilité est réversible**, la **dépendance** beaucoup moins : tout l'enjeu est d'agir avant. 3) Chez la personne âgée, tout se présente de façon **atypique** (une douleur ou une dénutrition peuvent se manifester par une confusion ou une chute) : il faut **chercher**.
 
@@ -70,6 +70,8 @@ Le programme **ICOPE** (OMS) dépiste la perte d'autonomie en surveillant **5 ca
 
 > **Piège** (2025) « ADL et IADL sont assez peu utilisées en pratique » = FAUX. MMSE = cognition, vitesse de marche prédictive, traitements évalués systématiquement, Zarit = fardeau de l'aidant = VRAI.
 
+> **Le prof demande** (2026) Vieillissement : processus **lent et physiologique** qui modifie la structure des organes, accéléré par les maladies chroniques, avec une forme **pathologique** (perte d'autonomie) = VRAI ; « uniquement génétique » = FAUX. EGS : **globale et multidimensionnelle**, faite par plusieurs professionnels avec des échelles validées, pour **repérer les fragilités et prévenir** = VRAI ; « faisable n'importe quand, même en phase aiguë » = FAUX ; « le test des 5 mots évalue l'humeur » = FAUX (il teste la **mémoire**). ADL : **cotée sur 6**, autonome à **6/6** = VRAI ; « l'ADL évalue le téléphone, les papiers, les activités instrumentales » = FAUX (c'est l'**IADL**). « ADL et IADL validées au niveau international » est compté **FAUX** par le corrigé officiel.
+
 ## Pharmacologie et iatrogénie médicamenteuse {#pharmacologie-iatrogenie}
 @ Mathilde Strumia · 11 min · prioritaire
 
@@ -114,6 +116,8 @@ La **polymédication** (souvent 5 médicaments ou plus) est le **premier facteur
 - **Médicament potentiellement inapproprié** (liste de Laroche) : rapport bénéfice/risque défavorable alors qu'il existe mieux. Attention, « potentiellement inapproprié » **ne veut pas dire contre-indiqué**.
 
 L'**adhésion** au traitement est mise à mal par la polymédication, les changements d'ordonnance (sortie d'hôpital), les troubles cognitifs, une forme difficile à avaler. La **canicule** et l'**isolement** sont aussi des situations à risque.
+
+> **Le prof demande** (2026) L'iatrogénie peut venir d'un **acte chirurgical**, d'une **erreur de diagnostic**, d'un médicament **bien utilisé** ou d'une erreur dans le **circuit du médicament** = VRAI ; « elle ne concerne que les médicaments » = FAUX. Sevrage après arrêt brutal d'un anxiolytique, rétention urinaire sous anticholinergique qui **prolonge l'hospitalisation** (= **grave**), choc anaphylactique, hémorragie sous anticoagulant à dose normale = effets indésirables, VRAI. « Parler d'**évènement** indésirable suppose un lien de cause » = FAUX : c'est l'**effet** indésirable qui suppose le lien.
 
 ## Troubles neurocognitifs : Alzheimer, corps de Lewy, vasculaire {#troubles-neurocognitifs}
 @ Dr Davide Angioni · 13 min · prioritaire
@@ -175,6 +179,8 @@ Le **MMSE** évalue **toutes** les fonctions cognitives de façon globale (orien
   - des **fluctuations** (bon jour, mauvais jour) ;
   - un **trouble du sommeil paradoxal** (elle « vit » ses rêves en bougeant).
 
+> **Le prof demande** (2026) TNC mineur : déficit **objectif** aux tests, **sans retentissement** sur l'autonomie, c'est un **syndrome** = VRAI ; « ne peut pas être dû à un Alzheimer » = FAUX (c'est souvent son **début**) ; « peut s'expliquer par une confusion » = FAUX. Facteurs de risque : **HTA, diabète, traumatisme crânien, sédentarité** = VRAI ; « obésité en **fin** de vie » = FAUX. Mémoire : encodage, stockage, récupération ; 5 mots de Dubois = mémoire **épisodique** = VRAI ; « problème de récupération = hippocampe » = FAUX ; « le MMSE ne teste que la mémoire » = FAUX (test **global**). Bizarrerie du corrigé : « un trouble de mémoire entraîne toujours une perte d'autonomie » y est compté **VRAI**.
+
 ## La douleur chez la personne âgée {#douleur-personne-agee}
 @ Dr Mélanie Sarraut · 11 min · prioritaire
 
@@ -221,6 +227,8 @@ Les objectifs : une douleur de fond faible, un **sommeil préservé**, l'autonom
 - **Médicaments** : commencer **petit et augmenter doucement**, un seul à la fois, prévenir la **constipation** sous morphine, être vigilant en canicule.
 
 > **Le prof demande** (2025) Cas d'une patiente de 84 ans avec fractures vertébrales : préserver le **sommeil**, stratégies **non médicamenteuses**, travail du **positionnement avec l'ergothérapeute** = VRAI. « Évaluer seulement la douleur de fond sans s'occuper des pics » = FAUX ; « la posture du soignant n'a pas d'impact » = FAUX.
+
+> **Le prof demande** (2026) La douleur peut se traduire par une **confusion** ; **Doloplus** sert surtout aux douleurs **chroniques** = VRAI. FAUX : « le fécalome est rare » (il est **fréquent**) ; « l'EVA en 1re intention » (on préfère l'**échelle verbale simple**) ; « le DN4 est inutilisable si la personne communique mal » (compté faux par le corrigé).
 
 ## Troubles de la marche, de l'équilibre et chutes {#marche-equilibre-chutes}
 @ Dr Marie Mommeja · 12 min · prioritaire
@@ -280,6 +288,8 @@ On cherche aussi une **hypotension orthostatique** : la tension baisse de **plus
 La prise en charge est **globale** : relire l'**ordonnance**, **vitamine D** (et traitement de l'ostéoporose), évaluation **nutritionnelle**, bilan **cognitif**, **kinésithérapie** (équilibre, force, apprendre à se relever du sol), **aménagement du domicile** (ergothérapeute, barres d'appui, chaussage adapté, téléassistance), correction de la vue.
 
 > **Le prof demande** (2025) Prise en charge après une chute : vitamine D, évaluation nutritionnelle, bilan cognitif, kiné, aménagement du domicile = **tout est VRAI**.
+
+> **Le prof demande** (2026) 1 personne sur 2 chute à 85 ans, le risque est plus grand **si on est déjà tombé**, le vieillissement normal y prédispose = VRAI ; « la vitesse de marche ne joue pas » et « pas davantage d'entrée en institution après une chute » = FAUX. Le risque augmente avec les **troubles exécutifs**, les **antihypertenseurs**, l'**ostéoporose** = VRAI ; « sans sarcopénie » et « être un homme » = FAUX. Test d'**équilibre** : seule la manœuvre de **Romberg** = VRAI ; MMS, hypotension orthostatique, ECG et (selon le corrigé) Timed Up and Go = FAUX.
 
 ## Nutrition et dénutrition {#nutrition-denutrition}
 @ Dr M. Briand · 13 min · prioritaire
@@ -351,6 +361,8 @@ La dénutrition entraîne **chutes**, **infections**, mauvaise **cicatrisation**
 3. **Compléments nutritionnels oraux (CNO)** : environ 400 kcal et/ou 30 g de protéines par jour, **en plus** des repas, pas à la place.
 4. Nutrition par sonde (entérale) si ça ne suffit pas ; par perfusion seulement si l'intestin ne fonctionne pas.
 
+> **Le prof demande** (2026) VRAI : formule de **Chumlea** (taille d'une personne qui ne tient pas debout), maigreur = **IMC < 22**, force testée par le **lever de chaise**, besoins = **30 kcal/kg/j**, activité **modérée ~30 min** la plupart des jours, dénutrition chez **30 à 70 %** des hospitalisés, dénutrition = **risque d'infection**. FAUX : « maigreur = IMC > 29,9 », « peser tous les 3 mois en ville » (selon le corrigé), « protéines 0,5 g/kg/j » (**1 à 1,2**), « 20 kcal/kg/j », « perdre 10 % en 6 mois, c'est normal » (c'est un **critère de dénutrition**), « les besoins diminuent avec l'âge », « le MNA dépiste l'obésité », « MNA < 17 = bon état » (**< 17 = dénutrition**).
+
 ## Sociologie du vieillissement et déprise {#sociologie-vieillissement}
 @ Yves Morales & Pascale Manuello · 8 min
 
@@ -378,6 +390,8 @@ Le concept de **déprise** (Clément et Drulhe) décrit un **travail actif** de 
 - Quand la personne **subit** les changements au lieu de les négocier, on parle de **déprise inquiète** (sentiment d'inutilité, dépression).
 
 > **Le prof demande** (2025) Déprise : maintien de l'identité malgré le passage du temps ; changement progressif ou brutal ; trajectoires façonnées par les positions sociales antérieures ; processus normal mais non homogène = VRAI. « Les personnes âgées n'ont plus **aucune prise** sur leur environnement » = FAUX.
+
+> **Le prof demande** (2026) Exactement les **mêmes propositions** qu'en 2025, avec les mêmes réponses : seule « plus aucune prise sur leur environnement » est FAUSSE.
 
 ## Environnement social, aides et protection {#environnement-social-aides}
 @ Sonia Caubit · 9 min
@@ -419,3 +433,5 @@ S'y ajoutent la téléassistance, le portage de repas, l'accueil de jour, l'héb
 - **Tant que la personne peut exprimer sa volonté**, elle peut signer un **mandat de protection future** pour choisir à l'avance qui la représentera.
 - **Quand elle ne peut plus** : **habilitation familiale** (un proche est autorisé à agir), ou mesures du juge, de la plus légère à la plus lourde : **sauvegarde de justice → curatelle → tutelle**.
 - La personne protégée reste **libre de choisir où elle vit** (sauf danger attesté par un médecin) et son avis est toujours recherché.
+
+> **Le prof demande** (2026) VRAI : l'**APA** aide aussi à payer l'EHPAD et va de **GIR 1 à 4** (donc GIR 3 oui) ; **séjours de répit** en EHPAD ; **3977** = maltraitance des personnes âgées ; l'auxiliaire de vie fait les repas ; accueil de jour et dossier d'EHPAD sur **Via Trajectoire** ; la grille **AGGIR** mesure l'autonomie et oriente vers le bon dispositif ; les **unités protégées** accueillent les grandes dépendances ; le reste à charge de la dépendance donne un **avantage fiscal** ; les enfants représentent leur parent par l'**habilitation familiale**. FAUX : APA attribuée par la **caisse de retraite** ou payée par les **mairies** (c'est le **département**) ; le **notaire** choisit le représentant (c'est le **juge**) ; seuls les travailleurs sociaux peuvent signaler une maltraitance (**tout le monde** peut) ; l'ASH n'est pas récupérable sur la succession (elle **l'est**) ; la tutelle est le 1er degré (c'est la **sauvegarde de justice**) ; Via Trajectoire en **temps réel** ; GIR 1 = autonome (**dépendance totale**).

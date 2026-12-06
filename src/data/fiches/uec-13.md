@@ -1,6 +1,6 @@
 # UEC 13 · Sociologie et anthropologie
 
-Il n'y a pas encore d'annales officielles pour cette UE : ce qui fait foi, c'est la **grille des concepts** distribuée par l'équipe (elle liste tout ce qui peut tomber) et les **3 QCM d'entraînement officiels**. Règle annoncée : chaque QCM a **au moins une réponse vraie et au moins une fausse**.
+La seule annale officielle est celle de **2026** (50 Vrai/Faux, 10 QCM dans l'app : fait social, capitaux de Bourdieu, genre, hexis, gradient, déviance, pluralisme, déterminants sociaux, modèles de Laplantine, idiome de détresse). Moodle prévient qu'elle ne colle pas forcément aux cours de cette année : ce qui fait foi reste la **grille des concepts** distribuée par l'équipe (elle liste tout ce qui peut tomber) et les **3 QCM d'entraînement officiels**. Règle annoncée : chaque QCM a **au moins une réponse vraie et au moins une fausse**.
 
 En sociologie, les QCM testent surtout **qui a dit quoi** (un auteur ↔ un concept) et la **différence entre deux notions proches**. La fiche met donc à chaque fois un auteur, une idée simple et un exemple tiré du soin.
 
@@ -67,6 +67,8 @@ C'est un modèle **asymétrique** (le médecin sait, le patient obéit) mais **c
   - **symbolique** (prestige, reconnaissance).
 
 > **Pour retenir** Les 4 capitaux de Bourdieu : **É-C-S-S** = **É**conomique, **C**ulturel, **S**ocial, **S**ymbolique. Un patient pauvre en capital culturel aura plus de mal à comprendre une ordonnance ; pauvre en capital social, il n'aura personne pour l'aider à trouver un spécialiste.
+
+> **Le prof demande** (2026) Critères du **fait social** (Durkheim) : **extériorité, coercition, généralité, historicité** = VRAI ; « régulation » = FAUX. Capitaux de **Bourdieu** : **économique, culturel, social, symbolique** = VRAI ; « biologique » = FAUX.
 
 ## Action publique en santé et prévention {#cm3-action-publique-sante}
 @ Yves Morales · 9 min · prioritaire
@@ -145,6 +147,8 @@ Le **sexe** est biologique, le **genre** est **social** : ce que la société at
 - **Anselm Strauss** : la **trajectoire de maladie**. Ce n'est pas l'histoire médicale : c'est tout le **travail** que la maladie demande au malade, à ses proches et aux soignants pour **organiser la vie avec la maladie**. Elle se **négocie** en permanence entre eux.
 - **Michael Bury** : la **rupture biographique**. Une maladie chronique **casse** le cours normal de la vie : ce qui allait de soi ne va plus de soi, l'identité est bousculée, il faut s'adapter.
 
+> **Le prof demande** (2026) Le **genre** est une **catégorie sociale**, une différenciation par l'**apprentissage des rôles** et un **déterminant social de santé** = VRAI ; « un titre », « une situation matrimoniale » = FAUX. L'**hexis corporelle** révèle des **normes corporelles**, des **cultures somatiques**, des façons de **dire ses symptômes** et l'**appartenance de classe** = VRAI ; « un idéal-type » = FAUX (outil de méthode de **Weber**).
+
 ## Inégalités sociales de santé {#cm6-inegalites-sociales-sante}
 @ Yves Morales · 10 min · prioritaire
 
@@ -183,6 +187,8 @@ Le **sexe** est biologique, le **genre** est **social** : ce que la société at
 - Danger du « **blâmer la victime** » : un même message de prévention pour tous peut **creuser** les inégalités.
 - **Discriminations** : le « **syndrome méditerranéen** » est un **stéréotype raciste** selon lequel certains patients exagéreraient leur douleur. L'**âgisme** fait sous-traiter la douleur des personnes âgées.
 - **Équité** en santé : l'absence de différences de santé **évitables et injustes** entre groupes sociaux.
+
+> **Le prof demande** (2026) Le **gradient social de santé** = le lien entre la **position dans la hiérarchie sociale** et l'**état de santé**, et il **diffère selon le genre** = VRAI ; « une norme », « un comportement à risque », « le locus de contrôle » = FAUX. Déterminants sociaux de santé : **socialisation, catégorie socioprofessionnelle, genre** = VRAI ; « résilience », « hygiène » = FAUX.
 
 ## Anthropologie : décentrer son regard {#anthropo-1-introduction}
 @ Jocelyn Leyva Santoyo · 7 min
@@ -286,6 +292,8 @@ Laplantine les range en **4 couples** :
 
 Le patient a la **liberté de culte** et ne doit pas être discriminé ; l'agent public, lui, doit rester **neutre**. Un adulte peut refuser un soin, sauf urgence vitale sans alternative après avoir tenté de le convaincre. Pour un **enfant en danger**, le médecin soigne quel que soit l'avis de la famille.
 
+> **Le prof demande** (2026) **Pluralisme thérapeutique** = recourir à **plusieurs modèles** de soins (biomédecine, tradipraticiens, soins non conventionnels), **courant même dans une société très médicalisée** = VRAI ; « une obligation », « une spécialité médicale », « un modèle scientifique » = FAUX. Modèles de **Laplantine** : **ontologique, additif, endogène** = VRAI ; « prophylactique », « réflexif » = FAUX. **Idiome de détresse** = une **manière culturelle d'exprimer sa plainte** = VRAI ; « un diagnostic psychiatrique », « un genre », « une étiologie », « une représentation sociale » = FAUX.
+
 ## La grille officielle : les concepts qui restent {#grille-concepts-cles-uec13}
 @ Synthèse officielle UEC 13 · 8 min · prioritaire
 
@@ -323,3 +331,5 @@ Le patient a la **liberté de culte** et ne doit pas être discriminé ; l'agent
 - **Stigmate** (Erving **Goffman**) : un attribut qui **discrédite** la personne aux yeux des autres et abîme son identité sociale (une amputation, une maladie visible).
 
 > **Pour retenir** Les auteurs annoncés comme incontournables : **Durkheim** (fait social, anomie), **Weber** (idéal-type), **Bourdieu** (habitus, capitaux, champ, hexis), **Mead** (socialisation primaire), **Parsons** (rôle de malade), **Freidson** (domination médicale), **Strauss** (trajectoire, négociation), **Lévi-Strauss** (ethnographie, ethnologie, anthropologie), **Laplantine** (8 modèles étiologiques).
+
+> **Le prof demande** (2026) La **déviance** = une conduite qui **s'écarte des normes** en vigueur et peut entraîner des **sanctions sociales** = VRAI ; « elle s'oppose aux règles », « elle est fixe dans le temps et l'espace », « c'est une norme » = FAUX (elle **varie** selon les époques et les lieux).

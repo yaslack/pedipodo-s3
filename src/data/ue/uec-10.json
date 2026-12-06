@@ -8,7 +8,7 @@
   "examFormat": "QCM",
   "status": "reste-2h",
   "color": "cyan",
-  "coverageNote": "Il restera 2 h de cours après la sem. 50. Cours Dr Mommeja 2026 verrouillé sur Moodle (version 2025 incluse). Annale 2025-2026 en quiz Moodle interactif. Nutrition : cours 2026 du Dr Briand intégré (quiz officiels du cours inclus).",
+  "coverageNote": "Il restera 2 h de cours après la sem. 50. Cours Dr Mommeja 2026 verrouillé sur Moodle (version 2025 incluse). Annales 2024-2025 et 2025-2026 (quiz Moodle, corrigé officiel) intégrées. Nutrition : cours 2026 du Dr Briand intégré (quiz officiels du cours inclus).",
   "sheets": [
     {
       "id": "vieillissement-egs",
@@ -1723,6 +1723,464 @@
       ],
       "explanation": "A, B, C, D. E faux : réévaluation à 7 ou 15 jours selon le statut nutritionnel et les apports spontanés.",
       "difficulty": "medium"
+    },
+    {
+      "id": "uec10-m26-q01",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos du vieillissement :",
+      "options": [
+        "Le vieillissement amène des modifications structurelles des organes",
+        "Il s'agit d'un processus lent et physiologique",
+        "Le vieillissement des organes peut être accéléré notamment en lien avec les maladies chroniques",
+        "Le vieillissement est uniquement la résultante des facteurs génétiques liés à la personne",
+        "Il existe un vieillissement pathologique qui se traduit notamment par une perte d'autonomie chez la personne âgée"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Le vieillissement est un processus lent et normal qui modifie la structure des organes, accéléré par les maladies chroniques, avec une forme pathologique qui mène à la perte d'autonomie. Il ne dépend pas que des gènes : l'environnement et le mode de vie comptent (D faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 1
+    },
+    {
+      "id": "uec10-m26-q02",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant l'évaluation gériatrique standardisée (EGS) :",
+      "options": [
+        "Elle peut être réalisée dans n'importe quelle situation et notamment en contexte aigu chez un patient hospitalisé",
+        "Elle permet de détecter des fragilités dans les domaines gériatriques et de mettre en place des mesures de prévention",
+        "Elle comprend différentes échelles validées et peut être réalisée par différents professionnels de santé",
+        "Le test des 5 mots permet d'évaluer les patients sur leur statut thymique",
+        "Il s'agit d'une évaluation globale et multidimensionnelle de la personne âgée"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "L'EGS est une évaluation globale et multidimensionnelle, faite par plusieurs professionnels avec des échelles validées, pour repérer les fragilités et prévenir (B, C, E vrais). On ne la fait pas en pleine phase aiguë : les résultats seraient faussés (A faux). Le test des 5 mots évalue la mémoire, pas l'humeur (D faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 2
+    },
+    {
+      "id": "uec10-m26-q03",
+      "sheetId": "vieillissement-egs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de l'autonomie et de l'échelle ADL :",
+      "options": [
+        "L'échelle ADL est cotée sur 6, un patient étant autonome avec un ADL à 6/6",
+        "L'échelle ADL évalue notamment l'utilisation du téléphone ou encore la gestion administrative chez la personne âgée",
+        "Le maintien de l'autonomie chez la personne âgée est indispensable au maintien de sa qualité de vie",
+        "L'échelle ADL permet d'évaluer l'autonomie des patients sur les activités instrumentales de la vie quotidienne",
+        "Les échelles ADL et IADL sont des échelles validées au niveau international"
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "explanation": "L'ADL note sur 6 les actes de base (se laver, s'habiller, aller aux toilettes, se déplacer, continence, manger) : 6/6 = autonome (A vrai), et l'autonomie conditionne la qualité de vie (C vrai). Le téléphone, les papiers et les autres activités instrumentales relèvent de l'IADL (B et D faux). E est compté faux par le corrigé officiel : retiens-le tel quel.",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 3
+    },
+    {
+      "id": "uec10-m26-q04",
+      "sheetId": "sociologie-vieillissement",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Le concept de déprise en sociologie du vieillissement signifie :",
+      "options": [
+        "Que les personnes avançant en âge n'ont plus aucune prise sur leur environnement",
+        "Des trajectoires singulières façonnées par les positions occupées dans la vie sociale antérieure",
+        "Un changement identitaire qui peut être progressif ou brutal selon les évènements de vie",
+        "Que l'un des enjeux des personnes avançant en âge est le maintien de leur identité en dépit des éventuelles implications biologiques et sociales du passage du temps",
+        "Un processus normal dans le processus de vieillissement sans pour autant être homogène"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "Mêmes propositions qu'en 2025. La déprise est un travail actif pour garder son identité malgré le temps qui passe : la personne réaménage ses activités, elle ne perd pas toute prise sur son environnement (A faux). Tout le reste est vrai.",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 4
+    },
+    {
+      "id": "uec10-m26-q05",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant le trouble neurocognitif mineur :",
+      "options": [
+        "Un trouble neurocognitif mineur ne peut pas être dû à une maladie d'Alzheimer",
+        "On note la présence d'un trouble cognitif objectif (déficit dans les tests cognitifs standardisés)",
+        "Les déficits cognitifs peuvent être en lien avec un épisode confusionnel",
+        "Les déficits cognitifs n'interfèrent pas avec l'accomplissement autonome des activités quotidiennes",
+        "Le trouble neurocognitif mineur n'est pas une maladie mais une entité syndromique"
+      ],
+      "correctIndices": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Le TNC mineur est un syndrome (E vrai) : un déficit objectif aux tests (B vrai), sans retentissement sur l'autonomie (D vrai). Il peut être le tout début d'une maladie d'Alzheimer (A faux). Le déficit ne doit pas s'expliquer par une confusion : on élimine d'abord la confusion (C faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 5
+    },
+    {
+      "id": "uec10-m26-q06",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant les facteurs de risque de trouble neurocognitif :",
+      "options": [
+        "L'hypertension artérielle",
+        "Une obésité en fin de vie",
+        "Le diabète",
+        "Un traumatisme crânien",
+        "La sédentarité"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "HTA, diabète, traumatisme crânien et sédentarité sont des facteurs de risque modifiables de TNC. Le piège est « en fin de vie » : c'est l'obésité au milieu de la vie qui augmente le risque ; chez le sujet très âgé, c'est plutôt la perte de poids qui accompagne le déclin (B faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 6
+    },
+    {
+      "id": "uec10-m26-q07",
+      "sheetId": "troubles-neurocognitifs",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la mémoire :",
+      "options": [
+        "Un problème de récupération est en lien avec une atteinte des hippocampes",
+        "Les trois processus de mémorisation sont l'encodage, le stockage et la récupération",
+        "Un trouble de la mémoire est toujours responsable d'une perte d'autonomie dans les actes de la vie quotidienne",
+        "Le test des 5 mots de Dubois est utilisé pour l'évaluation de la mémoire épisodique",
+        "Le test MMSE (Mini-Mental State Examination) est un test dédié exclusivement à l'évaluation de la mémoire"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Encodage, stockage, récupération (B vrai) ; les 5 mots de Dubois testent la mémoire épisodique (D vrai). L'hippocampe sert à stocker : un trouble de récupération, que l'indice corrige, oriente plutôt vers le lobe frontal (A faux). Le MMSE est un test global : orientation, attention, langage, praxies… (E faux). Attention : C est compté VRAI par le corrigé officiel, alors que le TNC mineur est justement un trouble cognitif sans perte d'autonomie. Retiens la réponse du corrigé pour ce QCM, sans la généraliser.",
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 7
+    },
+    {
+      "id": "uec10-m26-q08",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la nutrition et le vieillissement (1/3) :",
+      "options": [
+        "La formule de Chumlea permet d'évaluer la taille d'un sujet en incapacité de tenir debout",
+        "Chez les sujets âgés, la maigreur est définie par un IMC < 22",
+        "Chez les sujets âgés, la maigreur est définie par un IMC > 29,9",
+        "La force musculaire peut être évaluée chez les sujets âgés par le test de lever de chaise",
+        "Il est recommandé chez les sujets âgés en ville (non hospitalisés, non en EHPAD) de surveiller le poids tous les 3 mois"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "La formule de Chumlea estime la taille à partir de la hauteur talon-genou (A vrai). Après 70 ans, maigreur = IMC < 22 (B vrai) ; un IMC > 29,9, c'est l'obésité (C faux). Le lever de chaise teste la force (D vrai). E est compté faux par le corrigé officiel : en ville, on pèse la personne à chaque consultation.",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 8
+    },
+    {
+      "id": "uec10-m26-q09",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la nutrition et le vieillissement (2/3) :",
+      "options": [
+        "Les apports en protéines recommandés chez les sujets âgés sont de 0,5 g/kg/j",
+        "Les apports énergétiques recommandés chez les sujets âgés sont de 30 kcal/kg/j",
+        "Une perte de poids de 10 % en 6 mois est une conséquence attendue du vieillissement",
+        "Lors du vieillissement, les besoins nutritionnels des personnes âgées diminuent",
+        "Les apports énergétiques recommandés chez les sujets âgés sont de 20 kcal/kg/j"
+      ],
+      "correctIndices": [
+        1
+      ],
+      "explanation": "Besoins de la personne âgée : 30 à 40 kcal/kg/j (B vrai, E faux) et 1 à 1,2 g/kg/j de protéines (A faux). Les besoins ne diminuent pas avec l'âge (D faux). Perdre 10 % de son poids en 6 mois n'a rien de normal : c'est un critère de dénutrition (C faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 9
+    },
+    {
+      "id": "uec10-m26-q10",
+      "sheetId": "nutrition-denutrition",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant la nutrition et le vieillissement (3/3) :",
+      "options": [
+        "Les objectifs d'activité physique sont une activité d'intensité modérée, d'environ 30 minutes ou plus, la plupart des jours de la semaine",
+        "Le MNA est un score de dépistage de l'obésité",
+        "La dénutrition concerne 30 à 70 % des sujets âgés en hospitalisation",
+        "Un MNA < 17 signe un bon état nutritionnel",
+        "La dénutrition est un facteur de risque d'infection"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Activité modérée environ 30 min la plupart des jours (A vrai). Le MNA dépiste la dénutrition, pas l'obésité (B faux) : < 17 = dénutrition, 17-23,5 = à risque, 24-30 = normal (D faux). La dénutrition touche 30 à 70 % des hospitalisés (C vrai) et favorise les infections (E vrai).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 10
+    },
+    {
+      "id": "uec10-m26-q11",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos des chutes :",
+      "options": [
+        "La vitesse de marche n'influence pas le risque de chute",
+        "Le risque de chute est plus fréquent quand on est déjà tombé",
+        "À 85 ans, une personne sur deux chute",
+        "Il n'y a pas davantage d'institutionnalisation après une chute",
+        "Le vieillissement physiologique est à l'origine d'un risque de chute"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Une marche lente prédit les chutes (A faux). Avoir déjà chuté est le premier facteur de risque (B vrai) ; à 85 ans, une personne sur deux chute (C vrai) ; le vieillissement normal y prédispose (E vrai). Une chute augmente le risque d'entrée en institution (D faux ; le sujet officiel écrit « d'avantage »).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 11
+    },
+    {
+      "id": "uec10-m26-q12",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Le risque de chute augmente :",
+      "options": [
+        "Si on a des troubles exécutifs",
+        "Si on n'a pas de sarcopénie",
+        "Si on prend un traitement antihypertenseur",
+        "Si on a de l'ostéoporose",
+        "Si on est un homme"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Troubles exécutifs, antihypertenseurs (hypotension orthostatique) et ostéoporose augmentent le risque (A, C, D vrais). C'est la présence d'une sarcopénie qui fait chuter (B faux). Les femmes chutent davantage (E faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 12
+    },
+    {
+      "id": "uec10-m26-q13",
+      "sheetId": "marche-equilibre-chutes",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Parmi les tests réalisés à l'examen clinique, lesquels permettent de déceler un trouble de l'équilibre ?",
+      "options": [
+        "Le Mini Mental State (MMS)",
+        "Le test d'hypotension orthostatique",
+        "La manœuvre de Romberg",
+        "Le « Timed Up and Go test »",
+        "L'ECG"
+      ],
+      "correctIndices": [
+        2
+      ],
+      "explanation": "Seule la manœuvre de Romberg est retenue comme test d'équilibre (C vrai). Le MMS teste la cognition, l'hypotension orthostatique et l'ECG cherchent une cause de chute (A, B, E faux). D est compté faux par le corrigé officiel : le Timed Up and Go mesure la mobilité globale et le risque de chute.",
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 13
+    },
+    {
+      "id": "uec10-m26-q14",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant l'iatrogénie :",
+      "options": [
+        "Un évènement iatrogène médicamenteux ne peut pas survenir suite à un dysfonctionnement du circuit du médicament",
+        "Elle peut être liée à un acte chirurgical",
+        "Elle peut être due à un médicament utilisé correctement",
+        "Elle ne concerne que les médicaments",
+        "Une erreur de diagnostic peut être considérée comme de l'iatrogénie"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "L'iatrogénie regroupe tout ce qui est causé par les soins : un acte chirurgical, une erreur de diagnostic, un médicament bien utilisé (B, C, E vrais). Elle ne se limite donc pas aux médicaments (D faux), et une erreur dans le circuit du médicament (prescription, dispensation, administration) en fait partie (A faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 14
+    },
+    {
+      "id": "uec10-m26-q15",
+      "sheetId": "pharmacologie-iatrogenie",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant les évènements ou effets indésirables :",
+      "options": [
+        "Un syndrome de sevrage suite à l'arrêt brutal d'un traitement anxiolytique peut être considéré comme un effet indésirable",
+        "Une rétention urinaire sous anticholinergique ayant nécessité un sondage et prolongé de 3 jours l'hospitalisation est un effet indésirable grave",
+        "Une réaction allergique sévère (choc anaphylactique à la pénicilline) peut être un effet indésirable grave",
+        "On préjuge d'un lien de cause à effet quand on parle d'évènement indésirable",
+        "Une hémorragie digestive sous anticoagulant utilisé à dose usuelle peut être considérée comme un effet indésirable"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "Un effet indésirable est grave s'il prolonge l'hospitalisation ou met la vie en jeu (B et C vrais). Le sevrage et l'hémorragie sous anticoagulant à dose normale sont des effets indésirables (A et E vrais). L'évènement indésirable est constaté sans préjuger de sa cause ; c'est l'effet indésirable qui suppose un lien avec le médicament (D faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 15
+    },
+    {
+      "id": "uec10-m26-q16",
+      "sheetId": "environnement-social-aides",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la prise en charge sociale (1/3) :",
+      "options": [
+        "L'APA participe au financement du coût d'une admission en EHPAD",
+        "Les EHPAD peuvent proposer des temps de répit pour soulager les aidants",
+        "L'APA peut être accordée à une personne évaluée GIR 3",
+        "Le 3977 est un numéro d'appel pour signaler la maltraitance des personnes âgées",
+        "La caisse de retraite est compétente pour attribuer l'APA"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "L'APA (à domicile ou en établissement) est accordée de GIR 1 à GIR 4 (A et C vrais). Les EHPAD proposent de l'hébergement temporaire pour le répit des aidants (B vrai). Le 3977 = maltraitance des personnes âgées (D vrai). L'APA est attribuée par le conseil départemental, pas par la caisse de retraite (E faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 16
+    },
+    {
+      "id": "uec10-m26-q17",
+      "sheetId": "environnement-social-aides",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la prise en charge sociale (2/3) :",
+      "options": [
+        "C'est le notaire qui décide de la personne chargée de la représentation d'une personne vulnérable",
+        "L'auxiliaire de vie peut aider ou préparer les repas",
+        "Les demandes d'accueil de jour peuvent se faire par Via Trajectoire",
+        "Seuls les travailleurs sociaux sont autorisés à signaler une situation de maltraitance",
+        "La grille AGGIR permet de mesurer le degré d'autonomie"
+      ],
+      "correctIndices": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "C'est le juge des contentieux de la protection qui désigne le représentant, pas le notaire (A faux). L'auxiliaire de vie aide aux repas (B vrai) ; l'accueil de jour se demande sur Via Trajectoire (C vrai) ; la grille AGGIR mesure l'autonomie (E vrai). Tout le monde peut signaler une maltraitance (D faux).",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 17
+    },
+    {
+      "id": "uec10-m26-q18",
+      "sheetId": "environnement-social-aides",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "À propos de la prise en charge sociale (3/3) :",
+      "options": [
+        "L'aide sociale à l'hébergement (ASH) n'est pas récupérable sur la succession",
+        "La tutelle est le premier degré de protection",
+        "Le reste à charge d'une aide financière rattachée à la dépendance est déductible des impôts",
+        "« Via Trajectoire » donne les disponibilités des établissements en temps réel",
+        "Le degré de dépendance permet de repérer le dispositif qui peut être sollicité"
+      ],
+      "correctIndices": [
+        2,
+        4
+      ],
+      "explanation": "L'ASH est récupérable sur la succession (A faux). La protection va de la sauvegarde de justice à la curatelle puis à la tutelle, qui est la plus lourde (B faux). Le reste à charge lié à la dépendance ouvre droit à un avantage fiscal (C vrai). Via Trajectoire ne donne pas les places en temps réel (D faux). Le GIR oriente vers le bon dispositif (E vrai).",
+      "difficulty": "hard",
+      "annaleYear": "2025-2026",
+      "annaleNum": 18
+    },
+    {
+      "id": "uec10-m26-q19",
+      "sheetId": "environnement-social-aides",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Mme R., 87 ans, vit seule ; son médecin l'évalue GIR 1 et conseille une demande d'APA. Ses enfants veulent pouvoir la représenter et se renseignent sur l'entrée en EHPAD. Concernant cette situation :",
+      "options": [
+        "La plateforme Via Trajectoire contient le dossier de demande d'admission en EHPAD dématérialisé",
+        "Les unités protégées permettent l'accueil de personnes en grande dépendance",
+        "Les enfants d'une personne peuvent la représenter grâce à l'habilitation familiale",
+        "Une personne GIR 1 est tout à fait autonome",
+        "Ce sont les mairies qui financent l'APA"
+      ],
+      "correctIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Via Trajectoire porte le dossier d'admission en EHPAD (A vrai) ; les unités protégées accueillent les personnes très dépendantes ou avec troubles cognitifs (B vrai) ; l'habilitation familiale permet aux enfants de représenter leur parent (C vrai). GIR 1 = dépendance totale, l'inverse de l'autonomie (D faux). L'APA est financée par le département (E faux).",
+      "difficulty": "easy",
+      "annaleYear": "2025-2026",
+      "annaleNum": 19
+    },
+    {
+      "id": "uec10-m26-q20",
+      "sheetId": "douleur-personne-agee",
+      "source": "Annale 2025-2026 (quiz Moodle, corrigé officiel)",
+      "isAnnale": true,
+      "question": "Concernant l'évaluation de la douleur chez la personne âgée :",
+      "options": [
+        "Une douleur peut se manifester chez la personne âgée par un syndrome confusionnel",
+        "Le fécalome est rare chez la personne âgée",
+        "L'échelle Doloplus est principalement utilisée pour les douleurs chroniques",
+        "L'échelle EVA est l'outil recommandé en première intention en gériatrie",
+        "Le questionnaire DN4 n'est pas utilisable chez les personnes âgées ayant des troubles de la communication"
+      ],
+      "correctIndices": [
+        0,
+        2
+      ],
+      "explanation": "Chez la personne âgée, une douleur peut se cacher derrière une confusion (A vrai). Le fécalome est fréquent (B faux). Doloplus sert surtout aux douleurs chroniques (C vrai). Si la personne communique, on préfère l'échelle verbale simple à l'EVA (D faux). E est compté faux par le corrigé officiel : le DN4 reste utilisable.",
+      "difficulty": "medium",
+      "annaleYear": "2025-2026",
+      "annaleNum": 20
     }
   ],
   "flashcards": [
