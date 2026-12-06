@@ -466,7 +466,12 @@ Le **trait** de fracture raconte le mécanisme :
 
 > **Le prof demande** (2025) VRAI : le membre est **souvent raccourci** (chevauchement) ; le **syndrome des loges** est la complication principale après une fracture de jambe. FAUX : « **recurvatum = flexion** » (c'est l'**extension**) ; « les fractures **pathologiques** sont les plus fréquentes » (c'est sur os sain).
 
-> **Piège** (2025) La grille officielle a coté FAUX « en valgus, le segment se déplace vers l'extérieur **par rapport à l'axe du corps** », alors que le cours dit bien **valgus = vers l'extérieur**. La nuance est probablement « axe du corps » : une déformation se décrit par rapport à l'**axe du membre**. Retiens la définition du cours, et lis chaque mot de la proposition le jour J.
+> **Astuce** Ce qui part vers l'extérieur, c'est le **segment du dessous**. C'est la **pointe de l'angle** (l'articulation) qui regarde vers l'intérieur, d'où la confusion fréquente.
+> **Genu valgum** : les **genoux** se touchent en dedans, mais les **jambes** partent en dehors (pieds écartés, jambes en « X »).
+> **Hallux valgus** : la bosse est en dedans, mais l'**orteil** part en dehors, vers les autres orteils.
+> **Calcanéus valgus** : le **talon** part en dehors.
+
+> **Piège** (2025) La phrase « en valgus, le segment de membre se déplace vers l'extérieur par rapport à l'axe du corps » est **copiée mot pour mot de la diapo du Dr Justo**, et la grille officielle l'a pourtant cotée FAUX. C'est très probablement une **erreur de correction**. Retiens la définition du cours : **valgus = vers l'extérieur**.
 
 ### Les complications graves
 
