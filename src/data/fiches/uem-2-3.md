@@ -53,6 +53,71 @@ Les sujets sont regroupés par thème : les **ongles**, la **peau**, la **circul
 5. Un durillon revient tant que l'**appui** n'est pas corrigé : **orthèse**.
 6. Le produit : **ça suinte → lotion ou crème** ; **c'est sec → pommade**.
 
+> **Astuce** Un blanc pendant l'oral ? Le chapitre suivant, **le kit anti-blanc**, te donne les phrases qui marchent pour presque tous les sujets.
+
+## Le kit anti-blanc : ce qui marche pour presque tous les sujets {#uem23-kit-anti-blanc}
+@ Méthode pour l'oral · 6 min · prioritaire
+
+> **En bref** Tu as un blanc ? Pas de panique : **une bonne partie de ce que le jury attend est la même pour presque tous les sujets**. Le **patient à risque**, l'**interrogatoire**, l'**asepsie**, **ton rôle** (soigner, conseiller, orienter) et la **prévention** se recasent partout. Apprends ces blocs une fois : ils te servent pour les 25 sujets.
+
+### Si tu as un blanc : 5 phrases pour reprendre la main
+
+1. « **Je reprends mon plan.** » Regarde ton brouillon et passe au titre suivant. Mieux vaut sauter une partie que rester muet.
+2. « **Concrètement, au cabinet, voilà ce que je fais…** » Puis enchaîne sur le bloc « Mon rôle » plus bas.
+3. « **La première question à se poser, c'est : le patient est-il à risque ?** » Puis enchaîne sur le bloc « Patient à risque ».
+4. Question du jury dont tu n'es pas sûr : « **Je ne suis pas certain, mais je raisonnerais ainsi…** » Le jury note aussi ta façon de réfléchir.
+5. Si la question touche à un médicament, à un examen ou à un signe inquiétant : « **Dans le doute, j'oriente vers le médecin.** » C'est très souvent la réponse attendue.
+
+> **Astuce** Ne lance **jamais un chiffre au hasard** : « c'est fréquent » vaut mieux qu'un faux pourcentage. Et si tu finis trop tôt, **raconte un cas concret** : « Par exemple, un patient diabétique de 65 ans arrive au cabinet avec… », puis déroule ce que tu fais.
+
+### Le patient à risque : le bloc qui marche presque partout
+
+**Qui ?** Le **diabétique**, l'**artéritique**, l'**immunodéprimé** (chimiothérapie, corticoïdes), le patient **sous anticoagulants**, la **personne âgée**.
+
+**Pourquoi ?** « Chez lui, une petite lésion peut devenir grave : il **sent mal** (neuropathie), il **cicatrise mal** (mauvaise circulation), il **se défend mal** contre l'infection. »
+
+**Ce que je fais :**
+- soin **très doux**, **ne jamais percer ni blesser**, asepsie stricte ;
+- j'**examine les deux pieds** à chaque séance, et chez le diabétique je teste la sensibilité au **monofilament** ;
+- j'**éduque** : regarder ses pieds tous les jours, ne jamais marcher pieds nus ;
+- j'**oriente** au moindre doute (rougeur, plaie, fièvre).
+
+### Les phrases passe-partout, partie par partie
+
+| Partie du plan | Ce que tu peux dire pour presque tous les sujets |
+|---|---|
+| **1. Introduction** | « C'est une affection que le pédicure-podologue rencontre au cabinet et qu'il doit savoir **reconnaître, soigner ou orienter**. Le pied est une zone à part : **enfermé dans la chaussure**, souvent **humide**, et il **porte tout le poids du corps**. » |
+| **2. Facteurs de risque** | Range-les en deux colonnes. **Locaux** : chaussure inadaptée, humidité et macération, frottement et pression, microtraumatismes (sport), trouble statique, lieux collectifs pieds nus. **Généraux** : âge, diabète, mauvaise circulation, baisse de l'immunité, hérédité, médicaments. |
+| **3. Mécanisme** | Le schéma qui marche presque toujours : « une **cause** (champignon, virus, pression, froid, manque de sang…) agit sur une **structure** (peau, ongle, vaisseau), et la **réaction** de cette structure donne les signes. » Pour les infections : « une **barrière cutanée abîmée** (fissure, macération) laisse entrer le germe. » |
+| **4. Signes** | **Interrogatoire** : depuis quand ? comment c'est arrivé ? douleur (à la marche, la nuit) ? déjà traité ? **diabète**, circulation, traitements en cours ? métier, sport, chaussures ? **Examen** : couleur, forme, taille, **un côté ou les deux**, comparer avec l'autre pied, **regarder les chaussures**. |
+| **5. Diagnostic** | « Le diagnostic est le plus souvent **clinique**. En cas de doute, on fait un examen selon le sujet : **prélèvement**, **biopsie**, **écho-Doppler**, prise de sang. » Cite toujours **au moins un diagnostic différentiel**, en commençant par **le plus grave à éliminer** (voir plus bas). |
+| **6. Traitement et ton rôle** | Les 3 verbes : **soigner** (soin de pédicurie en **asepsie** : mains lavées, gants, matériel stérile, antiseptique) ; **supprimer la cause** (chaussage, orthèse, protection) ; **conseiller** ; **orienter** pour ce qui n'est pas de ton ressort (médicament par la bouche, biopsie, urgence). « Je travaille **en lien avec le médecin traitant** et les spécialistes. » |
+| **7. Pronostic** | « Le plus souvent **bénin**, mais ça **récidive** si on ne supprime pas la cause. Chez le **patient à risque**, une petite lésion peut s'**infecter** ou **ne pas cicatriser**. » |
+| **8. Prévention** | **Primaire** (éviter) : hygiène, laver et **bien sécher entre les orteils**, chaussettes en coton changées chaque jour, **alterner les chaussures**, chaussures **assez longues et larges**, sandales dans les lieux collectifs. **Secondaire** (dépister tôt) : soins de pédicurie réguliers, consulter vite. **Tertiaire** (éviter récidives et complications) : suivi, éducation du patient, orthèse. |
+
+### Le plus grave à éliminer, selon la zone
+
+| Zone | Ce que tu cites en diagnostic différentiel |
+|---|---|
+| **Ongle** | le **mélanome** (ongle noir sans choc, un seul ongle abîmé sans raison) |
+| **Peau du pied** | une **infection**, une **tumeur** (lésion qui traîne ou qui change) |
+| **Jambe** | la **phlébite**, l'**érysipèle**, l'**artérite** |
+| **Plaie du diabétique** | l'**infection** et l'**ostéite** (l'os touché) |
+
+### Les questions du jury qui tombent sur presque tous les sujets
+
+| Question | Réponse qui marche |
+|---|---|
+| « **Et chez un diabétique ?** » | Le bloc « Patient à risque » : ne pas blesser, ne pas percer, monofilament, éducation, orienter. |
+| « **Quand l'adressez-vous au médecin ?** » | Douleur qui augmente, **fièvre**, rougeur qui s'étend, plaie qui ne cicatrise pas, lésion qui **change** (taille, couleur), atteinte d'**un seul côté** sans explication, doute sur le diagnostic, besoin d'un médicament par la bouche. |
+| « **Quel diagnostic différentiel ?** » | Le plus grave d'abord (tableau ci-dessus), puis la confusion classique du sujet (cor ou verrue, mycose ou psoriasis, hématome ou mélanome…). |
+| « **Quels conseils donnez-vous au patient ?** » | La ligne « Prévention » du tableau, adaptée au sujet. |
+| « **C'est contagieux ?** » | **Verrues** et **mycoses** : oui (lieux collectifs, chaussures). **Eczéma**, **psoriasis**, **dyshidrose** : non. |
+
+### La conclusion passe-partout (30 secondes)
+
+« Pour conclure, [le sujet] est une affection que le pédicure-podologue doit savoir **reconnaître**. Son rôle est de **soigner**, de **conseiller** le patient pour **éviter les récidives**, et d'**orienter vers le médecin** dès qu'un signe d'alerte apparaît, surtout chez le **patient à risque**. »
+
 ## L'oral : le plan en 8 points et la liste des 25 sujets {#livret-oral-methodo}
 @ Équipe enseignante IFPP · 5 min · prioritaire
 
