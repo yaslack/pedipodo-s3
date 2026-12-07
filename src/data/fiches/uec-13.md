@@ -6,6 +6,55 @@ En sociologie, les QCM testent surtout **qui a dit quoi** (un auteur ↔ un conc
 
 > **Pour retenir** La médecine regarde le **corps biologique**. La sociologie et l'anthropologie rappellent que ce corps appartient à une personne **façonnée par la société et la culture** : son milieu social, son éducation, son genre, son origine changent sa façon de tomber malade, de vivre la maladie et de se soigner. C'est le message de toute l'UE.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uec-13-express}
+@ Synthèse cours et annale 2025-2026 · 6 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. La seule annale est celle de **2026** (50 V/F), et Moodle prévient qu'elle peut ne pas coller aux cours de cette année. L'examen teste surtout **un auteur = un concept** et quelques **définitions**. Apprends le tableau des auteurs.
+
+### Un auteur = un concept
+
+| Auteur | Ce qu'il faut associer |
+|---|---|
+| **Durkheim** | le **fait social** (extériorité, coercition, généralité, historicité), l'**anomie**, le suicide |
+| **Weber** | l'**idéal-type** (outil de méthode) |
+| **Bourdieu** | l'**habitus**, l'**hexis corporelle**, le champ, les **4 capitaux** : **é**conomique, **c**ulturel, **s**ocial, **s**ymbolique |
+| **Mead** | la socialisation **primaire** |
+| **Parsons** | le **rôle de malade** |
+| **Freidson** | la **domination médicale** |
+| **Strauss** | la **trajectoire de maladie**, la négociation |
+| **Bury** | la **rupture biographique** |
+| **Mauss** / **Boltanski** | le corps façonné par la société ; l'« **ethos du dur au mal** », les cultures somatiques |
+| **Lévi-Strauss** | ethnographie, ethnologie, anthropologie (**3 niveaux**) |
+| **Tylor** | la définition de la **culture** |
+| **Laplantine** | les **modèles étiologiques** (ontologique, additif, endogène…) |
+
+### Les 8 idées à retenir
+
+1. **Prévention** primaire (éviter la maladie), secondaire (la repérer tôt), tertiaire (limiter les complications), **quaternaire** (éviter la surmédicalisation). Soin de pédicurie chez le diabétique = **tertiaire** ; repérer un pied à risque = **secondaire**.
+2. Dates : **Sécurité sociale 1945**, **loi Kouchner 2002**, **loi HPST 2009**. **Politique** publique = décidée d'en haut ; **action** publique = construite avec les acteurs.
+3. Socialisation **primaire** = famille ; **secondaire** = école, travail. Le **genre** est une **catégorie sociale** apprise et un **déterminant social de santé**.
+4. **Inégalités sociales de santé** : un ouvrier non qualifié vit **~6 ans de moins** qu'un cadre. Le **gradient social** = le lien entre **position sociale** et **santé**, marche par marche. C'est une **illustration statistique**, pas un déterminant.
+5. **Accès** aux soins = pouvoir se soigner ; **recours** = le faire vraiment.
+6. **Disease** = la maladie du **docteur** ; **illness** = celle vécue par l'**individu** ; **sickness** = celle reconnue par la **société**. **Cure** = traiter ; **care** = prendre soin.
+7. **Pluralisme thérapeutique** = recourir à plusieurs types de soins, **courant même dans une société très médicalisée**. **Biais culturaliste** = tout expliquer par la culture du patient.
+8. **Déviance** = conduite qui **s'écarte des normes** et peut être **sanctionnée** ; elle **varie** selon l'époque et le lieu. **Idiome de détresse** = une **manière culturelle d'exprimer sa plainte**.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| Critère du fait social : « régulation » | **FAUX** |
+| Capital « biologique » chez Bourdieu | **FAUX** |
+| L'hexis corporelle est « un idéal-type » | **FAUX** (outil de Weber) |
+| Le genre est « un titre », « une situation matrimoniale » | **FAUX** |
+| Le gradient social est « une norme », « un comportement à risque », « le locus de contrôle » | **FAUX** |
+| Déterminant social de santé : « résilience », « hygiène » | **FAUX** |
+| Le pluralisme thérapeutique est « une obligation », « une spécialité médicale » | **FAUX** |
+| Modèle de Laplantine « prophylactique » ou « réflexif » | **FAUX** |
+| L'idiome de détresse est « un diagnostic psychiatrique », « une étiologie » | **FAUX** |
+| La déviance « est fixe dans le temps et l'espace » | **FAUX** |
+| Dépasser l'ethnocentrisme = « tout accepter » | **FAUX** (d'abord comprendre, puis juger) |
+
 ## Introduction à la sociologie de la santé et grands auteurs {#cm1-2-intro-sociologie-sante}
 @ Yves Morales · 13 min · prioritaire
 

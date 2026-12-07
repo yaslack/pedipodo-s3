@@ -4,6 +4,63 @@ L'examen, c'est **20 QCM**, environ 2 par cours, et les annales 2025 et 2026 se 
 
 > **Pour retenir** Deux réflexes résolvent la moitié des questions. 1) **Le cerveau commande le côté opposé** : une lésion à gauche donne des signes à droite. 2) **Central ou périphérique ?** Atteinte du cerveau ou de la moelle (central) = réflexes **vifs**, raideur, signe de **Babinski**. Atteinte du nerf (périphérique) = réflexes **abolis**, muscle **mou** et qui **fond**.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uecp-15-express}
+@ Synthèse cours et annales 2025-2026 · 7 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Deux réflexes résolvent la moitié des questions : **le cerveau commande le côté opposé** (lésion à gauche = signes à droite) et **central ou périphérique ?** Central = réflexes **vifs**, raideur, **Babinski**. Périphérique = réflexes **abolis**, muscle **mou** qui **fond**. Les annales 2025 et 2026 posent presque les mêmes questions.
+
+### Une maladie = ses mots-clés
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Force** | cotée **0 à 5** ; bouge dans le plan du lit sans vaincre la pesanteur = **2/5** ; contre la pesanteur = 3/5 |
+| **Déficit** | **un** membre = **mono**parésie ; **les deux jambes** = **para**parésie |
+| **Sensibilité** | **proprioception** = sensibilité **profonde**, testée au **diapason** ; tact fin = coton ; chaud/froid = **thermique** |
+| **Équilibre** | 3 troubles : **proprioceptif, vestibulaire, cérébelleux** |
+| **Nerfs des yeux** | **III** (oculomoteur), **IV** (pathétique), **VI** (abducens = **ab**duction) |
+| **Visage** | **VII facial** = le fait **bouger** ; **V trijumeau** = le fait **sentir** ; XII = langue |
+| **Méningite** | **fièvre + céphalée + raideur de nuque + vomissements en jet**, sans focalisation ni confusion ; diagnostic = **ponction lombaire** seulement |
+| **Migraine sans aura** | **4 à 72 h**, **d'un côté**, **pulsatile**, gênée par **lumière et bruit** |
+| **Parkinson** | 2e maladie neurodégénérative, **noyaux gris centraux**, **dopamine** ; triade **Raideur, Akinésie, Tremblement de repos**, d'un côté au début ; **sommeil, constipation, odorat** avant ; troubles **cognitifs tardifs** |
+| **Neuropathies** | explorées par l'**EMG** ; **2 types** : **axonale** et **démyélinisante** ; la plus fréquente = **diabète** (pied insensible → mal perforant) |
+| **SLA** | motoneurones **central et périphérique** |
+| **Myasthénie** | **auto-immune**, anticorps contre les récepteurs à l'**acétylcholine** ; **ptosis**, fatigabilité, **décrément** à l'EMG |
+| **AVC** | **80 % ischémiques** ; **1re cause de handicap acquis** ; **imagerie en urgence** ; **thrombolyse avant 4 h 30** ; **thrombectomie** si grosse artère **proximale** (possible après 6 h) |
+| **SEP** | **auto-immune, inflammatoire**, détruit la **myéline** du SNC ; **femme jeune** (3 pour 1, 20-40 ans) ; **poussées** ; vision douloureuse, fourmillements, équilibre, fatigue, **troubles urinaires** |
+| **Épilepsie** | maladie **neurologique chronique**, **fréquente**, **tout âge** ; **répétition** de crises non provoquées |
+| **Mémoires** | **épisodique** = souvenirs datés (hier soir) ; **sémantique** = connaissances ; **procédurale** = automatismes (vélo) |
+| **Langage** | hémisphère **gauche** chez le droitier : **Broca** (parler), **Wernicke** (comprendre) |
+| **Gestes / reconnaissance** | **apraxie** = ne plus savoir **faire** ; **agnosie** = ne plus **reconnaître** (prosopagnosie = les **visages**) |
+
+### Ce qu'on fait devant une crise d'épilepsie (tombe chaque année)
+
+Écarter les instruments (bistouri, turbine), protéger la tête, regarder l'heure, **ne rien mettre dans la bouche**, ne pas retenir, **appeler le 15 si plus de 5 minutes**, **rassurer** après la crise. **Pas de PLS pendant les secousses.**
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Le III permet l'abduction de l'œil » | **FAUX** (VI) |
+| « Le trijumeau est le nerf de la motricité du visage » | **FAUX** (facial) |
+| Méningite : « signe de focalisation », « confusion » | **FAUX** |
+| Diagnostic de méningite par prise de sang, scanner ou IRM | **FAUX** (PL) |
+| Migraine : « céphalée de 15 à 180 min », « trouble visuel scintillant » | **FAUX** (algie vasculaire ; aura) |
+| Parkinson : « troubles de mémoire précoces », « troubles sensitifs », « maladie rare », « jamais avant 65 ans » | **FAUX** |
+| « Alzheimer peut causer un syndrome parkinsonien » | **FAUX** |
+| « L'EMG est l'examen clé du système nerveux central » | **FAUX** |
+| « 3 types de neuropathies » | **FAUX** (2) |
+| « Le Guillain-Barré n'est jamais grave » | **FAUX** |
+| « Les AVC hémorragiques sont plus fréquents » / « de meilleur pronostic » | **FAUX** / **FAUX** |
+| « AVC droit = hémiplégie droite » / « AVC sylvien droit chez un droitier = aphasie » | **FAUX** / **FAUX** |
+| « On peut se passer d'imagerie car c'est une urgence » | **FAUX** |
+| « Thrombolyse pour un AVC hémorragique » | **FAUX** |
+| SEP : « surtout les hommes », « sans inflammation », « fièvre », « héréditaire » | **FAUX** |
+| Épilepsie : « maladie psychiatrique », « une seule crise suffit », « rare » | **FAUX** |
+| « Savoir faire du vélo = mémoire sémantique » | **FAUX** (procédurale) |
+| « Le langage est à droite chez le droitier » / « trois zones du langage » | **FAUX** / **FAUX** |
+| « Les troubles d'articulation sont des troubles du langage » | **FAUX** (dysarthrie) |
+| « L'apraxie est un trouble de la reconnaissance » | **FAUX** (agnosie) |
+
 ## Sémiologie : motricité, sensibilité, équilibre {#neuro-semiologie-motricite-sensibilite}
 @ Dr Cédric Gollion · 12 min · prioritaire
 

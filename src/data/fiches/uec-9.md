@@ -4,6 +4,59 @@ L'examen 2025 comptait **10 QCM**, un ou deux par cours : le pédiatre et les â
 
 > **Pour retenir** L'enfant n'est **pas un adulte en miniature** : c'est un être **en développement** (physique, psychique, moteur, affectif). La pédiatrie est une spécialité **d'âge** (comme la gériatrie), pas une spécialité d'organe. Tout le cours tourne autour de cette idée : savoir ce qui est **normal à chaque âge** pour repérer ce qui ne l'est pas.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uec-9-express}
+@ Synthèse cours et annales 2025-2026 · 6 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. En pédiatrie, l'examen est surtout une affaire de **chiffres** (âges, tailles, repères) et de quelques **idées reçues** à démonter. Apprends le tableau des chiffres : il rapporte le plus de points.
+
+### Les chiffres à connaître par cœur
+
+| Thème | Chiffre |
+|---|---|
+| Enfant / suivi par le pédiatre | jusqu'à **18 ans** (pas 15) |
+| Les « 1000 jours » | de la **grossesse aux 2 ans** |
+| Nouveau-né à terme | **37 à 41 SA**, **3,5 kg**, **50 cm**, **PC 35 cm** |
+| Prématurité | naissance **avant 37 SA** (pas 38) |
+| Croissance | **+25 cm** la 1re année, **1 m à 4 ans**, puis **5-6 cm/an** jusqu'à la puberté |
+| Puberté de la fille | débute par les **seins**, entre **8 et 13 ans** ; précoce **avant 8 ans** |
+| Puberté du garçon | débute par les **testicules**, entre **9,5 et 14 ans** ; retard si rien **à 14 ans** |
+| Tenue de tête | **3 mois** (alerte si pas tenue à 4 mois) |
+| Assis | **avant 9 mois** |
+| Marche | **12-15 mois** ; course vers **24 mois** |
+| Premiers mots | **compris** vers 8-10 mois, **produits** vers 12-15 mois ; à 2 ans : **2 mots associés** |
+| Fièvre | **> 38 °C** |
+| Chambre du bébé | **18-20 °C**, chambre partagée (pas le lit) jusqu'à **6 mois** |
+| Vaccins obligatoires | **11** |
+
+### Les 8 idées à retenir
+
+1. Aucun enfant n'est **obligé** d'être suivi par un pédiatre (généraliste ou PMI possibles). Le pédiatre exerce à l'hôpital **et** en libéral.
+2. **PMI** : créée en **1945**, centres du **département**, **sans rendez-vous**, repère l'**enfance en danger**, bilans en école **maternelle**.
+3. Le **dépistage néonatal** n'est pas obligatoire pour les parents, mais les soignants doivent le **proposer**.
+4. Nouveau-né : tronc **mou** (hypotonie axiale), membres **fléchis**, **réflexes archaïques** présents. **Apgar** = cœur, respiration, tonus, réactivité, coloration.
+5. Sur une courbe, regarde **ce qui casse en premier** : poids ou taille. Taille qui casse + prise de poids + maux de tête + urines abondantes = **tumeur cérébrale** (craniopharyngiome).
+6. **Mort subite** : bébé **sur le dos**, **turbulette** (pas de couette), tétine **protectrice**, allaitement protecteur, tabac des parents = risque.
+7. La fièvre de l'enfant est surtout **virale** ; on traite l'**inconfort**, pas le chiffre. Risque : **convulsion fébrile**.
+8. **Paralysie cérébrale** : lésion du cerveau **avant 2 ans**, qui **ne s'aggrave pas**, mais les **pieds se déforment avec la croissance** (pied équin, griffes, asymétrie de pointure). **1re cause de handicap moteur** de l'enfant.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Le nouveau-né a une hypertonie axiale » / « membres en hyperextension » | **FAUX** / **FAUX** |
+| « La prématurité est toujours associée à un RCIU » / « PAG = RCIU » | **FAUX** / **FAUX** |
+| « Le périmètre crânien ne sert qu'après 6 mois » | **FAUX** |
+| « La taille finale ne dépend pas de celle des parents » | **FAUX** (taille cible) |
+| Facteurs de croissance : sommeil, alimentation, maltraitance, puberté, fonction rénale | **tout VRAI** |
+| « 1er signe de puberté chez la fille = pilosité axillaire » | **FAUX** (les seins) |
+| « Le 4 pattes précède toujours la marche » | **FAUX** |
+| « Phrase sujet-verbe-complément à 2 ans » | **FAUX** |
+| « Le niveau socio-économique n'a pas d'impact sur le langage » | **FAUX** |
+| « La mort subite touche les enfants jusqu'à 5 ans » | **FAUX** |
+| Oreillons : « maladie bactérienne », « éruption » | **FAUX** (virus, pas d'éruption ; risque de stérilité chez le garçon) |
+| « La fièvre est toujours à traiter » | **FAUX** |
+| « La mortalité infantile remonte en France depuis 2021 » | **VRAI** |
+
 ## Organisation des soins en pédiatrie {#uec9-s1}
 @ Dr Eloïse Baudou · 12 min · prioritaire
 

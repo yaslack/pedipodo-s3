@@ -4,6 +4,49 @@ L'examen, c'est **10 QCM**. Les annales 2025 et 2026 suivent toujours le même p
 
 > **Pour retenir** Le fil rouge de toute l'UE : **influx nerveux → acétylcholine → potentiel de plaque → potentiel d'action → tubules T → calcium libéré → troponine → l'actine se démasque → la myosine tire (avec de l'ATP) → le sarcomère raccourcit**. Si tu sais raconter cette histoire, tu as la moitié de l'examen.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uecp-10-express}
+@ Synthèse cours et annales 2025-2026 · 7 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Si tu sais raconter la chaîne **nerf → ACh → potentiel de plaque → PA → tubules T → Ca²⁺ → troponine → actine-myosine → coup de rame**, tu as la moitié de l'examen. Les **2 derniers QCM** portent chaque année sur le **muscle lisse** et le **muscle cardiaque**.
+
+### Les 12 choses à savoir
+
+1. Muscle → **faisceaux** → **fibres** (= les cellules, **multinucléées**) → **myofibrilles** → **sarcomères**. **Épi**mysium = tout le muscle, **Péri**mysium = le faisceau, **Endo**mysium = **chaque fibre**.
+2. Pendant la contraction, les filaments **glissent** : **seul le sarcomère raccourcit**, ni l'actine ni la myosine.
+3. **Unité motrice** = **un motoneurone + toutes ses fibres**.
+4. À la jonction : l'**ACh** se fixe sur des récepteurs **ligand-dépendants** → **entrée de Na⁺** → **potentiel de plaque** → s'il dépasse le seuil, **potentiel d'action**.
+5. Le PA descend dans les **tubules T** → le **réticulum sarcoplasmique** libère le **Ca²⁺** → Ca²⁺ sur la **troponine** → l'actine se démasque → la myosine tire avec de l'**ATP**. Ordre : **PPM → PA → Ca²⁺ → contraction**.
+6. **Myasthénie** = auto-anticorps contre les **récepteurs à l'ACh**. **Duchenne** = maladie du sarcomère.
+7. Force = facteurs **mécaniques** (longueur, vitesse, élasticité) + **nerveux** (recruter plus d'unités = sommation **spatiale** ; stimuler plus vite = sommation **temporelle**) + **morphologiques** (pennation, type de fibres). C'est le Ca²⁺ **intracellulaire** qui compte, pas le plasmatique.
+8. Muscle **trop étiré** : les filaments **s'écartent**. Muscle **trop court** : l'actine **se chevauche**. Dans les deux cas, la force baisse.
+9. Énergie : stock d'**ATP = 1 à 2 s** ; **phosphocréatine ~10 s** (sans O₂) ; **glycolyse anaérobie** (glucose/glycogène → **acide lactique**) ; **voie aérobie** lente à démarrer mais inépuisable (**glycogène + acides gras**).
+10. Type **I** = **I**nfatigable, plein de mitochondries (posture, marathon). Type **II** = rapide, puissant, vite fatigué (sprint).
+11. Entraînement = **hypertrophie** (pas hyperplasie). Immobilisation = **-40 % de force en 1 semaine**, perte de sarcomères **en série**, tissu **conjonctif** épaissi. Une lésion **cicatrise** (fibrose) plus qu'elle ne régénère.
+12. **Cœur** : cellules **striées**, **un seul noyau**, **riches en mitochondries**, **pas de régénération**. **Nœud sinusal** ~100/min, dans la paroi de l'oreillette, faisceau de His en aval, mais ce n'est **pas le seul** à avoir des cellules pacemaker.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Une fibre comporte un seul sarcomère » | **FAUX** |
+| « Le périmysium entoure chaque fibre » | **FAUX** (endomysium) |
+| « La myosine se raccourcit » | **FAUX** |
+| « Le PPM dépend de canaux Na⁺/K⁺ voltage-dépendants » | **FAUX** (ligand-dépendants) |
+| « Les récepteurs à l'ACh laissent entrer du K⁺ » | **FAUX** (Na⁺) |
+| « Au-delà de la longueur optimale, la force baisse par chevauchement de l'actine » | **FAUX** (écartement) |
+| « À vitesse maximale, on a la puissance maximale » | **FAUX** |
+| « En isométrique, la longueur change et la tension reste constante » | **FAUX** (l'inverse) |
+| « Le stock d'ATP permet 10 s d'effort » | **FAUX** (1-2 s ; 10 s = phosphocréatine) |
+| « La phosphocréatine dépend de l'oxygène » | **FAUX** |
+| « La glycolyse aérobie produit de l'acide lactique » | **FAUX** (anaérobie) |
+| « Angle de pennation idéal autour de 60° » | **FAUX** (la correction 2025 a validé 45°) |
+| « L'immobilisation épaissit la fibre musculaire » | **FAUX** (c'est le tissu conjonctif) |
+| « Muscle lisse unitaire : cellules électriquement indépendantes, pas de pacemaker » | **FAUX** |
+| « Fibre lisse riche en tubules T, multinucléée » | **FAUX** |
+| « Les cardiomyocytes sont multinucléés » | **FAUX** |
+
+> **Piège** Type de fibres touché par l'immobilisation : les diapos 2026 disent **type I ≫ type II**, mais la correction 2025 avait validé « type II ». Si la question reprend mot pour mot la phrase 2025, réfléchis à deux fois.
+
 ## Organisation du muscle et sarcomère {#uecp10-structure-sarcomere}
 @ Dr Raquel Barbosa · 12 min · prioritaire
 

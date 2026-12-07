@@ -4,6 +4,44 @@ L'examen, c'est **10 QCM**, souvent avec des **photos** : décrire une lésion, 
 
 > **Pour retenir** En dermato, tout commence par **décrire avant de nommer** : la lésion est-elle **plane ou en relief** ? Remplie de **liquide** ou **solide** ? **Bien limitée** ou non ? **D'un côté ou des deux** ? Le diagnostic découle presque toujours de cette description.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uecp-27-express}
+@ Synthèse cours et annales 2025-2026 · 6 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. L'examen mélange **vocabulaire des lésions** (souvent sur photo), **psoriasis**, **dermatophytes**, **Candida**, et des thèmes « hors cours » qui tombent chaque année : **peau et soleil**, **ongles**, et 3 **cas cliniques** (érysipèle, eczéma de contact aux chaussures, syndrome main-pied).
+
+### Les 10 choses à savoir
+
+1. **Décrire avant de nommer** : plane (**macule**), liquide clair (**vésicule**, **bulle**), **pus** (**pustule**), solide (**papule**, **nodule**). Bien limitée ou non ? D'un côté ou des deux ?
+2. Peau **épaissie, rugueuse, jaunâtre** = **hyperkératose** (couche cornée).
+3. Pigment = **mélanine** (la mélatonine, c'est le sommeil). Squames = renouvellement **accéléré**. Une lésion annulaire s'étend de façon **centrifuge**.
+4. **Psoriasis** : plaques **érythémato-squameuses**, **bien limitées**, coudes, genoux, cuir chevelu, **ongles**.
+5. **Dermatite atopique** : terrain allergique, **démange beaucoup**, commence chez le bébé, dans les **plis**.
+6. **Dermatophytes** : mangent la **kératine**, **toujours pathogènes**, **jamais sur les muqueuses**. Au pied : **intertrigo du 3e-4e espace** et onychomycose qui commence **au bout de l'ongle**.
+7. Intertrigo typique : **traitement local**. Ongle : **prélèvement** avant de traiter.
+8. **Candida** : vit normalement dans le **tube digestif et les muqueuses**, aime les **grands plis** et l'humidité. À l'ongle, il commence par un **périonyxis** (bourrelet rouge à la base).
+9. **D**ermatophyte = **D**istal ; **C**andida = **C**uticule.
+10. Les 3 cas cliniques : **érysipèle** (fièvre, **antibiotiques per os**, d'un seul côté) ; **eczéma de contact** aux chaussures (**tests allergologiques**, **arrêter ces chaussures**) ; **syndrome main-pied** (sous chimiothérapie).
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Vésicules et pustules sont à liquide clair » | **FAUX** (la pustule contient du pus) |
+| Tache plane, bien limitée, ovalaire = « papule » | **FAUX** (c'est une **macule**) |
+| « L'hyperpigmentation est liée à la mélatonine » | **FAUX** (mélanine) |
+| « Excès de squames par ralentissement des kératinocytes » | **FAUX** (accélération) |
+| « Une lésion annulaire s'étend de façon centripète » | **FAUX** (centrifuge) |
+| Plaques érythémato-squameuses bien limitées = « eczéma » | **FAUX** (psoriasis) |
+| « Les dermatophytes peuvent toucher les muqueuses » | **FAUX** |
+| Intertrigo des 4es espaces : « terbinafine orale d'emblée » | **FAUX** (traitement local) |
+| « Les UVA ne sont pas carcinogènes » | **FAUX** |
+| « Le mélanome est surtout favorisé par les expositions chroniques à l'âge adulte » | **FAUX** |
+| « Les ongles des mains et des pieds poussent à peu près à la même vitesse » | **FAUX** |
+| « La 1re cause de leuconychie est la carence calcique » | **FAUX** |
+| « La mélanonychie est toujours maligne » | **FAUX** |
+| Érysipèle : « bilatéral et symétrique », « antibiotiques locaux » | **FAUX** |
+| « Absorption cutanée plus forte chez le jeune enfant et sous occlusion » | **VRAI** |
+
 ## Examen clinique et lésions élémentaires {#dermato-semiologie}
 @ Dr Antoine Delpuech · 8 min · prioritaire
 

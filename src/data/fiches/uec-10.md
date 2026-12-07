@@ -4,6 +4,65 @@ L'examen 2025 comptait **20 QCM** sur les 8 cours : fragilité, évaluation gér
 
 > **Pour retenir** Trois idées traversent toute l'UE. 1) Les personnes âgées sont **très différentes entre elles** : la plupart sont **robustes**, pas fragiles. 2) La **fragilité est réversible**, la **dépendance** beaucoup moins : tout l'enjeu est d'agir avant. 3) Chez la personne âgée, tout se présente de façon **atypique** (une douleur ou une dénutrition peuvent se manifester par une confusion ou une chute) : il faut **chercher**.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uec-10-express}
+@ Synthèse cours et annales 2025-2026 · 8 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. L'épreuve 2026 comptait **100 V/F**, et les **aides sociales** pesaient lourd. Trois idées traversent tout : la plupart des personnes âgées sont **robustes** ; la **fragilité est réversible** ; chez la personne âgée tout est **atypique** (une douleur peut se montrer par une confusion ou une chute).
+
+### Les chiffres à connaître par cœur
+
+| Thème | Chiffre |
+|---|---|
+| Population âgée | **robustes 60-70 %**, **fragiles 20-30 %**, **dépendants 10 %** |
+| 3e âge (OMS) / prestations sociales | dès **65 ans** / dès **60 ans** |
+| Fragilité | **5 critères de Fried** (dont la **vitesse de marche**) |
+| ADL | cotée **sur 6**, autonome à **6/6** |
+| Hospitalisations dues à un médicament | **1 sur 10** |
+| Chutes | **1 sur 3** après 65 ans, **1 sur 2 à 85 ans** |
+| Douleur en EHPAD | jusqu'à **90 %** des résidents |
+| Besoins | **30 kcal/kg/jour** et **1 à 1,2 g de protéines/kg/jour** (ils **ne baissent pas**) |
+| Dénutrition à l'hôpital | **30 à 70 %** |
+| Diagnostic de dénutrition (HAS 2021) | **1 critère phénotypique + 1 critère étiologique** ; IMC **< 22** = critère |
+| Dénutrition **sévère** | IMC **< 20** ou albumine **≤ 30 g/L** |
+| MNA | **< 17** = dénutrition |
+| APA | **GIR 1 à 4**, versée par le **département** (aussi en EHPAD) ; GIR 5-6 = caisse de retraite |
+| Maltraitance des personnes âgées | **3977** |
+
+### Les 10 idées à retenir
+
+1. **EGS** = évaluation **globale et multidimensionnelle**, par plusieurs professionnels, avec des échelles validées. **Pas en phase aiguë.**
+2. **ADL** = gestes de base. **IADL** = téléphone, argent, médicaments (elles se dégradent **en premier**). **5 mots de Dubois** = mémoire **épisodique**. **MMSE** = test **global**. **Zarit** = fardeau de l'**aidant**.
+3. Médicaments qui envoient le plus aux urgences : **anticoagulants, antibiotiques, antidiabétiques**. Insuffisance rénale = modification pharmaco**cinétique**. La masse grasse **augmente** avec l'âge.
+4. **Effet** indésirable = un lien de cause est supposé. **Évènement** indésirable = pas forcément. L'iatrogénie ne vient pas que des médicaments (chirurgie, erreur de diagnostic…).
+5. **TNC mineur** = déficit **aux tests** sans perte d'autonomie. **Majeur** = **perte d'autonomie**. Ce n'est pas le score au MMSE qui tranche. Alzheimer = **mémoire**, **hippocampe = stockage**.
+6. Facteurs de risque de TNC : **HTA, diabète, traumatisme crânien, sédentarité**.
+7. Douleur : d'abord l'**échelle verbale simple** (pas l'EVA) ; si le patient ne communique pas : **Algoplus, Doloplus** (chronique), **ECPA**. Le **fécalome est fréquent**.
+8. Un **trouble de la marche n'est jamais normal**. Après une chute : **vitamine D, nutrition, bilan cognitif, kiné, domicile** (tout est vrai). Test d'équilibre = **Romberg**.
+9. **Déprise** = réorganiser ses activités **pour rester soi-même**. Les mêmes propositions en 2025 et 2026 : seule « plus aucune prise sur leur environnement » est fausse.
+10. Protection : **sauvegarde de justice** (1er degré) → curatelle → tutelle ; c'est le **juge** qui désigne ; **habilitation familiale** pour les enfants ; l'**ASH est récupérable** sur la succession ; **tout le monde** peut signaler une maltraitance.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Les personnes âgées sont majoritairement fragiles » | **FAUX** |
+| « L'entrée en gériatrie se fait à 65 ans minimum » | **FAUX** |
+| « L'EGS est faisable même en phase aiguë » | **FAUX** |
+| « L'ADL évalue le téléphone et les papiers » | **FAUX** (IADL) |
+| « Un problème de récupération est lié aux hippocampes » | **FAUX** (stockage) |
+| « Les biomarqueurs du LCR sont faits systématiquement » | **FAUX** |
+| « Le TNC mineur ne peut pas être dû à un Alzheimer » | **FAUX** |
+| « Les besoins diminuent avec l'âge » / « perdre du poids en vieillissant est normal » | **FAUX** / **FAUX** |
+| « IMC < 22 = dénutrition sévère » | **FAUX** (< 22 = diagnostic ; sévère = < 20) |
+| « L'albumine sert au diagnostic de dénutrition » | **FAUX** (seulement la sévérité) |
+| Ataxie vestibulaire : « tremblement de repos, petits pas » | **FAUX** (c'est Parkinson) |
+| « L'APA est versée par la caisse de retraite ou la mairie » | **FAUX** (département) |
+| « GIR 1 = autonome » | **FAUX** (dépendance totale) |
+| « Le notaire choisit le représentant » | **FAUX** (le juge) |
+| Modèle de protection sociale « projectif » | **FAUX** (n'existe pas) |
+
+> **Piège** Corrigés officiels bizarres : en 2026, « un trouble de mémoire entraîne **toujours** une perte d'autonomie » est compté **VRAI** (FAUX en 2025), « ADL et IADL validées au niveau international » est compté **FAUX**, et la Timed Up and Go n'est pas comptée comme test d'équilibre. Si l'une de ces phrases revient mot pour mot, le corrigé sera sans doute le même.
+
 ## Vieillissement, fragilité et évaluation gériatrique {#vieillissement-egs}
 @ Dr Marine Gorrée · 12 min · prioritaire
 

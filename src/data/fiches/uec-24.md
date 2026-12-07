@@ -4,6 +4,63 @@ L'examen 2025 comptait **10 QCM** : 5 sur la psychiatrie (secteur de l'enfant, p
 
 > **Pour retenir** En psychiatrie, **pas de prise de sang, pas d'IRM** pour faire le diagnostic : il est **uniquement clinique**. Et en addictologie, le soignant n'est **ni un policier ni un juge** : il évalue, accompagne, respecte le **secret médical** et l'objectif du patient (arrêter **ou réduire**).
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uec-24-express}
+@ Synthèse cours et annales 2025-2026 · 6 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Deux réflexes : en psychiatrie, le diagnostic est **uniquement clinique** (ni prise de sang ni IRM) ; en addictologie, le soignant n'est **ni policier ni juge** (**secret médical**, objectif d'arrêter **ou de réduire**). L'épreuve 2026 comptait 50 V/F.
+
+### Les chiffres et sigles à connaître
+
+| Thème | À retenir |
+|---|---|
+| Pédopsychiatrie | de la **naissance à 18 ans**, organisée en **secteurs** (1972) |
+| **CMP** | la **porte d'entrée**, **sans avance de frais** |
+| **CATTP**, hôpital de jour | secteur public (soins ambulatoires) |
+| **IME**, **ITEP** | **médico-social**, sur **notification MDPH** (pas le secteur) |
+| Troubles mentaux | **1 personne sur 4** dans sa vie ; **1er poste de dépense** de l'Assurance maladie |
+| Prévention du suicide | **3114** |
+| **CSAPA** | soins et accompagnement en addictologie, pour tous |
+| **CJC** | jeunes et **familles**, **gratuit et anonyme**, médico-social |
+| **CAARUD** | **réduction des risques** (matériel) |
+| Morts par an | **tabac ~75 000**, **alcool ~41 000** : les drogues **légales** tuent le plus |
+| Verre standard | **10 g d'alcool pur** (25 cL de bière = 10 cL de vin = 3 cL d'alcool fort) |
+| Trouble de l'usage | **11 critères** du DSM-5 (léger, modéré, sévère) |
+
+### Les 10 idées à retenir
+
+1. Le soin en psychiatrie se fait **surtout en ambulatoire**, organisé en **secteurs** (= un **territoire géographique**, avec un **parcours gradué** et des équipes **pluriprofessionnelles**).
+2. Chez l'enfant : soin **global** ; **psychothérapie possible à tout âge** (jeu, dessin) ; 4 familles : **soutien**, **psychanalytique** (jeu, dessin), **TCC** (récompenses, **habiletés sociales**), **systémique** (**toute la famille**).
+3. Médicaments chez l'enfant : **évités en 1re intention**, **accord des deux parents**, une AMM adulte **ne vaut pas** pour l'enfant. Méthylphénidate = psychostimulant.
+4. **Pinel** libère les aliénés de leurs chaînes à **Bicêtre**. Son élève **Esquirol** inspire la loi du **30 juin 1838** : **un asile par département**.
+5. Les **médicaments des années 1950** ont vidé les asiles : les lits ont chuté. Un trouble mental = **symptômes + durée + retentissement**, **sans critère biologique**.
+6. **Parler du suicide n'augmente pas le risque.** La **stigmatisation** retarde l'accès aux soins.
+7. Addiction = **perte de contrôle** d'un comportement **malgré ses effets néfastes**, **avec ou sans substance**. **Craving** = envie irrépressible ; **tolérance** = il en faut plus pour le même effet ; **sevrage** = malaise à l'arrêt.
+8. Le cerveau de l'**adolescent** est **plus vulnérable**. Repérage **toujours**, même si on consulte pour autre chose, et **chaque année** s'il est négatif.
+9. Cannabis : **THC** principal ; plus le rapport **THC/CBD** est élevé, plus il est fort ; sevrage = **irritabilité et perte d'appétit** ; **réduire** peut être un objectif.
+10. Changement en **stades** (Prochaska) : la **rechute en fait partie**. **Naloxone** = antidote des opioïdes. **Protoxyde d'azote** = fourmillements des pieds et marche instable chez un jeune : oriente vers un médecin.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| Secteur de pédopsychiatrie : « cabinet libéral », « IME » | **FAUX** |
+| « Les moins de 6 ans sont trop jeunes pour une psychothérapie » | **FAUX** |
+| « Les habiletés sociales sont une thérapie systémique » | **FAUX** (TCC) |
+| « La psychothérapie est la seule modalité de soin de l'enfant » | **FAUX** |
+| « L'hospitalisation est la modalité de soin la plus fréquente » | **FAUX** (ambulatoire) |
+| « Critères biologiques » du trouble mental | **FAUX** |
+| « La psychiatrie est une branche de la psychologie » / « fondée sur l'imagerie » | **FAUX** / **FAUX** |
+| « Pinel a créé la loi de 1838 » | **FAUX** (Esquirol) |
+| « Il y a obligatoirement une prise de substance » | **FAUX** |
+| « L'addiction est plus grave si la substance est illicite » | **FAUX** |
+| « Il faut le plus souvent une hospitalisation » | **FAUX** |
+| « Signaler à la justice / à l'employeur » | **FAUX** (secret médical) |
+| « 1 unité d'alcool = 10 cL » | **FAUX** (10 g d'alcool pur) |
+| « Le repérage pose le diagnostic » / « peu utile chez un mineur » | **FAUX** / **FAUX** |
+| CJC « payantes », « que pour les usagers » | **FAUX** |
+
+> **Piège** Corrigé officiel 2026 douteux : « la loi de 1838 réglemente l'internement » est compté **FAUX**, alors qu'elle encadrait bien les placements. Si la phrase revient telle quelle, le corrigé sera sans doute le même.
+
 ## La psychiatrie de l'enfant et de l'adolescent : les dispositifs {#uec24-s1}
 @ Pr Alexis Revet · 10 min · prioritaire
 

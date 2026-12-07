@@ -4,6 +4,43 @@ L'examen, ce sont des **QCM** sur les 5 cours. Les annales 2025 et 2026 se resse
 
 > **Pour retenir** La pharmacocinétique, c'est **ce que le corps fait au médicament** (il l'absorbe, le transporte, le transforme, le jette). La pharmacodynamie, c'est **ce que le médicament fait au corps** (ses effets).
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uec-4-express}
+@ Synthèse cours et annales 2025-2026 · 6 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Les annales 2025 et 2026 tournent autour des mêmes 5 thèmes : **définition du médicament**, **pharmacocinétique** (Vd, Tmax, demi-vie), **phases des essais**, **pharmacovigilance** (un cas d'effet indésirable) et **addictovigilance**.
+
+### Les 10 choses à savoir
+
+1. Un **médicament** se définit par sa **visée** : soigner, prévenir, diagnostiquer, corriger une fonction. Ce n'est **ni le lieu de vente ni la voie** qui compte. Ibuprofène, vaccin, produit de contraste : oui. Beurre aux oméga 3, défibrillateur : non.
+2. **Pharmacocinétique** = ce que le **corps fait au médicament** (**A**bsorption, **D**istribution, **M**étabolisation, **E**xcrétion). **Pharmacodynamie** = ce que le **médicament fait au corps**.
+3. **Vd** (volume de distribution) : **plus il est grand, plus le médicament diffuse** dans les tissus. Il ne dépend **pas** de la voie d'administration.
+4. Voie **entérale** = par le tube digestif, donc passage par le foie. Voie **parentérale** = on contourne le tube digestif. Et on se demande toujours : visée **locale** ou **systémique** ?
+5. On **n'écrase jamais** un comprimé **LP** ou **gastro-résistant** sans vérifier.
+6. Les essais : **phase I** = **volontaire sain** (sécurité) ; **II** = premiers malades, **relation dose-effet** ; **III** = **milliers** de malades, bénéfice/risque ; **IV** = après l'AMM. Les essais **ne voient pas** les effets très rares.
+7. **Pharmacovigilance** = les effets indésirables **après l'AMM**, déclarés au **CRPV** par **tout professionnel de santé**.
+8. Un effet est **attendu** s'il est **dans le RCP**. Il est **grave** s'il entraîne une **hospitalisation**. L'imputabilité repose sur la **chronologie** et la **sémiologie**.
+9. Dispositif médical → **matériovigilance**. Abus, dépendance → **CEIP-A** (addictovigilance, **13 centres**, qui remontent à l'ANSM).
+10. Tu prescris : **topiques à usage externe** (sauf substances vénéneuses), **pansements**, **chaussures thérapeutiques de série**, **orthèses plantaires en 1re intention** (loi Rist 2023), et depuis juillet 2026 le traitement de **toutes les verrues du pied**.
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| « Toute substance vendue en pharmacie est un médicament » | **FAUX** |
+| « Plus le Vd est petit, plus le médicament diffuse » | **FAUX** (c'est l'inverse) |
+| « Le Vd dépend de la voie d'administration » | **FAUX** |
+| « Le Tmax estime la durée d'élimination » | **FAUX** |
+| « Tous les médicaments ont une cible connue » | **FAUX** |
+| « La pharmacodynamie étudie le devenir du médicament » | **FAUX** (ça, c'est la PK) |
+| « Phase I chez le malade » / « phase III sur quelques dizaines de sujets » | **FAUX** / **FAUX** |
+| « La phase II recherche la relation dose-effet » | **VRAI** |
+| « On déclare un effet indésirable à l'ARS ou à la HAS » | **FAUX** (au **CRPV**) |
+| « La falsification d'ordonnance est un signal de mésusage » | **VRAI** |
+| « On ne signale pas les stupéfiants, leur risque est connu » | **FAUX** |
+| « Seuls les médecins peuvent déclarer » | **FAUX** |
+| « Plus la demi-vie est courte, moins le risque d'abus est grand » | **FAUX** (effet rapide et bref = **plus** addictif) |
+| « Un produit n'est addictif qu'en usage récréatif » | **FAUX** (le tramadol contre la douleur peut rendre dépendant) |
+
 ## Le médicament, la pharmacocinétique et la pharmacodynamie {#uec4-intro-pk}
 @ Pr Fabien Despas · 15 min · prioritaire
 

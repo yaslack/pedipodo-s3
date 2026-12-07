@@ -6,6 +6,53 @@ Les sujets sont regroupés par thème : les **ongles**, la **peau**, la **circul
 
 > **Pour retenir** Pour chaque sujet, demande-toi toujours : **qu'est-ce que je fais, moi, pédicure-podologue ?** (le soin, le conseil, l'orientation vers le médecin). C'est ce que le jury attend en priorité, et c'est souvent ce qu'on oublie.
 
+## Révision express : l'essentiel à relire juste avant l'oral {#uem-2-3-express}
+@ Synthèse du livret et des cours · 8 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Tu tires **1 sujet sur 25**, tu as **5 min** pour préparer, **15 min** devant le jury. Écris tout de suite les **8 titres** du plan, mets **2-3 mots-clés** sous chacun, et finis toujours par **ton rôle de pédicure-podologue** et la **prévention**.
+
+### Le plan à poser dès la première seconde
+
+**1** Définition et intérêt pour le podologue · **2** Causes et facteurs de risque · **3** Mécanisme · **4** Signes · **5** Diagnostic et diagnostics différentiels · **6** Traitement et **ton rôle** · **7** Évolution et complications · **8** Prévention et conseils
+
+### Les 25 sujets en mots-clés
+
+| Sujet | Les mots-clés à placer |
+|---|---|
+| **Onychomycoses / mycoses** | champignons ; **dermatophytes** (les plus fréquents), levures, moisissures ; humidité, chaussures fermées ; **prélèvement** ; vernis si 1 ongle, comprimés sur avis médical sinon ; **9 à 12 mois** |
+| **Onychodystrophies** | ongle qui pousse mal (forme, surface, attache) ; **congénitale ou acquise** |
+| **Onychosis, onychogryphose** | ongle épais **sans champignon** : ce **ne sont pas des mycoses** → prélèvement |
+| **Dyschromies** | changement de couleur ; ongle **noir sans choc** = **mélanome** → dermatologue en urgence |
+| **Hématome sous-unguéal** | choc ou chocs répétés ; **> 20 % de l'ongle et < 48 h** : on **perce 2 trous**, soulagement immédiat ; après 48 h, coagulé ; éliminer un **mélanome** |
+| **Hyperkératoses** | peau qui s'épaissit contre **pression ou frottement** ; **cor** (noyau, orteil), **durillon** (têtes métatarsiennes, trouble statique), **callosité** (talon) ; bistouri + **supprimer la cause** (chaussure, orthèse) |
+| **Verrues plantaires** | **HPV**, pieds nus, contagieux ; **myrmécie** (profonde, douloureuse, points noirs) ou **mosaïque** (superficielle, indolore) ; **60 % guérissent seules en 2 ans** ; verrue = douleur au **pincement**, cor = à la **pression** |
+| **Troubles sudoraux** | **hyperhidrose** (trop de sueur) ; **bromhidrose** (mauvaise odeur) ; primaire = avant 25 ans, symétrique, s'arrête la nuit ; asymétrique ou tardive = **chercher une cause** ; antitranspirants, ionophorèse |
+| **Dyshidrose** | eczéma des **paumes et plantes**, des deux côtés ; vésicules en **« grains de tapioca »** ; **démangeaisons avant** ; poussées ; trouver la cause |
+| **Eczéma** | inflammatoire, **non contagieux**, **ça gratte** ; atopique, **contact**, dyshidrose |
+| **Psoriasis** | plaques rouges **squameuses bien limitées**, ongles ; peau renouvelée en **3 jours** au lieu de 21 ; **ne pas blesser** (Koebner) |
+| **Phlyctènes** | **frottement** ; sportif : **soin 3 semaines avant**, tannage ; **hydrocolloïde** ; **ne jamais percer chez le diabétique et l'artéritique** |
+| **Tumeurs** | bénigne = **bien limitée**, lente ; maligne = **mal limitée**, rapide ; **mélanome** (ABCDE, Breslow) ; **1 seul ongle abîmé sans raison** = biopsie ; ne jamais toucher un **pseudokyste mucoïde** |
+| **Raynaud** | spasme au froid ; **blanc → bleu → rouge** ; primaire (jeune femme, symétrique, bénin) ; secondaire (asymétrique, **plaies**) ; **après 40 ans ou chez l'homme** : écho-Doppler |
+| **Engelures / gelures** | engelures : froid **humide 0-10 °C**, violacées, grattent, **jamais de nécrose** ; gelures : **sous 0 °C**, 4 degrés ; bain **37-39 °C** si pas de risque de regel ; **ne jamais frotter avec de la neige** |
+| **Artérite (AOMI)** | **athérosclérose** des jambes ; 4 stades (Leriche et Fontaine) ; **IPS < 0,9** ; pas de blessure, pas de compression sans bilan artériel |
+| **Mal perforant plantaire** | plaie **indolore** sous le pied du **diabétique** (neuropathie) ; priorité = **décharge** ; bilan vasculaire |
+| **Érysipèle** | **streptocoque**, porte d'entrée = **intertrigo** ; grosse jambe **rouge, chaude, fièvre 39-40 °C** ; **amoxicilline 14 jours** |
+| **Phlébite** | caillot veineux ; mollet **douloureux, gonflé, d'un seul côté** ; risque d'**embolie pulmonaire** ; **ne pas masser, ne pas bander**, orienter le jour même ; essoufflement = **15** |
+| **Varices, œdème, lymphœdème** | valvules qui ne ferment plus ; jambes lourdes le soir ; **CEAP C0 à C6** ; **écho-Doppler** ; ulcère ; lymphœdème = **signe de Stemmer** (orteils) ; lipœdème **épargne les pieds** |
+| **Syndrome mains-pieds** | **chimiothérapie** (capécitabine) = rougeur brûlante des deux côtés ; **thérapie ciblée** (-nib) = cornes sur les appuis ; grades 1 à 3 ; soin **doux**, pas d'abrasion ; **bilan avant** la chimio |
+| **Antiseptiques** | majeurs : **chlorhexidine, iode, alcool** ; protocole en 5 temps ; **jamais deux ensemble**, même famille du début à la fin ; **noter la date d'ouverture** |
+| **Antifongiques** | vernis (**Mycoster** 1×/jour, **Loceryl** 1×/semaine) ; comprimés (**Lamisil**) sur avis médical |
+| **AINS en pédicurie** | tu ne les prescris pas ; **jamais sur une plaie** ; **kétoprofène gel = photosensibilisation** |
+
+### Les 6 réflexes qui impressionnent le jury
+
+1. **Ongle noir sans choc**, bande qui s'élargit ou qui déborde sur la peau (Hutchinson) → **mélanome**, dermatologue en urgence.
+2. Chez le **diabétique**, l'**artéritique** ou l'immunodéprimé : **on ne perce pas**, on ne blesse pas, on surveille.
+3. **Mollet gonflé d'un seul côté** : **ne masse pas, ne bande pas**, oriente le jour même.
+4. **Tous les ongles épais ne sont pas des mycoses** : **prélèvement** avant de traiter.
+5. Un durillon revient tant que l'**appui** n'est pas corrigé : **orthèse**.
+6. Le produit : **ça suinte → lotion ou crème** ; **c'est sec → pommade**.
+
 ## L'oral : le plan en 8 points et la liste des 25 sujets {#livret-oral-methodo}
 @ Équipe enseignante IFPP · 5 min · prioritaire
 

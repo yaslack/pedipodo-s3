@@ -6,6 +6,65 @@ Le détail de **chaque test clinique** (comment le faire, ce qu'il veut dire) es
 
 > **Pour retenir** Les profs insistent sur des **interdits** : **pas d'AINS** les premiers jours d'une entorse, **pas d'étirements** dans le syndrome du nerf sural, **jamais d'infiltration** dans le syndrome du 2e rayon, **jamais de corticoïdes** dans le tendon d'Achille. Ce sont des questions faciles à poser, retiens-les.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uem-1-3-express}
+@ Synthèse des cours et QCM d'entraînement · 8 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Il n'y a **pas d'annales** pour cette épreuve : cette synthèse vient des cours et des QCM d'entraînement. Les profs adorent les **interdits** et les **signes à ne pas rater** : commence par là.
+
+### Les 5 interdits (questions faciles, à ne pas perdre)
+
+1. **Pas d'AINS** les premiers jours d'une **entorse** de cheville.
+2. **Pas d'étirements** dans le syndrome du **nerf sural**.
+3. **Jamais d'infiltration** dans le **syndrome du 2e rayon** (la plaque plantaire peut se rompre).
+4. **Jamais de corticoïdes** dans le **tendon d'Achille** (risque de rupture).
+5. **Pas plus de 2 infiltrations par an** au même endroit.
+
+### Le pied et la cheville du sportif
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Entorse de cheville** | urgence **la plus fréquente** ; **LTFA** puis calcanéo-fibulaire ; radio selon **Ottawa** ; examen le plus fiable à **J4-J5** |
+| **À ne jamais rater** | **rupture d'Achille** (test de **Thompson**) ; **luxation des fibulaires** (Sobel) ; **ecchymose sous la plante = fracture du tarse** |
+| **Entorse pas mieux à J5** | on **réexamine**, on **palpe os par os**, on fait une **radio** |
+| **Cheville qui reste douloureuse** | douleur en **flexion plantaire** = **carrefour postérieur** (os trigone) ; en **flexion dorsale** = **conflit antéro-latéral** ; instabilité en terrain irrégulier = **sinus du tarse** |
+| **Synostose du tarse** | ado, crise douloureuse, **valgus fixé**, **fibulaires contractés** ; **pas de varus du talon sur la pointe des pieds** |
+| **Douleur de jambe à l'effort** | **un point** très douloureux = **fracture de contrainte** (IRM) ; **une bande** le long du tibia = **périostite** (semelles) ; loges **avant et latérale** qui forcent l'arrêt = **syndrome de loge chronique** (mesure des pressions ; excentrique et contention aggravent) ; loge **postérieure** + **IPS après effort < 0,9** = **artère poplitée piégée** |
+| **Fracture de stress / de fatigue** | **stress** = os **normal**, effort **inhabituel** ; **fatigue** = os **fragile**, effort normal ; au pied surtout **M2-M3** ; **radio normale au début**, cal à 2-3 semaines ; **décharge sans plâtre ~45 jours** |
+| **Sites à risque** (décharge stricte) | **sésamoïdes, naviculaire, 5e métatarsien, col du fémur** |
+| **Bassin** | pubalgie (**1 footballeur sur 3**, 3 formes) ; conflit fémoro-acétabulaire **Cam** (fémur, jeune sportif) ou **Pince** (cotyle, femme) ; test **FADIR** ; **arthroscanner** |
+
+### Nerfs, tendons, avant-pied et talon
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Syndromes canalaires** | douleur **neurogène** (brûlure, fourmillements), paralysie **tardive et rare** ; **canal tarsien** (tibial postérieur, plante) ; podalgie paresthésique (fibulaire superficiel, dos du pied) ; tunnel tarsien antérieur (fibulaire profond, **1re commissure**) ; **nerf sural** (bord externe) |
+| **Névrome de Morton** | **3e espace**, signe de **Mulder** ; orthèse avec **appui rétrocapital**, chaussures **larges à talon bas** |
+| **Tendinopathie** | atteinte **mécanique** surtout ; triade **palpation + contraction contrariée + étirement passif** ; **échographie** ; évolution **nodule → fissure → rupture** |
+| **Médicaments à risque pour les tendons** | **fluoroquinolones, statines, corticoïdes** |
+| **Achille** | **pas de gaine** : jamais de « ténosynovite d'Achille » ; souffre par **traction** ; excentrique (**Stanish**), **talonnette dégressive** |
+| **Talalgie inflammatoire du jeune** | **spondyloarthrite** (orteil en saucisse, ongles psoriasiques) : adresse au rhumatologue |
+| **Ostéonécroses de l'avant-pied** | **Renander** = sésamoïdes ; **Freiberg** = **2e** tête ; **Panner** = 3e tête |
+| **Ledderhose** | nodule **dur** sous la voûte, **pas inflammatoire**, avec **Dupuytren** et **diabète** ; **évidement** dans l'orthèse |
+
+### Rhumatologie et statique
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Arthrose ou arthrite ?** | arthrose : douleur à l'effort, bio **normale**, liquide **clair < 1 000** éléments, pincement **localisé** ; arthrite : réveils la nuit, raideur **> 30 min**, CRP élevée, liquide **trouble > 2 000**, pincement **global**, érosions |
+| **Arthrite septique** | une articulation, **brutale**, fièvre ; **ponction AVANT les antibiotiques** ; liquide très trouble, **sans cristaux** |
+| **Ostéite** | **fistule** qui coule ; **mal perforant** où le stylet **touche l'os** : adresse en urgence |
+| **Algodystrophie** | après un trauma + **intervalle libre** ; phase **chaude** (douleur, gonflement, peau luisante) puis **froide** (raideur) ; **VS et CRP normales** ; os « **pommelé** » ; **guérit toujours** (12-15 mois) ; **décharge sans immobiliser**, **bains écossais** |
+| **Goutte** | homme, crise **la nuit**, **gros orteil**, cède en 7-10 jours ; **cristaux en aiguille** ; **uricémie normale dans la moitié des crises** ; **allopurinol** à vie (< 360 µmol/L), pas pendant la crise, ne pas l'arrêter |
+| **Chondrocalcinose** | sujet âgé, genou, cristaux de **pyrophosphate** ; chercher hémochromatose ou hyperparathyroïdie |
+| **PR au pied** | métatarsalgies inflammatoires ; **1re érosion sur la 5e MTP** ; avant-pied **rond, triangulaire, coup de vent fibulaire** ; pied plat valgus par atteinte **sous-talienne + tibial postérieur** |
+| **Arthrose du pied** | **hallux rigidus (50 %)**, puis Lisfranc ; la cheville est **toujours secondaire** ; Heberden = IPD, Bouchard = IPP |
+| **Rachis** | **L5** = gros orteil, mal à marcher sur les **talons** ; **S1** = 5e orteil, mal sur la **pointe**, achilléen diminué ; **canal lombaire rétréci** = sujet âgé, douleur à la marche **soulagée penché en avant** (caddie) |
+| **Pied creux** | chercher une cause **neurologique** (Charcot-Marie-Tooth) ; **test de Coleman** = varus du talon **réductible ou fixé** ; **hypercorrection**, coin **pronateur** |
+| **Pied plat valgus** | adulte = **tibial postérieur** (Myerson **stade 3** = rigide avec **rupture**) ; **pas d'hypercorrection**, coin **supinateur**, contrefort ferme |
+| **Os naviculaire accessoire** | **type II** = celui qui fait mal ; tendinopathie du tibial postérieur dans **75 %** ; traitement médical 4-6 mois |
+| **Os** | ostéo**c**laste **c**asse (CTX) ; ostéo**b**laste **b**âtit (PAL) ; pic de masse osseuse vers **20 ans** |
+| **Examen en charge** | une **longueur apparente** différente ne prouve **pas** une inégalité réelle |
+
 ## Le bassin du sportif : pubalgie, conflit de hanche, tendons et fesse {#glintzbeck-bassin-sportif}
 @ Dr Agathe Glintzbeck · 8 min · prioritaire
 

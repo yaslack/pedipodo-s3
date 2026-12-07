@@ -6,6 +6,67 @@ L'examen est en **QCM**. Les questions reviennent d'une année à l'autre sur le
 
 > **Pour retenir** Devant n'importe quelle douleur articulaire, la première question est toujours : **mécanique ou inflammatoire ?** Mécanique = ça fait mal **quand on bouge** et ça va mieux au repos (arthrose). Inflammatoire = ça fait mal **la nuit et le matin** et ça va mieux en bougeant (arthrite). Tout le reste en découle.
 
+## Révision express : l'essentiel à relire juste avant l'épreuve {#uecp-31-express}
+@ Synthèse cours et annales 2025-2026 · 8 min · prioritaire
+
+> **En bref** Plus que 10 minutes ? Lis seulement cette page. Devant une douleur articulaire, la 1re question est toujours : **mécanique ou inflammatoire ?** Mécanique = mal **en bougeant**, mieux au repos (arthrose). Inflammatoire = mal **la nuit et le matin**, **raideur de plus de 30 min**, mieux en bougeant (arthrite). Côté traumato : les **déformations**, les **luxations** et le **polytraumatisé** tombent chaque année.
+
+### Rhumatologie : une maladie = ses mots-clés
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Ponction** | **plus de 2 000 globules blancs/mm³** = inflammatoire ; monoarthrite **fébrile** du genou = **arthrite septique** jusqu'à preuve du contraire |
+| **Racines** | **L5** = jusqu'au **gros orteil** ; **S1** = arrière du mollet jusqu'au **petit orteil** et au talon |
+| **Goutte** | **rhumatisme inflammatoire le plus fréquent au monde** ; homme de 50 ans ; crise de la **1re MTP** (podagre) ; le **tophus** est **sous la peau** |
+| **Chondrocalcinose** | sujet âgé ; **symphyse pubienne, poignets, genoux** ; peut venir d'une hyperparathyroïdie |
+| **Apatite** | femme jeune ; **tendons** (épaule) |
+| **PR** | femme de 40-50 ans ; **petites articulations**, **des deux côtés, symétrique** ; **détruit** sans traitement ; souvent les **MTP** des pieds dès le début |
+| **Spondyloarthrite** | dos, bassin, **enthèses** (Achille, fascia plantaire) ; jeune homme avec talalgie du matin et mal au dos la nuit ; **AINS en 1re intention** ; **travail respiratoire** utile à tous les stades |
+| **Calcium** | réglé par la **PTH** et la **vitamine D** ; **hyperparathyroïdie primitive** = **1re cause d'hypercalcémie**, avec une PTH **élevée** |
+| **Ostéoporose** | **T-score ≤ -2,5** ; facteurs : **ménopause précoce, corticoïdes au long cours, tabac, alcool** |
+| **Ostéomalacie / Paget** | PAL élevées dans les deux ; vitamine D et calcium **bas** dans l'ostéomalacie, normaux dans le Paget |
+| **Tumeur maligne** | **limites floues**, casse la corticale, grandit vite |
+| **Arthrose** | **prise de sang normale** ; radio **POGO** (Pincement, Ostéophytes, Géodes, Ostéocondensation) ; hanche = **pli de l'aine**, canne **du côté opposé** ; genu varum = usure **interne** ; **kiné au centre**, pas de chirurgie en 1re intention |
+
+### Traumatologie : une lésion = ses mots-clés
+
+| Sujet | Ce qui tombe |
+|---|---|
+| **Déformations** | **valgus** = le segment du dessous part **vers l'extérieur** ; **varus** = vers l'intérieur ; **flessum** = en flexion ; **recurvatum** = en **extension** |
+| **Gravité** | monotraumatisé (1 segment) ; polyfracturé (vie pas en danger) ; **polytraumatisé** (au moins une lésion menace la vie) |
+| **Complications** | fracture de jambe → **syndrome des loges** (douleur qui augmente sous plâtre : urgence) ; fracture du fémur → **embolie graisseuse** |
+| **Poignet (EIR)** | **fracture la plus fréquente** ; 2e fracture de l'ostéoporose (après les vertèbres) ; **Pouteau-Colles = fragment en arrière** ; Goyrand-Smith = en avant ; vérifier le **nerf médian** ; consolide en **6 semaines** |
+| **Épaule** | **95 % des luxations sont antérieures**, réduites **aux urgences** ; nerf **axillaire** ; encoche de Malgaigne **postérieure** |
+| **Genou** | rupture du **LCA** = **Lachman arrêt mou + tiroir antérieur** ; **luxation du genou = urgence vasculaire** |
+| **Cheville** | entorse en **inversion** ; le **LTFA** casse en premier ; radio selon **Ottawa** (âge, malléoles, M5 ou naviculaire, 4 pas) |
+| **Polytraumatisé** | **≥ 2 lésions dont 1 vitale** ; **homme jeune**, **accident de la route** ; 1re cause de décès avant 45 ans ; **choc = tachycardie** ; 1re cause de détresse circulatoire = **hémorragie** |
+| **Sur place** | **Protéger, Alerter (15), Secourir**, dans cet ordre ; **ne pas déplacer** ; axe **tête-cou-tronc** ; **pas de garrot systématique** |
+| **À l'hôpital** | radio **thorax + bassin + écho FAST** ; **scanner corps entier seulement si le patient est stable** ; **éviter d'opérer à J3-J8** |
+
+### Les pièges qui reviennent
+
+| Si tu lis… | Réponse |
+|---|---|
+| Raideur matinale de 45 min, pire la nuit : « mécanique car le genou est portant » | **FAUX** (inflammatoire) |
+| « L'arthrose est d'horaire inflammatoire » / « syndrome inflammatoire biologique dans l'arthrose » | **FAUX** / **FAUX** |
+| Arrière de la cuisse jusqu'au 5e orteil = « L5 » | **FAUX** (S1) |
+| « Le dépôt d'urate dans les articulations donne des tophus » | **FAUX** (tophus = sous la peau) |
+| « La PR donne souvent une arthrite du genou » | **FAUX** |
+| « Dans l'hyperparathyroïdie primitive, la PTH est effondrée » | **FAUX** (elle est élevée) |
+| Facteur de risque d'ostéoporose : « HTA », « activité physique modérée » | **FAUX** |
+| Tumeur maligne : « limites nettes » | **FAUX** |
+| « Canne du côté malade » dans la coxarthrose | **FAUX** (côté opposé) |
+| « Recurvatum = flexion » | **FAUX** (extension) |
+| « Les fractures pathologiques sont les plus fréquentes » | **FAUX** (os sain) |
+| « La luxation postérieure de l'épaule est plus fréquente » / « réduite au bloc » | **FAUX** / **FAUX** |
+| « L'EIR est la 1re localisation de l'ostéoporose » | **FAUX** (2e, après le rachis) |
+| « Polytraumatisme bénin », « au moins 3 lésions », « prédominance féminine » | **FAUX** |
+| « Toujours secourir en premier » | **FAUX** (protéger d'abord) |
+| « Bradycardie » dans le choc | **FAUX** (tachycardie) |
+| « Scanner corps entier uniquement si le patient est instable » | **FAUX** (seulement s'il est stable) |
+
+> **Piège** En 2025, la phrase « en valgus, le segment se déplace vers l'extérieur » (copiée de la diapo) a été cotée **FAUX** par la grille officielle : très probablement une erreur. Retiens le cours : **valgus = vers l'extérieur**.
+
 ## Douleur mécanique ou inflammatoire, et les grandes familles {#nosologie-rhumatologie}
 @ Dr Clément Viala · 8 min · prioritaire
 
