@@ -36,7 +36,15 @@ export interface PediState {
   log: Record<string, DayLog>;
   xp: number;
   current?: string;
+  mus?: Record<string, MusProgress>;
 }
+/** Muscles « élastiques » : 4 étoiles (1 où, 2 action, 4 nom, 8 nerf) gagnées ou perdues à chaque réponse. */
+export interface MusProgress {
+  s: number;
+  ko: number;
+  last: number;
+}
+export const MUS_DAILY = 6;
 
 export const lkey = (fid: string, i: number) => `${fid}_${i}`;
 const today = () => {
@@ -55,6 +63,7 @@ function normalize(s: Partial<PediState> | null | undefined): PediState {
     log: s.log ?? {},
     xp: s.xp ?? 0,
     current: s.current,
+    mus: s.mus ?? {},
   };
 }
 
@@ -232,6 +241,20 @@ export const pediStore = {
       xp: state.xp + (ok ? 3 : 1),
     });
   },
+
+  recordMus(q: number, star: number, ok: boolean) {
+    const p = state.mus?.[q] ?? { s: 0, ko: 0, last: 0 };
+    const xp = ok ? 3 : 1;
+    commit({
+      ...state,
+      xp: state.xp + xp,
+      mus: { ...state.mus, [q]: { s: ok ? p.s | star : p.s & ~star, ko: p.ko + (ok ? 0 : 1), last: Date.now() } },
+      log: bumpLog({ xp }),
+    });
+  },
+  musKnown: () => Object.values(state.mus ?? {}).filter((m) => m.s === 15).length,
+  /** Muscles travaillés aujourd'hui. */
+  musToday: () => Object.values(state.mus ?? {}).filter((m) => new Date(m.last).toDateString() === new Date().toDateString()).length,
 
   nextAnat<T extends { q: number }>(all: T[], k: number): T[] {
     const unknown = all.filter((a) => !state.anat[String(a.q)]?.known);

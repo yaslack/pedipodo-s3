@@ -13,6 +13,7 @@ import {
   Play,
   Target,
   AlertTriangle,
+  Zap,
 } from 'lucide-react';
 import { UEData, UserProgress } from '../types/revision';
 import { STATUS_LABELS, UE_HEX } from '../utils/colors';
@@ -20,7 +21,7 @@ import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 import pediIndex from '../data/pedi/index.json';
-import { ANAT_DAILY, DAILY_RECITES, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { ANAT_DAILY, DAILY_RECITES, MUS_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import type { PediEntry } from './PediView';
 import { GoalRing } from './pedi/ui';
 import { TESTS_DAILY, testsStore, useTests } from './pedi/Tests';
@@ -137,7 +138,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const week = useMemo(() => currentWeek(), []);
   const mission = useMemo(() => {
-    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' | 'tests' }[] = [];
+    const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' | 'tests' | 'mus' }[] = [];
+    const mus = pediStore.musToday();
+    steps.push({
+      label: `Muscles : ${Math.min(mus, MUS_DAILY)}/${MUS_DAILY} élastiques posés`,
+      detail: 'Origine, terminaison, action, nerf • 3 min la partie',
+      done: mus >= MUS_DAILY,
+      action: () => onOpenPedi({ mode: 'muscles', start: 'muscles-play' }),
+      icon: 'mus',
+    });
     // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
     const plog = pediStore.todayLog();
     if (!isWeekend()) {
@@ -228,9 +237,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   const missionLeft = mission.filter((m) => !m.done);
   const missionIcon = (m: (typeof mission)[number]) =>
-    m.done ? <Check size={22} strokeWidth={3} /> : m.icon === 'pedi' ? <Footprints size={22} /> : m.icon === 'anat' ? <Hand size={22} /> : m.icon === 'tests' ? <Stethoscope size={22} /> : m.icon === 'sheet' ? <BookOpen size={22} /> : m.icon === 'annale' ? <Target size={22} /> : <Layers size={22} />;
+    m.done ? <Check size={22} strokeWidth={3} /> : m.icon === 'mus' ? <Zap size={22} /> : m.icon === 'pedi' ? <Footprints size={22} /> : m.icon === 'anat' ? <Hand size={22} /> : m.icon === 'tests' ? <Stethoscope size={22} /> : m.icon === 'sheet' ? <BookOpen size={22} /> : m.icon === 'annale' ? <Target size={22} /> : <Layers size={22} />;
   const missionBg = (m: (typeof mission)[number]) =>
-    m.done ? 'var(--good)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'tests' ? 'var(--p2)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
+    m.done ? 'var(--good)' : m.icon === 'mus' ? 'var(--p8)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'tests' ? 'var(--p2)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
   const [hi, sub] = greeting();
 
   return (

@@ -22,6 +22,7 @@ import {
   Stethoscope,
   Volume2,
   X,
+  Zap,
 } from 'lucide-react';
 import anatData from '../data/pedi/anat.json';
 import { PEDI_LINKS } from '../data/pedi/links';
@@ -31,10 +32,12 @@ import { confetti, sfx } from '../utils/fx';
 import { Learn, Session, dailySession, ficheSession, jurySession, partSession, reciteAllSession } from './pedi/Learn';
 import { GoalRing, Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
 import { TESTS_DAILY, TestsList, TestsQuiz, testsStore, useTests } from './pedi/Tests';
+import { MuscleLook, MusclesHome, MusclesPlay, muscleByQ, nextMuscles } from './pedi/Muscles';
+import { MUSCLES, type Muscle } from '../data/pedi/muscles';
 import { TESTS, type ClinTest } from '../data/pedi/tests';
 
 export type { Fiche };
-export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury' | 'tests'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' };
+export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury' | 'tests' | 'muscles'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' | 'muscles-play' };
 type OpenSheet = (ueId: string, sheetId: string) => void;
 
 interface AnatItem {
@@ -418,11 +421,13 @@ const AnatDetail: React.FC<{ it: AnatItem; onZoom: (s: string) => void }> = ({ i
       {body}
     </div>
   );
+  const muscle = muscleByQ(it.q);
   return (
     <div className="flex flex-col gap-2.5">
       {it.pos && sec('Position', 'var(--p1)', it.pos)}
       {it.how && sec('Comment le trouver', 'var(--p5)', <Md text={it.how} />)}
       {it.chk && sec('Vérifier / interpréter', 'var(--p3)', <Md text={it.chk} />)}
+      {muscle && <MuscleLook m={muscle} texts={false} />}
       {it.o &&
         sec(
           'Origine · terminaison · innervation · action',
@@ -697,7 +702,7 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[], title: string) => void; o
 };
 
 /* ------------------------------------------------------------------ vue principale */
-type View = { v: 'home' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' };
+type View = { v: 'home' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' } | { v: 'muscles' };
 
 export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; onOpenSheet: OpenSheet }> = ({ entry, onOpenUEM13, onOpenSheet }) => {
   const st = usePedi();
@@ -708,6 +713,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
   const [sessionKey, setSessionKey] = useState(0);
   const [anatQuiz, setAnatQuiz] = useState<{ items: AnatItem[]; title: string } | null>(null);
   const [testsQuiz, setTestsQuiz] = useState<{ items: ClinTest[]; title: string } | null>(null);
+  const [play, setPlay] = useState<{ ms: Muscle[]; title: string; pool: Muscle[] } | null>(null);
   const tst = useTests();
   const [cat, setCat] = useState('all');
   const [drawn, setDrawn] = useState<Fiche | null>(null);
@@ -715,6 +721,7 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
   useEffect(() => {
     if (entry?.start === 'recite') start(dailySession(NEW_PER_SESSION));
     else if (entry?.start === 'tests-quiz') setTestsQuiz({ items: testsStore.next(TESTS, TESTS_DAILY), title: `${TESTS_DAILY} tests du jour` });
+    else if (entry?.start === 'muscles-play') setPlay({ ms: nextMuscles(MUSCLES), title: 'Muscles du jour', pool: MUSCLES });
     else if (entry?.start === 'anat-quiz') setAnatQuiz({ items: pediStore.nextAnat(ANAT.items, ANAT_DAILY), title: `${ANAT_DAILY} repères du jour` });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -797,6 +804,33 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
             top();
           }}
         />
+      </div>
+    );
+
+  if (play)
+    return (
+      <div className="max-w-2xl mx-auto">
+        <MusclesPlay
+          key={play.ms.map((m) => m.q).join()}
+          ms={play.ms}
+          title={play.title}
+          onExit={() => {
+            setPlay(null);
+            top();
+          }}
+          onMore={() => {
+            sfx.select();
+            const rest = play.pool.filter((m) => !play.ms.includes(m));
+            setPlay({ ...play, ms: nextMuscles(rest.length ? rest : MUSCLES.filter((m) => !play.ms.includes(m))) });
+          }}
+        />
+      </div>
+    );
+
+  if (view.v === 'muscles')
+    return (
+      <div className="max-w-2xl mx-auto pb-10">
+        <MusclesHome onBack={() => go({ v: 'home' })} onPlay={(ms, title, pool) => (sfx.select(), setPlay({ ms, title, pool }))} />
       </div>
     );
 
@@ -1144,6 +1178,18 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
           <span>
             <strong>Oral blanc</strong>
             <small>Sujet tiré au sort, plan + chrono</small>
+          </span>
+          <ChevronRight size={20} className="ic" />
+        </button>
+        <button type="button" className="more-row" onClick={() => go({ v: 'muscles' })}>
+          <span className="more-ic c7">
+            <Zap size={22} />
+          </span>
+          <span>
+            <strong>Muscles : l'élastique</strong>
+            <small>
+              {pediStore.musKnown()}/{MUSCLES.length} sus · origine, terminaison, action, nerf
+            </small>
           </span>
           <ChevronRight size={20} className="ic" />
         </button>
