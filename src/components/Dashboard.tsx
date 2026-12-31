@@ -25,6 +25,8 @@ import { ANAT_DAILY, DAILY_RECITES, EXP_DAILY, MUS_DAILY, isWeekend, pediStore, 
 import type { PediEntry } from './PediView';
 import { EXPRESS } from '../data/express';
 import { expKnown } from './Express';
+import { oralReady } from './pedi/Oral';
+import { SUJETS } from '../data/pedi/oral';
 import { GoalRing } from './pedi/ui';
 import { TESTS_DAILY, testsStore, useTests } from './pedi/Tests';
 
@@ -145,8 +147,17 @@ export const Dashboard: React.FC<DashboardProps> = ({
     const exp = pediStore.todayLog().exp ?? 0;
     const expUE = [...ues]
       .sort((x, y) => x.examDate.localeCompare(y.examDate))
-      .find((u) => u.examDate >= getTodayStr() && expKnown(u) < EXPRESS[u.id].length);
-    if (expUE)
+      .find((u) => u.examDate >= getTodayStr() && (u.id === 'uem-2-3' ? oralReady() < SUJETS.length : expKnown(u) < EXPRESS[u.id].length));
+    const oral = expUE?.id === 'uem-2-3';
+    if (oral)
+      steps.push({
+        label: `Oral de pédi : ${oralReady()}/${SUJETS.length} sujets racontés`,
+        detail: 'Les 25 sujets en 8 familles • 5 mots par sujet',
+        done: false,
+        action: () => onOpenPedi({ mode: 'oral' }),
+        icon: 'pedi',
+      });
+    else if (expUE)
       steps.push({
         label: `Express ${expUE.code} : ${Math.min(exp, EXP_DAILY)}/${EXP_DAILY} réponses`,
         detail: `L’essentiel en images • ${expKnown(expUE)}/${EXPRESS[expUE.id].length} idées sues • 3 min la partie`,
@@ -164,7 +175,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
     });
     // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
     const plog = pediStore.todayLog();
-    if (!isWeekend()) {
+    if (oral) {
+      // jusqu'à l'oral, la méthode courte remplace le par cœur
+    } else if (!isWeekend()) {
       const cur = pediStore.currentFiche(pediIndex.fiches);
       const due = pediStore.dueParts(pediIndex.fiches).length;
       steps.push({

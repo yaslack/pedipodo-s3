@@ -1,0 +1,552 @@
+// L'oral en blocs : 1 socle (à savoir une fois) + 8 familles + ce qui est propre à chacun des
+// 25 sujets. Les points vont de 1 à 8, dans l'ordre du plan imposé. Contenu tiré de
+// fiches.json et de uem-2-3.md. Vérifié par tools/check-oral.mjs.
+import type { Vis } from '../express';
+
+type Points = Partial<Record<number, string>>;
+export interface Sujet {
+  id: string; // identifiant de la fiche (fiches.json)
+  t: string;
+  v: Vis;
+  dit: Points; // ce qui est propre au sujet
+  mots: string[]; // les 5 mots à placer, faux pour les autres sujets de la famille
+  seul?: number[]; // points où la phrase commune ne va pas
+}
+export interface Famille {
+  id: string;
+  t: string;
+  p: string;
+  v: Vis;
+  dit: Points; // remplace le socle
+  sujets: Sujet[];
+}
+
+export const PLAN: { t: string; q: string; dit: string }[] = [
+  { t: 'C’est quoi', q: 'Tu le définis en une phrase, et pourquoi ça te concerne', dit: 'Le podologue doit savoir **reconnaître, soigner ou orienter**.' },
+  { t: 'Les causes', q: 'D’où ça vient, chez qui', dit: '**Autour du pied** : chaussure, humidité, frottement. **Chez le patient** : âge, diabète, mauvaise circulation, immunité basse.' },
+  { t: 'Le mécanisme', q: 'Ce qui se passe dedans', dit: 'Une **cause** abîme une **structure** (peau, ongle, vaisseau), et sa **réaction** donne les signes.' },
+  { t: 'Les signes', q: 'Ce que tu vois, ce que le patient raconte', dit: 'Je demande : **depuis quand, douleur, diabète, traitements, chaussures**. Je **compare les deux pieds**.' },
+  { t: 'Le diagnostic', q: 'Comment tu en es sûr, avec quoi ne pas confondre', dit: 'Le diagnostic est surtout **clinique**. J’élimine d’abord **le plus grave**.' },
+  { t: 'Le traitement et ton rôle', q: 'Ce que tu fais, toi, et quand tu orientes', dit: 'Je **soigne** en stérile, je **supprime la cause**, je **conseille**, j’**oriente** si ça dépasse mon rôle.' },
+  { t: 'L’évolution', q: 'Est-ce que ça guérit, quel danger', dit: 'Ça **revient** si la cause reste. Chez le **patient à risque**, ça peut **s’infecter** ou **ne pas cicatriser**.' },
+  { t: 'La prévention', q: 'Tes conseils', dit: 'Pieds **lavés et bien séchés**, chaussettes propres, chaussures **larges et alternées**, **soins réguliers**.' },
+];
+
+export const FAMILLES: Famille[] = [
+  {
+    id: 'humide',
+    t: 'Le pied humide',
+    p: 'Un seul film pour trois sujets. Le pied **transpire**, la peau reste mouillée, un **champignon** s’installe entre les orteils, puis il passe à l’**ongle**.',
+    v: ['s', 'Le pied **transpire**', 'La peau reste **mouillée**', 'Un **champignon** s’installe', 'Il passe à l’**ongle**'],
+    dit: {
+      2: 'Ce qui favorise : **chaussures fermées**, **transpiration**, diabète, immunité basse.',
+      6: 'Et toujours : bien **sécher**, changer de chaussettes, **aérer les chaussures**.',
+      7: 'Ça **revient** si l’humidité reste.',
+      8: 'Sécher **entre les orteils**, chaussettes changées chaque jour, chaussures **alternées**, sandales à la piscine.',
+    },
+    sujets: [
+      {
+        id: 'sudoraux',
+        t: 'Troubles sudoraux',
+        v: ['x', 'sueur'],
+        dit: {
+          1: '**Hyperhidrose** : trop de sueur. **Bromhidrose** : la sueur sent mauvais.',
+          2: '**Primaire** : familiale, avant 25 ans. **Secondaire** : médicament, hormones, maladie des nerfs.',
+          3: 'Ce sont les **bactéries** de la peau qui digèrent la sueur et font l’odeur.',
+          4: 'Primaire : depuis plus de **6 mois**, des **deux côtés**, et ça **s’arrête la nuit**.',
+          5: 'D’**un seul côté**, ou apparue **tard** : je fais chercher une cause.',
+          6: 'Antitranspirant aux **sels d’aluminium**. Puis chez le médecin : **ionophorèse**, **toxine botulique**.',
+          7: 'La peau mouillée se fissure : **mycoses**, infections, **ampoules**.',
+        },
+        mots: ['sels d’aluminium', 'ionophorèse', 's’arrête la nuit', 'avant 25 ans', 'bactéries et odeur'],
+      },
+      {
+        id: 'mycoses',
+        t: 'Mycoses de la peau',
+        v: ['x', 'intertrigo'],
+        dit: {
+          1: 'Infection **superficielle** de la peau par un **champignon**, surtout entre les orteils.',
+          2: 'Les **dermatophytes** surtout, les **levures** dans les plis, plus rarement les moisissures.',
+          3: 'Le champignon s’accroche à la **couche cornée**. La peau s’enflamme : ça gratte et ça pèle.',
+          4: 'Dermatophyte : plaque rouge qui **gratte**, avec des squames. Levure : lésion **brillante** bordée de blanc. Entre les orteils, c’est l’**intertrigo**.',
+          5: 'À ne pas confondre : **eczéma**, **psoriasis**, infection bactérienne.',
+          6: '**Crème ou poudre** antifongique. Si c’est étendu : comprimés, par le médecin.',
+          7: 'Ça guérit bien. Mais la peau ouverte peut laisser entrer un **érysipèle**.',
+        },
+        mots: ['intertrigo', 'crème ou poudre', 'couche cornée', 'lésion brillante', 'à confondre avec l’eczéma'],
+      },
+      {
+        id: 'onychomycoses',
+        t: 'Onychomycoses',
+        v: ['x', 'onycho'],
+        dit: {
+          1: 'Infection de l’**ongle** par un champignon. Environ **la moitié** des consultations pour un ongle.',
+          2: 'Les **dermatophytes** surtout. Les **chocs répétés** et l’âge aident.',
+          3: 'Il entre le plus souvent par le **bout ou le côté** de l’ongle, et **remonte vers la base**.',
+          4: 'Ongle **jaune**, **épais**, qui **se décolle**. La forme la plus fréquente : **disto-latérale**.',
+          5: '**Prélèvement** avant de traiter : un ongle épais n’est pas toujours une mycose. Penser au **psoriasis**.',
+          6: 'Je **fraise** l’ongle. **Vernis** si un seul ongle. **Comprimés**, par le médecin, si la **matrice** ou plusieurs ongles sont touchés.',
+          7: 'C’est long : **9 à 12 mois**, le temps que l’ongle repousse.',
+        },
+        mots: ['prélèvement', 'vernis', '9 à 12 mois', 'disto-latérale', 'ongle jaune et épais'],
+      },
+    ],
+  },
+  {
+    id: 'appui',
+    t: 'Ça appuie, ça frotte',
+    p: 'La peau se défend contre un appui. Elle **s’épaissit** (cor), elle **se décolle** (ampoule), ou elle **s’ouvre** (mal perforant). Le même traitement partout : **enlever l’appui**.',
+    v: ['s', 'La chaussure ou le sol **appuie**', 'La peau **s’épaissit**', 'Elle **se décolle** ou **s’ouvre**', 'Ça peut **s’infecter**'],
+    dit: {
+      2: 'Ce qui favorise : **chaussure** qui serre, **déformation** du pied, trouble de l’**appui**, diabète.',
+      6: 'Je supprime l’appui : **chaussure adaptée**, **orthèse**, protection.',
+      7: 'Ça **revient** tant que l’appui n’est pas corrigé.',
+      8: 'Chaussures **larges**, sans couture qui gêne, peau **hydratée**. Le diabétique **regarde ses pieds chaque jour**.',
+    },
+    sujets: [
+      {
+        id: 'hyperkeratoses',
+        t: 'Hyperkératoses',
+        v: ['f', 'plante', [735, 945, '**Durillon** : large, sous l’avant-pied'], [945, 985, '**Cor** : petit, sur un orteil, avec un **noyau**'], [800, 150, '**Callosité** : plaque régulière, au talon']],
+        dit: {
+          1: 'La peau **s’épaissit** pour se défendre. Trois formes : **cor**, **durillon**, **callosité**.',
+          2: '**Hallux valgus**, **pied creux**, coussin du pied (**capiton**) qui s’amincit avec l’âge.',
+          3: 'La peau est coincée entre l’**os** et la **chaussure**. Elle fait trop de corne, et la corne **appuie encore plus** : cercle vicieux.',
+          4: '**Cor** : petit, sur un orteil, avec un **noyau** douloureux. **Durillon** : large, sous l’avant-pied. **Callosité** : au talon.',
+          5: 'À ne pas confondre avec la **verrue** : points noirs, mal quand on la **pince**.',
+          6: 'J’enlève la corne au **bistouri**, et le **noyau** du cor à la gouge.',
+          7: 'À surveiller : **bursite**, infection, atteinte de l’os.',
+        },
+        mots: ['noyau du cor', 'durillon', 'bistouri', 'hallux valgus', 'à confondre avec la verrue'],
+      },
+      {
+        id: 'phlyctenes',
+        t: 'Phlyctènes (ampoules)',
+        v: ['x', 'ampoule'],
+        dit: {
+          1: 'C’est une **ampoule** : la peau se décolle et se remplit de **liquide clair**.',
+          2: 'Sport, **chaussures neuves**, transpiration. Ou une **brûlure**.',
+          3: 'Le frottement **sépare les couches de l’épiderme**. Le liquide remplit l’espace. Le toit de l’ampoule **protège**.',
+          4: 'Bulle claire qui **brûle**. Si **pus**, **fièvre** ou douleur qui monte : c’est infecté.',
+          5: 'Je la reconnais **à l’œil**, et je cherche **ce qui frotte**.',
+          6: 'Fermée : je protège, pansement **hydrocolloïde**. Ouverte : je nettoie et je panse. Patient à risque : **je ne perce pas**.',
+          7: 'Une ampoule simple guérit en **3 à 7 jours**.',
+          8: 'Sportif : soin **3 semaines avant** la course, puis **tannage** de la peau.',
+        },
+        mots: ['liquide clair', 'hydrocolloïde', '3 à 7 jours', 'tannage', 'chaussures neuves'],
+      },
+      {
+        id: 'mpp',
+        t: 'Mal perforant plantaire',
+        v: ['x', 'mpp'],
+        dit: {
+          1: '**Ulcère** sous le pied, **indolore**, lié à une **neuropathie**. Surtout chez le **diabétique**.',
+          2: 'La neuropathie fait trois dégâts : il **ne sent plus**, le pied **se déforme**, la peau **s’assèche**.',
+          3: 'Il ne sent pas l’appui, la corne s’épaissit, et une plaie **se creuse dessous**. Elle peut aller **jusqu’à l’os**.',
+          4: 'Plaie profonde **entourée de corne**, sur un point d’appui. Pus, odeur ou rougeur : **infection**.',
+          5: 'J’examine les **deux pieds** : **monofilament** pour la sensibilité, **pouls** pour les artères.',
+          6: '**Décharge** d’abord (botte, plâtre), et **équipe spécialisée** vite.',
+          7: '**Première cause d’amputation** hors accident.',
+          8: 'Bilan des pieds **au moins une fois par an**. **Jamais pieds nus**.',
+        },
+        mots: ['indolore', 'monofilament', 'décharge', 'neuropathie', 'jusqu’à l’os'],
+      },
+      {
+        id: 'smp',
+        t: 'Syndrome mains-pieds',
+        v: ['x', 'smp'],
+        dit: {
+          1: 'Effet secondaire de certains **traitements du cancer**, sur les **paumes** et les **plantes**.',
+          2: 'Chimiothérapie : **capécitabine**, **5‑FU**. Thérapie ciblée : **sorafénib**. Pire avec la dose, la chaleur, les frottements.',
+          3: 'Le médicament **enflamme** la peau, surtout là où **ça appuie**.',
+          4: 'Chimiothérapie : rougeur qui **brûle**, des deux côtés. Thérapie ciblée : **cornes douloureuses** aux appuis. **3 grades** : au 3, il ne peut plus se chausser seul.',
+          5: 'Je relie les signes à la **date du traitement**. À ne pas confondre : eczéma, mycose, psoriasis.',
+          6: 'Soin **très doux**, je **n’abrase pas** une zone enflammée. Je préviens l’**équipe d’oncologie**.',
+          7: 'Ça **régresse** si l’oncologue adapte le traitement. Ça peut revenir à la reprise.',
+          8: '**Bilan des pieds avant** le début du traitement.',
+        },
+        mots: ['capécitabine', '3 grades', 'équipe d’oncologie', 'paumes et plantes', 'bilan avant le traitement'],
+        seul: [7],
+      },
+    ],
+  },
+  {
+    id: 'ongles',
+    t: 'L’ongle malade',
+    p: 'Trois endroits à connaître. La **matrice** fabrique l’ongle. Le **lit** est dessous. La **tablette**, c’est l’ongle qu’on voit. Et deux réflexes à citer à chaque fois : **prélèvement** et **mélanome**.',
+    v: ['p', ['Matrice', 'elle **fabrique** l’ongle : forme, épaisseur'], ['Lit', 'il est **dessous** : sang, décollement'], ['Tablette', 'l’ongle **visible** : couleur, surface']],
+    dit: {
+      2: 'Ce qui favorise : **chocs répétés** dans la chaussure, **âge**, mycose, psoriasis, maladie générale.',
+      5: 'Ongle **épais** : mycose ou pas ? **Prélèvement**. Ongle **noir sans choc** : **mélanome** à éliminer, dermatologue en urgence.',
+      6: 'Je **coupe**, je **fraise**, je protège, et je corrige la **chaussure**.',
+      8: 'Coupe **droite**, pas trop courte, chaussures **assez longues**, soins réguliers.',
+    },
+    sujets: [
+      {
+        id: 'hematome',
+        t: 'Hématome sous-unguéal',
+        v: ['x', 'hematome'],
+        dit: {
+          1: 'Une **poche de sang** entre l’ongle et son lit.',
+          2: 'Un **choc**, ou des petits chocs répétés : **coureur en descente**, chaussure de sécurité.',
+          3: 'De petits vaisseaux cassent. Le sang est **coincé**, la **pression monte** : ça fait mal.',
+          4: 'Tache rouge foncé puis **noire**. Douleur **qui bat**, surtout les premières heures.',
+          5: 'La question clé : **y a-t-il eu un choc ?**',
+          6: 'Gros, douloureux et de **moins de 48 h** : désinfection puis **perçage**, le sang sort. Petit : je laisse pousser. Fracture possible : **radio**.',
+          7: 'La tache **avance avec l’ongle**. L’ongle peut tomber, puis il repousse.',
+        },
+        mots: ['poche de sang', 'moins de 48 h', 'douleur qui bat', 'coureur en descente', 'l’ongle peut tomber'],
+        seul: [6],
+      },
+      {
+        id: 'onychodys',
+        t: 'Onychodystrophies',
+        v: ['x', 'formes'],
+        dit: {
+          1: 'L’ongle **pousse mal**. C’est **de naissance** ou **acquis**. Ça touche sa **forme** ou sa **surface**.',
+          3: 'La **matrice** fabrique l’ongle. Si elle **ralentit** : un sillon en travers (**Beau**). Si elle **s’arrête** : l’ongle se détache par la base.',
+          4: '**Forme** : bombé (**hippocratique**), en **cuillère**, en **tuile**. **Surface** : sillon de Beau, petits trous en **dé à coudre** (psoriasis).',
+          5: 'Bombé, ou en cuillère chez l’adulte : je pense à une **maladie générale**.',
+          6: 'Ongle trop courbé : **orthonyxie**. Ongle fragile : vernis au **silicium**.',
+          7: 'Après un choc, ça **repousse**. Avec l’âge ou l’hérédité, ça reste, mais je **soulage**. Risque : **ongle incarné**.',
+        },
+        mots: ['hippocratique', 'sillon de Beau', 'dé à coudre', 'orthonyxie', 'de naissance ou acquis'],
+      },
+      {
+        id: 'onychogryphose',
+        t: 'Onychogryphose et onychosis',
+        v: ['x', 'belier'],
+        dit: {
+          1: '**Onychosis** : ongle très **épais**. **Onychogryphose** : épais **et recourbé**, en **corne de bélier**.',
+          2: '**Personne âgée** qui ne coupe plus ses ongles, mauvaise circulation, hallux valgus.',
+          3: 'La matrice abîmée fabrique **trop de kératine**. Un côté pousse **plus vite** que l’autre : l’ongle tourne.',
+          4: 'Dur, jaune-brun, strié. Fait mal dans la chaussure et peut **blesser l’orteil voisin**.',
+          6: 'Un soin toutes les **4 à 8 semaines**. Très sévère : le médecin **enlève l’ongle**.',
+          7: 'Bénin mais **chronique** : il **repousse épais**.',
+        },
+        mots: ['corne de bélier', 'toutes les 4 à 8 semaines', 'trop de kératine', 'blesse l’orteil voisin', 'repousse épais'],
+      },
+      {
+        id: 'dyschromies',
+        t: 'Dyschromies',
+        v: ['x', 'couleurs'],
+        dit: {
+          1: 'L’ongle **change de couleur** : **brun**, **blanc**, **jaune** ou **vert**.',
+          2: 'Brun : sang ou **mélanome**. Blanc : petits chocs. Jaune : mycose, **tabac**. Vert : une bactérie, **Pseudomonas**.',
+          3: 'La couleur vient du **sang** dessous, de la **mélanine**, ou d’un **microbe**.',
+          4: 'Rassurant : la tache **avance avec l’ongle**. Alerte : une bande sur **un seul ongle**, qui **s’élargit** ou **déborde sur la peau** (signe de **Hutchinson**).',
+          5: 'Sur **peau foncée**, des bandes brunes sur plusieurs ongles peuvent être normales.',
+          6: 'Choc récent : perçage. Mycose : prélèvement. Doute : **dermatologue**.',
+          7: 'Choc ou mycose : bon pronostic. **Mélanome** vu trop tard : **mauvais**.',
+        },
+        mots: ['brun, blanc, jaune, vert', 'Pseudomonas', 'Hutchinson', 'tabac', 'bande qui s’élargit'],
+      },
+    ],
+  },
+  {
+    id: 'gratte',
+    t: 'Rouge, mais pas contagieux',
+    p: 'Trois sujets, **une seule histoire** : la peau s’enflamme toute seule, par **poussées**. Ce n’est **pas contagieux**. Tu changes juste l’image : bords flous, grains de tapioca, ou bords nets.',
+    v: ['r', 'Un déclencheur', 'La peau s’enflamme', 'Poussée', 'Ça se calme'],
+    dit: {
+      1: 'C’est une **inflammation** de la peau, **pas contagieuse**, qui revient par **poussées**.',
+      2: 'Souvent un **terrain** familial, puis un **déclencheur** : stress, produit, blessure.',
+      5: 'Diagnostic **à l’œil**. Je les distingue entre eux, et d’une **mycose**.',
+      6: 'Crème hydratante (**émollient**). En poussée : **corticoïde en crème**, par le médecin.',
+      7: 'Rarement grave, mais **ça revient**.',
+      8: 'Toilette **douce**, peau **hydratée**, éviter le **déclencheur**, ne pas se gratter.',
+    },
+    sujets: [
+      {
+        id: 'eczema',
+        t: 'Eczéma',
+        v: ['x', 'eczema'],
+        dit: {
+          1: 'Ça **gratte** beaucoup. Trois formes : **atopique**, **de contact**, **dyshidrose**.',
+          2: 'Atopique : famille, **asthme**, rhinite allergique. Contact : **nickel**, produit irritant.',
+          3: 'Du liquide s’accumule **entre les cellules** : c’est la **spongiose**. Ça fait des vésicules, ça suinte, puis des croûtes.',
+          4: 'Rougeur aux bords **flous**. Atopique : dans les **plis**. Contact : là où **le produit a touché**.',
+          5: 'Allergie : **patch tests**, lus à 48 et 72 h. Gravité de l’atopique : **SCORAD**.',
+          7: 'À force de gratter : peau **épaissie** et **surinfection**.',
+        },
+        mots: ['patch tests', 'nickel', 'asthme', 'dans les plis', 'SCORAD'],
+      },
+      {
+        id: 'dyshidrose',
+        t: 'Dyshidrose',
+        v: ['x', 'tapioca'],
+        dit: {
+          1: 'C’est un **eczéma des mains et des pieds**, avec de petites vésicules.',
+          2: '**Chaleur, transpiration**, stress, ou une **mycose** entre les orteils.',
+          3: 'Même mécanisme que l’eczéma, la **spongiose**. La sueur **aggrave**, elle ne cause pas.',
+          4: 'Vésicules profondes en **grains de tapioca** : côtés des doigts, paumes, plantes. Ça **démange beaucoup**. La peau pèle en **2 à 3 semaines**.',
+          5: 'À ne pas confondre avec le **psoriasis pustuleux** : du pus, pas du liquide clair.',
+          6: 'Je m’occupe de la **mycose** et de la **transpiration**. Forme sévère : dermatologue.',
+        },
+        mots: ['grains de tapioca', '2 à 3 semaines', 'la sueur aggrave', 'côtés des doigts', 'chercher une mycose'],
+      },
+      {
+        id: 'psoriasis',
+        t: 'Psoriasis',
+        v: ['x', 'psoriasis'],
+        dit: {
+          1: 'Plaques **rouges** couvertes de **squames**.',
+          2: 'Stress, infection, **médicament**. Et **Koebner** : une plaque apparaît là où la peau est blessée.',
+          3: 'Les **lymphocytes T** s’emballent : la peau se renouvelle en **3 jours au lieu de 21**, et elle s’empile.',
+          4: 'Bords **nets**. **Coudes, genoux, cuir chevelu**, ongles. **Articulations** douloureuses : rhumatisme psoriasique.',
+          5: 'Gravité : **PASI**. Surface : **BSA**. Gêne dans la vie : **DLQI**.',
+          6: 'Je **ne blesse jamais** la peau (Koebner). Étendu : **photothérapie**. Sévère : méthotrexate, **biothérapie**.',
+          7: 'À surveiller : **cœur**, poids, **articulations**.',
+        },
+        mots: ['Koebner', 'coudes et genoux', '3 jours au lieu de 21', 'PASI', 'bords nets'],
+      },
+    ],
+  },
+  {
+    id: 'jambe',
+    t: 'La grosse jambe',
+    p: 'Tu regardes **un côté ou deux**, et tu prends la **fièvre**. Un seul côté sans fièvre : **phlébite**. Rouge avec grosse fièvre : **érysipèle**. Lourde le soir depuis des années : **varices**.',
+    v: ['p', ['Phlébite', '**un seul** mollet, gonflé et douloureux'], ['Érysipèle', 'rouge et chaud, **fièvre 39-40**'], ['Varices', 'lourde **le soir**, depuis longtemps']],
+    dit: {
+      2: 'Terrain : **âge**, **surpoids**, **mauvais retour veineux**.',
+      5: '**Un seul côté**, c’est urgent : je pense **phlébite** ou **érysipèle**.',
+      6: 'Ni massage, ni bandage : j’**oriente le jour même**.',
+      8: '**Bouger**, surélever les jambes, soigner les plaies et **entre les orteils**, compression si elle est prescrite.',
+    },
+    sujets: [
+      {
+        id: 'phlebite',
+        t: 'Phlébite (TVP)',
+        v: ['x', 'phlebite'],
+        dit: {
+          1: 'Un **caillot** dans une **veine profonde** de la jambe.',
+          2: 'Trois causes, la triade de **Virchow** : sang **qui stagne** (plâtre, long voyage), **paroi abîmée** (opération), sang **qui coagule trop** (cancer, pilule, grossesse).',
+          3: 'Le caillot bouche la veine : ça gonfle. S’il se détache, il monte au **poumon** : c’est l’**embolie**.',
+          4: 'Mollet gonflé, chaud, douloureux, **d’un seul côté**. Essoufflé d’un coup : j’appelle le **15**.',
+          5: 'Le médecin : score de **Wells**, **D-dimères**, puis **écho-Doppler**.',
+          6: 'Le médecin donne un **anticoagulant**.',
+          7: 'L’embolie peut **tuer**. Après une phlébite, la jambe peut rester gonflée : syndrome **post-thrombotique**.',
+          8: 'Se lever **tôt** après une opération.',
+        },
+        mots: ['caillot', 'Virchow', 'embolie', 'D-dimères', 'anticoagulant'],
+      },
+      {
+        id: 'erysipele',
+        t: 'Érysipèle',
+        v: ['x', 'erysipele'],
+        dit: {
+          1: 'Infection **bactérienne** du derme et de l’hypoderme. Souvent un **streptocoque**.',
+          2: 'Il faut une **porte d’entrée** : fissure entre les orteils (**intertrigo**), plaie, ulcère.',
+          3: 'La bactérie entre, se répand, la peau **s’enflamme**. Parfois une traînée rouge et des ganglions.',
+          4: '**Grosse jambe rouge**, chaude, douloureuse, avec **fièvre à 39-40** et frissons, **d’un coup**.',
+          5: 'À écarter : la forme **nécrosante**, urgence vitale.',
+          6: 'Le médecin donne de l’**amoxicilline**, 14 jours dans ton cours. **Pas d’AINS**. Moi, je soigne la **porte d’entrée**.',
+          7: 'Bon avec l’antibiotique. On trace le bord **au marqueur** pour voir si ça s’étend. **Récidive** si la porte reste ouverte.',
+        },
+        mots: ['streptocoque', 'porte d’entrée', 'fièvre à 39-40', 'amoxicilline', 'tracer au marqueur'],
+      },
+      {
+        id: 'varices',
+        t: 'Varices et œdèmes',
+        v: ['x', 'valvule'],
+        dit: {
+          1: '**Varice** : veine dilatée et tordue. **Œdème** : du liquide gonfle la cheville. Il est **veineux** ou **lymphatique**.',
+          2: '**Hérédité**, grossesse, **debout** toute la journée.',
+          3: 'Les **valvules** ferment mal, le sang **redescend** (reflux), la pression monte, la veine se dilate : cercle vicieux.',
+          4: 'Jambes **lourdes le soir**, crampes la nuit. Classement **CEAP** : C2 varice, C3 œdème, C4 peau brune, **C6 ulcère ouvert**.',
+          5: '**Écho-Doppler** veineux. Lymphœdème : je n’arrive pas à **pincer la peau du 2e orteil** (signe de **Stemmer**).',
+          6: '**Marche**, jambes surélevées, **compression** après contrôle des artères. Médecin : laser, sclérose ou chirurgie.',
+          7: '**Ulcère veineux**, lent à guérir et qui revient. Saignement.',
+        },
+        mots: ['valvules', 'CEAP', 'signe de Stemmer', 'lourdes le soir', 'debout toute la journée'],
+        seul: [6],
+      },
+    ],
+  },
+  {
+    id: 'arteres',
+    t: 'Le sang n’arrive plus',
+    p: 'Artère bouchée, artère qui se serre au froid, tissu qui gèle : à chaque fois, la peau **manque de sang**. Elle devient **pâle et froide**. Le danger est toujours le même : la **nécrose**.',
+    v: ['s', 'L’artère **se bouche** ou **se serre**', 'Moins de sang, moins d’**oxygène**', 'Peau **froide et pâle**', 'Danger : la **nécrose**'],
+    dit: {
+      2: 'Ce qui aggrave : le **tabac**, le **froid**, une mauvaise circulation.',
+      3: 'Moins de sang, donc moins d’**oxygène** : c’est l’**ischémie**.',
+      4: 'Je regarde la **couleur**, je sens la **température**, je touche les **pouls**, je cherche une **plaie**.',
+      6: 'Je **protège** le pied, **sans jamais blesser**. Plaie ou doute : **médecin vite**.',
+      7: 'Le danger : la **nécrose**, puis l’amputation.',
+      8: '**Arrêter le tabac**, garder les pieds **au chaud**, chaussures qui **ne serrent pas**.',
+    },
+    sujets: [
+      {
+        id: 'aomi',
+        t: 'Artérite (AOMI)',
+        v: ['x', 'artere'],
+        dit: {
+          1: 'Les **artères des jambes** se bouchent. C’est aussi une alerte pour le **cœur et le cerveau**.',
+          2: '**Athérosclérose** : tabac, **diabète**, tension, cholestérol.',
+          3: 'Une **plaque de graisse** rétrécit l’artère. Le sang manque d’abord à l’**effort**, puis même au **repos**.',
+          4: '**4 stades** : 1 rien, 2 **crampe à la marche**, 3 douleur **au repos, la nuit**, 4 **plaie**. Pied froid et pâle.',
+          5: '**IPS** (cheville comparée au bras) **sous 0,9**. Puis **écho-Doppler**.',
+          6: 'Stop tabac, **marche**, **statine**, antiagrégant. Grave : **stent** ou pontage. **Pas de compression** sans bilan des artères.',
+          7: 'Risque d’**infarctus** et d’**AVC**.',
+          8: 'Diabétique avec une plaie au pied : avis en **moins de 48 h**.',
+        },
+        mots: ['IPS sous 0,9', 'crampe à la marche', 'plaque de graisse', 'statine', 'stent ou pontage'],
+      },
+      {
+        id: 'raynaud',
+        t: 'Raynaud',
+        v: ['x', 'raynaud'],
+        dit: {
+          1: 'Le froid **coupe d’un coup** le sang des doigts ou des orteils, puis ça revient.',
+          2: '**Primaire** : femme jeune, familial, le plus fréquent. **Secondaire** : lié à une maladie, plus grave.',
+          3: 'Les petits vaisseaux se serrent d’un coup : c’est le **vasospasme**.',
+          4: 'Trois couleurs : **blanc, bleu, rouge**.',
+          5: 'J’oriente si ça commence **après 40 ans**, **d’un seul côté**, ou avec des **plaies**.',
+          6: 'Gants et chaussettes chaudes. Très gênant : **inhibiteur calcique**, par le médecin.',
+          7: 'Primaire : **aucune trace**. Secondaire : ulcère, nécrose.',
+          8: 'Pas de **changement brusque** de température, moins de **café**.',
+        },
+        mots: ['blanc, bleu, rouge', 'vasospasme', 'femme jeune', 'inhibiteur calcique', 'moins de café'],
+        seul: [7],
+      },
+      {
+        id: 'gelures',
+        t: 'Gelures et engelures',
+        v: ['x', 'gel'],
+        dit: {
+          1: '**Gelure** : les tissus **gèlent**, sous 0 °C. **Engelure** : froid **humide**, 0 à 10 °C, sans gel.',
+          2: '**Vent**, humidité, **montagne**, chaussures serrées.',
+          3: 'Gelure : des **cristaux de glace** cassent les cellules. Engelure : la peau **s’enflamme**.',
+          4: 'Engelure : orteils **violacés** qui **grattent**. Gelure : peau pâle, **insensible**, cloques. **Cloques de sang** ou peau noire : c’est profond.',
+          5: 'Je demande : quel froid, **combien de temps**, mouillé ou pas ?',
+          6: 'Gelure : bain à **37-39 °C**, seulement si ça **ne risque pas de regeler**. On ne frotte **jamais** avec de la neige.',
+          7: 'Engelure : guérit en **1 à 3 semaines**, sans nécrose. Gelure profonde : amputation possible.',
+          8: 'Chaussures **isolantes** assez larges, chaussettes **sèches**.',
+        },
+        mots: ['cristaux de glace', 'bain à 37-39 °C', '0 à 10 °C', 'cloques de sang', 'montagne'],
+        seul: [7],
+      },
+    ],
+  },
+  {
+    id: 'pousse',
+    t: 'Une boule qui pousse',
+    p: 'La verrue et la tumeur, c’est la même question : **bénin ou malin ?** Bords nets, lent : plutôt rassurant. Bords flous, rapide, qui change : **dermatologue**.',
+    v: ['vs', ['Rassurant', 'Bords **nets**', 'Lent', 'Ne change pas'], ['Alerte', 'Bords **flous**', 'Rapide', 'Change, saigne, un seul orteil']],
+    dit: {
+      3: 'Des cellules de la peau se **multiplient trop**.',
+      5: 'Je regarde **les bords** et je demande si **ça change**. Au moindre doute : **dermatologue**.',
+      8: 'Regarder ses pieds, **même dessous**. Une lésion qui **traîne, saigne ou change** : on consulte.',
+    },
+    sujets: [
+      {
+        id: 'verrues',
+        t: 'Verrues plantaires',
+        v: ['x', 'verrue'],
+        dit: {
+          1: 'Lésion **bénigne** et **contagieuse**, due à un virus : le **HPV**.',
+          2: '**Pieds nus** à la piscine ou à la douche, petites plaies, **macération**.',
+          3: 'Le virus entre par une **petite plaie**, et la peau s’épaissit.',
+          4: '**Myrmécie** : profonde, **douloureuse**, **points noirs**. **Mosaïque** : en surface, plusieurs, sans douleur.',
+          5: 'Verrue ou cor ? La verrue fait mal quand on **pince**, le cor quand on **appuie**.',
+          6: 'J’enlève la corne, puis **acide salicylique** ou **cryothérapie**. On traite surtout **si ça gêne**.',
+          7: '**60 %** partent **seules** en moins de 2 ans.',
+          8: '**Sandales** à la piscine, pieds bien **secs**.',
+        },
+        mots: ['HPV', 'myrmécie', 'pieds nus à la piscine', '60 % partent seules', 'cryothérapie'],
+      },
+      {
+        id: 'tumeurs',
+        t: 'Tumeurs',
+        v: ['x', 'abcde'],
+        dit: {
+          1: '**Bénigne** : elle reste sur place. **Maligne** : elle envahit et peut donner des **métastases**.',
+          2: '**Soleil**, peau claire, antécédents. Mais un mélanome peut pousser **sous le pied** ou **sous l’ongle**.',
+          3: 'Des **mutations** dérèglent les cellules. Le mélanome s’étale **en surface**, puis descend **en profondeur**.',
+          4: 'Mélanome, **ABCDE** : Asymétrie, Bords, Couleur, Diamètre (6 mm), Évolution. Bénins à citer : **botryomycome** (boule rouge qui saigne), **pseudokyste mucoïde**.',
+          5: 'La preuve, c’est la **biopsie**. L’épaisseur du mélanome, c’est l’indice de **Breslow**.',
+          6: 'J’oriente, et le dermatologue **enlève**. Le pseudokyste mucoïde : **je n’y touche jamais**.',
+          7: 'Mélanome : plus il est **épais**, plus c’est **grave**. Carcinome basocellulaire : lent.',
+        },
+        mots: ['ABCDE', 'Breslow', 'botryomycome', 'biopsie', 'métastases'],
+        seul: [2, 6, 7],
+      },
+    ],
+  },
+  {
+    id: 'produits',
+    t: 'Les produits',
+    p: 'Pour un produit, le plan garde les 8 points mais tu réponds à d’autres questions : **pour quoi**, **pour qui c’est interdit**, **comment ça agit**, **comment je l’applique**, **quel danger**.',
+    v: ['s', '**Pour quoi** je l’utilise', '**Pour qui** c’est interdit', '**Comment** ça agit', '**Comment** je l’applique', 'Quel **danger**'],
+    dit: {
+      1: 'Le podologue doit savoir **quand l’utiliser**, et **quand ne pas l’utiliser**.',
+      2: 'Avant tout, je demande : **allergie**, **grossesse**, autres traitements.',
+      3: 'Je dis **sur quoi** il agit et **ce qu’il ne fait pas**.',
+      4: 'Je regarde **la peau** : intacte ou ouverte, infectée ou non.',
+      5: 'Je **vérifie le diagnostic** et j’interroge avant d’appliquer.',
+      6: 'Les **comprimés**, c’est toujours **le médecin**.',
+      7: 'Bien utilisé : efficace. Mal utilisé : **irritation**, **allergie**, échec.',
+      8: 'Respecter la **dose** et la **durée**, arrêter si ça **rougit ou gratte**.',
+    },
+    sujets: [
+      {
+        id: 'antifongiques',
+        t: 'Antifongiques',
+        v: ['x', 'champi'],
+        dit: {
+          1: 'Médicaments contre les **champignons**. **4 familles** : azolés, terbinafine, amorolfine, ciclopirox.',
+          2: 'Pour les mycoses de la **peau** et de l’**ongle**.',
+          3: '**Fongistatique** : il bloque le champignon. **Fongicide** : il le tue.',
+          4: 'Entre les orteils : **crème ou poudre**. Un seul ongle : **vernis**. Matrice ou plusieurs ongles : **comprimés**.',
+          5: '**Prélèvement** avant un traitement long.',
+          6: 'Vernis **ciclopirox** : 1 fois par **jour**. Vernis **amorolfine** : 1 fois par **semaine**. Pendant **9 à 12 mois** au pied.',
+          7: 'Arrêté trop tôt : **récidive**. **Eczéma** sous terbinafine : on arrête.',
+          8: 'Traiter aussi les **chaussures**, et regarder la **famille**.',
+        },
+        mots: ['fongicide', 'vernis 9 à 12 mois', 'prélèvement', 'terbinafine', 'traiter les chaussures'],
+      },
+      {
+        id: 'antiseptiques',
+        t: 'Antiseptiques',
+        v: ['x', 'antisep'],
+        dit: {
+          1: 'Produits qui tuent les microbes sur une **peau vivante**. Les majeurs : **chlorhexidine, iode, alcool**.',
+          2: 'Chlorhexidine : **ni yeux ni muqueuses**. Iode : à éviter chez la **femme enceinte** et le bébé de moins d’1 mois. Alcool : **pas sur une plaie**.',
+          3: '**Bétadine** : large, contre bactéries, champignons et virus. **Alcool** : pas les **spores**.',
+          4: 'Utile pour : ongle incarné, plaie, brûlure, eczéma infecté.',
+          5: 'Une mycose ? L’antiseptique **aide**, seul l’**antifongique** soigne.',
+          6: '**5 temps** : je nettoie, je rince, je sèche, j’applique, je laisse sécher. **Un seul produit**, jamais deux mélangés.',
+          7: 'Mélangé ou périmé : il **ne marche plus**.',
+          8: 'J’écris la **date d’ouverture**, je préfère les **unidoses**, je ne touche pas le goulot.',
+        },
+        mots: ['5 temps', 'date d’ouverture', 'Bétadine', 'jamais deux mélangés', 'pas les spores'],
+        seul: [6],
+      },
+      {
+        id: 'ains',
+        t: 'AINS',
+        v: ['x', 'ains'],
+        dit: {
+          1: '**Anti-inflammatoires** : contre l’**inflammation**, la **douleur** et la **fièvre**. Je **ne prescris pas** les comprimés.',
+          2: 'Interdits si : **ulcère** de l’estomac, **asthme** aux AINS, reins ou cœur très malades, grossesse dès le **6e mois**, même en gel.',
+          3: 'Ils **freinent l’inflammation**. Comprimé : il agit **partout**, donc aussi sur l’estomac et les reins. Gel : il agit **sur place**.',
+          4: 'Utiles pour : **entorse**, **tendinite**, bursite, ongle enflammé **non infecté**.',
+          6: 'Gel sur peau **intacte**, **jamais sur une plaie**. Et toujours la **décharge** : semelle, taping.',
+          7: '**Kétoprofène** en gel + **soleil** = réaction de la peau. Et ça **retarde la cicatrisation**.',
+        },
+        mots: ['kétoprofène et soleil', 'tendinite', 'danger pour l’estomac', '6e mois de grossesse', 'freine l’inflammation'],
+      },
+    ],
+  },
+];
+
+export const SUJETS = FAMILLES.flatMap((f) => f.sujets.map((s) => ({ ...s, f })));
+export type SujetF = (typeof SUJETS)[number];
+
+/** Les phrases du point n (1 à 8) : le propre du sujet, puis la phrase de la famille ou du socle. */
+export const phrases = (s: SujetF, n: number): { own?: string; base?: string; fam: boolean } => ({
+  own: s.dit[n],
+  base: s.seul?.includes(n) ? undefined : (s.f.dit[n] ?? PLAN[n - 1].dit),
+  fam: !!s.f.dit[n],
+});

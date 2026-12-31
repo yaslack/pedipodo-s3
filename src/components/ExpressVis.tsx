@@ -811,6 +811,439 @@ const SCENES: Record<SceneId, () => React.ReactNode> = {
       <T x={34} y={86} s={11} c="var(--muted)">normal</T>
     </>
   ),
+  /* ---- oral de pédicurie : un dessin par sujet */
+  sueur: () => (
+    <>
+      <path d="M22 112V74q0 -30 40 -30h26V14h46V82q0 30 -30 30z" fill={SKIN} />
+      {[36, 60, 84, 108].map((x, i) => (
+        <path key={x} d={`M${x} 104q-6 9 0 13q6 -4 0 -13z`} fill={BLUE} className="a-go" style={a({ y: 34, d: 1.7, w: i * 0.4 })} />
+      ))}
+      <path d="M14 156H140" stroke="var(--border-strong)" strokeWidth={4} strokeLinecap="round" />
+      <T x={160} y={28} l s={15} c="var(--p1)">Hyperhidrose</T>
+      <T x={160} y={45} l s={12}>trop de sueur</T>
+      <T x={160} y={74} l s={15} c="var(--p6)">Bromhidrose</T>
+      <T x={160} y={91} l s={12}>les bactéries font l’odeur</T>
+      {[178, 206, 234].map((x, i) => (
+        <g key={x}>
+          <rect x={x - 9} y={142} width={18} height={10} rx={5} fill={GREEN} className="a-move" style={a({ r: 30, at: [x, 147], d: 0.7 })} />
+          <path d={`M${x} 136q-6 -7 0 -13q6 -6 0 -11`} stroke={GREEN} strokeWidth={3} fill="none" strokeLinecap="round" className="a-go" style={a({ y: -10, d: 1.8, w: i * 0.4 })} />
+        </g>
+      ))}
+    </>
+  ),
+  intertrigo: () => (
+    <>
+      <path d="M14 170V120q0 -24 24 -24h122q22 0 22 24v50z" fill={SKIN} />
+      {[34, 72, 108, 141, 169].map((x, i) => (
+        <rect key={x} x={x - [21, 16, 15, 14, 12][i]} y={[34, 44, 50, 58, 68][i]} width={[42, 32, 30, 28, 24][i]} height={82} rx={[21, 16, 15, 14, 12][i]} fill={SKIN} />
+      ))}
+      <ellipse cx={155} cy={108} rx={13} ry={24} fill={RED} opacity={0.35} className="a-pulse" style={a({ at: [155, 108] })} />
+      <path d="M155 82q-7 24 0 46q7 -22 0 -46z" fill={RED} stroke="#fff" strokeWidth={2.5} />
+      {[
+        [150, 60],
+        [162, 50],
+        [154, 38],
+      ].map(([x, y], i) => (
+        <g key={y} className="a-go" style={a({ y: 34, d: 2.4, w: i * 0.7 })}>
+          <path d={`M${x - 7} ${y}a7 7 0 0 1 14 0z`} fill={PURPLE} />
+          <rect x={x - 2} y={y} width={4} height={7} rx={2} fill={PURPLE} />
+        </g>
+      ))}
+      <T x={196} y={44} l s={16} c="var(--p2)">Intertrigo</T>
+      <T x={196} y={62} l s={12}>entre les orteils</T>
+      <T x={196} y={92} l s={12}>humide, ça gratte</T>
+      <T x={196} y={122} l c="var(--p6)">crème ou poudre</T>
+      <T x={196} y={140} l s={11} c="var(--muted)">et on sèche bien</T>
+    </>
+  ),
+  onycho: () => (
+    <>
+      <g transform="translate(-162 6) scale(1.12 1.12)">
+        <path d="M199 150V52a42 44 0 0 1 84 0V150z" fill={SKIN} />
+        <clipPath id="xoy">
+          <path d="M213 92V42a28 24 0 0 1 56 0V92a28 13 0 0 1 -56 0z" />
+        </clipPath>
+        <g clipPath="url(#xoy)">
+          <rect x={211} y={10} width={60} height={100} fill="#FBE6DA" />
+          <path d="M211 10h60v62q-10 12 -18 2q-10 14 -20 4q-12 10 -22 -4z" fill="#D9B24A" className="a-from" style={a({ y: -62, d: 4 })} />
+        </g>
+        <path d="M213 92V42a28 24 0 0 1 56 0V92a28 13 0 0 1 -56 0z" fill="none" stroke={SKIN2} strokeWidth={2} />
+        <path d="M226 116h30q-15 9 -30 0z" fill={SKIN2} />
+      </g>
+      <T x={172} y={34} l s={12}>Du bout vers la base</T>
+      <T x={172} y={62} l s={16} c="var(--p4)">1. Prélèvement</T>
+      <T x={172} y={94} l s={13}>1 ongle : vernis</T>
+      <T x={172} y={114} l s={13}>plusieurs : comprimés</T>
+      <T x={172} y={144} l s={15} c="var(--p2)">9 à 12 mois</T>
+    </>
+  ),
+  ampoule: () => (
+    <>
+      <path d="M10 96H200V140H10z" fill={SKIN2} />
+      <path d="M10 82H200V98H10z" fill={SKIN} />
+      <g className="a-way" style={a({ s: 1, d: 3 })}>
+        <path d="M54 84Q105 22 156 84z" fill="#BFE3FF" stroke={SKIN2} strokeWidth={3} className="a-from" style={a({ s: 0.15, at: [105, 84], d: 3.6 })} />
+      </g>
+      <g className="a-move" style={a({ x: 34, d: 0.5 })}>
+        <path d="M56 12h64q16 0 16 14H56z" fill="var(--ink)" />
+        <path d="M66 34h48M60 38l6 -4l-6 -4M120 38l-6 -4l6 -4" stroke="var(--ink)" strokeWidth={3} fill="none" strokeLinecap="round" />
+      </g>
+      <T x={105} y={72} s={11} c="#22577F">liquide clair</T>
+      <T x={105} y={158} s={11} c="var(--muted)">la peau du dessus protège</T>
+      <T x={214} y={42} l s={16} c="var(--p1)">Ça frotte</T>
+      <T x={214} y={62} l s={12}>ça se décolle</T>
+      <T x={214} y={96} l c="var(--p2)">Diabétique :</T>
+      <T x={214} y={113} l c="var(--p2)">jamais percer</T>
+    </>
+  ),
+  mpp: () => (
+    <>
+      <g className="a-move" style={a({ y: 9, d: 0.9 })}>
+        <path d="M22 84V46q0 -20 20 -20h130q22 0 22 20v38z" fill={SKIN} />
+        <path d="M128 26V58h-22V26z" fill={BONE} stroke={BONE2} strokeWidth={2} />
+        <path d="M78 84Q117 62 156 84z" fill="#EED9A0" stroke={BONE2} strokeWidth={2} />
+        <path d="M104 84Q106 60 117 58Q128 60 130 84z" fill="#8E1F2E" />
+      </g>
+      <path d="M12 104H204" stroke="var(--ink)" strokeWidth={5} strokeLinecap="round" />
+      <T x={108} y={128} s={12}>la corne, et la plaie dessous</T>
+      <T x={108} y={146} s={11} c="var(--muted)">elle peut aller jusqu’à l’os</T>
+      <T x={214} y={40} l s={15} c="var(--p2)">Il ne sent rien</T>
+      <T x={214} y={58} l s={12}>donc il continue</T>
+      <T x={214} y={73} l s={12}>de marcher</T>
+      <T x={214} y={106} l s={15} c="var(--p6)">Décharge !</T>
+    </>
+  ),
+  smp: () => (
+    <>
+      {[0, 1].map((i) => (
+        <g key={i} transform={`translate(${i ? 96 : 6} 0)`}>
+          <path d="M20 84V56q0 -14 12 -14h34q12 0 12 14V84q0 14 -14 14H36q-16 0 -16 -14z" fill={SKIN} />
+          {[27, 41, 55, 69].map((x, k) => (
+            <rect key={x} x={x - 6} y={[22, 14, 12, 18][k]} width={12} height={40} rx={6} fill={SKIN} />
+          ))}
+          <rect x={i ? 10 : 74} y={48} width={14} height={34} rx={7} fill={SKIN} transform={`rotate(${i ? -28 : 28} ${i ? 17 : 81} 74)`} />
+          <ellipse cx={49} cy={72} rx={22} ry={17} fill={RED} className="a-blink" style={w(i * 0.3)} />
+        </g>
+      ))}
+      {[0, 1].map((i) => (
+        <g key={i} transform={`translate(${i ? 104 : 20} 108)`}>
+          <rect x={4} y={4} width={66} height={32} rx={16} fill={SKIN} />
+          <ellipse cx={18} cy={20} rx={9} ry={10} fill={RED} className="a-blink" style={w(0.5)} />
+          <ellipse cx={54} cy={20} rx={11} ry={11} fill={RED} className="a-blink" style={w(0.7)} />
+        </g>
+      ))}
+      <T x={98} y={162} s={12}>paumes et plantes, des 2 côtés</T>
+      <T x={204} y={36} l s={15} c="var(--p2)">Ça brûle</T>
+      <T x={204} y={54} l s={12}>sous traitement</T>
+      <T x={204} y={69} l s={12}>du cancer</T>
+      <T x={204} y={100} l c="var(--p6)">Soin très doux</T>
+      <T x={204} y={117} l s={11} c="var(--p6)">+ équipe d’oncologie</T>
+    </>
+  ),
+  formes: () => (
+    <>
+      {(['Bombé', 'Cuillère', 'Tuile', 'Sillon de Beau'] as const).map((t, i) => (
+        <g key={t} className="a-in" style={w(i * 0.45)} transform={`translate(${i * 80} 0)`}>
+          <rect x={3} y={6} width={74} height={158} rx={13} fill="var(--surface)" />
+          {i < 3 ? (
+            <>
+              <path d="M12 92q28 -10 56 0v18q-28 12 -56 0z" fill={SKIN} />
+              <path
+                d={['M16 88Q40 22 64 88', 'M14 62Q40 104 66 62', 'M22 92V64Q22 50 40 50Q58 50 58 64V92'][i]}
+                fill="none"
+                stroke={['var(--p1)', 'var(--p4)', 'var(--p3)'][i]}
+                strokeWidth={8}
+                strokeLinecap="round"
+                className="a-way"
+                style={a({ s: 1.08, at: [40, 80], d: 1.8 })}
+              />
+            </>
+          ) : (
+            <>
+              <path d="M18 108V56a22 22 0 0 1 44 0V108z" fill={SKIN} />
+              <path d="M25 84V54a15 14 0 0 1 30 0V84a15 8 0 0 1 -30 0z" fill="#FBE6DA" stroke={SKIN2} strokeWidth={2} />
+              <path d="M26 78q14 7 28 0" stroke={RED} strokeWidth={4} fill="none" strokeLinecap="round" className="a-way" style={a({ y: -28, d: 4 })} />
+            </>
+          )}
+          <T x={40} y={132} s={i === 3 ? 10.5 : 13}>{t}</T>
+          <T x={40} y={149} s={9} c="var(--muted)">{['maladie ?', 'creux', 'trop courbé', 'pousse ralentie'][i]}</T>
+        </g>
+      ))}
+    </>
+  ),
+  belier: () => (
+    <>
+      <path d="M16 134V96q0 -26 28 -26h70q30 0 30 32q0 32 -30 32z" fill={SKIN} />
+      <path d="M92 74Q104 22 158 30Q206 40 190 92Q184 112 168 106Q176 66 148 62Q124 60 122 84z" fill="#C79A45" stroke="#8E6A24" strokeWidth={3} strokeLinejoin="round" className="a-from" style={a({ s: 0.25, r: -30, at: [108, 78], d: 4 })} />
+      <path d="M118 48q8 6 8 14M140 38q4 10 2 20M164 42q-2 10 -8 16M180 62q-8 4 -12 10" stroke="#8E6A24" strokeWidth={2.5} fill="none" opacity={0.55} />
+      <T x={78} y={156} s={12}>corne de bélier</T>
+      <T x={214} y={40} l s={14} c="var(--p4)">Épais</T>
+      <T x={214} y={56} l s={11} c="var(--muted)">= onychosis</T>
+      <T x={214} y={86} l s={14} c="var(--p2)">+ recourbé</T>
+      <T x={214} y={102} l s={11} c="var(--muted)">= gryphose</T>
+      <T x={204} y={136} l s={11}>soin / 4 à 8 semaines</T>
+    </>
+  ),
+  couleurs: () => (
+    <>
+      {(
+        [
+          ['Brun', 'sang, mélanome', '#5B2B22'],
+          ['Blanc', 'petits chocs', '#FFFFFF'],
+          ['Jaune', 'mycose, tabac', '#E3B93C'],
+          ['Vert', 'Pseudomonas', '#4E9A57'],
+        ] as const
+      ).map(([t, u, c], i) => (
+        <g key={t} className="a-in" style={w(i * 0.45)}>
+          <Toe x={41 + i * 79} y={6} />
+          {i === 0 ? (
+            <path d="M36 14V56l10 0V12z" fill={c} className="a-way" style={a({ s: 1.35, at: [41, 34], d: 2.4 })} />
+          ) : (
+            <path d={`M${24 + i * 79} 43V27a17 15 0 0 1 34 0V43a17 8 0 0 1 -34 0z`} fill={c} stroke={SKIN2} />
+          )}
+          <T x={41 + i * 79} y={98} s={14}>{t}</T>
+          <T x={41 + i * 79} y={113} s={9.5} c="var(--muted)">{u}</T>
+        </g>
+      ))}
+      <rect x={14} y={126} width={292} height={36} rx={12} fill={RED} className="a-flash" />
+      <T x={160} y={149} s={12.5} c="#fff">Bande brune qui s’élargit : dermatologue</T>
+    </>
+  ),
+  eczema: () => (
+    <>
+      <path d="M10 26H196V138H10z" fill={SKIN} />
+      <g opacity={0.8}>
+        <ellipse cx={100} cy={86} rx={70} ry={44} fill={RED} opacity={0.18} />
+        <ellipse cx={102} cy={84} rx={52} ry={32} fill={RED} opacity={0.28} />
+        <ellipse cx={98} cy={86} rx={32} ry={19} fill={RED} opacity={0.4} />
+      </g>
+      {[
+        [82, 78],
+        [98, 88],
+        [112, 76],
+        [92, 98],
+        [124, 92],
+      ].map(([x, y], i) => (
+        <circle key={x} cx={x} cy={y} r={4.5} fill="#BFE3FF" stroke="#fff" strokeWidth={1.5} className="a-in" style={w(0.4 + i * 0.25)} />
+      ))}
+      <g className="a-move" style={a({ x: 26, y: 12, d: 0.28 })}>
+        {[0, 13, 26].map((o) => (
+          <rect key={o} x={66 + o} y={10 + o / 6} width={11} height={54} rx={5.5} fill={SKIN2} transform="rotate(18 80 40)" />
+        ))}
+      </g>
+      <T x={102} y={157} s={12}>bords flous</T>
+      <T x={208} y={46} l s={16} c="var(--p2)">Ça gratte !</T>
+      <T x={208} y={76} l s={12}>1. rouge</T>
+      <T x={208} y={94} l s={12}>2. vésicules</T>
+      <T x={208} y={112} l s={12}>3. ça suinte</T>
+      <T x={208} y={130} l s={12}>4. croûtes</T>
+    </>
+  ),
+  tapioca: () => (
+    <>
+      <path d="M40 152V96q0 -14 14 -18V34a11 11 0 0 1 22 0V72h4V20a11 11 0 0 1 22 0V72h4V26a11 11 0 0 1 22 0V76h4V42a10 10 0 0 1 20 0V120q0 32 -34 32z" fill={SKIN} />
+      {[
+        [58, 58], [72, 46], [84, 40], [98, 54], [110, 44], [124, 60], [136, 62], [70, 98], [84, 110], [98, 96], [112, 112], [126, 98], [90, 128], [74, 118], [118, 130],
+      ].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={4.6} fill="#fff" stroke="#9CC7E8" strokeWidth={2} className="a-in" style={w(0.3 + i * 0.13)} />
+      ))}
+      <T x={178} y={46} l s={16} c="var(--p5)">Grains de tapioca</T>
+      <T x={178} y={66} l s={12}>doigts, paumes, plantes</T>
+      <T x={178} y={98} l c="var(--p2)">Ça démange fort</T>
+      <T x={178} y={128} l s={12}>puis ça pèle</T>
+      <T x={178} y={143} l s={11} c="var(--muted)">2 à 3 semaines</T>
+    </>
+  ),
+  psoriasis: () => (
+    <>
+      <Half i={0} t="Peau normale" sub="neuve en 21 jours" c="var(--p6)" />
+      <Half i={1} t="Psoriasis" sub="neuve en 3 jours" c="var(--p2)" />
+      {[0, 1, 2].map((r) =>
+        [0, 1, 2, 3].map((k) => <rect key={`${r}${k}`} x={19 + k * 31} y={104 - r * 13} width={28} height={10} rx={5} fill={SKIN} stroke={SKIN2} strokeWidth={1.5} />)
+      )}
+      <rect x={65} y={64} width={28} height={10} rx={5} fill={SKIN} stroke={SKIN2} className="a-go" style={a({ y: -26, d: 4 })} />
+      {[0, 1, 2, 3, 4, 5, 6].map((r) =>
+        [0, 1, 2, 3].map((k) => (
+          <rect key={`${r}${k}`} x={181 + k * 31} y={104 - r * 13} width={28} height={10} rx={5} fill={r > 4 ? '#F4EFEA' : '#E8786B'} stroke={r > 4 ? BONE2 : '#B8433C'} strokeWidth={1.5} className="a-in" style={w(r * 0.22 + k * 0.05)} />
+        ))
+      )}
+      <T x={241} y={18} s={11} c="var(--muted)">ça s’empile : squames</T>
+    </>
+  ),
+  erysipele: () => (
+    <>
+      <path d="M52 8Q38 56 58 102V124H128q20 0 20 16v10H52z" fill={SKIN} transform="translate(0 6)" />
+      <path d="M46 14Q38 62 58 108V130H98V106Q112 56 104 14z" fill={RED} className="a-blink" />
+      <path d="M46 14Q38 62 58 108V130H98V106Q112 56 104 14z" fill="none" stroke="var(--ink)" strokeWidth={3} strokeDasharray="6 5" />
+      {[0, 1, 2].map((i) => (
+        <circle key={i} cx={156} cy={146} r={5} fill={PURPLE} className="a-go" style={a({ x: -72, y: -34, d: 2.2, w: i * 0.6 })} />
+      ))}
+      <T x={156} y={132} s={10.5} c="var(--p3)">entrée</T>
+      <rect x={190} y={16} width={16} height={92} rx={8} fill="var(--surface)" stroke="var(--border-strong)" strokeWidth={2} />
+      <rect x={194} y={30} width={8} height={80} rx={4} fill={RED} className="a-fill" style={{ ...w(0.4), transformBox: 'fill-box', transformOrigin: 'bottom' }} />
+      <circle cx={198} cy={114} r={13} fill={RED} />
+      <T x={220} y={38} l s={17} c="var(--p2)">39-40 °C</T>
+      <T x={220} y={56} l s={12}>d’un coup</T>
+      <T x={220} y={88} l s={12}>jambe rouge,</T>
+      <T x={220} y={103} l s={12}>chaude</T>
+      <T x={220} y={146} l s={12} c="var(--p6)">antibiotique</T>
+    </>
+  ),
+  valvule: () => (
+    <>
+      <Half i={0} t="Valvules normales" sub="le sang monte" c="var(--p6)" />
+      <Half i={1} t="Varice" sub="le sang redescend" c="var(--p2)" />
+      <path d="M58 8H100V130H58z" fill="#C9D6F5" />
+      <path d="M58 8V130M100 8V130" stroke="#3E5BB8" strokeWidth={4} />
+      <path d="M58 84L76 62M100 84L82 62" stroke="#3E5BB8" strokeWidth={5} strokeLinecap="round" className="a-move" style={a({ y: 2, d: 0.8 })} />
+      <path d="M220 8Q188 42 214 70Q190 104 222 130H262Q294 100 268 70Q292 40 262 8z" fill="#C9D6F5" stroke="#3E5BB8" strokeWidth={4} />
+      <path d="M210 66L224 50M272 66L258 50" stroke="#3E5BB8" strokeWidth={5} strokeLinecap="round" />
+      {[0, 1, 2].map((i) => (
+        <React.Fragment key={i}>
+          <circle cx={79} cy={118} r={6} fill="#3E5BB8" className="a-go" style={a({ y: -98, d: 2.1, w: i * 0.7 })} />
+          <circle cx={231 + i * 10} cy={24} r={6} fill="#3E5BB8" className="a-go" style={a({ y: 92, d: 1.8, w: i * 0.6 })} />
+        </React.Fragment>
+      ))}
+    </>
+  ),
+  artere: () => (
+    <>
+      <rect x={10} y={14} width={300} height={54} rx={27} fill="#F6C9C4" />
+      <path d="M120 14Q160 54 206 14z" fill="#E7C55A" className="a-from" style={a({ s: 0.3, at: [163, 14], d: 5 })} />
+      <path d="M116 68Q160 40 210 68z" fill="#E7C55A" className="a-from" style={a({ s: 0.3, at: [163, 68], d: 5 })} />
+      {[0, 1, 2, 3].map((i) => (
+        <circle key={i} cx={24} cy={i % 2 ? 34 : 50} r={6.5} fill={RED} className="a-go" style={a({ x: 100, d: 1.5, w: i * 0.38 })} />
+      ))}
+      <circle cx={204} cy={47} r={6.5} fill={RED} className="a-go" style={a({ x: 92, d: 2.6 })} />
+      <T x={163} y={84} s={11} c="var(--p4)">plaque de graisse</T>
+      {(
+        [
+          ['1', 'rien', 'var(--p6)'],
+          ['2', 'en marchant', 'var(--p4)'],
+          ['3', 'au repos', 'var(--p7, #D9622B)'],
+          ['4', 'plaie', 'var(--p2)'],
+        ] as const
+      ).map(([n, t, c], i) => (
+        <g key={n} className="a-in" style={w(0.4 + i * 0.5)}>
+          <rect x={8 + i * 77} y={96} width={73} height={64} rx={12} fill="var(--surface)" />
+          <T x={44.5 + i * 77} y={127} s={24} c={c}>{n}</T>
+          <T x={44.5 + i * 77} y={148} s={11}>{t}</T>
+        </g>
+      ))}
+    </>
+  ),
+  gel: () => (
+    <>
+      <Half i={0} t="Engelure" sub="0 à 10 °C, humide" c="var(--p3)" />
+      <Half i={1} t="Gelure" sub="sous 0 °C : ça gèle" c="var(--p1)" />
+      <g transform="translate(79 0)">
+        <Toe x={0} y={36} c="#B98AC9" nail="#E9D5EE" />
+        <path d="M-46 62q6 -8 0 -16M46 62q-6 -8 0 -16M-54 82q6 -8 0 -16M54 82q-6 -8 0 -16" stroke="var(--p2)" strokeWidth={3} fill="none" strokeLinecap="round" className="a-flash" />
+        <T x={0} y={24} s={12}>violet, ça gratte</T>
+      </g>
+      <g transform="translate(241 0)">
+        <Toe x={0} y={36} c="#DDE8F2" nail="#F4FAFF" />
+        <path d="M-30 74V60a30 30 0 0 1 60 0V74z" fill="#2B2735" className="a-blink" />
+        {[
+          [-50, 50],
+          [50, 60],
+          [-46, 96],
+        ].map(([x, y], i) => (
+          <g key={i} stroke={BLUE} strokeWidth={3} strokeLinecap="round" className="a-spin" style={a({ at: [x, y] })}>
+            <path d={`M${x - 10} ${y}h20M${x - 5} ${y - 9}l10 18M${x + 5} ${y - 9}l-10 18`} />
+          </g>
+        ))}
+        <T x={0} y={24} s={12}>pâle, insensible</T>
+      </g>
+    </>
+  ),
+  abcde: () => (
+    <>
+      {(
+        [
+          ['A', 'symétrie', 'M14 44Q18 22 36 26Q58 30 48 48Q50 66 30 62Q22 58 14 44z'],
+          ['B', 'ords', 'M12 42l8 -10l4 5l8 -13l6 11l12 -4l-2 14l8 9l-12 4l-4 10l-10 -7l-10 6l1 -13z'],
+          ['C', 'ouleur', ''],
+          ['D', 'iamètre', ''],
+          ['E', 'volution', ''],
+        ] as const
+      ).map(([l, t, d], i) => (
+        <g key={l} transform={`translate(${i * 63 + 1} 0)`}>
+          <g className="a-in" style={w(i * 0.45)}>
+            <rect x={2} y={6} width={59} height={122} rx={12} fill="var(--surface)" />
+            {d && <path d={d} fill="#5B2B22" />}
+            {i === 2 && (
+              <>
+                <circle cx={31} cy={44} r={18} fill="#5B2B22" />
+                <path d="M31 26a18 18 0 0 1 18 18H31z" fill="#C46A4A" />
+                <path d="M31 62a18 18 0 0 1 -18 -18H31z" fill="#1d1d28" />
+              </>
+            )}
+            {i === 3 && (
+              <>
+                <circle cx={31} cy={38} r={16} fill="#5B2B22" />
+                <path d="M15 62H47M15 58v8M47 58v8" stroke="var(--ink)" strokeWidth={2.5} />
+              </>
+            )}
+            {i === 4 && <circle cx={31} cy={44} r={18} fill="#5B2B22" className="a-from" style={a({ s: 0.3, at: [31, 44], d: 3 })} />}
+            <T x={31} y={98} s={24} c="var(--p2)">{l}</T>
+            <T x={31} y={116} s={11}>{i === 3 ? '6 mm' : t}</T>
+          </g>
+        </g>
+      ))}
+      <T x={160} y={154} s={13}>Épaisseur = Breslow. Doute = dermatologue</T>
+    </>
+  ),
+  champi: () => (
+    <>
+      <Half i={0} t="Fongistatique" sub="il le bloque" c="var(--p4)" />
+      <Half i={1} t="Fongicide" sub="il le tue" c="var(--p2)" />
+      {[79, 241].map((x, i) => (
+        <g key={x} className={i ? 'a-way' : 'a-move'} style={i ? a({ y: 14, r: 88, s: 0.75, at: [x, 92], d: 3 }) : a({ x: 5, d: 0.35 })}>
+          <path d={`M${x - 32} 70a32 30 0 0 1 64 0z`} fill={PURPLE} />
+          <rect x={x - 11} y={68} width={22} height={40} rx={10} fill={BONE} />
+          <circle cx={x - 13} cy={56} r={5} fill="#fff" opacity={0.7} />
+          <circle cx={x + 10} cy={52} r={6} fill="#fff" opacity={0.7} />
+        </g>
+      ))}
+      <path d="M32 24H126V116H32zM51 24V116M70 24V116M88 24V116M107 24V116" stroke="var(--p4)" strokeWidth={4} fill="none" strokeLinejoin="round" />
+      <path d="M212 28l58 74M270 28l-58 74" stroke={RED} strokeWidth={7} strokeLinecap="round" className="a-flash" />
+    </>
+  ),
+  antisep: () => (
+    <>
+      {['Nettoyer', 'Rincer', 'Sécher', 'Appliquer', 'Laisser sécher'].map((t, i) => (
+        <g key={t} className="a-in" style={w(i * 0.55)}>
+          <rect x={10} y={5 + i * 32.5} width={168} height={29} rx={10} fill="var(--surface)" />
+          <circle cx={28} cy={19.5 + i * 32.5} r={10} fill={`var(--p${i + 1})`} />
+          <T x={28} y={24 + i * 32.5} s={13} c="#fff">{i + 1}</T>
+          <T x={48} y={24 + i * 32.5} l s={14}>{t}</T>
+        </g>
+      ))}
+      <rect x={226} y={34} width={46} height={62} rx={9} fill="#9C5A2A" />
+      <rect x={236} y={18} width={26} height={18} rx={4} fill="var(--ink)" />
+      <rect x={231} y={52} width={36} height={26} rx={4} fill="#fff" />
+      <T x={249} y={63} s={8.5} c="#1d1d28">ouvert le</T>
+      <T x={249} y={74} s={9.5} c={RED}>4 / 01</T>
+      <T x={249} y={122} s={13} c="var(--p2)">1 seul produit</T>
+      <T x={249} y={138} s={11} c="var(--muted)">jamais deux mélangés</T>
+    </>
+  ),
+  ains: () => (
+    <>
+      <Half i={0} t="Comprimé" sub="partout : le médecin" c="var(--p2)" />
+      <Half i={1} t="Gel" sub="sur place, peau intacte" c="var(--p6)" />
+      <Man x={79} y={130} h={104} c="var(--border-strong)" />
+      <rect x={67} y={8} width={24} height={11} rx={5.5} fill={BLUE} className="a-go" style={a({ y: 48, d: 2.4 })} />
+      <circle cx={79} cy={70} r={8} fill={RED} className="a-blink" />
+      <T x={100} y={62} l s={11} c="var(--p2)">estomac</T>
+      <path d="M184 116V84q0 -20 30 -20h22V20h42V92q0 24 -24 24z" fill={SKIN} />
+      <circle cx={254} cy={78} r={15} fill={RED} className="a-way" style={a({ s: 0.35, at: [254, 78], d: 3 })} />
+      <path d="M232 66q22 -12 44 0" stroke="#8FD3F0" strokeWidth={9} fill="none" strokeLinecap="round" className="a-move" style={a({ y: 18, d: 0.8 })} />
+      <Sun x={192} y={28} />
+      <path d="M176 44L208 12" stroke={RED} strokeWidth={5} strokeLinecap="round" />
+    </>
+  ),
 };
 
 const MAP = { dessus: 'translate(-8 0)', plante: 'translate(-535 0)' } as const;

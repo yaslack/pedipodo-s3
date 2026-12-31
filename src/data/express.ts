@@ -6,7 +6,9 @@ import type { MCQQuestion, UEData } from '../types/revision';
 export type SceneId =
   | 'demivie' | 'vd' | 'phases' | 'bebe' | 'taille' | 'dodo' | 'fragile' | 'gradient' | 'verres' | 'sarcomere' | 'jnm'
   | 'force' | 'contraction' | 'course' | 'coeur' | 'croise' | 'reflexe' | 'yeux' | 'parkinson' | 'ptosis' | 'avc' | 'myeline'
-  | 'lesions' | 'ongle' | 'horloge' | 'pogo' | 'deformations' | 'tiroir' | 'thompson' | 'raynaud' | 'hematome' | 'verrue' | 'phlebite';
+  | 'lesions' | 'ongle' | 'horloge' | 'pogo' | 'deformations' | 'tiroir' | 'thompson' | 'raynaud' | 'hematome' | 'verrue' | 'phlebite'
+  | 'sueur' | 'intertrigo' | 'onycho' | 'ampoule' | 'mpp' | 'smp' | 'formes' | 'belier' | 'couleurs' | 'eczema'
+  | 'tapioca' | 'psoriasis' | 'erysipele' | 'valvule' | 'artere' | 'gel' | 'abcde' | 'champi' | 'antisep' | 'ains';
 export type MapView = 'plante' | 'dessus';
 
 /** n chiffres · p paires · l frise · s étapes · r boucle · vs comparaison · ok oui/non · c sur 10 personnes · b barres · f carte du pied · x scène */

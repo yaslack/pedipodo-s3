@@ -956,3 +956,32 @@ i.o { background: #F0384A; } i.t { background: #2F7DF6; }
 @keyframes xSlow { 0% { transform: translateX(-252px); } 88%, 100% { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .xv * { animation: none !important; } }
 @media (min-width: 700px) { .xv { padding: 16px; } .xv-f > svg { flex-basis: 30%; } }
+
+/* l'oral en blocs */
+.o-pts { list-style: none; margin: 0; padding: 0; counter-reset: o; display: grid; gap: 12px; }
+.o-pts li { counter-increment: o; position: relative; padding-left: 42px; min-height: 30px; font-size: 16px; line-height: 1.45; font-weight: 600; }
+.o-pts li[value] { counter-increment: none; }
+.o-pts li::before { content: counter(o); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; background: var(--pc); color: #fff; font-weight: 900; font-size: 15px; }
+.o-pts li[value]::before { content: counter(list-item); }
+.o-pts b { display: block; font-weight: 900; font-size: 13.5px; color: var(--muted); }
+.o-pts p { margin: 1px 0 0; } .o-pts strong, .o-rep strong { font-weight: 900; }
+.o-pts .base, .o-rep .base { margin-top: 5px; font-size: 14.5px; color: var(--muted); }
+.o-pts .base em, .o-rep .base em { font-style: normal; font-weight: 900; font-size: 12px; background: var(--surface-2); border-radius: 7px; padding: 2px 7px; margin-right: 6px; }
+.o-pts.mini { gap: 8px; } .o-pts.mini b { font-size: 17px; color: var(--ink); line-height: 30px; }
+.o-h { margin: 6px 0 0; font-size: 18px; font-weight: 900; }
+.o-chips { display: flex; flex-wrap: wrap; gap: 9px; }
+.o-chips button { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 9px 15px; border-radius: 15px; border: 2px solid var(--border-strong); border-bottom-width: 4px; background: var(--surface); color: var(--ink); font: 800 16px/1.2 var(--font); text-align: left; cursor: pointer; }
+.o-chips button.ok, .o-qui .cbtn.ok { background: var(--good); border-color: var(--good); color: #fff; opacity: 1; }
+.o-chips button.no, .o-qui .cbtn.no { background: var(--bad); border-color: var(--bad); color: #fff; opacity: .75; }
+.o-qui { display: grid; gap: 11px; } .o-qui .cbtn.ok, .o-qui .cbtn.no { filter: none; } .o-qui .cbtn { min-height: 62px; }
+.o-say { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 26px 8px 10px; }
+.o-say strong { font-size: 23px; font-weight: 900; line-height: 1.25; text-wrap: balance; } .o-say small { font-size: 15px; font-weight: 700; color: var(--muted); }
+.o-mic { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; background: var(--pc); color: #fff; animation: xBeat 1.6s ease-in-out infinite; }
+.o-rep { font-size: 20px; line-height: 1.5; font-weight: 600; padding-top: 10px; } .o-rep p { margin: 0 0 12px; } .o-rep .base { font-size: 16.5px; }
+.o-act, .o-two { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; } .o-two { position: relative; z-index: 1; } .o-two .cbtn { font-size: 16.5px; }
+.x-idea:has(.o-suj) { content-visibility: visible; }
+.o-suj { display: flex; flex-wrap: wrap; gap: 8px; }
+.o-suj button { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 7px 13px 7px 9px; border: 2px solid var(--border); border-radius: 13px; background: var(--surface); color: var(--ink); font: 800 15px/1.2 var(--font); text-align: left; cursor: pointer; }
+.o-suj i { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid var(--pc); display: grid; place-items: center; flex-shrink: 0; }
+.o-suj .vu i { background: linear-gradient(0deg, var(--pc) 50%, transparent 50%); } .o-suj .ok i { background: var(--pc); }
+@media (prefers-reduced-motion: reduce) { .o-mic { animation: none; } }

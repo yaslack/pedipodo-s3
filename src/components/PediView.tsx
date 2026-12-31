@@ -26,18 +26,19 @@ import {
 } from 'lucide-react';
 import anatData from '../data/pedi/anat.json';
 import { PEDI_LINKS } from '../data/pedi/links';
-import { ANAT_DAILY, DAILY_RECITES, KNOWN, NEW_PER_SESSION, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { ANAT_DAILY, KNOWN, NEW_PER_SESSION, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import { FICHES, Fiche, coverOf, getFiche, markSegments, partInfo, pc, TTS, BASE } from '../utils/pediText';
 import { confetti, sfx } from '../utils/fx';
 import { Learn, Session, dailySession, ficheSession, jurySession, partSession, reciteAllSession } from './pedi/Learn';
 import { GoalRing, Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
 import { TESTS_DAILY, TestsList, TestsQuiz, testsStore, useTests } from './pedi/Tests';
 import { MuscleLook, MusclesHome, MusclesPlay, muscleByQ, nextMuscles } from './pedi/Muscles';
+import { Oral, oralReady } from './pedi/Oral';
 import { MUSCLES, type Muscle } from '../data/pedi/muscles';
 import { TESTS, type ClinTest } from '../data/pedi/tests';
 
 export type { Fiche };
-export type PediEntry = { mode: 'home' | 'fiches' | 'anat' | 'jury' | 'tests' | 'muscles'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' | 'muscles-play' };
+export type PediEntry = { mode: 'home' | 'oral' | 'fiches' | 'anat' | 'jury' | 'tests' | 'muscles'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' | 'muscles-play' };
 type OpenSheet = (ueId: string, sheetId: string) => void;
 
 interface AnatItem {
@@ -702,7 +703,7 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[], title: string) => void; o
 };
 
 /* ------------------------------------------------------------------ vue principale */
-type View = { v: 'home' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' } | { v: 'muscles' };
+type View = { v: 'home' } | { v: 'oral' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' } | { v: 'muscles' };
 
 export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; onOpenSheet: OpenSheet }> = ({ entry, onOpenUEM13, onOpenSheet }) => {
   const st = usePedi();
@@ -824,6 +825,13 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
             setPlay({ ...play, ms: nextMuscles(rest.length ? rest : MUSCLES.filter((m) => !play.ms.includes(m))) });
           }}
         />
+      </div>
+    );
+
+  if (view.v === 'oral')
+    return (
+      <div className="max-w-2xl mx-auto pb-10">
+        <Oral onBack={() => go({ v: 'home' })} />
       </div>
     );
 
@@ -1011,32 +1019,31 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
   /* ---------------- accueil */
   const curFp = cur ? pediStore.ficheProgress(cur) : null;
   const curCv = cur ? coverOf(cur) : undefined;
-  const recDone = Math.min(today.recites, DAILY_RECITES);
 
   return (
     <div className="max-w-2xl mx-auto pb-10 home stagger">
       <div className="hello">
         <p className="kicker">UEM 2-3 · oral du lundi 4 janvier</p>
         <h1>
-          Tes fiches <span>par cœur</span>
+          Ton oral <span>de pédi</span>
         </h1>
       </div>
 
-      {!weekend ? (
-        <div className="today-card">
-          <div className="today-top">
-            <GoalRing value={recDone} max={DAILY_RECITES} />
-            <div className="today-txt">
-              <span className="today-k">Séance du jour</span>
-              <strong>{recDone >= DAILY_RECITES ? 'Objectif atteint !' : due ? `${Math.min(due, 12)} à réviser + du nouveau` : `${NEW_PER_SESSION} nouvelles parties`}</strong>
-              <span>{cur ? `Fiche ${cur.n} · ${cur.title}` : 'Tout est su, on révise'}</span>
-            </div>
+      <div className="today-card">
+        <div className="today-top">
+          <GoalRing value={oralReady()} max={FICHES.length} />
+          <div className="today-txt">
+            <span className="today-k">Le plus rapide</span>
+            <strong>Les 25 sujets en 8 familles</strong>
+            <span>Des dessins animés et 5 mots par sujet</span>
           </div>
-          <button type="button" className="cbtn white" onClick={() => start(dailySession(NEW_PER_SESSION))}>
-            <Play size={18} fill="currentColor" /> {recDone ? 'Encore une séance' : "C'est parti"}
-          </button>
         </div>
-      ) : (
+        <button type="button" className="cbtn white" onClick={() => go({ v: 'oral' })}>
+          <Play size={18} fill="currentColor" /> C'est parti
+        </button>
+      </div>
+
+      {weekend && (
         <div className="today-card">
           <div className="today-top">
             <GoalRing value={Math.min(today.anat, ANAT_DAILY)} max={ANAT_DAILY} />
