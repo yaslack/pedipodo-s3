@@ -21,7 +21,9 @@ import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 import pediIndex from '../data/pedi/index.json';
-import { ANAT_DAILY, DAILY_RECITES, EXP_DAILY, MUS_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { ANAT_DAILY, DAILY_RECITES, EXP_DAILY, MUS_DAILY, OS_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { MUSCLES } from '../data/pedi/muscles';
+import { OS } from '../data/pedi/os';
 import type { PediEntry } from './PediView';
 import { EXPRESS } from '../data/express';
 import { expKnown } from './Express';
@@ -165,13 +167,21 @@ export const Dashboard: React.FC<DashboardProps> = ({
         action: () => onSelectUE(expUE.id, 'sheets'),
         icon: 'mus',
       });
-    const mus = pediStore.musToday();
+    const mus = pediStore.musToday(MUSCLES);
     steps.push({
       label: `Muscles : ${Math.min(mus, MUS_DAILY)}/${MUS_DAILY} élastiques posés`,
       detail: 'Origine, terminaison, action, nerf • 3 min la partie',
       done: mus >= MUS_DAILY,
       action: () => onOpenPedi({ mode: 'muscles', start: 'muscles-play' }),
       icon: 'mus',
+    });
+    const os = pediStore.musToday(OS);
+    steps.push({
+      label: `Os : ${Math.min(os, OS_DAILY)}/${OS_DAILY} repères palpés`,
+      detail: 'Où il est, le geste, ce qui s’y accroche • 3 min la partie',
+      done: os >= OS_DAILY,
+      action: () => onOpenPedi({ mode: 'os', start: 'os-play' }),
+      icon: 'anat',
     });
     // Rituel fixe : pédi tous les jours de la semaine, Agathe + Zabra + anat palpa le week-end
     const plog = pediStore.todayLog();

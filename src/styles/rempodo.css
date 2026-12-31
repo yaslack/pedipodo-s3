@@ -763,6 +763,9 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 .mf-dot .core { fill: #6B4BC4; }
 .mf-dot .halo { fill: #6B4BC4; opacity: .22; animation: mfHalo 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .mf-dot.bad .core { fill: var(--muted); }
+.mf-finger { fill: #F6C7A4; stroke: #B9764F; pointer-events: none; }
+.mf-finger > path { stroke: #6B4BC4; stroke-linecap: round; fill: none; opacity: .75; }
+.mf-finger .nail { fill: #FFE9DC; stroke-width: .4; }
 @keyframes mfHalo { 50% { transform: scale(1.35); opacity: .1; } }
 .mf-draw path { stroke-dasharray: 1 1; animation: mfDraw .9s var(--ease) both; }
 @keyframes mfDraw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
@@ -770,7 +773,7 @@ h1, h2, h3 { letter-spacing: -0.025em; }
 .mu-look, .mu-open { display: flex; flex-direction: column; gap: 12px; }
 .mu-figs { display: flex; gap: 8px; height: min(38vh, 340px); }
 .mu-figs.big { height: min(58vh, 560px); }
-.mu-figs.mid { height: min(33vh, 320px); }
+.mu-figs.mid { height: min(33vh, 320px); } .mu-figs.sm { height: min(22vh, 220px); }
 .mu-pane, .mu-move { flex: 1 1 0; min-width: 0; margin: 0; display: flex; flex-direction: column; background: var(--surface-2); border-radius: 18px; padding: 8px 6px 6px; }
 .mu-pane .mf, .mu-move .mf { flex: 1; min-height: 0; }
 .mu-pane figcaption, .mu-move p { margin: 4px 0 0; text-align: center; font-size: 12.5px; font-weight: 800; color: var(--muted); }
@@ -822,6 +825,7 @@ i.o { background: #F0384A; } i.t { background: #2F7DF6; }
 .mu-item > button strong { flex: 1; font-weight: 800; }
 .mu-hub { display: flex; gap: 12px; padding: 12px 0; align-items: center; }
 .mu-hub .mf { flex: 0 0 44%; width: 44%; height: 330px; background: var(--surface-2); border-radius: 18px; }
+.os-hub { padding: 0; } .os-hub .mf { height: 230px; } .os-hub li { align-items: flex-start; }
 .mu-hub ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .mu-hub li { display: flex; gap: 8px; font-size: 14.5px; line-height: 1.3; }
 .mu-hub li i { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; margin-top: 3px; }

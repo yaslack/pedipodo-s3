@@ -41,13 +41,14 @@ export interface PediState {
   /** Express : bonnes réponses d'avance par idée (« ue/clé »), sue à EXP_KNOWN. */
   exp?: Record<string, number>;
 }
-/** Muscles « élastiques » : 4 étoiles (1 où, 2 action, 4 nom, 8 nerf) gagnées ou perdues à chaque réponse. */
+/** Muscles « élastiques » (1 où, 2 action, 4 nom, 8 nerf) et os (1 où, 2 geste, 4 nom, 8 insertions) : 4 étoiles gagnées ou perdues à chaque réponse. */
 export interface MusProgress {
   s: number;
   ko: number;
   last: number;
 }
 export const MUS_DAILY = 6;
+export const OS_DAILY = 8;
 export const EXP_KNOWN = 3;
 export const EXP_DAILY = 36; // réponses par jour, soit 3 parties de 4 idées
 
@@ -259,14 +260,15 @@ export const pediStore = {
       log: bumpLog({ xp }),
     });
   },
-  musKnown: () => Object.values(state.mus ?? {}).filter((m) => m.s === 15).length,
+  /** Muscles ou os sus (4 étoiles) dans la liste. */
+  musKnown: (l: { q: number }[]) => l.filter((x) => state.mus?.[x.q]?.s === 15).length,
   recordExp(k: string, ok: boolean) {
     const n = Math.max(0, (state.exp?.[k] ?? 0) + (ok ? 1 : -1));
     const xp = ok ? 3 : 1;
     commit({ ...state, xp: state.xp + xp, exp: { ...state.exp, [k]: Math.min(n, EXP_KNOWN) }, log: bumpLog({ xp, exp: 1 }) });
   },
-  /** Muscles travaillés aujourd'hui. */
-  musToday: () => Object.values(state.mus ?? {}).filter((m) => new Date(m.last).toDateString() === new Date().toDateString()).length,
+  /** Muscles ou os travaillés aujourd'hui. */
+  musToday: (l: { q: number }[]) => l.filter((x) => new Date(state.mus?.[x.q]?.last ?? 0).toDateString() === new Date().toDateString()).length,
 
   nextAnat<T extends { q: number }>(all: T[], k: number): T[] {
     const unknown = all.filter((a) => !state.anat[String(a.q)]?.known);

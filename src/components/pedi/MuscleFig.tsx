@@ -1,7 +1,7 @@
 // Squelette animé + élastiques. Les os viennent des planches détourées ; chaque segment est la même
 // image découpée par un clipPath, puis tournée autour de son articulation.
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { Box, LM, LmId, MoveId, Muscle, Pt, Seg, ViewId, lm } from '../../data/pedi/muscles';
+import { Box, LmId, MoveId, Muscle, Pt, Seg, ViewId, lm } from '../../data/pedi/muscles';
 import { BASE } from '../../utils/pediText';
 
 const IMG = {
@@ -141,20 +141,24 @@ export interface FigProps {
   colors?: string[];
   /** animation d'un mouvement (remplace la vue et le cadrage) */
   move?: MoveId;
-  dots?: { id: LmId; k?: 'o' | 't' | 'bad'; label?: boolean }[];
-  onTap?: (id: LmId) => void;
+  /** `p` : points donnés directement (os à palper), sinon ceux du repère */
+  dots?: { id: string; k?: 'o' | 't' | 'bad'; p?: Pt[] }[];
+  onTap?(id: string): void;
+  /** le doigt suit ce trajet, puis appuie */
+  finger?: Pt[];
   ends?: boolean;
   draw?: boolean;
   label: string;
 }
 
-export const MuscleFig: React.FC<FigProps> = ({ v: v0, box: box0, m, colors, move, dots, onTap, ends = true, draw, label }) => {
+export const MuscleFig: React.FC<FigProps> = ({ v: v0, box: box0, m, colors, move, dots, onTap, finger, ends = true, draw, label }) => {
   const uid = useId().replace(/[^a-z0-9]/gi, '');
   const svg = useRef<SVGSVGElement>(null);
   const an = move ? ANIM[move] : null;
   const v = an?.v ?? v0;
   const box = an?.box ?? box0;
   const [k, setK] = useState(0);
+  const dotPts = (d: { id: string; p?: Pt[] }): Pt[] => d.p ?? lm(d.id as LmId).at[v] ?? [];
 
   useEffect(() => {
     if (!move) return setK(0);
@@ -195,10 +199,10 @@ export const MuscleFig: React.FC<FigProps> = ({ v: v0, box: box0, m, colors, mov
   const tap = (e: React.PointerEvent) => {
     if (!onTap || !dots || !svg.current) return;
     const q = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.current.getScreenCTM()!.inverse());
-    let best: LmId | null = null;
+    let best: string | null = null;
     let bd = unit * 9; // il suffit de viser à côté
     for (const d of dots)
-      for (const p of lm(d.id).at[v] ?? []) {
+      for (const p of dotPts(d)) {
         const dd = Math.hypot(p[0] - q.x, p[1] - q.y);
         if (dd < bd) [bd, best] = [dd, d.id];
       }
@@ -294,12 +298,25 @@ export const MuscleFig: React.FC<FigProps> = ({ v: v0, box: box0, m, colors, mov
           </g>
         ))}
       {dots?.map((d) =>
-        (LM[d.id] as { at: Partial<Record<ViewId, Pt[]>> }).at[v]?.map((p, n) => (
+        dotPts(d).map((p, n) => (
           <g key={d.id + n} className={`mf-dot ${d.k ?? ''}`}>
             {!d.k && <circle className="halo" cx={p[0]} cy={p[1]} r={unit * 3} />}
             <circle className="core" cx={p[0]} cy={p[1]} r={unit * (d.k ? 2.2 : 1.7)} strokeWidth={unit * 0.6} />
           </g>
         ))
+      )}
+      {finger && (
+        <g className="mf-finger">
+          <path d={curve(finger)} fill="none" strokeWidth={unit * 0.9} strokeDasharray={`${unit * 1.6} ${unit * 1.4}`} />
+          <g transform={still() ? `translate(${finger[finger.length - 1]})` : undefined}>
+            {!still() && <animateMotion path={curve(finger)} dur="3.2s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;.08;.55;1" />}
+            {/* pulpe du doigt posée sur le point */}
+            <g transform={`rotate(-38) scale(${unit * 0.72})`}>
+              <path d="M-4.2,1.6 a4.2,4.6 0 0 1 8.4,0 V26 H-4.2 Z" strokeWidth=".7" />
+              <path className="nail" d="M-2.4,2.2 a2.4,2.8 0 0 1 4.8,0 v1.8 a2.4,1.8 0 0 1 -4.8,0 Z" />
+            </g>
+          </g>
+        </g>
       )}
     </svg>
   );

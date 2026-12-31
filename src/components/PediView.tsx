@@ -23,6 +23,7 @@ import {
   Volume2,
   X,
   Zap,
+  Bone,
 } from 'lucide-react';
 import anatData from '../data/pedi/anat.json';
 import { PEDI_LINKS } from '../data/pedi/links';
@@ -34,11 +35,13 @@ import { GoalRing, Marked, Md, PBar, Ring8, Zoom } from './pedi/ui';
 import { TESTS_DAILY, TestsList, TestsQuiz, testsStore, useTests } from './pedi/Tests';
 import { MuscleLook, MusclesHome, MusclesPlay, muscleByQ, nextMuscles } from './pedi/Muscles';
 import { Oral, oralReady } from './pedi/Oral';
+import { Os, OsLook } from './pedi/Os';
 import { MUSCLES, type Muscle } from '../data/pedi/muscles';
+import { OS, osByQ } from '../data/pedi/os';
 import { TESTS, type ClinTest } from '../data/pedi/tests';
 
 export type { Fiche };
-export type PediEntry = { mode: 'home' | 'oral' | 'fiches' | 'anat' | 'jury' | 'tests' | 'muscles'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' | 'muscles-play' };
+export type PediEntry = { mode: 'home' | 'oral' | 'fiches' | 'anat' | 'jury' | 'tests' | 'muscles' | 'os'; ficheId?: string; start?: 'recite' | 'anat-quiz' | 'tests-quiz' | 'muscles-play' | 'os-play' };
 type OpenSheet = (ueId: string, sheetId: string) => void;
 
 interface AnatItem {
@@ -423,12 +426,14 @@ const AnatDetail: React.FC<{ it: AnatItem; onZoom: (s: string) => void }> = ({ i
     </div>
   );
   const muscle = muscleByQ(it.q);
+  const os = osByQ(it.q);
   return (
     <div className="flex flex-col gap-2.5">
       {it.pos && sec('Position', 'var(--p1)', it.pos)}
       {it.how && sec('Comment le trouver', 'var(--p5)', <Md text={it.how} />)}
       {it.chk && sec('Vérifier / interpréter', 'var(--p3)', <Md text={it.chk} />)}
       {muscle && <MuscleLook m={muscle} texts={false} />}
+      {os && <OsLook o={os} texts={false} />}
       {it.o &&
         sec(
           'Origine · terminaison · innervation · action',
@@ -703,7 +708,7 @@ const AnatList: React.FC<{ onQuiz: (items: AnatItem[], title: string) => void; o
 };
 
 /* ------------------------------------------------------------------ vue principale */
-type View = { v: 'home' } | { v: 'oral' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' } | { v: 'muscles' };
+type View = { v: 'home' } | { v: 'oral' } | { v: 'fiches' } | { v: 'fiche'; id: string } | { v: 'anat' } | { v: 'jury' } | { v: 'tests' } | { v: 'muscles' } | { v: 'os' };
 
 export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; onOpenSheet: OpenSheet }> = ({ entry, onOpenUEM13, onOpenSheet }) => {
   const st = usePedi();
@@ -832,6 +837,13 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
     return (
       <div className="max-w-2xl mx-auto pb-10">
         <Oral onBack={() => go({ v: 'home' })} />
+      </div>
+    );
+
+  if (view.v === 'os')
+    return (
+      <div className="max-w-2xl mx-auto pb-10">
+        <Os onBack={() => go({ v: 'home' })} start={entry?.start === 'os-play'} />
       </div>
     );
 
@@ -1195,7 +1207,19 @@ export const PediView: React.FC<{ entry?: PediEntry; onOpenUEM13: () => void; on
           <span>
             <strong>Muscles : l'élastique</strong>
             <small>
-              {pediStore.musKnown()}/{MUSCLES.length} sus · origine, terminaison, action, nerf
+              {pediStore.musKnown(MUSCLES)}/{MUSCLES.length} sus · origine, terminaison, action, nerf
+            </small>
+          </span>
+          <ChevronRight size={20} className="ic" />
+        </button>
+        <button type="button" className="more-row" onClick={() => go({ v: 'os' })}>
+          <span className="more-ic c3">
+            <Bone size={22} />
+          </span>
+          <span>
+            <strong>Os : le doigt dessus</strong>
+            <small>
+              {pediStore.musKnown(OS)}/{OS.length} sus · où, le geste, ce qui s'y accroche
             </small>
           </span>
           <ChevronRight size={20} className="ic" />

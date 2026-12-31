@@ -27,20 +27,20 @@ import { GoalRing, Md } from './ui';
 
 const top = () => window.scrollTo({ top: 0 });
 const PER_SESSION = 3;
-const COLORS = ['#E5484D', '#2F7DF6', '#1FA971', '#F0A02B', '#9B5DE5', '#E05297'];
-const stars = (q: number) => pediStore.get().mus?.[q]?.s ?? 0;
-const nStars = (q: number) => [1, 2, 4, 8].filter((b) => stars(q) & b).length;
+export const COLORS = ['#E5484D', '#2F7DF6', '#1FA971', '#F0A02B', '#9B5DE5', '#E05297'];
+export const stars = (q: number) => pediStore.get().mus?.[q]?.s ?? 0;
+export const nStars = (q: number) => [1, 2, 4, 8].filter((b) => stars(q) & b).length;
 const logeOf = (m: Muscle) => LOGES.find((l) => l.id === m.loge)!;
 const VIEW_NAME: Record<ViewId, string> = { face: 'De face', dos: 'De dos', profil: 'De profil', dessus: 'Pied vu de dessus', plante: 'Sous le pied' };
 
 /** Les moins sus d'abord, puis les plus anciens. L'ordre du cours départage. */
-const nextMuscles = (pool: Muscle[], n = PER_SESSION) => {
+export const nextMuscles = <T extends { q: number }>(pool: T[], n = PER_SESSION) => {
   const st = pediStore.get().mus ?? {};
-  const started = (m: Muscle) => (st[m.q] && st[m.q].s !== 15 ? 0 : st[m.q] ? 2 : 1);
+  const started = (m: T) => (st[m.q] && st[m.q].s !== 15 ? 0 : st[m.q] ? 2 : 1);
   return [...pool].sort((a, b) => started(a) - started(b) || (st[a.q]?.last ?? 0) - (st[b.q]?.last ?? 0)).slice(0, n);
 };
 
-const Stars: React.FC<{ q: number }> = ({ q }) => (
+export const Stars: React.FC<{ q: number }> = ({ q }) => (
   <span className="mu-stars" aria-label={`${nStars(q)} étoiles sur 4`}>
     {[1, 2, 4, 8].map((b) => (
       <Star key={b} size={14} className={stars(q) & b ? 'on' : ''} fill="currentColor" />
@@ -49,7 +49,7 @@ const Stars: React.FC<{ q: number }> = ({ q }) => (
 );
 
 /* ------------------------------------------------------------------ figures */
-const Pane: React.FC<{ cap: React.ReactNode; children: React.ReactNode }> = ({ cap, children }) => (
+export const Pane: React.FC<{ cap: React.ReactNode; children: React.ReactNode }> = ({ cap, children }) => (
   <figure className="mu-pane">
     {children}
     <figcaption>{cap}</figcaption>
@@ -139,7 +139,8 @@ const Place: React.FC<{ m: Muscle; onDone: (ok: boolean) => void }> = ({ m, onDo
   const want = phase === 'o' ? m.o : m.t;
   const names = (a: LmId[]) => a.map((x) => lm(x).n).join(' ou ');
 
-  const tap = (id: LmId) => {
+  const tap = (x: string) => {
+    const id = x as LmId;
     if (phase === 'end') return;
     if (phase === 't' && !m.vt && m.o.includes(id) && !m.t.includes(id)) return; // déjà posé
     const ok = want.includes(id);
@@ -283,7 +284,7 @@ export const MusclesPlay: React.FC<{ ms: Muscle[]; title: string; onExit: () => 
           </div>
           <div className="end-tile">
             <b>
-              {pediStore.musKnown()}/{MUSCLES.length}
+              {pediStore.musKnown(MUSCLES)}/{MUSCLES.length}
             </b>
             <span>muscles sus</span>
           </div>
@@ -437,7 +438,7 @@ const Hub: React.FC<{ id: LmId; ms: Muscle[] }> = ({ id, ms }) => {
   );
 };
 
-const Chev: React.FC<{ on: boolean }> = ({ on }) => (
+export const Chev: React.FC<{ on: boolean }> = ({ on }) => (
   <ChevronDown size={20} className="ic" style={{ transform: on ? 'rotate(180deg)' : undefined, transition: 'transform .2s' }} />
 );
 
@@ -446,8 +447,8 @@ export const MusclesHome: React.FC<{ onBack: () => void; onPlay: (ms: Muscle[], 
   const [tab, setTab] = useState<'loges' | 'hubs' | 'rules'>('loges');
   const [open, setOpen] = useState<string | null>(null);
   const [mus, setMus] = useState<number | null>(null);
-  const known = pediStore.musKnown();
-  const today = pediStore.musToday();
+  const known = pediStore.musKnown(MUSCLES);
+  const today = pediStore.musToday(MUSCLES);
   const play = (pool: Muscle[], title: string) => onPlay(nextMuscles(pool), title, pool);
   const next = nextMuscles(MUSCLES);
 
@@ -595,4 +596,3 @@ export const MusclesHome: React.FC<{ onBack: () => void; onPlay: (ms: Muscle[], 
     </div>
   );
 };
-export { nextMuscles };
