@@ -28,6 +28,7 @@ export interface DayLog {
   recites: number;
   anat: number;
   xp: number;
+  exp?: number; // réponses Express
 }
 export interface PediState {
   learn: Record<string, PartLearn>;
@@ -37,6 +38,8 @@ export interface PediState {
   xp: number;
   current?: string;
   mus?: Record<string, MusProgress>;
+  /** Express : bonnes réponses d'avance par idée (« ue/clé »), sue à EXP_KNOWN. */
+  exp?: Record<string, number>;
 }
 /** Muscles « élastiques » : 4 étoiles (1 où, 2 action, 4 nom, 8 nerf) gagnées ou perdues à chaque réponse. */
 export interface MusProgress {
@@ -45,6 +48,8 @@ export interface MusProgress {
   last: number;
 }
 export const MUS_DAILY = 6;
+export const EXP_KNOWN = 3;
+export const EXP_DAILY = 36; // réponses par jour, soit 3 parties de 4 idées
 
 export const lkey = (fid: string, i: number) => `${fid}_${i}`;
 const today = () => {
@@ -64,6 +69,7 @@ function normalize(s: Partial<PediState> | null | undefined): PediState {
     xp: s.xp ?? 0,
     current: s.current,
     mus: s.mus ?? {},
+    exp: s.exp ?? {},
   };
 }
 
@@ -109,6 +115,7 @@ function bumpLog(patch: Partial<DayLog>): PediState['log'] {
       recites: lg.recites + (patch.recites ?? 0),
       anat: lg.anat + (patch.anat ?? 0),
       xp: lg.xp + (patch.xp ?? 0),
+      exp: (lg.exp ?? 0) + (patch.exp ?? 0),
     },
   };
 }
@@ -253,6 +260,11 @@ export const pediStore = {
     });
   },
   musKnown: () => Object.values(state.mus ?? {}).filter((m) => m.s === 15).length,
+  recordExp(k: string, ok: boolean) {
+    const n = Math.max(0, (state.exp?.[k] ?? 0) + (ok ? 1 : -1));
+    const xp = ok ? 3 : 1;
+    commit({ ...state, xp: state.xp + xp, exp: { ...state.exp, [k]: Math.min(n, EXP_KNOWN) }, log: bumpLog({ xp, exp: 1 }) });
+  },
   /** Muscles travaillés aujourd'hui. */
   musToday: () => Object.values(state.mus ?? {}).filter((m) => new Date(m.last).toDateString() === new Date().toDateString()).length,
 

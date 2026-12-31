@@ -21,8 +21,10 @@ import { daysUntil, REVISION_PLAN } from '../utils/planner';
 import { sfx } from '../utils/fx';
 import { getTodayStr } from '../utils/storage';
 import pediIndex from '../data/pedi/index.json';
-import { ANAT_DAILY, DAILY_RECITES, MUS_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
+import { ANAT_DAILY, DAILY_RECITES, EXP_DAILY, MUS_DAILY, isWeekend, pediStore, usePedi } from '../utils/pediStore';
 import type { PediEntry } from './PediView';
+import { EXPRESS } from '../data/express';
+import { expKnown } from './Express';
 import { GoalRing } from './pedi/ui';
 import { TESTS_DAILY, testsStore, useTests } from './pedi/Tests';
 
@@ -139,6 +141,19 @@ export const Dashboard: React.FC<DashboardProps> = ({
   const week = useMemo(() => currentWeek(), []);
   const mission = useMemo(() => {
     const steps: { label: string; detail: string; done: boolean; action: () => void; icon: 'sheet' | 'annale' | 'cards' | 'pedi' | 'anat' | 'tests' | 'mus' }[] = [];
+    // Express : la matière du prochain examen dont l'essentiel n'est pas encore su
+    const exp = pediStore.todayLog().exp ?? 0;
+    const expUE = [...ues]
+      .sort((x, y) => x.examDate.localeCompare(y.examDate))
+      .find((u) => u.examDate >= getTodayStr() && expKnown(u) < EXPRESS[u.id].length);
+    if (expUE)
+      steps.push({
+        label: `Express ${expUE.code} : ${Math.min(exp, EXP_DAILY)}/${EXP_DAILY} réponses`,
+        detail: `L’essentiel en images • ${expKnown(expUE)}/${EXPRESS[expUE.id].length} idées sues • 3 min la partie`,
+        done: exp >= EXP_DAILY,
+        action: () => onSelectUE(expUE.id, 'sheets'),
+        icon: 'mus',
+      });
     const mus = pediStore.musToday();
     steps.push({
       label: `Muscles : ${Math.min(mus, MUS_DAILY)}/${MUS_DAILY} élastiques posés`,
