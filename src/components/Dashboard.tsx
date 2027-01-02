@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  CalendarClock,
   Check,
   BookOpen,
   CheckCircle2,
@@ -25,6 +26,7 @@ import { ANAT_DAILY, DAILY_RECITES, EXP_DAILY, MUS_DAILY, OS_DAILY, isWeekend, p
 import { MUSCLES } from '../data/pedi/muscles';
 import { OS } from '../data/pedi/os';
 import type { PediEntry } from './PediView';
+import { heure, prochainJour } from '../data/examens';
 import { EXPRESS } from '../data/express';
 import { expKnown } from './Express';
 import { oralReady } from './pedi/Oral';
@@ -41,6 +43,7 @@ interface DashboardProps {
   onOpenAnnales: (ueId: string) => void;
   onOpenPedi: (entry: PediEntry) => void;
   onOpenUEM13: () => void;
+  onOpenPlanning: () => void;
 }
 
 const DAILY_GOAL = { questions: 30, flashcards: 20, sheets: 2 };
@@ -80,6 +83,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   onOpenAnnales,
   onOpenPedi,
   onOpenUEM13,
+  onOpenPlanning,
 }) => {
   const pedi = usePedi();
   const tst = useTests();
@@ -279,6 +283,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
   const missionBg = (m: (typeof mission)[number]) =>
     m.done ? 'var(--good)' : m.icon === 'mus' ? 'var(--p8)' : m.icon === 'pedi' ? 'var(--primary)' : m.icon === 'anat' ? 'var(--p5)' : m.icon === 'tests' ? 'var(--p2)' : m.icon === 'sheet' ? 'var(--p1)' : m.icon === 'annale' ? 'var(--p4)' : 'var(--p3)';
   const [hi, sub] = greeting();
+  const next = prochainJour();
 
   return (
     <div className="home max-w-2xl mx-auto pb-8 stagger">
@@ -317,8 +322,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
       <div className="stat-row">
         {(
           [
-            [dPrefms1, 'Oral UEM 2-3', '4 jan.', 'var(--primary)'],
-            [dPrefms2, 'Écrit UEM 1-3', '5 jan.', 'var(--p1)'],
+            [dPrefms1, '3 oraux', '4 jan.', 'var(--primary)'],
+            [dPrefms2, 'OP + écrit 1-3', '5 jan.', 'var(--p1)'],
             [dRangueil, '9 UE Rangueil', '7 jan.', 'var(--p3)'],
           ] as const
         ).map(([d, label, date, color]) => (
@@ -329,6 +334,26 @@ export const Dashboard: React.FC<DashboardProps> = ({
           </div>
         ))}
       </div>
+
+      {/* Prochain jour d'examen */}
+      {next && (
+        <div className="more">
+          <button type="button" className="more-row" onClick={onOpenPlanning}>
+            <span className="more-ic" style={{ background: 'var(--primary)' }}>
+              <CalendarClock size={22} />
+            </span>
+            <span>
+              <strong>
+                {next.jour.label} · {heure(next.restantes[0].start)}
+              </strong>
+              <small>
+                {next.restantes[0].title} · {next.restantes[0].place ?? next.jour.place} ({next.jour.site})
+              </small>
+            </span>
+            <ChevronRight size={20} className="ic" />
+          </button>
+        </div>
+      )}
 
       {/* Mission du jour */}
       <div className="more">

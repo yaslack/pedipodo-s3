@@ -67,8 +67,8 @@ export const REVISION_PLAN: WeeklyPlan[] = [
     goal: 'Cibler les épreuves dans l’ordre chronologique exact',
     priorityUEs: ['4 jan: UEM 2-3', '5 jan: UEM 1-3', '7 jan: 9 UE Rangueil'],
     actions: [
-      '31 déc – 3 jan : Révision finale UEM 2-3 (Oral PREFMS le 4 jan) + UEM 1-3 (Écrit 1h30 PREFMS le 5 jan)',
-      '4 jan (soir) : Dernière relecture Glintzbeck & Zabraniecki pour UEM 1-3 le 5 jan',
+      '31 déc – 3 jan : Révision finale de lundi (anat palpa, oral UEM 2-3, oral UEM 4-3) + UEM 1-3 (Écrit 1h PREFMS le 5 jan)',
+      '4 jan (soir) : Pratique OP du mardi matin + dernière relecture Glintzbeck & Zabraniecki pour UEM 1-3 le 5 jan',
       '5 jan (soir) – 6 jan : Sprint flashcards & erreurs QCM sur les 9 UE de Rangueil (7 jan)',
     ],
   },

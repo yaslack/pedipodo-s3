@@ -1,5 +1,6 @@
 import React from 'react';
 import { AlertTriangle, Calendar, CheckCircle2, ExternalLink } from 'lucide-react';
+import { ExamWeek } from './ExamWeek';
 import { MOODLE_QUIZ_REMINDERS, REVISION_PLAN } from '../utils/planner';
 
 export const PlanningView: React.FC = () => {
@@ -16,6 +17,8 @@ export const PlanningView: React.FC = () => {
           janvier 2027).
         </p>
       </div>
+
+      <ExamWeek />
 
       {/* Rythme fixe */}
       <div className="rounded-3xl hero-grad text-white p-5 space-y-3">

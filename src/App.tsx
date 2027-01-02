@@ -441,6 +441,7 @@ export default function App() {
               onOpenAnnales={openAnnales}
               onOpenPedi={openPedi}
               onOpenUEM13={openUEM13}
+              onOpenPlanning={() => goTab('planning')}
             />
           )}
           {tab === 'sheets' && (

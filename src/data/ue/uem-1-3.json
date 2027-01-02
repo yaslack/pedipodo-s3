@@ -5,10 +5,10 @@
   "shortTitle": "Examen clinique",
   "examDate": "2027-01-05",
   "examLocation": "PREFMS",
-  "examFormat": "Écrit 1h30 (Dr Glintzbeck & Dr Zabraniecki)",
+  "examFormat": "Écrit 1h (Dr Glintzbeck & Dr Zabraniecki)",
   "status": "termine",
   "color": "blue",
-  "coverageNote": "L'évaluation écrite d'1h30 du 5 jan. 2027 porte sur les cours du Dr Agathe Glintzbeck (3 cours) et du Dr Zabraniecki (4 cours S3). Ajouts : les 7 cours de rhumato du Dr Zabraniecki en S2 (pré-requis) et les compléments des archives 2024 (fausses entorses, fractures de fatigue, rachis, cours du Dr Dechir).",
+  "coverageNote": "L'évaluation écrite d'1h du 5 jan. 2027 porte sur les cours du Dr Agathe Glintzbeck (3 cours) et du Dr Zabraniecki (4 cours S3). Ajouts : les 7 cours de rhumato du Dr Zabraniecki en S2 (pré-requis) et les compléments des archives 2024 (fausses entorses, fractures de fatigue, rachis, cours du Dr Dechir).",
   "sheets": [
     {
       "id": "glintzbeck-bassin-sportif",
